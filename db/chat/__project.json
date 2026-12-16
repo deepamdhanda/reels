@@ -1,0 +1,25 @@
+{
+ "turns": [
+  {
+   "id": "clitest2",
+   "user": "Batao kaunse 3 pages hain aur har page ka post time test abhi kis stage pe hai (cloud/config.json aur db se dekho). Kuch badalna nahi.",
+   "at": 1797447517894,
+   "text": "**3 pages (cloud/config.json):**\n1. Vasudev Ki Geeta (`geeta-reel-studio`)\n2. Gyaan Ka Dhamaka (`gyaan-ka-dhamaka-studio`)\n3. Toon Gappe (`toongappe`)\n\nTeeno pe `makeEveryDay: true` hai.\n\n**Test ka setup:**\n- 4 slots hain: 08:00, 12:30, 18:00, 21:00 (IST).\n- Har slot ke liye 3 posts chahiye, jinka 24 ghante ka Instagram views count aa chuka ho.\n- Jab 4 slots × 3 posts = 12 measured posts ho jaayenge, tab page best slot (sabse zyada median views) pe post karega.\n- Uske baad har 5th din ek slot dobara test hoga.\n\n**Har page ka stage:** teeno pe test abhi **bilkul shuru nahi hua**, yaani 0/12 pe hain.\n- Teeno ke `timing.plan` khaali hain, yaani abhi koi slot assign nahi hua.\n- Teeno ke `summary` aur `best` abhi set nahi hain, aur mode \"testing\" hai.\n- Har page pe sirf 1 post hai, aur woh Mac se hua tha. Uska slot \"manual\" hai aur `onTime: false` hai, to woh test mein ginta nahi.\n  - Geeta: Day 9 Verse 1, 16 Dec\n  - Gyaan: 5-Second Challenge #22, 16 Dec\n  - Toon Gappe: Sonu Sher Day16, 16 Dec\n- Teeno pages ki queue mein 1-2 reels pending hain (Geeta mein 2, baaki dono mein 1-1).\n\nAaj raat 01:00 IST ke run se har page ko pehla test slot milega. Kuch badla nahi hai.",
+   "steps": [
+    "Read cloud/config.json",
+    "Searched cloud/**",
+    "Ran cd /home/runner/work/reels/reels; git ls-files | grep -iE 'd",
+    "Ran cd /home/runner/work/reels/reels; for p in geeta-reel-studio",
+    "Ran cd /home/runner/work/reels/reels/db; for p in geeta-reel-stu",
+    "Read db/geeta-reel-studio/posts.json",
+    "Read db/gyaan-ka-dhamaka-studio/posts.json",
+    "Read db/toongappe/posts.json"
+   ],
+   "changed": [],
+   "done": true,
+   "error": null,
+   "seconds": 16,
+   "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/49878424937"
+  }
+ ]
+}
