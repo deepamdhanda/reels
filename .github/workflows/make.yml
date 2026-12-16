@@ -92,9 +92,14 @@ jobs:
 
       - name: Get the picture library (Toon Gappe)
         if: matrix.page == 'toongappe'
+        # Old episodes' pictures, reused as a library (stored in 40 MB parts). Missing parts are not fatal:
+        # new pictures are then generated instead.
+        continue-on-error: true
         run: |
-          gh release download videos --pattern toongappe-picture-library.tar --dir "$RUNNER_TEMP"
-          tar -xf "$RUNNER_TEMP/toongappe-picture-library.tar" -C toongappe
+          mkdir -p "$RUNNER_TEMP/lib"
+          gh release download videos --pattern 'toongappe-picture-library.tar.part*' --dir "$RUNNER_TEMP/lib"
+          cat "$RUNNER_TEMP"/lib/toongappe-picture-library.tar.part* | tar -x -C toongappe
+          echo "Pictures in the library: $(find toongappe/public -name '*.png' | wc -l)"
         env:
           GH_TOKEN: ${{ github.token }}
 
