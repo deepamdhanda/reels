@@ -40,6 +40,7 @@ import * as r_d9v1_seedhi_3_42 from "./d9v1-seedhi-3-42/Reel";
 import * as r_d9v2_mahabaho_3_43 from "./d9v2-mahabaho-3-43/Reel";
 import * as r_q5_surya_se_manu from "./q5-surya-se-manu/Reel";
 import * as r_q6_rajarshi_4_2 from "./q6-rajarshi-4-2/Reel";
+import * as r_q7_uttam_rahasya_4_3 from "./q7-uttam-rahasya-4-3/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -96,6 +97,7 @@ export const REELS: ReelEntry[] = [
   { id: "d9v2-mahabaho-3-43", Component: r_d9v2_mahabaho_3_43.Reel, durationInFrames: r_d9v2_mahabaho_3_43.durationInFrames },
   { id: "q5-surya-se-manu", Component: r_q5_surya_se_manu.Reel, durationInFrames: r_q5_surya_se_manu.durationInFrames },
   { id: "q6-rajarshi-4-2", Component: r_q6_rajarshi_4_2.Reel, durationInFrames: r_q6_rajarshi_4_2.durationInFrames },
+  { id: "q7-uttam-rahasya-4-3", Component: r_q7_uttam_rahasya_4_3.Reel, durationInFrames: r_q7_uttam_rahasya_4_3.durationInFrames },
   // <new-reel-entries>
 ];
 
