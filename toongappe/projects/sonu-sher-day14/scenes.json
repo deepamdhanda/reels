@@ -1,0 +1,460 @@
+{
+  "music": "adventure",
+  "keywords": [
+    "ro",
+    "jheel!",
+    "shabaash!",
+    "chhapaak!",
+    "bandar,",
+    "doob",
+    "Naagraj",
+    "phan",
+    "mummy",
+    "chamak",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "gajraj",
+        "naagraj"
+      ],
+      "image": "The team stands at the edge of a calm jungle lake, staring at a mysterious golden glow swirling under the water. Mysterious, kid-friendly.",
+      "title": "Kaun RO RAHA?",
+      "highlight": "RO RAHA?",
+      "titleWord": 0,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0
+        },
+        {
+          "name": "boom",
+          "word": 5,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        5
+      ],
+      "reuse": "sonu-sher-day10/end"
+    },
+    {
+      "name": "kal-sawaal",
+      "fromWord": 8,
+      "motion": "pan-right",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Sonu in the jungle as the old map glows again and a second mark shines (yesterday's last moment).",
+      "title": "Kal ka SAWAAL",
+      "highlight": "SAWAAL",
+      "titleWord": 8,
+      "sticker": {
+        "text": "NISHAAN?",
+        "word": 12,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 8
+        },
+        {
+          "name": "sparkle",
+          "word": 14
+        }
+      ],
+      "reuse": "sonu-sher-day11/nikaali"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 15,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "gajraj",
+        "naagraj"
+      ],
+      "image": "The team stands happily at the edge of a sparkling jungle lake.",
+      "title": "Jawab: A, JHEEL!",
+      "highlight": "JHEEL!",
+      "titleWord": 17,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 21,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 18
+        },
+        {
+          "name": "sparkle",
+          "word": 21
+        }
+      ],
+      "hits": [
+        18
+      ],
+      "reuse": "sonu-sher-day11/end"
+    },
+    {
+      "name": "pahunche",
+      "fromWord": 22,
+      "motion": "pan-left",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "gajraj",
+        "naagraj"
+      ],
+      "image": "The whole team steps out of the jungle into the shallow sparkling water of a big jungle lake.",
+      "title": "Kamal JHEEL",
+      "highlight": "JHEEL",
+      "titleWord": 24,
+      "sfx": [
+        {
+          "name": "steps",
+          "word": 22
+        },
+        {
+          "name": "whoosh",
+          "word": 24
+        }
+      ],
+      "reuse": "sonu-sher-day10/jharna"
+    },
+    {
+      "name": "chhapaak",
+      "fromWord": 29,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "A round lotus leaf floating on rippling lake water, something splashing on it.",
+      "title": "CHHAPAAK!",
+      "highlight": "CHHAPAAK!",
+      "titleWord": 31,
+      "sticker": {
+        "text": "SHHH!",
+        "word": 29,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 29,
+          "volume": 0.6
+        },
+        {
+          "name": "boom",
+          "word": 31
+        }
+      ],
+      "hits": [
+        31
+      ],
+      "reuse": "sonu-sher-day12/tarr"
+    },
+    {
+      "name": "golu",
+      "fromWord": 32,
+      "motion": "zoom-in",
+      "cast": [
+        "golu",
+        "monkeys",
+        "gajraj"
+      ],
+      "image": "Little baby monkeys huddled and shivering, big worried eyes, Gajraj beside them.",
+      "title": "Nanha BANDAR!",
+      "highlight": "BANDAR!",
+      "titleWord": 34,
+      "sticker": {
+        "text": "GOLU!",
+        "word": 35,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 34
+        },
+        {
+          "name": "boing",
+          "word": 35,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        34
+      ],
+      "reuse": "sonu-sher-day6/kholi"
+    },
+    {
+      "name": "tairna",
+      "fromWord": 41,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "naagraj"
+      ],
+      "image": "Sonu at the lake shore looking up worried at friendly Naagraj.",
+      "title": "Patta DOOB RAHA!",
+      "highlight": "DOOB RAHA!",
+      "titleWord": 42,
+      "sticker": {
+        "text": "BACHAO!",
+        "word": 49,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 41,
+          "volume": 0.6
+        },
+        {
+          "name": "boom",
+          "word": 42,
+          "volume": 0.6
+        },
+        {
+          "name": "clang",
+          "word": 49,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day7/aansu",
+      "hits": [
+        42
+      ]
+    },
+    {
+      "name": "naagraj",
+      "fromWord": 51,
+      "motion": "zoom-in",
+      "cast": [
+        "naagraj",
+        "gajraj",
+        "sonu"
+      ],
+      "image": "Naagraj bursts through the water in a huge splash, racing forward to help.",
+      "title": "NAAGRAJ Kooda!",
+      "highlight": "NAAGRAJ",
+      "titleWord": 51,
+      "sticker": {
+        "text": "CHHAPAAK!",
+        "word": 55,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 51
+        },
+        {
+          "name": "boom",
+          "word": 55
+        }
+      ],
+      "hits": [
+        55
+      ],
+      "reuse": "sonu-sher-day7/nadi"
+    },
+    {
+      "name": "phan",
+      "fromWord": 57,
+      "motion": "pan-right",
+      "cast": [
+        "naagraj",
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Friendly Naagraj swims across the water with little ones riding safely on his head.",
+      "title": "Phan par SAWAAR!",
+      "highlight": "SAWAAR!",
+      "titleWord": 59,
+      "sticker": {
+        "text": "BACH GAYA!",
+        "word": 61,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "word": 59
+        },
+        {
+          "name": "ding",
+          "word": 62
+        }
+      ],
+      "reuse": "sonu-sher-day8/safar"
+    },
+    {
+      "name": "mummy",
+      "fromWord": 63,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj",
+        "monkeys"
+      ],
+      "image": "Sonu, the cub, Gajraj and the monkeys cheer happily together in the sunny jungle.",
+      "title": "MUMMY Aayi!",
+      "highlight": "MUMMY",
+      "titleWord": 67,
+      "sticker": {
+        "text": "YAAY!",
+        "word": 69,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "steps",
+          "word": 63,
+          "volume": 0.6
+        },
+        {
+          "name": "dhol",
+          "word": 67,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day3/celebrate"
+    },
+    {
+      "name": "chamak",
+      "fromWord": 70,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "jaadugar-frog"
+      ],
+      "image": "A bright golden glow bursts out of something small and hidden; Sonu and the cub lean in, amazed.",
+      "title": "Kuch CHAMKA!",
+      "highlight": "CHAMKA!",
+      "titleWord": 76,
+      "sticker": {
+        "text": "KYA HAI?",
+        "word": 77,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 70,
+          "volume": 0.6
+        },
+        {
+          "name": "sparkle",
+          "word": 76
+        }
+      ],
+      "hits": [
+        76
+      ],
+      "reuse": "sonu-sher-day12/kya-diya"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 79,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "monkeys"
+      ],
+      "image": "Sonu with a finger at his lips, thinking hard, monkey eyes peeking from the trees.",
+      "title": "Haath mein KYA?",
+      "highlight": "KYA?",
+      "titleWord": 79,
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 79
+        },
+        {
+          "name": "boom",
+          "word": 83,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        83
+      ],
+      "reuse": "sonu-sher-day1/whistle"
+    },
+    {
+      "name": "abc",
+      "fromWord": 85,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "monkeys"
+      ],
+      "image": "Sonu looks surprised while the monkeys jump around him in the trees.",
+      "title": "A, B ya C?",
+      "highlight": "C?",
+      "titleWord": 85,
+      "sticker": {
+        "text": "TUM BATAO!",
+        "word": 89,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 85
+        },
+        {
+          "name": "pop",
+          "word": 87
+        },
+        {
+          "name": "pop",
+          "word": 89
+        }
+      ],
+      "reuse": "sonu-sher-day6/seeti"
+    },
+    {
+      "name": "end",
+      "fromWord": 91,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj",
+        "monkeys"
+      ],
+      "image": "Sonu and the cub ride on Gajraj's back under the moon with monkeys around them, ready for the next adventure.",
+      "end": {
+        "keyword": "A, B ya C?",
+        "lead": "Golu ke haath mein?",
+        "sub": "Jawab KAL! Follow karo"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 93
+        }
+      ],
+      "reuse": "sonu-sher-day6/end"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "defaults": {
+    "toongappe": [
+      "instagram:toongappe",
+      "youtube:UC_dY0BvSmt7chk1UNJbIpBQ"
+    ],
+    "geeta-reel-studio": [
+      "instagram:vasudevkigita",
+      "youtube:UC95U_mv1DdhhzgBW4JN5k2Q"
+    ],
+    "gyaan-ka-dhamaka-studio": [
+      "instagram:gyaankadhamaka",
+      "youtube:UCJfY7c0BhUgD0_Odjtsu_iw"
+    ]
+  },
+  "hiddenAccounts": [],
+  "usdInr": 88,
+  "voices": {
+    "reel-studio-kit": {
+      "id": "P1bg08DkjqiVEzOn76yG",
+      "name": "Viraj - Suspenseful and Engaging Narrator",
+      "preview": null,
+      "at": 1794839754526
+    },
+    "geeta-reel-studio": {
+      "id": "uuyFQegRan8rpIQCGu9K",
+      "name": "Viraj - Calm Devotional Narrator",
+      "preview": null,
+      "at": 1794839872373
+    },
+    "gyaan-ka-dhamaka-studio": {
+      "id": "FmBhnvP58BK0vz65OOj7",
+      "name": "Viraj - Energetic, Clear Narrator",
+      "preview": null,
+      "at": 1794839872396
+    },
+    "toongappe": {
+      "id": "Zp1aWhL05Pi5BkhizFC3",
+      "name": "Neel - expressive storyteller",
+      "preview": null,
+      "at": 1794923133232
+    }
+  },
+  "madeForKids": {
+    "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": true
+  }
+}

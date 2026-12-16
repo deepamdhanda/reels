@@ -1,0 +1,232 @@
+{
+  "music": "adventure",
+  "keywords": [
+    "taaqat",
+    "chhadi!",
+    "shabaash!",
+    "chamakti",
+    "ghabraaya,",
+    "chingaari",
+    "jhapta!",
+    "dahaad",
+    "tukde",
+    "dhuaan",
+    "gaayab",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": ["jaadugar", "sonu", "cub", "maa-sherni"],
+      "image": "Beside a sunny jungle waterfall pool, Kaala Jaadugar stands soaking wet on a mossy rock, his black robe dripping, staring in shock at his own empty hands with no glow at all; facing him on the shore stand little Sonu, the tiny lion cub and Maa Sherni the mother lioness, brave and alert. Dramatic but kid-friendly, warm light.",
+      "title": "Taaqat KHATAM?",
+      "highlight": "KHATAM?",
+      "titleWord": 0,
+      "sfx": [
+        { "name": "riser", "word": 0 },
+        { "name": "boom", "word": 5, "volume": 0.7 }
+      ],
+      "hits": [5]
+    },
+    {
+      "name": "kal-sawaal",
+      "fromWord": 8,
+      "motion": "pan-right",
+      "cast": ["sonu", "cub"],
+      "image": "Sonu and the tiny lion cub kneel at the edge of a clear jungle pool, staring at a mysterious golden glow under the water; above them float three glowing round bubbles side by side: a magic wooden staff, a golden crown, and an old iron key. None marked or highlighted. No text or letters.",
+      "title": "Kal ka SAWAAL",
+      "highlight": "SAWAAL",
+      "titleWord": 8,
+      "sfx": [
+        { "name": "tick", "word": 8 },
+        { "name": "whoosh", "word": 11 }
+      ]
+    },
+    {
+      "name": "jawab",
+      "fromWord": 15,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "Underwater close-up in a clear jungle pool: a long twisted dark wooden magic staff with a glowing purple crystal on top lies among smooth pebbles and green water plants, sunbeams shining down through the water, tiny bubbles rising. Magical discovery, kid-friendly.",
+      "title": "Jawab: A, CHHADI!",
+      "highlight": "CHHADI!",
+      "titleWord": 17,
+      "sticker": { "text": "SHABAASH!", "word": 21, "side": "right" },
+      "sfx": [
+        { "name": "boom", "word": 17 },
+        { "name": "sparkle", "word": 21 }
+      ],
+      "hits": [17]
+    },
+    {
+      "name": "nikaali",
+      "fromWord": 22,
+      "motion": "pan-up",
+      "cast": ["sonu", "cub", "gajraj"],
+      "image": "Little Sonu stands knee-deep in the sparkling pool and lifts the dripping magic wooden staff with its glowing purple crystal high above his head, water splashing off it; the tiny lion cub cheers on a rock beside him and Gajraj the elephant raises his trunk happily behind. Triumphant, bright, kid-friendly.",
+      "title": "Chhadi MILI!",
+      "highlight": "MILI!",
+      "titleWord": 22,
+      "sticker": { "text": "MIL GAYI!", "word": 28, "side": "left" },
+      "sfx": [
+        { "name": "whoosh", "word": 24 },
+        { "name": "sparkle", "word": 26 },
+        { "name": "ding", "word": 28 }
+      ]
+    },
+    {
+      "name": "ghabraaya",
+      "fromWord": 29,
+      "motion": "zoom-in",
+      "cast": ["jaadugar"],
+      "image": "Close-up of Kaala Jaadugar, soaked and dripping, his glowing orange eyes wide with panic, both hands stretched out pleading towards the camera as if begging for something back, sweat drops flying. Funny-dramatic cartoon villain, kid-friendly.",
+      "title": "Wapas DO!",
+      "highlight": "DO!",
+      "titleWord": 31,
+      "sticker": { "text": "NAHIII!", "word": 32, "side": "right" },
+      "sfx": [
+        { "name": "boing", "word": 30 },
+        { "name": "pop", "word": 34 }
+      ],
+      "hits": [34]
+    },
+    {
+      "name": "phuss",
+      "fromWord": 35,
+      "motion": "pan-left",
+      "cast": ["jaadugar", "naagraj"],
+      "image": "Kaala Jaadugar waves his empty hands wildly in the air on the wet rock, but only a tiny grey puff of nothing comes out, no sparks, no magic; friendly Naagraj with kind green eyes watches from the pool, trying not to laugh. Funny, kid-friendly.",
+      "title": "Ek bhi CHINGAARI nahi!",
+      "highlight": "CHINGAARI",
+      "titleWord": 35,
+      "sticker": { "text": "PHUSS!", "word": 41, "side": "left" },
+      "sfx": [
+        { "name": "whoosh", "word": 37 },
+        { "name": "pop", "word": 41 }
+      ]
+    },
+    {
+      "name": "jhapta",
+      "fromWord": 44,
+      "motion": "zoom-in",
+      "cast": ["jaadugar", "sonu"],
+      "image": "Angry Kaala Jaadugar lunges across the rocks towards little Sonu, robe flying, arms reaching for the staff, glowing orange eyes furious; Sonu holds the staff tight behind his back and leans away. Fast chase moment, dramatic but kid-friendly.",
+      "title": "Jaadugar JHAPTA!",
+      "highlight": "JHAPTA!",
+      "titleWord": 44,
+      "sfx": [
+        { "name": "steps", "word": 44 },
+        { "name": "whoosh", "word": 47 }
+      ],
+      "hits": [47]
+    },
+    {
+      "name": "dahaad",
+      "fromWord": 48,
+      "motion": "zoom-out",
+      "cast": ["maa-sherni", "sonu", "jaadugar"],
+      "image": "Maa Sherni the mother lioness leaps in front of Sonu and lets out a mighty roar, wind and spray blowing from her mouth, her protective eyes fierce; Kaala Jaadugar freezes mid-step in fright, his robe blown back. Powerful, heroic, kid-friendly.",
+      "title": "Maa ki DAHAAD!",
+      "highlight": "DAHAAD!",
+      "titleWord": 48,
+      "sticker": { "text": "ROARRR!", "word": 54, "side": "right" },
+      "sfx": [
+        { "name": "roar", "word": 54 }
+      ],
+      "hits": [54]
+    },
+    {
+      "name": "crack",
+      "fromWord": 56,
+      "motion": "zoom-in",
+      "cast": ["sonu"],
+      "image": "Little Sonu brings the magic wooden staff down hard on a big grey rock with both hands; the staff snaps into two pieces with a bright flash, purple crystal cracking and sparks flying. Brave, action-packed, kid-friendly.",
+      "title": "Do TUKDE!",
+      "highlight": "TUKDE!",
+      "titleWord": 63,
+      "sticker": { "text": "CRACK!", "word": 62, "side": "left" },
+      "sfx": [
+        { "name": "riser", "word": 56, "volume": 0.5 },
+        { "name": "clang", "word": 62 },
+        { "name": "boom", "word": 65, "volume": 0.7 }
+      ],
+      "hits": [62]
+    },
+    {
+      "name": "dhuaan",
+      "fromWord": 68,
+      "motion": "zoom-out",
+      "cast": ["sonu", "cub", "maa-sherni", "gajraj"],
+      "image": "A huge swirl of purple magic smoke bursts out over the waterfall pool and fills the air with sparkles; Sonu, the tiny lion cub, Maa Sherni and Gajraj shield their eyes, the jaadugar's rock completely hidden inside the thick smoke. Magical, dramatic, kid-friendly.",
+      "title": "Jaamuni DHUAAN!",
+      "highlight": "DHUAAN!",
+      "titleWord": 68,
+      "sfx": [
+        { "name": "whoosh", "word": 68 },
+        { "name": "sparkle", "word": 71 }
+      ]
+    },
+    {
+      "name": "gaayab",
+      "fromWord": 74,
+      "motion": "pan-down",
+      "cast": ["sonu", "cub"],
+      "image": "The purple smoke drifts away from the mossy rock by the waterfall: Kaala Jaadugar is gone, only his empty black robe with purple patterns lies crumpled on the rock in a small lump; Sonu and the tiny lion cub peek at it in amazement. Nothing visible under the robe. Mysterious, kid-friendly.",
+      "title": "Jaadugar GAAYAB!",
+      "highlight": "GAAYAB!",
+      "titleWord": 77,
+      "sticker": { "text": "KAHAAN GAYA?", "word": 78, "side": "right" },
+      "sfx": [
+        { "name": "tick", "word": 74, "volume": 0.6 },
+        { "name": "pop", "word": 78 }
+      ]
+    },
+    {
+      "name": "kaun",
+      "fromWord": 80,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "Close-up of the crumpled empty black robe with purple patterns on the wet mossy rock; a small lump under the cloth is just starting to wiggle, only its shadow showing, nothing peeking out. Mysterious and funny, kid-friendly.",
+      "title": "Kaun BAITHA tha?",
+      "highlight": "BAITHA",
+      "titleWord": 80,
+      "sfx": [
+        { "name": "riser", "word": 80, "volume": 0.6 },
+        { "name": "boing", "word": 83 }
+      ]
+    },
+    {
+      "name": "options",
+      "fromWord": 85,
+      "motion": "zoom-in",
+      "cast": ["sonu", "cub"],
+      "image": "Sonu and the tiny lion cub kneel beside the lumpy empty black robe on the rock, looking curious; above them float three glowing round bubbles side by side: a small grey mouse, a green frog, and a colourful butterfly. None marked or highlighted. No text or letters.",
+      "title": "A, B ya C?",
+      "highlight": "C?",
+      "titleWord": 85,
+      "sticker": { "text": "TUM BATAO!", "word": 89, "side": "right" },
+      "sfx": [
+        { "name": "pop", "word": 85 },
+        { "name": "pop", "word": 87 },
+        { "name": "pop", "word": 89 }
+      ]
+    },
+    {
+      "name": "end",
+      "fromWord": 91,
+      "motion": "zoom-out",
+      "cast": ["sonu", "cub", "maa-sherni", "gajraj", "naagraj"],
+      "image": "Sonu holding the two broken pieces of the staff, the tiny lion cub with Maa Sherni beside him, Gajraj and friendly Naagraj stand together happily at the sunny waterfall pool, looking at the lumpy empty robe on the rock, ready for the next adventure.",
+      "end": {
+        "keyword": "A, B ya C?",
+        "lead": "Kaun baitha tha?",
+        "sub": "Jawab KAL! Follow karo"
+      },
+      "sfx": [
+        { "name": "dhol", "word": 93 }
+      ]
+    }
+  ]
+}

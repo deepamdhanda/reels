@@ -1,0 +1,70 @@
+// Every reel the studio and the renderer know about. `npm run new -- <id>` adds a line here.
+import type React from "react";
+import type { ReelProps } from "../components";
+import type { Word } from "../timing";
+import { PRESETS } from "../presets";
+import * as preview from "./preview/Reel";
+import * as r_c1_pyramids from "./c1-pyramids/Reel";
+import * as r_c2_machines from "./c2-machines/Reel";
+import * as r_c3_machhar from "./c3-machhar/Reel";
+import * as r_c4_bijli from "./c4-bijli/Reel";
+import * as r_c5_teen_fact from "./c5-teen-fact/Reel";
+import * as r_c6_kagaz_chaand from "./c6-kagaz-chaand/Reel";
+import * as r_c7_naksha from "./c7-naksha/Reel";
+import * as r_c8_teen_darwaze from "./c8-teen-darwaze/Reel";
+import * as r_c9_time_zone from "./c9-time-zone/Reel";
+import * as r_c10_ghonga from "./c10-ghonga/Reel";
+import * as r_c11_oxford_aztec from "./c11-oxford-aztec/Reel";
+import * as r_c12_great_wall from "./c12-great-wall/Reel";
+import * as r_c13_bat_ball from "./c13-bat-ball/Reel";
+import * as r_c14_paheli_ullu from "./c14-paheli-ullu/Reel";
+import * as r_c15_chhota_desh from "./c15-chhota-desh/Reel";
+import * as r_c16_ek_jhooth from "./c16-ek-jhooth/Reel";
+import * as r_c17_taalaab_patte from "./c17-taalaab-patte/Reel";
+import * as r_c18_cleopatra from "./c18-cleopatra/Reel";
+import * as r_c19_daud_race from "./c19-daud-race/Reel";
+import * as r_c20_shutarmurg from "./c20-shutarmurg/Reel";
+import * as r_c21_registaan from "./c21-registaan/Reel";
+import * as r_c22_paheli_geela from "./c22-paheli-geela/Reel";
+import * as r_c23_behen_umar from "./c23-behen-umar/Reel";
+import * as r_c24_28_din from "./c24-28-din/Reel";
+// <new-reel-imports>
+
+export type ReelEntry = {
+  id: string;
+  Component: React.FC<ReelProps>;
+  durationInFrames: number;
+  /** Extra compositions of the same reel with other props, e.g. another brand preset. */
+  variants?: { suffix: string; props: ReelProps }[];
+};
+
+export const REELS: ReelEntry[] = [
+  { id: "Preview", Component: preview.Reel, durationInFrames: preview.durationInFrames, variants: [{ suffix: "Day", props: { brand: PRESETS.dhamakaDay } }] },
+  { id: "c1-pyramids", Component: r_c1_pyramids.Reel, durationInFrames: r_c1_pyramids.durationInFrames },
+  { id: "c2-machines", Component: r_c2_machines.Reel, durationInFrames: r_c2_machines.durationInFrames },
+  { id: "c3-machhar", Component: r_c3_machhar.Reel, durationInFrames: r_c3_machhar.durationInFrames },
+  { id: "c4-bijli", Component: r_c4_bijli.Reel, durationInFrames: r_c4_bijli.durationInFrames },
+  { id: "c5-teen-fact", Component: r_c5_teen_fact.Reel, durationInFrames: r_c5_teen_fact.durationInFrames },
+  { id: "c6-kagaz-chaand", Component: r_c6_kagaz_chaand.Reel, durationInFrames: r_c6_kagaz_chaand.durationInFrames },
+  { id: "c7-naksha", Component: r_c7_naksha.Reel, durationInFrames: r_c7_naksha.durationInFrames },
+  { id: "c8-teen-darwaze", Component: r_c8_teen_darwaze.Reel, durationInFrames: r_c8_teen_darwaze.durationInFrames },
+  { id: "c9-time-zone", Component: r_c9_time_zone.Reel, durationInFrames: r_c9_time_zone.durationInFrames },
+  { id: "c10-ghonga", Component: r_c10_ghonga.Reel, durationInFrames: r_c10_ghonga.durationInFrames },
+  { id: "c11-oxford-aztec", Component: r_c11_oxford_aztec.Reel, durationInFrames: r_c11_oxford_aztec.durationInFrames },
+  { id: "c12-great-wall", Component: r_c12_great_wall.Reel, durationInFrames: r_c12_great_wall.durationInFrames },
+  { id: "c13-bat-ball", Component: r_c13_bat_ball.Reel, durationInFrames: r_c13_bat_ball.durationInFrames },
+  { id: "c14-paheli-ullu", Component: r_c14_paheli_ullu.Reel, durationInFrames: r_c14_paheli_ullu.durationInFrames },
+  { id: "c15-chhota-desh", Component: r_c15_chhota_desh.Reel, durationInFrames: r_c15_chhota_desh.durationInFrames },
+  { id: "c16-ek-jhooth", Component: r_c16_ek_jhooth.Reel, durationInFrames: r_c16_ek_jhooth.durationInFrames },
+  { id: "c17-taalaab-patte", Component: r_c17_taalaab_patte.Reel, durationInFrames: r_c17_taalaab_patte.durationInFrames },
+  { id: "c18-cleopatra", Component: r_c18_cleopatra.Reel, durationInFrames: r_c18_cleopatra.durationInFrames },
+  { id: "c19-daud-race", Component: r_c19_daud_race.Reel, durationInFrames: r_c19_daud_race.durationInFrames },
+  { id: "c20-shutarmurg", Component: r_c20_shutarmurg.Reel, durationInFrames: r_c20_shutarmurg.durationInFrames },
+  { id: "c21-registaan", Component: r_c21_registaan.Reel, durationInFrames: r_c21_registaan.durationInFrames },
+  { id: "c22-paheli-geela", Component: r_c22_paheli_geela.Reel, durationInFrames: r_c22_paheli_geela.durationInFrames },
+  { id: "c23-behen-umar", Component: r_c23_behen_umar.Reel, durationInFrames: r_c23_behen_umar.durationInFrames },
+  { id: "c24-28-din", Component: r_c24_28_din.Reel, durationInFrames: r_c24_28_din.durationInFrames },
+  // <new-reel-entries>
+];
+
+export type { Word };

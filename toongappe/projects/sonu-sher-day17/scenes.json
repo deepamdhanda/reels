@@ -1,0 +1,464 @@
+{
+  "music": "adventure",
+  "keywords": [
+    "hiran,",
+    "villain",
+    "Thakur!",
+    "shabaash!",
+    "zanjeer!",
+    "mere",
+    "Gajraj",
+    "jhapta...",
+    "pinjre",
+    "salaakhon",
+    "kooda...",
+    "khatak!",
+    "kaid!",
+    "nishaan!",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "kaala-thakur",
+        "sonu"
+      ],
+      "image": "At night at a dark cave mouth, burly Kaala Thakur towers over little Sonu, dragging a big iron cage, red eyes glowing (who can beat this villain?).",
+      "title": "HIRAN vs VILLAIN?",
+      "highlight": "VILLAIN?",
+      "titleWord": 0,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0
+        },
+        {
+          "name": "boom",
+          "word": 3,
+          "volume": 0.8
+        }
+      ],
+      "hits": [
+        3
+      ],
+      "reuse": "sonu-sher-day6/hook"
+    },
+    {
+      "name": "kal-sawaal",
+      "fromWord": 8,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "Dark jungle bushes at night, two glowing red eyes watching between the leaves (yesterday's question).",
+      "title": "Kal ka SAWAAL",
+      "highlight": "SAWAAL",
+      "titleWord": 8,
+      "sticker": {
+        "text": "BAHAR KAUN?",
+        "word": 11,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 8
+        },
+        {
+          "name": "pop",
+          "word": 11,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day1/watch"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 15,
+      "motion": "zoom-in",
+      "cast": [
+        "kaala-thakur"
+      ],
+      "image": "Close-up of Kaala Thakur's face stepping into the light: black turban, huge twirled moustache, glowing red eyes, sly grin.",
+      "title": "Jawab: B, THAKUR!",
+      "highlight": "THAKUR!",
+      "titleWord": 17,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 22,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 17
+        },
+        {
+          "name": "sparkle",
+          "word": 22
+        }
+      ],
+      "hits": [
+        17
+      ],
+      "reuse": "sonu-sher-day6/jawab"
+    },
+    {
+      "name": "nikla",
+      "fromWord": 23,
+      "motion": "zoom-out",
+      "cast": [
+        "kaala-thakur"
+      ],
+      "image": "Kaala Thakur bursts out of the jungle bushes at night with a heavy chain in his hand, leaves flying, his cage behind him.",
+      "title": "Haath mein ZANJEER!",
+      "highlight": "ZANJEER!",
+      "titleWord": 28,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 23
+        },
+        {
+          "name": "clang",
+          "word": 30,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        30
+      ],
+      "reuse": "sonu-sher-day2/villain"
+    },
+    {
+      "name": "garja",
+      "fromWord": 31,
+      "motion": "zoom-in",
+      "cast": [
+        "kaala-thakur",
+        "sonu"
+      ],
+      "image": "Kaala Thakur leans down and shouts angrily at little Sonu, pointing a finger, chain in his other hand; Sonu looks up bravely.",
+      "title": "Sab bachche MERE!",
+      "highlight": "MERE!",
+      "titleWord": 32,
+      "sfx": [
+        {
+          "name": "roar",
+          "word": 31,
+          "volume": 0.5
+        },
+        {
+          "name": "boom",
+          "word": 34,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        31
+      ],
+      "reuse": "sonu-sher-day2/threat"
+    },
+    {
+      "name": "zanjeer",
+      "fromWord": 36,
+      "motion": "pan-right",
+      "cast": [
+        "kaala-thakur",
+        "gajraj"
+      ],
+      "image": "Kaala Thakur throws a heavy iron chain that wraps around Gajraj's front leg, chain links flying through the air.",
+      "title": "Gajraj BANDHA!",
+      "highlight": "BANDHA!",
+      "titleWord": 38,
+      "sticker": {
+        "text": "OH NO!",
+        "word": 41,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 36
+        },
+        {
+          "name": "clang",
+          "word": 41
+        },
+        {
+          "name": "trumpet",
+          "word": 42,
+          "volume": 0.5
+        }
+      ],
+      "hits": [
+        41
+      ],
+      "reuse": "sonu-sher-day6/zanjeer"
+    },
+    {
+      "name": "jhapta",
+      "fromWord": 43,
+      "motion": "pan-left",
+      "cast": [
+        "kaala-thakur",
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Kaala Thakur strides forward with his chain, the open iron cage behind him, lunging toward the little ones in front of the cave.",
+      "title": "Hiran pe JHAPTA!",
+      "highlight": "JHAPTA!",
+      "titleWord": 44,
+      "sticker": {
+        "text": "BHAAGO!",
+        "word": 48,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 46
+        },
+        {
+          "name": "steps",
+          "word": 47,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        46
+      ],
+      "reuse": "sonu-sher-day6/gufa"
+    },
+    {
+      "name": "pinjra",
+      "fromWord": 49,
+      "motion": "zoom-in",
+      "cast": [
+        "kaala-thakur",
+        "sonu"
+      ],
+      "image": "Close on Kaala Thakur's big iron cage with wide bars, the tiny fawn has run straight inside and is slipping out between the bars.",
+      "title": "Seedha PINJRE mein!",
+      "highlight": "PINJRE",
+      "titleWord": 49,
+      "sticker": {
+        "text": "PHURRR!",
+        "word": 56,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "clang",
+          "word": 50,
+          "volume": 0.6
+        },
+        {
+          "name": "boing",
+          "word": 52,
+          "volume": 0.6
+        },
+        {
+          "name": "whoosh",
+          "word": 56
+        }
+      ],
+      "reuse": "sonu-sher-day2/cage"
+    },
+    {
+      "name": "kooda",
+      "fromWord": 58,
+      "motion": "pan-right",
+      "cast": [
+        "kaala-thakur",
+        "maa-sherni"
+      ],
+      "image": "Kaala Thakur rushes forward clumsily, turban flying off, chain swinging, diving after the fawn toward the open cage.",
+      "title": "Peeche KOODA!",
+      "highlight": "KOODA!",
+      "titleWord": 59,
+      "sticker": {
+        "text": "ANDAR!",
+        "word": 63,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 60
+        },
+        {
+          "name": "boom",
+          "word": 63,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        60
+      ],
+      "reuse": "sonu-sher-day2/runaway"
+    },
+    {
+      "name": "dhakela",
+      "fromWord": 64,
+      "motion": "zoom-in",
+      "cast": [
+        "cub",
+        "sonu",
+        "gajraj",
+        "naagraj"
+      ],
+      "image": "The tiny lion cub pushes a big wooden-and-iron door with all his might while Sonu cheers behind him.",
+      "title": "Darwaza DHAKELA!",
+      "highlight": "DHAKELA!",
+      "titleWord": 68,
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 64,
+          "volume": 0.6
+        },
+        {
+          "name": "riser",
+          "word": 66,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day8/khula"
+    },
+    {
+      "name": "kaid",
+      "fromWord": 70,
+      "motion": "zoom-out",
+      "cast": [
+        "kaala-thakur",
+        "monkeys",
+        "sonu"
+      ],
+      "image": "Kaala Thakur sits locked inside his own iron cage with a grumpy face, monkeys dancing on top, Sonu laughing beside it.",
+      "title": "Phir se KAID!",
+      "highlight": "KAID!",
+      "titleWord": 72,
+      "sticker": {
+        "text": "KHATAK!",
+        "word": 70,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "clang",
+          "word": 70
+        },
+        {
+          "name": "dhol",
+          "word": 74
+        }
+      ],
+      "hits": [
+        70
+      ],
+      "reuse": "sonu-sher-day6/pinjra"
+    },
+    {
+      "name": "naksha",
+      "fromWord": 75,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "gajraj",
+        "naksha"
+      ],
+      "image": "Sonu holds up something glowing bright gold like a lantern, the magic map lighting up everyone's faces with a new mark.",
+      "title": "MAA ka nishaan!",
+      "highlight": "MAA",
+      "titleWord": 78,
+      "sticker": {
+        "text": "CHAMAK!",
+        "word": 77,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 75,
+          "volume": 0.5
+        },
+        {
+          "name": "sparkle",
+          "word": 77
+        },
+        {
+          "name": "ding",
+          "word": 80
+        }
+      ],
+      "reuse": "sonu-sher-day10/roshni"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 81,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Sonu holding the cub on a moonlit hill with a thinking face, Gajraj beside him, looking at the far horizon.",
+      "title": "Maa KAHAAN thi?",
+      "highlight": "KAHAAN",
+      "titleWord": 81,
+      "sticker": {
+        "text": "A, B ya C?",
+        "word": 86,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 81
+        },
+        {
+          "name": "pop",
+          "word": 86
+        },
+        {
+          "name": "pop",
+          "word": 88
+        },
+        {
+          "name": "pop",
+          "word": 90
+        }
+      ],
+      "reuse": "sonu-sher-day4/question"
+    },
+    {
+      "name": "end",
+      "fromWord": 92,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj",
+        "naagraj"
+      ],
+      "image": "Sonu holding the cub, Gajraj and friendly Naagraj stand bravely in the open fort gateway under the full moon, ready for the next adventure.",
+      "end": {
+        "keyword": "A, B ya C?",
+        "lead": "Hiran ki Maa kahaan?",
+        "sub": "Jawab KAL! Follow karo"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 94
+        }
+      ],
+      "reuse": "sonu-sher-day8/end"
+    }
+  ]
+}

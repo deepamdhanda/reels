@@ -1,0 +1,442 @@
+{
+  "music": "adventure",
+  "keywords": [
+    "cheekh",
+    "chaabi!",
+    "shabaash!",
+    "chamakti",
+    "meri",
+    "sandook",
+    "bachche",
+    "Naagraj",
+    "raasta",
+    "khatak!",
+    "jaanwar",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "jaadugar-frog"
+      ],
+      "image": "Close-up of the tiny shiny purple frog croaking loudly in shock, throat pouch puffed out.",
+      "title": "Mendhak CHEEKHA!",
+      "highlight": "CHEEKHA!",
+      "titleWord": 0,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0
+        },
+        {
+          "name": "boom",
+          "word": 6,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        6
+      ],
+      "reuse": "sonu-sher-day12/tarr"
+    },
+    {
+      "name": "kal-sawaal",
+      "fromWord": 8,
+      "motion": "pan-right",
+      "cast": [
+        "golu",
+        "monkeys",
+        "gajraj"
+      ],
+      "image": "The monkey troop, Golu's family, busy together beside Gajraj (yesterday's question about Golu).",
+      "title": "Kal ka SAWAAL",
+      "highlight": "SAWAAL",
+      "titleWord": 8,
+      "sticker": {
+        "text": "GOLU?",
+        "word": 11,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 8
+        },
+        {
+          "name": "pop",
+          "word": 11,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day6/kholi"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 17,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "jaadugar-frog"
+      ],
+      "image": "A bright golden glow shines out of something small hidden in a cloth; Sonu and the cub lean in amazed.",
+      "title": "Jawab: A, CHAABI!",
+      "highlight": "CHAABI!",
+      "titleWord": 19,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 23,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 20
+        },
+        {
+          "name": "sparkle",
+          "word": 23
+        }
+      ],
+      "hits": [
+        20
+      ],
+      "reuse": "sonu-sher-day12/kya-diya"
+    },
+    {
+      "name": "mutthi",
+      "fromWord": 24,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "gajraj"
+      ],
+      "image": "A small glowing golden thing held up high like a lantern, its warm light on everyone's faces.",
+      "title": "Sone ki CHAABI!",
+      "highlight": "CHAABI!",
+      "titleWord": 28,
+      "sticker": {
+        "text": "CHAMAK!",
+        "word": 30,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 24,
+          "volume": 0.6
+        },
+        {
+          "name": "sparkle",
+          "word": 30
+        }
+      ],
+      "reuse": "sonu-sher-day10/roshni"
+    },
+    {
+      "name": "meri",
+      "fromWord": 32,
+      "motion": "zoom-in",
+      "cast": [
+        "jaadugar-frog",
+        "sonu",
+        "cub"
+      ],
+      "image": "The tiny purple frog leaps high in shock, Sonu and the cub lean back surprised.",
+      "title": "MERI Chaabi!",
+      "highlight": "MERI",
+      "titleWord": 34,
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 32
+        },
+        {
+          "name": "boom",
+          "word": 34,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        34
+      ],
+      "reuse": "sonu-sher-day12/kooda"
+    },
+    {
+      "name": "sandook",
+      "fromWord": 36,
+      "motion": "zoom-out",
+      "cast": [
+        "jaadugar-frog",
+        "sonu"
+      ],
+      "image": "The tiny frog sits sadly in Sonu's palm and confesses where the stolen babies are.",
+      "title": "Kile ka SANDOOK",
+      "highlight": "SANDOOK",
+      "titleWord": 39,
+      "sticker": {
+        "text": "BACHCHE!",
+        "word": 44,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 39
+        },
+        {
+          "name": "riser",
+          "word": 41,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day12/sorry"
+    },
+    {
+      "name": "naagraj",
+      "fromWord": 46,
+      "motion": "pan-right",
+      "cast": [
+        "naagraj",
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Friendly Naagraj swims across the moonlit river carrying everyone towards the old hill fort.",
+      "title": "Nadi PAAR!",
+      "highlight": "PAAR!",
+      "titleWord": 48,
+      "sticker": {
+        "text": "KILA!",
+        "word": 51,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 46
+        },
+        {
+          "name": "pop",
+          "word": 51,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day8/safar"
+    },
+    {
+      "name": "andhera",
+      "fromWord": 54,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni"
+      ],
+      "image": "Inside the dark stone passage of the old fort, faces lit by a faint golden glow.",
+      "title": "Chaabi ki ROSHNI",
+      "highlight": "ROSHNI",
+      "titleWord": 56,
+      "sfx": [
+        {
+          "name": "steps",
+          "word": 54,
+          "volume": 0.7
+        },
+        {
+          "name": "sparkle",
+          "word": 58
+        }
+      ],
+      "reuse": "sonu-sher-day10/hook"
+    },
+    {
+      "name": "mila",
+      "fromWord": 60,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "naagraj"
+      ],
+      "image": "Sonu stares amazed at what he found in the dark corner, Naagraj peeking over his shoulder.",
+      "title": "Lohe ka SANDOOK!",
+      "highlight": "SANDOOK!",
+      "titleWord": 65,
+      "sticker": {
+        "text": "MILA!",
+        "word": 62,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 60
+        },
+        {
+          "name": "boom",
+          "word": 67
+        }
+      ],
+      "hits": [
+        67
+      ],
+      "reuse": "sonu-sher-day10/gupt"
+    },
+    {
+      "name": "khatak",
+      "fromWord": 68,
+      "motion": "zoom-out",
+      "cast": [
+        "cub",
+        "sonu",
+        "gajraj",
+        "naagraj"
+      ],
+      "image": "A big iron latch is pulled and something swings open; Sonu cheers, golden light pours in.",
+      "title": "KHATAK!",
+      "highlight": "KHATAK!",
+      "titleWord": 72,
+      "sticker": {
+        "text": "KHUL GAYA!",
+        "word": 72,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 68,
+          "volume": 0.6
+        },
+        {
+          "name": "clang",
+          "word": 72
+        }
+      ],
+      "hits": [
+        72
+      ],
+      "reuse": "sonu-sher-day8/khula"
+    },
+    {
+      "name": "andar",
+      "fromWord": 73,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu and the cub peek in carefully, eyes wide, a question-mark wisp above them.",
+      "title": "Andar KAUN?",
+      "highlight": "KAUN?",
+      "titleWord": 73,
+      "sticker": {
+        "text": "SHHH!",
+        "word": 78,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 73,
+          "volume": 0.6
+        },
+        {
+          "name": "sparkle",
+          "word": 77
+        }
+      ],
+      "reuse": "sonu-sher-day5/kaun"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 81,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Sonu holding the cub on a moonlit hill with a thinking face, finger on his chin.",
+      "title": "Kaun SO RAHA?",
+      "highlight": "SO RAHA?",
+      "titleWord": 81,
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 81
+        },
+        {
+          "name": "boom",
+          "word": 83,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        83
+      ],
+      "reuse": "sonu-sher-day4/question"
+    },
+    {
+      "name": "abc",
+      "fromWord": 87,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "monkeys"
+      ],
+      "image": "Sonu whistling with a sly grin, monkey eyes peeking from the trees.",
+      "title": "A, B ya C?",
+      "highlight": "C?",
+      "titleWord": 87,
+      "sticker": {
+        "text": "TUM BATAO!",
+        "word": 91,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 87
+        },
+        {
+          "name": "pop",
+          "word": 89
+        },
+        {
+          "name": "pop",
+          "word": 91
+        }
+      ],
+      "reuse": "sonu-sher-day1/whistle"
+    },
+    {
+      "name": "end",
+      "fromWord": 93,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj",
+        "naagraj"
+      ],
+      "image": "Sonu with the cub rides friendly Naagraj across the moonlit river, Gajraj beside them, ready for the next adventure.",
+      "end": {
+        "keyword": "A, B ya C?",
+        "lead": "Sandook mein kaun?",
+        "sub": "Jawab KAL! Follow karo"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 95
+        }
+      ],
+      "reuse": "sonu-sher-day7/end"
+    }
+  ]
+}

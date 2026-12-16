@@ -1,0 +1,67 @@
+# Toongappe: content strategy
+
+Created from Reels Hub on 2026-11-16. Claude reads this file and BRIEF.md before writing any reel.
+
+## Analytics review 2026-12-15 (read first)
+
+What the numbers say (from Reels Hub):
+
+| Reels | Instagram views | Avg watch |
+|---|---|---|
+| Sonu Sher Day 2-7 | 104-122 each | 6-9 s |
+| Day 8-15 | **19-92** (falling) | 3-5 s on the latest |
+| All Sonu Sher Shorts on YouTube (toon_gappe) | **0 views on every one** | |
+
+- **Episode-only stories lose new viewers.** Day 10+ open with "Kal pucha tha…" and a cliffhanger from a reel most viewers never saw, so they swipe in 3-4 s. **Every episode must work alone:** open with a one-line setup anyone understands ("Ek chhota sher, Sonu, jungle mein akela…") and today's question, tell one complete mini-story with one twist, then the "what next?" question.
+- **Length 30-40 s.** Our 50-58 s episodes are watched for 3-5 s.
+- **YouTube toon_gappe gets zero views.** Two causes to fix: (1) the channel has many broken duplicate uploads stuck in "processing" (delete them in YouTube Studio → Content); (2) kids' cartoons must be marked **Made for kids** on YouTube (it's the law for content aimed at children, and mislabelled kids content gets held back). Reels Hub now uploads toon_gappe Shorts as Made for kids.
+- c11-oxford-aztec (a Gyaan reel) was posted on @toongappe and toon_gappe by mistake. Delete it there.
+
+**Rules for every reel from now on (these override older rules in this file and the skills where they clash):**
+1. **Length 25-35 s. Never over 40 s.** Our reels that broke out were short; our 50-57 s reels are watched for 3-5 s, which is under 10% of their length, so Instagram stops showing them.
+2. **Second 0-2 is today's question and nothing else.** No recap, no "kal pucha tha", no greeting before it. The first spoken line is a concrete question with a guessable answer (a number, a name, A/B/C).
+3. **Yesterday's answer goes near the end**, in at most 2 s, just before the new closing question (see the question-loop skill). New viewers never saw yesterday's reel; a recap at the start loses them.
+4. **One post per day per account**, never two within a few hours. Same reel on Instagram and YouTube is fine.
+5. **Never post another folder's reel on this page.**
+6. **Check numbers before choosing the next idea:** run the hub's analytics, and do more of what beat the account's median, less of what fell under it. Add a line to the log below each Sunday.
+
+### Weekly log
+
+| Week | Best reel (views) | Worst | What changes next week |
+|---|---|---|---|
+| 2026-12-15 | see table above | see table above | rules 1-6 above |
+
+
+## Page
+
+- **Instagram:** @toongappe
+- **Niche:** Kids stories
+- **Audience:** (not set)
+- **Language:** Hinglish
+- **Tone:** (not set)
+- **Reel length:** 30-40 s (was 35-55 s; changed after the 2026-12-15 analytics review)
+- **Voice:** AI voice
+- **Posting:** 1 reel a day at 19:00
+
+## Content pillars
+
+- (not set yet)
+
+## Strategies
+
+- Hook in the first 2 seconds
+- Series format (Day 1, Day 2…)
+- Trending audio in the background
+- Shareable "send this to a friend" endings
+
+## Goals and notes
+
+need to get atleast 1M views on first 5 reels
+
+## Viral playbook
+
+Every reel follows `.claude/skills/viral-playbook/SKILL.md`, learned from the reels in `research/viral-picks.md`.
+
+## Question loop (every reel, from 2026-11-19)
+
+Every reel opens with a question, gives yesterday's answer in 2 s near the end, and ends with a new question that is answered only in the next day's reel ("Jawab kal! Follow karo, miss mat karna"). This makes people comment a guess today and follow to see the answer tomorrow. How to do it: `.claude/skills/question-loop/SKILL.md`. The questions and their secret answers are logged in `projects/QUESTIONS.md`.

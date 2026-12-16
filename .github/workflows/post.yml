@@ -1,0 +1,54 @@
+name: Post reels
+# Every 30 minutes: posts each page's next reel once that day's chosen time has come, and retries failed accounts.
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      page:
+        description: "Post a page's next reel right now (counts as today's post)"
+        type: choice
+        options: [scheduled, geeta-reel-studio, gyaan-ka-dhamaka-studio, toongappe]
+        default: scheduled
+      reel:
+        description: "Optional: a specific reel id to post (with page)"
+        type: string
+        required: false
+      accounts:
+        description: "Optional: account keys, comma separated (default: the page's default accounts)"
+        type: string
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: posts-db
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Post what's due
+        run: |
+          if [ "$PAGE" = "scheduled" ]; then node cloud/post.mjs
+          elif [ -n "$REEL" ]; then node cloud/post.mjs --now "$PAGE" --reel "$REEL" --accounts "$ACCTS"
+          else node cloud/post.mjs --now "$PAGE"; fi
+        env:
+          ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}
+          PAGE: ${{ inputs.page || 'scheduled' }}
+          REEL: ${{ inputs.reel }}
+          ACCTS: ${{ inputs.accounts }}
+      - name: Save to the repo
+        if: always()
+        run: |
+          rm -f reels-hub/data/accounts.json
+          bash cloud/save.sh "Posting update" db reels-hub/data/posts.json
+        env:
+          ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}

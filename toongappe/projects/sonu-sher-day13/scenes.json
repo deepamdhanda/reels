@@ -1,0 +1,434 @@
+{
+  "music": "adventure",
+  "keywords": [
+    "gaayab",
+    "naksha!",
+    "shabaash!",
+    "chamak",
+    "ungli",
+    "bargad",
+    "rone",
+    "haathi",
+    "Chhotu!",
+    "todi!",
+    "papa",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "naksha"
+      ],
+      "image": "In a dark misty jungle at dusk, little Sonu holds a rolled-up old paper map that glows bright gold in his hands, lighting up his amazed face; behind him in the shadows between the trees, several pairs of tiny worried baby-animal eyes peek out. Mysterious but kid-friendly, warm golden glow against blue shadows.",
+      "title": "Gaayab BACHCHE?",
+      "highlight": "BACHCHE?",
+      "titleWord": 0,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0
+        },
+        {
+          "name": "boom",
+          "word": 3,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        3
+      ],
+      "reuse": "sonu-sher-day10/roshni"
+    },
+    {
+      "name": "kal-sawaal",
+      "fromWord": 7,
+      "motion": "pan-right",
+      "cast": [
+        "sonu",
+        "cub",
+        "jaadugar-frog"
+      ],
+      "image": "Sonu, the tiny lion cub and the tiny purple frog sit together on a mossy rock by a sunny jungle waterfall, looking up curiously; above them float three glowing round bubbles side by side: a rolled-up old paper scroll, an old iron key, and a big speckled egg. None marked or highlighted. No text or letters.",
+      "title": "Kal ka SAWAAL",
+      "highlight": "SAWAAL",
+      "titleWord": 7,
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 7
+        },
+        {
+          "name": "whoosh",
+          "word": 14
+        }
+      ],
+      "reuse": "sonu-sher-day4/question"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 16,
+      "motion": "zoom-in",
+      "cast": [
+        "naksha",
+        "jaadugar-frog"
+      ],
+      "image": "Close-up of an old rolled-up paper map tied with a frayed red string, held up in the tiny purple frog's little hands, bright golden light bursting out from inside the roll, sparkles flying. Magical, exciting, kid-friendly.",
+      "title": "Jawab: A, NAKSHA!",
+      "highlight": "NAKSHA!",
+      "titleWord": 18,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 22,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 19
+        },
+        {
+          "name": "sparkle",
+          "word": 22
+        }
+      ],
+      "hits": [
+        19
+      ],
+      "reuse": "sonu-sher-day12/kya-diya"
+    },
+    {
+      "name": "khola",
+      "fromWord": 23,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "naksha"
+      ],
+      "image": "Sonu kneels on the jungle ground and unrolls the big old map with both hands; it glows bright gold, lighting up his amazed face and the tiny lion cub beside him; the map shows a drawn jungle with trees, a river and hills. Magical, warm, kid-friendly.",
+      "title": "Naksha CHAMKA!",
+      "highlight": "CHAMKA!",
+      "titleWord": 29,
+      "sticker": {
+        "text": "WAAH!",
+        "word": 29,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 25
+        },
+        {
+          "name": "sparkle",
+          "word": 29
+        }
+      ],
+      "reuse": "sonu-sher-day12/kooda"
+    },
+    {
+      "name": "ungli",
+      "fromWord": 31,
+      "motion": "zoom-in",
+      "cast": [
+        "jaadugar-frog",
+        "naksha"
+      ],
+      "image": "Close-up from above: the tiny purple frog with glowing orange eyes stands on the glowing old map and points his tiny finger at a big glowing red cross drawn next to a giant old banyan tree on the map; he looks guilty and serious. Kid-friendly.",
+      "title": "YAHAAN!",
+      "highlight": "YAHAAN!",
+      "titleWord": 35,
+      "sticker": {
+        "text": "CHHUPAAYE!",
+        "word": 38,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 33,
+          "volume": 0.7
+        },
+        {
+          "name": "boom",
+          "word": 35,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        35
+      ],
+      "reuse": "sonu-sher-day12/tarr"
+    },
+    {
+      "name": "bhaage",
+      "fromWord": 40,
+      "motion": "pan-left",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "gajraj",
+        "naagraj",
+        "jaadugar-frog"
+      ],
+      "image": "Sonu runs through the jungle holding the glowing map, the tiny purple frog riding on his shoulder, the tiny lion cub and Maa Sherni running beside him, Gajraj the elephant and friendly Naagraj with kind green eyes behind; ahead stands a giant ancient banyan tree with hanging roots and a dark hollow in its trunk. Action, adventure, kid-friendly.",
+      "title": "Purana BARGAD!",
+      "highlight": "BARGAD!",
+      "titleWord": 43,
+      "sfx": [
+        {
+          "name": "steps",
+          "word": 41
+        },
+        {
+          "name": "whoosh",
+          "word": 43
+        }
+      ],
+      "reuse": "sonu-sher-day12/bulbula"
+    },
+    {
+      "name": "pinjra",
+      "fromWord": 46,
+      "motion": "zoom-in",
+      "cast": [
+        "chhotu",
+        "sonu"
+      ],
+      "image": "Inside the dark hollow of the giant banyan tree, lit by a beam of light, a tiny baby elephant sits crying inside a small bamboo cage, big tears in his eyes, his little trunk reaching through the bars; Sonu peeks in through the opening with a shocked, caring face. Emotional but kid-friendly, no harm shown.",
+      "title": "Nanha HAATHI!",
+      "highlight": "HAATHI!",
+      "titleWord": 55,
+      "sticker": {
+        "text": "SHHH!",
+        "word": 48,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 46,
+          "volume": 0.6
+        },
+        {
+          "name": "trumpet",
+          "word": 48,
+          "volume": 0.5
+        },
+        {
+          "name": "boom",
+          "word": 56,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        56
+      ],
+      "reuse": "sonu-sher-day2/hook"
+    },
+    {
+      "name": "chhotu",
+      "fromWord": 58,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj",
+        "chhotu"
+      ],
+      "image": "Close-up of Gajraj the huge gentle elephant, eyes wide and filling with tears, trunk raised high as he calls out, looking at the tiny baby elephant in the bamboo cage below him. Very emotional, warm light, kid-friendly.",
+      "title": "Mera CHHOTU!",
+      "highlight": "CHHOTU!",
+      "titleWord": 60,
+      "sticker": {
+        "text": "BETA!",
+        "word": 61,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 59
+        },
+        {
+          "name": "boom",
+          "word": 61,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        61
+      ],
+      "reuse": "sonu-sher-day2/hero"
+    },
+    {
+      "name": "todi",
+      "fromWord": 62,
+      "motion": "zoom-out",
+      "cast": [
+        "gajraj",
+        "chhotu"
+      ],
+      "image": "Gajraj wraps his strong trunk around the bamboo bars of the small cage and snaps them apart, bamboo pieces flying through the air with dust and leaves; the tiny baby elephant inside looks up hopefully. Powerful, heroic, kid-friendly.",
+      "title": "Salaakhein TODI!",
+      "highlight": "TODI!",
+      "titleWord": 66,
+      "sticker": {
+        "text": "KRRAK!",
+        "word": 66,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 63
+        },
+        {
+          "name": "clang",
+          "word": 66
+        }
+      ],
+      "hits": [
+        66
+      ],
+      "reuse": "sonu-sher-day2/action"
+    },
+    {
+      "name": "lipat",
+      "fromWord": 67,
+      "motion": "zoom-in",
+      "cast": [
+        "chhotu",
+        "gajraj",
+        "sonu",
+        "cub",
+        "maa-sherni"
+      ],
+      "image": "The tiny baby elephant runs out and hugs his papa Gajraj's big front leg with his little trunk, both with happy tears; Gajraj curls his trunk lovingly around his baby; Sonu, the tiny lion cub and Maa Sherni cheer and smile beside them. Heartwarming, golden sunlight, kid-friendly.",
+      "title": "PAPA!",
+      "highlight": "PAPA!",
+      "titleWord": 69,
+      "sticker": {
+        "text": "MIL GAYA!",
+        "word": 71,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "word": 69
+        },
+        {
+          "name": "dhol",
+          "word": 71,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day4/catch"
+    },
+    {
+      "name": "phir-chamka",
+      "fromWord": 73,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "jaadugar-frog",
+        "naksha"
+      ],
+      "image": "Sonu holds the old map open in the jungle as it suddenly glows again; on the map a second red cross starts shining far away from the banyan tree, but the place around it is hidden under a bright burst of light; the tiny purple frog on Sonu's shoulder gasps. Mysterious, magical, kid-friendly.",
+      "title": "Doosra NISHAAN!",
+      "highlight": "NISHAAN!",
+      "titleWord": 77,
+      "sticker": {
+        "text": "KAHAAN?",
+        "word": 79,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 73,
+          "volume": 0.6
+        },
+        {
+          "name": "sparkle",
+          "word": 76
+        },
+        {
+          "name": "boom",
+          "word": 78,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        78
+      ],
+      "reuse": "sonu-sher-day11/nikaali"
+    },
+    {
+      "name": "options",
+      "fromWord": 81,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "jaadugar-frog"
+      ],
+      "image": "Sonu, the tiny lion cub and the tiny purple frog look up curiously; above them float three glowing round bubbles side by side: a calm blue lake, a dark rocky cave, and a sunny sandy desert with dunes. None marked or highlighted. No text or letters.",
+      "title": "A, B ya C?",
+      "highlight": "C?",
+      "titleWord": 81,
+      "sticker": {
+        "text": "TUM BATAO!",
+        "word": 85,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 81
+        },
+        {
+          "name": "pop",
+          "word": 83
+        },
+        {
+          "name": "pop",
+          "word": 85
+        }
+      ],
+      "reuse": "sonu-sher-day2/end"
+    },
+    {
+      "name": "end",
+      "fromWord": 87,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "gajraj",
+        "chhotu",
+        "naagraj",
+        "jaadugar-frog",
+        "naksha"
+      ],
+      "image": "Sonu holding the glowing map, the tiny purple frog on his shoulder, the tiny lion cub and Maa Sherni beside him, Gajraj with the tiny baby elephant holding his tail, and friendly Naagraj behind, all standing together happily at the giant banyan tree, ready for the next adventure.",
+      "end": {
+        "keyword": "A, B ya C?",
+        "lead": "Kahaan chamka?",
+        "sub": "Jawab KAL! Follow karo"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 89
+        }
+      ],
+      "reuse": "sonu-sher-day11/end"
+    }
+  ]
+}

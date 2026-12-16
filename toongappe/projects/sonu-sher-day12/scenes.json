@@ -1,0 +1,409 @@
+{
+  "music": "adventure",
+  "keywords": [
+    "dushman",
+    "mendhak!",
+    "shabaash!",
+    "jaamuni",
+    "bulbula",
+    "cheel",
+    "jhapti!",
+    "ghumaaya,",
+    "aansu",
+    "sorry",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cheel"
+      ],
+      "image": "Beside a sunny jungle waterfall pool, little Sonu stands bravely on a mossy rock with one arm stretched out protectively over something tiny hidden behind him, looking up; a huge dark shadow of a big kite bird with wide wings sweeps down over him from the bright sky. Dramatic but kid-friendly, warm light.",
+      "title": "Dushman ki JAAN?",
+      "highlight": "JAAN?",
+      "titleWord": 0,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0
+        },
+        {
+          "name": "boom",
+          "word": 5,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        5
+      ]
+    },
+    {
+      "name": "kal-sawaal",
+      "fromWord": 7,
+      "motion": "pan-right",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu and the tiny lion cub kneel beside a crumpled empty black robe with purple patterns lying in a small lump on a wet mossy rock by the waterfall; above them float three glowing round bubbles side by side: a small grey mouse, a green frog, and a colourful butterfly. None marked or highlighted. No text or letters.",
+      "title": "Kal ka SAWAAL",
+      "highlight": "SAWAAL",
+      "titleWord": 7,
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 7
+        },
+        {
+          "name": "whoosh",
+          "word": 13
+        }
+      ]
+    },
+    {
+      "name": "jawab",
+      "fromWord": 16,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "Close-up of the crumpled black robe with purple patterns on the wet mossy rock, twitching and bulging upward, little purple sparkles popping around it, as if something small is about to jump out. Funny, magical, kid-friendly.",
+      "title": "Jawab: B, MENDHAK!",
+      "highlight": "MENDHAK!",
+      "titleWord": 18,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 22,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 19
+        },
+        {
+          "name": "sparkle",
+          "word": 22
+        }
+      ],
+      "hits": [
+        19
+      ]
+    },
+    {
+      "name": "kooda",
+      "fromWord": 23,
+      "motion": "pan-up",
+      "cast": [
+        "jaadugar-frog",
+        "sonu",
+        "cub"
+      ],
+      "image": "A tiny round shiny purple frog with glowing orange eyes and a scrap of black cape leaps high out from under the crumpled black robe on the mossy rock, mid-jump with legs stretched; Sonu and the tiny lion cub lean back in surprise, eyes wide. Funny, bright, kid-friendly.",
+      "title": "Nanha MENDHAK!",
+      "highlight": "MENDHAK!",
+      "titleWord": 27,
+      "sticker": {
+        "text": "BOING!",
+        "word": 29,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 23
+        },
+        {
+          "name": "boing",
+          "word": 29
+        }
+      ]
+    },
+    {
+      "name": "tarr",
+      "fromWord": 31,
+      "motion": "zoom-in",
+      "cast": [
+        "jaadugar-frog"
+      ],
+      "image": "Close-up of the tiny shiny purple frog with glowing orange eyes sitting on a green lily pad, puffing out his big round throat pouch and croaking loudly with a grumpy little face, tiny black cape-scrap fluttering. Funny cartoon, kid-friendly.",
+      "title": "TARR TARR!",
+      "highlight": "TARR!",
+      "titleWord": 32,
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 31
+        },
+        {
+          "name": "pop",
+          "word": 32
+        },
+        {
+          "name": "pop",
+          "word": 33
+        }
+      ],
+      "hits": [
+        33
+      ]
+    },
+    {
+      "name": "bulbula",
+      "fromWord": 34,
+      "motion": "pan-left",
+      "cast": [
+        "jaadugar-frog",
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "gajraj",
+        "naagraj"
+      ],
+      "image": "The tiny purple frog stands on the rock waving his little hands like a wizard casting a spell, but only one small round soap bubble floats out; behind him Sonu, the tiny lion cub, Maa Sherni, Gajraj the elephant and friendly Naagraj with kind green eyes all burst out laughing. Funny, warm, kid-friendly.",
+      "title": "Sirf BULBULA!",
+      "highlight": "BULBULA!",
+      "titleWord": 37,
+      "sticker": {
+        "text": "HA HA HA!",
+        "word": 41,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 35
+        },
+        {
+          "name": "pop",
+          "word": 40
+        },
+        {
+          "name": "boing",
+          "word": 42
+        }
+      ]
+    },
+    {
+      "name": "cheel",
+      "fromWord": 44,
+      "motion": "pan-down",
+      "cast": [
+        "cheel"
+      ],
+      "image": "A big brown kite bird dives down out of the bright sky above the jungle waterfall, wide striped wings swept back, sharp yellow eyes locked on something below, wind lines streaking past. Dramatic action, cartoon, kid-friendly.",
+      "title": "Badi CHEEL!",
+      "highlight": "CHEEL!",
+      "titleWord": 44,
+      "sticker": {
+        "text": "WHOOSH!",
+        "word": 50,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 44,
+          "volume": 0.6
+        },
+        {
+          "name": "whoosh",
+          "word": 50
+        }
+      ],
+      "hits": [
+        50
+      ]
+    },
+    {
+      "name": "pakadna",
+      "fromWord": 51,
+      "motion": "zoom-in",
+      "cast": [
+        "cheel",
+        "jaadugar-frog"
+      ],
+      "image": "The big brown kite swoops low over the mossy rock with its yellow claws open, reaching for the tiny purple frog, who covers his eyes in fright, his little legs shaking. Tense but cartoon and kid-friendly, no harm shown.",
+      "title": "BACHAO!",
+      "highlight": "BACHAO!",
+      "titleWord": 51,
+      "sticker": {
+        "text": "NAHIII!",
+        "word": 54,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 54,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        54
+      ]
+    },
+    {
+      "name": "thaila",
+      "fromWord": 56,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cheel",
+        "jaadugar-frog"
+      ],
+      "image": "Brave little Sonu jumps in front of the tiny purple frog and swings his cloth bag in a big circle over his head; the startled brown kite flaps away up into the sky, a few feathers floating. Heroic, action-packed, kid-friendly.",
+      "title": "Sonu ka THAILA!",
+      "highlight": "THAILA!",
+      "titleWord": 58,
+      "sticker": {
+        "text": "BHAAG!",
+        "word": 61,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 59
+        },
+        {
+          "name": "clang",
+          "word": 61,
+          "volume": 0.6
+        },
+        {
+          "name": "sparkle",
+          "word": 63
+        }
+      ],
+      "hits": [
+        59
+      ]
+    },
+    {
+      "name": "sorry",
+      "fromWord": 64,
+      "motion": "zoom-in",
+      "cast": [
+        "jaadugar-frog",
+        "sonu"
+      ],
+      "image": "Close-up of the tiny purple frog sitting in Sonu's gentle open palm, big tears rolling from his glowing orange eyes, looking up at Sonu sadly and thankfully; Sonu smiles kindly down at him. Emotional, warm golden light, kid-friendly.",
+      "title": "SORRY Sonu!",
+      "highlight": "SORRY",
+      "titleWord": 68,
+      "sticker": {
+        "text": "AANSU!",
+        "word": 68,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 68,
+          "volume": 0.6
+        },
+        {
+          "name": "sparkle",
+          "word": 72
+        }
+      ]
+    },
+    {
+      "name": "kya-diya",
+      "fromWord": 74,
+      "motion": "zoom-in",
+      "cast": [
+        "jaadugar-frog",
+        "sonu",
+        "cub"
+      ],
+      "image": "The tiny purple frog dives into the crumpled black robe and pulls something out with both little hands; only a bright golden glow shines from inside the cloth, the object itself hidden by the robe; Sonu kneels close with wide curious eyes, the tiny lion cub peeking over his shoulder. Mysterious, magical, kid-friendly.",
+      "title": "Kya DIYA?",
+      "highlight": "DIYA?",
+      "titleWord": 79,
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 74,
+          "volume": 0.6
+        },
+        {
+          "name": "sparkle",
+          "word": 78
+        },
+        {
+          "name": "boing",
+          "word": 84
+        }
+      ],
+      "sticker": {
+        "text": "KYA HAI?",
+        "word": 78,
+        "side": "left"
+      }
+    },
+    {
+      "name": "options",
+      "fromWord": 85,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "jaadugar-frog"
+      ],
+      "image": "Sonu, the tiny lion cub and the tiny purple frog sit together on the mossy rock looking up curiously; above them float three glowing round bubbles side by side: a rolled-up old paper scroll, an old iron key, and a big speckled egg. None marked or highlighted. No text or letters.",
+      "title": "A, B ya C?",
+      "highlight": "C?",
+      "titleWord": 85,
+      "sticker": {
+        "text": "TUM BATAO!",
+        "word": 89,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 85
+        },
+        {
+          "name": "pop",
+          "word": 87
+        },
+        {
+          "name": "pop",
+          "word": 89
+        }
+      ],
+      "reuse": "sonu-sher-day1/end"
+    },
+    {
+      "name": "end",
+      "fromWord": 91,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "gajraj",
+        "naagraj",
+        "jaadugar-frog"
+      ],
+      "image": "Sonu with the tiny purple frog sitting on his shoulder, the tiny lion cub and Maa Sherni beside him, Gajraj and friendly Naagraj behind, all standing together happily at the sunny waterfall pool, a soft golden glow in Sonu's hand, ready for the next adventure.",
+      "end": {
+        "keyword": "A, B ya C?",
+        "lead": "Kya diya?",
+        "sub": "Jawab KAL! Follow karo"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 93
+        }
+      ],
+      "reuse": "sonu-sher-day10/end"
+    }
+  ]
+}

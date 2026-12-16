@@ -1,0 +1,446 @@
+{
+  "music": "adventure",
+  "keywords": [
+    "sher",
+    "hiran",
+    "hiran!",
+    "shabaash!",
+    "sherni",
+    "kaanp",
+    "darr",
+    "milaaya!",
+    "dost!",
+    "naksha",
+    "nishaan!",
+    "dhum!",
+    "aankhein!",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "cub"
+      ],
+      "image": "Close-up of the tiny lion cub standing tall, mouth wide open in a mighty roar, golden sound waves bursting out.",
+      "title": "SHER aur HIRAN?",
+      "highlight": "HIRAN?",
+      "titleWord": 0,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0
+        },
+        {
+          "name": "roar",
+          "word": 1,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        1
+      ],
+      "reuse": "sonu-sher-day5/dahaad"
+    },
+    {
+      "name": "kal-sawaal",
+      "fromWord": 8,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu and the tiny lion cub peek out from behind a rock, eyes wide, a question-mark wisp above them (yesterday's question about the chest).",
+      "title": "Kal ka SAWAAL",
+      "highlight": "SAWAAL",
+      "titleWord": 8,
+      "sticker": {
+        "text": "SANDOOK?",
+        "word": 11,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 8
+        },
+        {
+          "name": "pop",
+          "word": 11,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day5/kaun"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 17,
+      "motion": "pan-right",
+      "cast": [
+        "monkeys"
+      ],
+      "image": "A tiny colourful spotted baby deer (fawn) steps forward with big startled eyes in a green jungle clearing, monkeys behind.",
+      "title": "Jawab: A, HIRAN!",
+      "highlight": "HIRAN!",
+      "titleWord": 19,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 23,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 19
+        },
+        {
+          "name": "sparkle",
+          "word": 23
+        }
+      ],
+      "hits": [
+        19
+      ],
+      "reuse": "sonu-sher-day3/stone-animals"
+    },
+    {
+      "name": "saamne",
+      "fromWord": 24,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj",
+        "maa-sherni"
+      ],
+      "image": "The mother lioness walks proudly out of the dark into moonlight beside Gajraj, seen from low down like a little fawn would see her.",
+      "title": "Saamne SHERNI!",
+      "highlight": "SHERNI!",
+      "titleWord": 27,
+      "sticker": {
+        "text": "KAANP GAYA!",
+        "word": 31,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 24,
+          "volume": 0.6
+        },
+        {
+          "name": "whoosh",
+          "word": 27
+        },
+        {
+          "name": "boom",
+          "word": 31,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        31
+      ],
+      "reuse": "sonu-sher-day2/hero"
+    },
+    {
+      "name": "bola",
+      "fromWord": 33,
+      "motion": "zoom-in",
+      "cast": [
+        "cub",
+        "maa-sherni"
+      ],
+      "image": "The tiny lion cub with a tear on his cheek presses his paws against the glowing orb where his Maa was trapped (remembering when he lost his mother).",
+      "title": "DARR MAT!",
+      "highlight": "MAT!",
+      "titleWord": 37,
+      "sticker": {
+        "text": "MAA SE BICHHDA",
+        "word": 41,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 33,
+          "volume": 0.6
+        },
+        {
+          "name": "sparkle",
+          "word": 37
+        }
+      ],
+      "reuse": "sonu-sher-day9/maa"
+    },
+    {
+      "name": "milaaya",
+      "fromWord": 45,
+      "motion": "zoom-out",
+      "cast": [
+        "maa-sherni",
+        "cub",
+        "sonu"
+      ],
+      "image": "Maa Sherni hugs the tiny lion cub close, Sonu cheering behind them, warm golden light.",
+      "title": "Maa se MILAAYA!",
+      "highlight": "MILAAYA!",
+      "titleWord": 48,
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 45,
+          "volume": 0.6
+        },
+        {
+          "name": "sparkle",
+          "word": 50
+        }
+      ],
+      "reuse": "sonu-sher-day9/milan"
+    },
+    {
+      "name": "dost",
+      "fromWord": 51,
+      "motion": "zoom-in",
+      "cast": [
+        "monkeys",
+        "gajraj",
+        "sonu",
+        "cub"
+      ],
+      "image": "A happy celebration in the green jungle: monkeys dancing, Gajraj raising his trunk, Sonu cheering, the lion cub jumping.",
+      "title": "Ban gaye DOST!",
+      "highlight": "DOST!",
+      "titleWord": 53,
+      "sticker": {
+        "text": "DOSTI!",
+        "word": 56,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 51,
+          "volume": 0.6
+        },
+        {
+          "name": "trumpet",
+          "word": 56
+        }
+      ],
+      "reuse": "sonu-sher-day3/celebrate"
+    },
+    {
+      "name": "mendhak",
+      "fromWord": 57,
+      "motion": "zoom-out",
+      "cast": [
+        "jaadugar-frog",
+        "sonu"
+      ],
+      "image": "The tiny purple frog sits sadly in Sonu's palm and says the fawn's mother is searching for him.",
+      "title": "Hiran ki MAA?",
+      "highlight": "MAA?",
+      "titleWord": 59,
+      "sticker": {
+        "text": "DHOONDH RAHI!",
+        "word": 62,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 57,
+          "volume": 0.6
+        },
+        {
+          "name": "ding",
+          "word": 60
+        }
+      ],
+      "reuse": "sonu-sher-day12/sorry"
+    },
+    {
+      "name": "naksha",
+      "fromWord": 65,
+      "motion": "zoom-in",
+      "cast": [
+        "jaadugar-frog",
+        "sonu",
+        "cub"
+      ],
+      "image": "A bright golden glow shines out of the cloth as the magic map lights up; Sonu and the cub lean in amazed.",
+      "title": "Agla NISHAAN!",
+      "highlight": "NISHAAN!",
+      "titleWord": 68,
+      "sticker": {
+        "text": "CHAMAK!",
+        "word": 67,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 65,
+          "volume": 0.5
+        },
+        {
+          "name": "sparkle",
+          "word": 67
+        },
+        {
+          "name": "ding",
+          "word": 70
+        }
+      ],
+      "reuse": "sonu-sher-day12/kya-diya"
+    },
+    {
+      "name": "dhum",
+      "fromWord": 71,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "Outside the fort the jungle floor shakes: leaves jumping, pebbles bouncing, birds flying off, a giant shadow approaching at night.",
+      "title": "DHUM! DHUM!",
+      "highlight": "DHUM!",
+      "titleWord": 76,
+      "sfx": [
+        {
+          "name": "steps",
+          "word": 71,
+          "volume": 0.7
+        },
+        {
+          "name": "boom",
+          "word": 76
+        },
+        {
+          "name": "boom",
+          "word": 77
+        }
+      ],
+      "hits": [
+        76,
+        77
+      ],
+      "reuse": "sonu-sher-day2/dhum"
+    },
+    {
+      "name": "aankhein",
+      "fromWord": 78,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "Dark jungle bushes at night, two glowing red eyes watching between the leaves, a huge shadowy figure barely visible.",
+      "title": "Laal AANKHEIN!",
+      "highlight": "AANKHEIN!",
+      "titleWord": 80,
+      "sticker": {
+        "text": "KAUN HAI?",
+        "word": 82,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 78,
+          "volume": 0.6
+        },
+        {
+          "name": "boom",
+          "word": 82,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        82
+      ],
+      "reuse": "sonu-sher-day1/watch"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 83,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu frozen in the foreground at night, seen from behind, looking at two glowing red eyes in the dark bushes ahead.",
+      "title": "Bahar KAUN?",
+      "highlight": "KAUN?",
+      "titleWord": 83,
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 83
+        },
+        {
+          "name": "boom",
+          "word": 84,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        84
+      ],
+      "reuse": "sonu-sher-day2/hook"
+    },
+    {
+      "name": "abc",
+      "fromWord": 87,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Sonu holding the cub on a moonlit hill with a thinking face, finger on his chin, Gajraj beside him.",
+      "title": "A, B ya C?",
+      "highlight": "C?",
+      "titleWord": 87,
+      "sticker": {
+        "text": "TUM BATAO!",
+        "word": 92,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 87
+        },
+        {
+          "name": "pop",
+          "word": 89
+        },
+        {
+          "name": "pop",
+          "word": 92
+        }
+      ],
+      "reuse": "sonu-sher-day4/question"
+    },
+    {
+      "name": "end",
+      "fromWord": 94,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj",
+        "monkeys"
+      ],
+      "image": "Sonu on Gajraj's back with the tiny lion cub in his lap and happy monkeys around them, moonlit, brave and curious, ready for the next adventure.",
+      "end": {
+        "keyword": "A, B ya C?",
+        "lead": "Bahar kaun tha?",
+        "sub": "Jawab KAL! Follow karo"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 96
+        }
+      ],
+      "reuse": "sonu-sher-day6/end"
+    }
+  ]
+}

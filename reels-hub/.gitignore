@@ -1,0 +1,9 @@
+node_modules
+.DS_Store
+# data/ holds tokens: only the non-secret files below are kept in git
+data/*
+!data/posts.json
+!data/settings.json
+!data/ideas.json
+!data/analytics.json
+!data/thumbs/

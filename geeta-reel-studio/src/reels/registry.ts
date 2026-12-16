@@ -1,0 +1,98 @@
+// Every reel the studio and the renderer know about. `npm run new -- <id>` adds a line here.
+import type React from "react";
+import type { ReelProps } from "../components";
+import type { Word } from "../timing";
+import { PRESETS } from "../presets";
+import * as preview from "./preview/Reel";
+import * as shlokaProof from "./shloka-proof/Reel";
+import * as r_channel_trailer from "./channel-trailer/Reel";
+import * as r_d1v1 from "./d1v1-karm-2-47/Reel";
+import * as r_d1v2 from "./d1v2-chain-2-62/Reel";
+import * as r_d1v3 from "./d1v3-khud-6-5/Reel";
+import * as r_d2v1 from "./d2v1-mann-6-34/Reel";
+import * as r_d2v2 from "./d2v2-abhyas-6-35/Reel";
+import * as r_d2v3 from "./d2v3-phase-2-14/Reel";
+import * as r_d3v1 from "./d3v1-apna-3-35/Reel";
+import * as r_d3v2 from "./d3v2-follow-3-21/Reel";
+import * as r_d3v3 from "./d3v3-samta-2-48/Reel";
+import * as r_d1v1_punch from "./d1v1-punch/Reel";
+import * as r_d4v1 from "./d4v1-kaushal-2-50/Reel";
+import * as r_d4v2 from "./d4v2-prayas-2-40/Reel";
+import * as r_d4v3 from "./d4v3-santulan-6-17/Reel";
+import * as r_d5v1 from "./d5v1-samudra-2-70/Reel";
+import * as r_d5v2 from "./d5v2-vaani-17-15/Reel";
+import * as r_d5v3 from "./d5v3-samdrishti-5-18/Reel";
+import * as r_q1_pehla_sawaal from "./q1-pehla-sawaal/Reel";
+import * as r_q2 from "./q2-shankh-ka-naam/Reel";
+import * as r_q3 from "./q3-sena-ka-hisaab/Reel";
+import * as r_q4 from "./q4-kaunsa-parv/Reel";
+import * as r_d7v2_vichar_18_63 from "./d7v2-vichar-18-63/Reel";
+import * as r_d7v3_sharan_18_66 from "./d7v3-sharan-18-66/Reel";
+import * as r_d6v1_shishya_2_7 from "./d6v1-shishya-2-7/Reel";
+import * as r_d6v2_utho_2_3 from "./d6v2-utho-2-3/Reel";
+import * as r_d6v3_aatma_2_20 from "./d6v3-aatma-2-20/Reel";
+import * as r_d7v1_dharm_4_7 from "./d7v1-dharm-4-7/Reel";
+import * as r_d7v1b_teen_4_8 from "./d7v1b-teen-4-8/Reel";
+import * as r_d8v1_dushman_3_37 from "./d8v1-dushman-3-37/Reel";
+import * as r_d8v2_dhuaan_3_38 from "./d8v2-dhuaan-3-38/Reel";
+import * as r_d8v3_indriyan_3_41 from "./d8v3-indriyan-3-41/Reel";
+import * as r_d9v1_seedhi_3_42 from "./d9v1-seedhi-3-42/Reel";
+import * as r_d9v2_mahabaho_3_43 from "./d9v2-mahabaho-3-43/Reel";
+// <new-reel-imports>
+
+export type ReelEntry = {
+  id: string;
+  Component: React.FC<ReelProps>;
+  durationInFrames: number;
+  /** Extra compositions of the same reel with other props, e.g. another brand preset. */
+  variants?: { suffix: string; props: ReelProps }[];
+};
+
+export const REELS: ReelEntry[] = [
+  {
+    id: "Preview",
+    Component: preview.Reel,
+    durationInFrames: preview.durationInFrames,
+    variants: [
+      { suffix: "ParchmentDawn", props: { brand: PRESETS.parchmentDawn } },
+      { suffix: "YamunaBlue", props: { brand: PRESETS.yamunaBlue } },
+    ],
+  },
+  { id: "ShlokaProof", Component: shlokaProof.Reel, durationInFrames: shlokaProof.durationInFrames },
+  { id: "channel-trailer", Component: r_channel_trailer.Reel, durationInFrames: r_channel_trailer.durationInFrames },
+  { id: "d1v1-karm-2-47", Component: r_d1v1.Reel, durationInFrames: r_d1v1.durationInFrames },
+  { id: "d1v1-punch", Component: r_d1v1_punch.Reel, durationInFrames: r_d1v1_punch.durationInFrames },
+  { id: "d1v2-chain-2-62", Component: r_d1v2.Reel, durationInFrames: r_d1v2.durationInFrames },
+  { id: "d1v3-khud-6-5", Component: r_d1v3.Reel, durationInFrames: r_d1v3.durationInFrames },
+  { id: "d2v1-mann-6-34", Component: r_d2v1.Reel, durationInFrames: r_d2v1.durationInFrames },
+  { id: "d2v2-abhyas-6-35", Component: r_d2v2.Reel, durationInFrames: r_d2v2.durationInFrames },
+  { id: "d2v3-phase-2-14", Component: r_d2v3.Reel, durationInFrames: r_d2v3.durationInFrames },
+  { id: "d3v1-apna-3-35", Component: r_d3v1.Reel, durationInFrames: r_d3v1.durationInFrames },
+  { id: "d3v2-follow-3-21", Component: r_d3v2.Reel, durationInFrames: r_d3v2.durationInFrames },
+  { id: "d3v3-samta-2-48", Component: r_d3v3.Reel, durationInFrames: r_d3v3.durationInFrames },
+  { id: "d4v1-kaushal-2-50", Component: r_d4v1.Reel, durationInFrames: r_d4v1.durationInFrames },
+  { id: "d4v2-prayas-2-40", Component: r_d4v2.Reel, durationInFrames: r_d4v2.durationInFrames },
+  { id: "d4v3-santulan-6-17", Component: r_d4v3.Reel, durationInFrames: r_d4v3.durationInFrames },
+  { id: "d5v1-samudra-2-70", Component: r_d5v1.Reel, durationInFrames: r_d5v1.durationInFrames },
+  { id: "d5v2-vaani-17-15", Component: r_d5v2.Reel, durationInFrames: r_d5v2.durationInFrames },
+  { id: "d5v3-samdrishti-5-18", Component: r_d5v3.Reel, durationInFrames: r_d5v3.durationInFrames },
+  { id: "q1-pehla-sawaal", Component: r_q1_pehla_sawaal.Reel, durationInFrames: r_q1_pehla_sawaal.durationInFrames },
+  { id: "q2-shankh-ka-naam", Component: r_q2.Reel, durationInFrames: r_q2.durationInFrames },
+  { id: "q3-sena-ka-hisaab", Component: r_q3.Reel, durationInFrames: r_q3.durationInFrames },
+  { id: "q4-kaunsa-parv", Component: r_q4.Reel, durationInFrames: r_q4.durationInFrames },
+  { id: "d7v2-vichar-18-63", Component: r_d7v2_vichar_18_63.Reel, durationInFrames: r_d7v2_vichar_18_63.durationInFrames },
+  { id: "d7v3-sharan-18-66", Component: r_d7v3_sharan_18_66.Reel, durationInFrames: r_d7v3_sharan_18_66.durationInFrames },
+  { id: "d6v1-shishya-2-7", Component: r_d6v1_shishya_2_7.Reel, durationInFrames: r_d6v1_shishya_2_7.durationInFrames },
+  { id: "d6v2-utho-2-3", Component: r_d6v2_utho_2_3.Reel, durationInFrames: r_d6v2_utho_2_3.durationInFrames },
+  { id: "d6v3-aatma-2-20", Component: r_d6v3_aatma_2_20.Reel, durationInFrames: r_d6v3_aatma_2_20.durationInFrames },
+  { id: "d7v1-dharm-4-7", Component: r_d7v1_dharm_4_7.Reel, durationInFrames: r_d7v1_dharm_4_7.durationInFrames },
+  { id: "d7v1b-teen-4-8", Component: r_d7v1b_teen_4_8.Reel, durationInFrames: r_d7v1b_teen_4_8.durationInFrames },
+  { id: "d8v1-dushman-3-37", Component: r_d8v1_dushman_3_37.Reel, durationInFrames: r_d8v1_dushman_3_37.durationInFrames },
+  { id: "d8v2-dhuaan-3-38", Component: r_d8v2_dhuaan_3_38.Reel, durationInFrames: r_d8v2_dhuaan_3_38.durationInFrames },
+  { id: "d8v3-indriyan-3-41", Component: r_d8v3_indriyan_3_41.Reel, durationInFrames: r_d8v3_indriyan_3_41.durationInFrames },
+  { id: "d9v1-seedhi-3-42", Component: r_d9v1_seedhi_3_42.Reel, durationInFrames: r_d9v1_seedhi_3_42.durationInFrames },
+  { id: "d9v2-mahabaho-3-43", Component: r_d9v2_mahabaho_3_43.Reel, durationInFrames: r_d9v2_mahabaho_3_43.durationInFrames },
+  // <new-reel-entries>
+];
+
+export type { Word };

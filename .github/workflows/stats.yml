@@ -1,0 +1,34 @@
+name: Stats
+# Every 3 hours: reads views for the last week's posts and updates each page's best-time test.
+on:
+  schedule:
+    - cron: "15 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: posts-db
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Read views
+        run: node cloud/stats.mjs
+        env:
+          ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}
+      - name: Save to the repo
+        if: always()
+        run: |
+          rm -f reels-hub/data/accounts.json
+          bash cloud/save.sh "Stats update" db
+        env:
+          ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}

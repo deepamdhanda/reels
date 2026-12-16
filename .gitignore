@@ -1,0 +1,37 @@
+# Only these folders go to GitHub. Everything else on the Desktop/Claude folder stays local.
+/*
+!/.gitignore
+!/.github/
+!/cloud/
+!/db/
+!/docs/
+!/README.md
+!/reels-hub/
+!/geeta-reel-studio/
+!/gyaan-ka-dhamaka-studio/
+!/toongappe/
+
+# Never: keys, tokens, local data, build output, big caches
+.env
+.env.*
+!.env.example
+.DS_Store
+node_modules/
+out/
+.venv/
+**/tools/.venv
+**/tools/.hf-cache
+**/tools/.cache/
+.cache/
+__pycache__/
+*.zip
+.instagram/*
+!.instagram/state.json
+# Hub data: only the non-secret files the dashboard needs (never accounts.json / credentials.json)
+/reels-hub/data/*
+!/reels-hub/data/posts.json
+!/reels-hub/data/settings.json
+!/reels-hub/data/ideas.json
+!/reels-hub/data/analytics.json
+!/reels-hub/data/thumbs/
+*.log

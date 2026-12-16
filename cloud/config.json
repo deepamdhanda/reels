@@ -1,0 +1,28 @@
+{
+  "timezone": "Asia/Kolkata",
+  "pages": {
+    "geeta-reel-studio": {
+      "name": "Vasudev Ki Geeta",
+      "makeEveryDay": true
+    },
+    "gyaan-ka-dhamaka-studio": {
+      "name": "Gyaan Ka Dhamaka",
+      "makeEveryDay": true
+    },
+    "toongappe": {
+      "name": "Toon Gappe",
+      "makeEveryDay": true
+    }
+  },
+  "timing": {
+    "slots": [
+      "08:00",
+      "12:30",
+      "18:00",
+      "21:00"
+    ],
+    "samplesPerSlot": 3,
+    "exploreEvery": 5,
+    "metric": "Instagram views 24 hours after posting"
+  }
+}

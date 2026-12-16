@@ -1,0 +1,207 @@
+{
+  "music": "adventure",
+  "keywords": [
+    "suraang",
+    "niklenge?",
+    "suraang!",
+    "shabaash!",
+    "soongha,",
+    "gupt",
+    "chamakta",
+    "hansi",
+    "jharne",
+    "aag",
+    "bujha",
+    "phisla,",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": ["sonu", "cub", "maa-sherni"],
+      "image": "Inside a dark, narrow stone tunnel under an old Indian hill fort, little Sonu, the tiny lion cub and Maa Sherni the mother lioness peer ahead into the deep darkness, their faces lit by a faint golden glow, while far behind them an eerie purple light flickers at the tunnel's end. Mysterious and exciting, kid-friendly.",
+      "title": "Andheri SURAANG!",
+      "highlight": "SURAANG!",
+      "titleWord": 0,
+      "sfx": [
+        { "name": "riser", "word": 0 },
+        { "name": "boom", "word": 2, "volume": 0.7 }
+      ],
+      "hits": [2]
+    },
+    {
+      "name": "kal-sawaal",
+      "fromWord": 6,
+      "motion": "pan-right",
+      "cast": ["sonu", "cub"],
+      "image": "The dusty shaking stone hall of the old fort, Sonu holding the tiny lion cub and looking around; above them float three glowing round bubbles side by side: a dark stone tunnel opening, a small arched window, and the open roof with the full moon. Dust falling, dramatic but kid-friendly. No text or letters.",
+      "title": "Kal ka SAWAAL",
+      "highlight": "SAWAAL",
+      "titleWord": 6,
+      "sfx": [
+        { "name": "tick", "word": 6 },
+        { "name": "whoosh", "word": 9 }
+      ]
+    },
+    {
+      "name": "jawab",
+      "fromWord": 12,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "Close-up of a carved stone stand in the fort hall slid aside, revealing a round dark secret tunnel opening in the floor with old stone steps going down; broken glowing golden orb pieces sparkle on the floor around it. Magical discovery, kid-friendly.",
+      "title": "Jawab: A, SURAANG!",
+      "highlight": "SURAANG!",
+      "titleWord": 14,
+      "sticker": { "text": "SHABAASH!", "word": 18, "side": "right" },
+      "sfx": [
+        { "name": "boom", "word": 14 },
+        { "name": "sparkle", "word": 18 }
+      ],
+      "hits": [14]
+    },
+    {
+      "name": "sniff",
+      "fromWord": 19,
+      "motion": "pan-left",
+      "cast": ["maa-sherni", "cub", "gajraj"],
+      "image": "Maa Sherni the mother lioness lowers her nose to the stone floor, sniffing carefully beside the heavy carved stone stand, which is sliding aside with a puff of dust; the tiny lion cub watches beside her, Gajraj the elephant looks on in surprise. Clever, exciting, kid-friendly.",
+      "title": "Maa ne SOONGHA!",
+      "highlight": "SOONGHA!",
+      "titleWord": 19,
+      "sticker": { "text": "SNIFF SNIFF!", "word": 22, "side": "left" },
+      "sfx": [
+        { "name": "whoosh", "word": 22 },
+        { "name": "clang", "word": 25, "volume": 0.7 }
+      ],
+      "hits": [25]
+    },
+    {
+      "name": "gupt",
+      "fromWord": 27,
+      "motion": "pan-down",
+      "cast": ["sonu", "naagraj"],
+      "image": "Looking down a long secret stone tunnel going deep into darkness, old stone steps and roots on the walls; Sonu stands at the top step with wide amazed eyes, friendly Naagraj with kind green eyes peeking in over his shoulder. Mysterious adventure, kid-friendly.",
+      "title": "GUPT suraang!",
+      "highlight": "GUPT",
+      "titleWord": 27,
+      "sfx": [
+        { "name": "steps", "word": 27 },
+        { "name": "riser", "word": 30, "volume": 0.5 }
+      ]
+    },
+    {
+      "name": "roshni",
+      "fromWord": 32,
+      "motion": "zoom-in",
+      "cast": ["sonu", "cub", "maa-sherni", "gajraj"],
+      "image": "Deep in the pitch-dark tunnel, little Sonu holds up a glowing golden piece of the broken magic orb like a lantern, its warm light shining on the rocky walls and on the tiny lion cub, Maa Sherni and Gajraj following close behind him. Brave, warm, magical, kid-friendly.",
+      "title": "Chamakta TUKDA!",
+      "highlight": "TUKDA!",
+      "titleWord": 32,
+      "sticker": { "text": "ROSHNI!", "word": 40, "side": "right" },
+      "sfx": [
+        { "name": "tick", "word": 32, "volume": 0.6 },
+        { "name": "sparkle", "word": 38 },
+        { "name": "ding", "word": 40 }
+      ]
+    },
+    {
+      "name": "hansi",
+      "fromWord": 41,
+      "motion": "zoom-out",
+      "cast": ["jaadugar", "sonu", "cub"],
+      "image": "Far back in the dark tunnel, Kaala Jaadugar's shadowy shape with glowing orange eyes and purple sparks is coming after them, laughing, purple light swirling down the tunnel walls; in the front, Sonu and the tiny lion cub look back over their shoulders in surprise and start running. Spooky but kid-friendly chase.",
+      "title": "Jaadugar AAYA!",
+      "highlight": "AAYA!",
+      "titleWord": 41,
+      "sticker": { "text": "BHAAGO!", "word": 46, "side": "left" },
+      "sfx": [
+        { "name": "boom", "word": 41, "volume": 0.6 },
+        { "name": "steps", "word": 46 }
+      ],
+      "hits": [46]
+    },
+    {
+      "name": "jharna",
+      "fromWord": 48,
+      "motion": "pan-up",
+      "cast": ["sonu", "cub", "maa-sherni", "gajraj", "naagraj"],
+      "image": "The tunnel opens out behind a big sparkling waterfall: Sonu, the tiny lion cub, Maa Sherni, Gajraj and friendly Naagraj step out through the falling curtain of water into a sunny green jungle pool, splashing and smiling, rainbow mist in the air. Joyful, bright, kid-friendly.",
+      "title": "JHARNA mila!",
+      "highlight": "JHARNA",
+      "titleWord": 48,
+      "sticker": { "text": "SPLASH!", "word": 54, "side": "right" },
+      "sfx": [
+        { "name": "whoosh", "word": 48 },
+        { "name": "pop", "word": 54 },
+        { "name": "sparkle", "word": 60 }
+      ]
+    },
+    {
+      "name": "aag",
+      "fromWord": 61,
+      "motion": "pan-right",
+      "cast": ["jaadugar"],
+      "image": "Kaala Jaadugar bursts out behind the waterfall on a wet rock and throws a big purple fireball, but it hits the falling water and fizzles into a huge puff of white steam; his glowing orange eyes go wide with shock. Funny-dramatic, kid-friendly cartoon villain.",
+      "title": "Jaadui AAG!",
+      "highlight": "AAG!",
+      "titleWord": 61,
+      "sticker": { "text": "PHUSS!", "word": 70, "side": "left" },
+      "sfx": [
+        { "name": "boom", "word": 64 },
+        { "name": "whoosh", "word": 70 }
+      ],
+      "hits": [64]
+    },
+    {
+      "name": "phisla",
+      "fromWord": 72,
+      "motion": "zoom-in",
+      "cast": ["jaadugar"],
+      "image": "Kaala Jaadugar, soaking wet with his black robe dripping, slips comically on the mossy wet rocks beside the waterfall pool, arms flailing; a small bright golden glow is falling from him and splashing down into the water. The falling thing is only a blur of light, its shape not visible. Funny, kid-friendly.",
+      "title": "Jaadugar PHISLA!",
+      "highlight": "PHISLA!",
+      "titleWord": 72,
+      "sticker": { "text": "SPLASH!", "word": 79, "side": "right" },
+      "sfx": [
+        { "name": "boing", "word": 73 },
+        { "name": "pop", "word": 79 }
+      ],
+      "hits": [73]
+    },
+    {
+      "name": "options",
+      "fromWord": 80,
+      "motion": "zoom-in",
+      "cast": ["sonu", "cub"],
+      "image": "Sonu and the tiny lion cub kneel at the edge of the clear jungle pool, staring at a mysterious golden glow under the water; above them float three glowing round bubbles side by side: a magic wooden staff, a golden crown, and an old iron key. None marked or highlighted. No text or letters.",
+      "title": "A, B ya C?",
+      "highlight": "C?",
+      "titleWord": 80,
+      "sticker": { "text": "TUM BATAO!", "word": 86, "side": "right" },
+      "sfx": [
+        { "name": "tick", "word": 80 },
+        { "name": "pop", "word": 82 },
+        { "name": "pop", "word": 84 },
+        { "name": "pop", "word": 86 }
+      ]
+    },
+    {
+      "name": "end",
+      "fromWord": 88,
+      "motion": "zoom-out",
+      "cast": ["sonu", "cub", "maa-sherni", "gajraj", "naagraj"],
+      "image": "Sonu, the tiny lion cub with Maa Sherni beside him, Gajraj and friendly Naagraj stand together happily at the sunny waterfall pool, looking at the mysterious golden glow in the water, ready for the next adventure.",
+      "end": {
+        "keyword": "A, B ya C?",
+        "lead": "Paani mein kya gira?",
+        "sub": "Jawab KAL! Follow karo"
+      },
+      "sfx": [
+        { "name": "dhol", "word": 90 }
+      ]
+    }
+  ]
+}

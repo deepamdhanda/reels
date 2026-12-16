@@ -1,0 +1,49 @@
+name: Dashboard
+# Rebuilds the dashboard's data (db/state.json) after every make/post/stats run, and re-reads analytics every 3 hours.
+on:
+  workflow_run:
+    workflows: ["Make reels", "Post reels", "Stats"]
+    types: [completed]
+  schedule:
+    - cron: "45 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      analytics:
+        description: "Also refresh analytics (views, likes…) for every account"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dashboard
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Start the hub (data only)
+        run: |
+          mkdir -p geeta-reel-studio/out gyaan-ka-dhamaka-studio/out toongappe/out
+          node --input-type=module -e 'import { loadAccounts } from "./cloud/lib.mjs"; loadAccounts();'
+          nohup node reels-hub/server.mjs > "$RUNNER_TEMP/hub.log" 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:4545/api/state > /dev/null && break; sleep 1; done
+        env:
+          ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}
+      - name: Build the dashboard data
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.analytics }}" = "true" ]; then node cloud/snapshot.mjs --analytics; else node cloud/snapshot.mjs; fi
+      - name: Save to the repo
+        if: always()
+        run: |
+          rm -f reels-hub/data/accounts.json
+          bash cloud/save.sh "Dashboard update" db/state.json reels-hub/data/analytics.json
+        env:
+          ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}

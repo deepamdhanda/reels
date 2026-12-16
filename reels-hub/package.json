@@ -1,0 +1,11 @@
+{
+  "name": "reels-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One local dashboard for every reel in Desktop/Claude: what's posted where, analytics, and posting to any connected account.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

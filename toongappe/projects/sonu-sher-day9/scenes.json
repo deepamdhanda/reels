@@ -1,0 +1,397 @@
+{
+  "music": "adventure",
+  "keywords": [
+    "gola",
+    "kaid",
+    "Sherni!",
+    "shabaash!",
+    "Maa!",
+    "tod",
+    "toota",
+    "chaand",
+    "phan",
+    "chatak",
+    "lagaya!",
+    "hilne",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Inside a dark, dusty stone hall of an old Indian hill fort, a big glowing purple magic orb floats above a carved stone stand, swirling with light and crackling sparks; little Sonu and the tiny lion cub stand in front of it, faces lit purple, eyes wide and determined. Dramatic low angle, mysterious but kid-friendly.",
+      "title": "Jaadui GOLA!",
+      "highlight": "GOLA!",
+      "titleWord": 0,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0
+        },
+        {
+          "name": "boom",
+          "word": 3,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        3
+      ]
+    },
+    {
+      "name": "kal-sawaal",
+      "fromWord": 5,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "Close-up of the glowing purple magic orb: inside the swirling purple mist there is a dark, blurry, mysterious silhouette pressing against the glass from inside. Mysterious, not scary, kid-friendly.",
+      "title": "Kal ka SAWAAL",
+      "highlight": "SAWAAL",
+      "titleWord": 5,
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 5
+        },
+        {
+          "name": "whoosh",
+          "word": 10
+        }
+      ]
+    },
+    {
+      "name": "jawab",
+      "fromWord": 13,
+      "motion": "zoom-in",
+      "cast": [
+        "maa-sherni"
+      ],
+      "image": "Inside the glowing purple magic orb the mist clears to show the mother lioness, Maa Sherni, clearly: her kind amber eyes and gentle face, both front paws pressed against the inside of the glass, looking out lovingly. Emotional, magical, kid-friendly.",
+      "title": "Jawab: A, MAA SHERNI!",
+      "highlight": "MAA SHERNI!",
+      "titleWord": 15,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 20,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 15
+        },
+        {
+          "name": "sparkle",
+          "word": 20
+        }
+      ],
+      "hits": [
+        15
+      ]
+    },
+    {
+      "name": "maa",
+      "fromWord": 21,
+      "motion": "zoom-in",
+      "cast": [
+        "cub",
+        "maa-sherni"
+      ],
+      "image": "The tiny lion cub stands on his back legs pressing his little paws against the glowing purple orb, crying out with his mouth open and a tear on his cheek; inside the orb Maa Sherni presses her paw against his from the other side. Touching, emotional, kid-friendly.",
+      "title": "Bachcha ROYA!",
+      "highlight": "ROYA!",
+      "titleWord": 21,
+      "sticker": {
+        "text": "MAA!",
+        "word": 23,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 23
+        }
+      ],
+      "hits": [
+        23
+      ]
+    },
+    {
+      "name": "jaadugar",
+      "fromWord": 24,
+      "motion": "pan-down",
+      "cast": [
+        "jaadugar"
+      ],
+      "image": "Kaala Jaadugar stands on a high stone balcony above the dark hall, black robe with glowing purple patterns flowing, orange eyes glowing, laughing with his head thrown back and one hand raised, purple sparks swirling around his fingers. Spooky but kid-friendly cartoon villain.",
+      "title": "Jaadugar HANSA!",
+      "highlight": "HANSA!",
+      "titleWord": 24,
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 24,
+          "volume": 0.6
+        },
+        {
+          "name": "clang",
+          "word": 30
+        }
+      ],
+      "hits": [
+        30
+      ],
+      "sticker": {
+        "text": "KOI NAHI TODEGA!",
+        "word": 28,
+        "side": "right"
+      }
+    },
+    {
+      "name": "gajraj",
+      "fromWord": 32,
+      "motion": "pan-left",
+      "cast": [
+        "gajraj",
+        "sonu"
+      ],
+      "image": "Gajraj the huge gentle elephant swings his long trunk hard at the glowing purple orb, and the trunk bounces right off it with a flash of purple sparks, the orb completely unharmed; Sonu watches with a worried face. Funny-dramatic, kid-friendly.",
+      "title": "Soond se VAAR!",
+      "highlight": "VAAR!",
+      "titleWord": 32,
+      "sticker": {
+        "text": "TOOTA NAHI!",
+        "word": 37,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 34,
+          "volume": 0.7
+        },
+        {
+          "name": "boing",
+          "word": 37
+        }
+      ],
+      "hits": [
+        34
+      ]
+    },
+    {
+      "name": "chaand",
+      "fromWord": 39,
+      "motion": "pan-up",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Little Sonu points straight up with a clever smile: a bright silver beam of moonlight shines down through a round hole in the fort's stone roof and pours right into the purple orb, feeding its glow. Full moon visible through the hole. Clever, magical, kid-friendly.",
+      "title": "CHAAND ki roshni!",
+      "highlight": "CHAAND",
+      "titleWord": 43,
+      "sticker": {
+        "text": "AHA!",
+        "word": 41,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 41
+        },
+        {
+          "name": "sparkle",
+          "word": 45
+        }
+      ]
+    },
+    {
+      "name": "phan",
+      "fromWord": 50,
+      "motion": "zoom-out",
+      "cast": [
+        "naagraj"
+      ],
+      "image": "Friendly Naagraj with kind green eyes rises tall in the stone hall and spreads his wide golden hood high under the roof hole like a giant umbrella, blocking the moonbeam completely; the silver light falls only on the back of his hood. Majestic, heroic, kid-friendly.",
+      "title": "Naagraj ka PHAN!",
+      "highlight": "PHAN!",
+      "titleWord": 52,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 50
+        },
+        {
+          "name": "riser",
+          "word": 54,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        56
+      ]
+    },
+    {
+      "name": "chatak",
+      "fromWord": 58,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "Close-up of the magic orb now gone dark grey, with bright golden light bursting through a big zig-zag crack across its glass, little glass sparkles flying. Magical, exciting, kid-friendly.",
+      "title": "Gola CHATAK gaya!",
+      "highlight": "CHATAK",
+      "titleWord": 58,
+      "sticker": {
+        "text": "KRRAK!",
+        "word": 62,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "clang",
+          "word": 62
+        },
+        {
+          "name": "boom",
+          "word": 63,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        62
+      ]
+    },
+    {
+      "name": "milan",
+      "fromWord": 64,
+      "motion": "zoom-in",
+      "cast": [
+        "maa-sherni",
+        "cub",
+        "sonu"
+      ],
+      "image": "Maa Sherni the mother lioness, free at last, hugs the tiny lion cub close with her big paw, nuzzling him lovingly, the cub smiling with happy tears; broken glowing orb pieces sparkle on the floor and Sonu cheers with both arms up behind them. Warm golden light, heartwarming, kid-friendly.",
+      "title": "Maa mil GAYI!",
+      "highlight": "GAYI!",
+      "titleWord": 64,
+      "sticker": {
+        "text": "YAAY!",
+        "word": 72,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 66
+        },
+        {
+          "name": "sparkle",
+          "word": 72
+        }
+      ],
+      "hits": [
+        66
+      ]
+    },
+    {
+      "name": "hilna",
+      "fromWord": 73,
+      "motion": "pan-right",
+      "cast": [
+        "jaadugar",
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "gajraj"
+      ],
+      "image": "Kaala Jaadugar shouts in fury on the balcony with purple lightning around him, and the whole old fort hall shakes: dust clouds puffing, small pebbles tumbling from the walls, big cracks in the stone floor; Sonu, the cub, Maa Sherni and Gajraj look around in alarm, all unhurt. Dramatic, kid-friendly.",
+      "title": "Kila HIL raha!",
+      "highlight": "HIL",
+      "titleWord": 73,
+      "sticker": {
+        "text": "BHAAGO!",
+        "word": 78,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "roar",
+          "word": 74,
+          "volume": 0.5
+        },
+        {
+          "name": "boom",
+          "word": 76
+        }
+      ],
+      "hits": [
+        76,
+        78
+      ]
+    },
+    {
+      "name": "options",
+      "fromWord": 79,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu holding the tiny lion cub looks around the shaking fort hall, and above them float three glowing round bubbles side by side, each showing a way out: a dark stone tunnel opening, a small arched window, and the open roof with the full moon. None marked or highlighted. No text or letters.",
+      "title": "A, B ya C?",
+      "highlight": "C?",
+      "titleWord": 79,
+      "sticker": {
+        "text": "TUM BATAO!",
+        "word": 87,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 79
+        },
+        {
+          "name": "pop",
+          "word": 83
+        },
+        {
+          "name": "pop",
+          "word": 85
+        },
+        {
+          "name": "pop",
+          "word": 87
+        }
+      ]
+    },
+    {
+      "name": "end",
+      "fromWord": 89,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "gajraj",
+        "naagraj"
+      ],
+      "image": "Sonu, the tiny lion cub with Maa Sherni beside him, Gajraj and friendly Naagraj stand together bravely in the dusty shaking fort hall, looking ahead, ready to escape.",
+      "end": {
+        "keyword": "A, B ya C?",
+        "lead": "Ab bahar kaise niklenge?",
+        "sub": "Jawab KAL! Follow karo"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 91
+        }
+      ]
+    }
+  ]
+}

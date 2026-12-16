@@ -1,0 +1,22 @@
+/* GitHub version: hide what only works on the Mac (connecting accounts, chat, voices, usage, new folders, pausing). */
+#connectBtn, #bell, [data-action="new-folder"], .usage-link, .side-sep, [data-chat], [data-voice], .x[data-disconnect],
+[data-makestop], [data-taskstop], [data-taskcontinue], [data-makecontinue], [data-postctl], [data-reconnect],
+button.link[data-profile], [data-idea-prompt] { display: none !important; }
+.fh-pic { pointer-events: none; }
+.cloud-time { margin-top: 12px; display: grid; gap: 8px; }
+.ct-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 10px 12px; border: 1px solid var(--line, #2a2f3a); border-radius: 12px; background: var(--card, rgba(255,255,255,.03)); }
+.ct-name { min-width: 160px; }
+.cloud-time .slots { display: flex; gap: 6px; flex-wrap: wrap; }
+.cloud-time .slot { display: inline-flex; gap: 6px; align-items: baseline; padding: 3px 8px; border-radius: 999px; border: 1px solid var(--line, #2a2f3a); font-size: 12px; }
+.cloud-time .slot b { font-size: 12px; } .cloud-time .slot i { font-style: normal; opacity: .6; font-size: 11px; }
+.cloud-time .slot.best { border-color: #12b886; color: #12b886; }
+.cloud-time .slot.today { outline: 2px solid var(--accent, #f5c518); outline-offset: 1px; }
+.bad-t { color: #ff6b6b; }
+@media (max-width: 760px) {
+  header.top { flex-wrap: wrap; gap: 8px; }
+  .layout { display: block; }
+  .sidebar { display: flex; gap: 8px; overflow-x: auto; padding: 8px 0; }
+  .sidebar .folder { min-width: 190px; }
+  .sidebar .side-head, .sidebar h4 { display: none; }
+  .head-actions { flex-wrap: wrap; }
+}

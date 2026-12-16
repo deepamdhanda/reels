@@ -1,0 +1,70 @@
+// Every reel the studio and the renderer know about. `npm run new -- <id>` adds a line here.
+import type React from "react";
+import type { ReelProps } from "../components";
+import type { Word } from "../timing";
+import { PRESETS } from "../presets";
+import * as demo from "./demo/Reel";
+import * as r_sonu_sher_day1 from "./sonu-sher-day1/Reel";
+import * as r_sonu_sher_day2 from "./sonu-sher-day2/Reel";
+import * as r_sonu_sher_day3 from "./sonu-sher-day3/Reel";
+import * as r_sonu_sher_day4 from "./sonu-sher-day4/Reel";
+import * as r_sonu_sher_day5 from "./sonu-sher-day5/Reel";
+import * as r_sonu_sher_day6 from "./sonu-sher-day6/Reel";
+import * as r_sonu_sher_day7 from "./sonu-sher-day7/Reel";
+import * as r_sonu_sher_day8 from "./sonu-sher-day8/Reel";
+import * as r_sonu_sher_day9 from "./sonu-sher-day9/Reel";
+import * as r_sonu_sher_day10 from "./sonu-sher-day10/Reel";
+import * as r_sonu_sher_day11 from "./sonu-sher-day11/Reel";
+import * as r_sonu_sher_day12 from "./sonu-sher-day12/Reel";
+import * as r_sonu_sher_day13 from "./sonu-sher-day13/Reel";
+import * as r_sonu_sher_day14 from "./sonu-sher-day14/Reel";
+import * as r_sonu_sher_day15 from "./sonu-sher-day15/Reel";
+import * as r_sonu_sher_day16 from "./sonu-sher-day16/Reel";
+import * as r_sonu_sher_day17 from "./sonu-sher-day17/Reel";
+import * as r_sonu_sher_day18 from "./sonu-sher-day18/Reel";
+// <new-reel-imports>
+
+export type ReelEntry = {
+  id: string;
+  Component: React.FC<ReelProps>;
+  durationInFrames: number;
+  /** Extra compositions of the same reel with other props, e.g. another avatar style or brand preset. */
+  variants?: { suffix: string; props: ReelProps }[];
+};
+
+export const REELS: ReelEntry[] = [
+  {
+    id: "Demo",
+    Component: demo.Reel,
+    durationInFrames: demo.durationInFrames,
+    variants: [
+      { suffix: "Illustrated", props: { avatar: "illustrated" } },
+      { suffix: "Pixel", props: { avatar: "pixel" } },
+      { suffix: "Danger", props: { brand: PRESETS.toongappeDanger } },
+      { suffix: "Sunny", props: { brand: PRESETS.toongappeSunny } },
+      { suffix: "BoldDark", props: { brand: PRESETS.boldDark } },
+      { suffix: "SoftPastel", props: { brand: PRESETS.softPastel } },
+    ],
+  },
+  { id: "sonu-sher-day1", Component: r_sonu_sher_day1.Reel, durationInFrames: r_sonu_sher_day1.durationInFrames },
+  { id: "sonu-sher-day2", Component: r_sonu_sher_day2.Reel, durationInFrames: r_sonu_sher_day2.durationInFrames },
+  { id: "sonu-sher-day3", Component: r_sonu_sher_day3.Reel, durationInFrames: r_sonu_sher_day3.durationInFrames },
+  { id: "sonu-sher-day4", Component: r_sonu_sher_day4.Reel, durationInFrames: r_sonu_sher_day4.durationInFrames },
+  { id: "sonu-sher-day5", Component: r_sonu_sher_day5.Reel, durationInFrames: r_sonu_sher_day5.durationInFrames },
+  { id: "sonu-sher-day6", Component: r_sonu_sher_day6.Reel, durationInFrames: r_sonu_sher_day6.durationInFrames },
+  { id: "sonu-sher-day7", Component: r_sonu_sher_day7.Reel, durationInFrames: r_sonu_sher_day7.durationInFrames },
+  { id: "sonu-sher-day8", Component: r_sonu_sher_day8.Reel, durationInFrames: r_sonu_sher_day8.durationInFrames },
+  { id: "sonu-sher-day9", Component: r_sonu_sher_day9.Reel, durationInFrames: r_sonu_sher_day9.durationInFrames },
+  { id: "sonu-sher-day10", Component: r_sonu_sher_day10.Reel, durationInFrames: r_sonu_sher_day10.durationInFrames },
+  { id: "sonu-sher-day11", Component: r_sonu_sher_day11.Reel, durationInFrames: r_sonu_sher_day11.durationInFrames },
+  { id: "sonu-sher-day12", Component: r_sonu_sher_day12.Reel, durationInFrames: r_sonu_sher_day12.durationInFrames },
+  { id: "sonu-sher-day13", Component: r_sonu_sher_day13.Reel, durationInFrames: r_sonu_sher_day13.durationInFrames },
+  { id: "sonu-sher-day14", Component: r_sonu_sher_day14.Reel, durationInFrames: r_sonu_sher_day14.durationInFrames },
+  { id: "sonu-sher-day15", Component: r_sonu_sher_day15.Reel, durationInFrames: r_sonu_sher_day15.durationInFrames },
+  { id: "sonu-sher-day16", Component: r_sonu_sher_day16.Reel, durationInFrames: r_sonu_sher_day16.durationInFrames },
+  { id: "sonu-sher-day17", Component: r_sonu_sher_day17.Reel, durationInFrames: r_sonu_sher_day17.durationInFrames },
+  { id: "sonu-sher-day18", Component: r_sonu_sher_day18.Reel, durationInFrames: r_sonu_sher_day18.durationInFrames },
+  // <new-reel-entries>
+];
+
+export type { Word };

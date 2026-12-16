@@ -1,0 +1,374 @@
+{
+  "music": "playful",
+  "keywords": [
+    "hiran",
+    "Maa",
+    "jharne",
+    "nahi!",
+    "awaaz",
+    "phan",
+    "ruk",
+    "Maa!",
+    "lipat",
+    "jharna!",
+    "bachcha",
+    "chhupa",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "pan-left",
+      "cast": [
+        "monkeys"
+      ],
+      "image": "A green jungle clearing with a little spotted fawn in front, looking around alone (will he find his Maa?).",
+      "title": "Maa MILEGI?",
+      "highlight": "MILEGI?",
+      "titleWord": 0,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0
+        },
+        {
+          "name": "boom",
+          "word": 4,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        4
+      ],
+      "reuse": "sonu-sher-day3/stone-animals"
+    },
+    {
+      "name": "naksha",
+      "fromWord": 8,
+      "motion": "zoom-in",
+      "cast": [
+        "jaadugar-frog",
+        "sonu",
+        "cub",
+        "naksha"
+      ],
+      "image": "A bright golden glow (the magic map) shines in front of Sonu and the cub, showing them the way.",
+      "title": "NAKSHA chamka!",
+      "highlight": "NAKSHA",
+      "titleWord": 8,
+      "sfx": [
+        {
+          "name": "sparkle",
+          "word": 8
+        },
+        {
+          "name": "whoosh",
+          "word": 10,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day12/kya-diya"
+    },
+    {
+      "name": "kahin-nahi",
+      "fromWord": 13,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "gajraj",
+        "naagraj"
+      ],
+      "image": "The team stands at the sunny waterfall pool, looking around: no Maa anywhere.",
+      "title": "Maa KAHIN NAHI!",
+      "highlight": "NAHI!",
+      "titleWord": 14,
+      "sticker": {
+        "text": "ROYA...",
+        "word": 18,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 13
+        },
+        {
+          "name": "pop",
+          "word": 18,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day10/end"
+    },
+    {
+      "name": "awaaz",
+      "fromWord": 20,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "gajraj",
+        "naagraj"
+      ],
+      "image": "The big sparkling waterfall with its falling curtain of water, the team splashing near it (a voice from behind the water).",
+      "title": "Jharne ke PEECHE!",
+      "highlight": "PEECHE!",
+      "titleWord": 21,
+      "sticker": {
+        "text": "AWAAZ!",
+        "word": 25,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 20
+        },
+        {
+          "name": "ding",
+          "word": 25
+        }
+      ],
+      "hits": [
+        25
+      ],
+      "reuse": "sonu-sher-day10/jharna"
+    },
+    {
+      "name": "phan",
+      "fromWord": 27,
+      "motion": "zoom-out",
+      "cast": [
+        "naagraj"
+      ],
+      "image": "Friendly Naagraj rises tall and spreads his wide golden hood high like a giant umbrella.",
+      "title": "PHAN = CHHATRI!",
+      "highlight": "CHHATRI!",
+      "titleWord": 29,
+      "sticker": {
+        "text": "PAANI RUKA!",
+        "word": 32,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 27,
+          "volume": 0.5
+        },
+        {
+          "name": "boom",
+          "word": 30,
+          "volume": 0.6
+        },
+        {
+          "name": "pop",
+          "word": 32
+        }
+      ],
+      "hits": [
+        30
+      ],
+      "reuse": "sonu-sher-day9/phan"
+    },
+    {
+      "name": "maa",
+      "fromWord": 34,
+      "motion": "zoom-in",
+      "cast": [
+        "monkeys",
+        "gajraj"
+      ],
+      "image": "A wave of green sparkles and golden light, a spotted deer and her little fawn appear in the jungle.",
+      "title": "MAA!",
+      "highlight": "MAA!",
+      "titleWord": 36,
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 34,
+          "volume": 0.6
+        },
+        {
+          "name": "sparkle",
+          "word": 36
+        }
+      ],
+      "hits": [
+        36
+      ],
+      "reuse": "sonu-sher-day3/alive"
+    },
+    {
+      "name": "lipat",
+      "fromWord": 37,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj",
+        "monkeys"
+      ],
+      "image": "Everyone celebrates in the green jungle: monkeys dancing, Gajraj trunk up, Sonu cheering.",
+      "title": "Maa se LIPTA!",
+      "highlight": "LIPTA!",
+      "titleWord": 42,
+      "sticker": {
+        "text": "YAYYY!",
+        "word": 43,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "steps",
+          "word": 38,
+          "volume": 0.6
+        },
+        {
+          "name": "dhol",
+          "word": 42
+        },
+        {
+          "name": "trumpet",
+          "word": 43,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day3/celebrate"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 44,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "gajraj",
+        "naagraj"
+      ],
+      "image": "The sunny waterfall pool with the team standing happily beside it (yesterday's answer: jharna).",
+      "title": "Jawab: A, JHARNA!",
+      "highlight": "JHARNA!",
+      "titleWord": 47,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 49,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 47
+        },
+        {
+          "name": "sparkle",
+          "word": 49
+        }
+      ],
+      "hits": [
+        48
+      ],
+      "reuse": "sonu-sher-day11/end"
+    },
+    {
+      "name": "chhupa",
+      "fromWord": 50,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni"
+      ],
+      "image": "A dark mysterious stone passage with a faint purple glow far ahead (one more baby is hidden somewhere).",
+      "title": "Ek aur BACHCHA!",
+      "highlight": "BACHCHA!",
+      "titleWord": 52,
+      "sticker": {
+        "text": "CHHUPA!",
+        "word": 55,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 50,
+          "volume": 0.5
+        },
+        {
+          "name": "boom",
+          "word": 55,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        55
+      ],
+      "reuse": "sonu-sher-day10/hook"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 57,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Sonu holding the cub on a moonlit hill with a thinking face, Gajraj beside him.",
+      "title": "KAUN chhupa hai?",
+      "highlight": "KAUN",
+      "titleWord": 57,
+      "sticker": {
+        "text": "A, B ya C?",
+        "word": 58,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 57
+        },
+        {
+          "name": "pop",
+          "word": 58
+        },
+        {
+          "name": "pop",
+          "word": 60
+        },
+        {
+          "name": "pop",
+          "word": 62
+        }
+      ],
+      "reuse": "sonu-sher-day4/question"
+    },
+    {
+      "name": "end",
+      "fromWord": 64,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu sitting on a rock at sunset hugging the little lion cub, both smiling.",
+      "end": {
+        "keyword": "A, B ya C?",
+        "lead": "Kaun chhupa hai?",
+        "sub": "Jawab KAL! Follow karo"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 66
+        }
+      ],
+      "reuse": "sonu-sher-day1/end"
+    }
+  ]
+}

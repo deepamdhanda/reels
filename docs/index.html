@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reels Hub</title>
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="cloud.css"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0d0f14">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="logo">▶</span> Reels Hub</div>
+    <div class="accounts" id="accounts"></div>
+    <button class="btn" id="cloudSettingsBtn" title="Repo and access token">⚙ Settings</button>
+    <button class="btn" id="connectBtn">Accounts · + Add</button>
+    <button class="btn" id="tasksBtn" title="Everything running, paused, failed and done">📋 Tasks</button>
+    <div class="sync">
+      <button class="btn ghost" id="bell">🔔</button>
+      <span id="syncedAt" class="muted"></span>
+      <button class="btn ghost" id="refresh">↻ Refresh analytics</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" id="sidebar"></nav>
+    <main class="main">
+      <section id="usageView" hidden></section>
+      <section class="folder-head" id="folderHead"></section>
+      <section class="kpis" id="kpis"></section>
+      <section class="toolbar">
+        <div class="chips" id="filters"></div>
+        <div class="controls">
+          <select id="acctFilter" aria-label="Filter by account"></select>
+          <select id="sort" aria-label="Sort reels"></select>
+          <input id="search" class="search" type="search" placeholder="Search reels…">
+        </div>
+      </section>
+      <section class="grid" id="grid"></section>
+    </main>
+    <aside class="taskpanel" id="taskPanel" hidden></aside>
+    <aside class="chatpanel" id="chatPanel" hidden></aside>
+  </div>
+
+  <aside class="drawer" id="drawer" aria-hidden="true"></aside>
+  <div class="scrim" id="scrim"></div>
+  <dialog class="modal" id="postModal"></dialog>
+  <div class="toasts" id="toasts"></div>
+
+  <script src="cloud-shim.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
