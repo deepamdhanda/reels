@@ -1,0 +1,16 @@
+{
+ "turns": [
+  {
+   "id": "clitest1",
+   "user": "Is folder ki skills ki list do, ek line mein har skill kya karti hai. Kuch badalna nahi hai.",
+   "at": 1797447509465,
+   "text": "Is folder ki project skills (`.claude/skills/`):\n\n- **geeta-reels**: Ek line se poori Gita reel banati hai: shloka chunna, script (approval gate), voice, word-synced captions, scenes, render, self-check, phir caption + hashtags.\n- **puzzle-reels**: Quiz/riddle/\"comment your answer\" reel banati hai: sawaal, 5-second countdown, comment banner, aur answer reveal ya agle din ke liye roka hua.\n- **question-loop**: Har reel ka rule: shuru sawaal se, end naye sawaal par, jiska jawab agle din ki reel mein aata hai (viewers comment/follow karein aur wapas aayein).\n\nBaaki skills (dataviz, code-review, loop, schedule, etc.) Claude Code ke general tools hain, is folder ke reel kaam ki nahi.\n\nKuch badla nahi hai.",
+   "steps": [],
+   "changed": [],
+   "done": true,
+   "error": null,
+   "seconds": 4,
+   "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/49878407598"
+  }
+ ]
+}
