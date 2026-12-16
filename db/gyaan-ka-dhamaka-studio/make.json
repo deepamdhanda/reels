@@ -9,15 +9,49 @@
       "error": null
     },
     {
-      "at": "2026-12-16T19:24:13.926Z",
-      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/49882467006",
+      "at": "2026-12-16T19:31:19.368Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/49882472618",
       "kind": "make",
-      "ok": false,
-      "reelId": null,
-      "claude": null,
-      "error": "Cancelled"
+      "ok": true,
+      "reelId": "c26-baap-bete",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797463800,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.58,
+              "resetsAt": 1797463800,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.74,
+              "resetsAt": 1797512400,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-16T19:30:01.097Z",
+        "minutes": 4.2,
+        "turns": 28,
+        "tokens": 1356301,
+        "outputTokens": 17069,
+        "costUsd": 0.5540396000000001
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-16T19:24:13.926Z",
-  "auto": null
+  "updatedAt": "2026-12-16T19:31:19.368Z",
+  "auto": {
+    "total": 6,
+    "done": 1,
+    "at": "2026-12-16T19:31:19.368Z"
+  }
 }
