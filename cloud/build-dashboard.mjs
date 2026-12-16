@@ -23,6 +23,7 @@ app = patch(app, "${makingBars(one ? [one] : folders)}`;", "${makingBars(one ? [
 app = patch(app, /async function copyAndOpenClaude\(prompt, folderName\) \{[\s\S]*?\n\}/, "async function copyAndOpenClaude(prompt, folderName) {\n  toast(`Started: Claude is making this reel for ${folderName} on GitHub. Follow it in Tasks.`);\n}", "new reel → make on GitHub");
 app = patch(app, ">Copy prompt and open Claude<", ">Make this reel now<", "new reel button");
 app = patch(app, /Making the reel \(script, voice, render\) is done by Claude\.[^<]*<b>[^<]*<\/b>[^<]*/, "Claude makes this reel on GitHub right away (script, voice, render), and it joins the queue for the next posting time.", "new reel note");
+app = patch(app, ': `<div class="thumb"><div class="none">Not rendered yet${retryHtml(f, r) ?', ': cloudEmbed(r) || `<div class="thumb"><div class="none">Not rendered yet${retryHtml(f, r) ?', "play posted reels from YouTube/Instagram");
 app = patch(app, 'history.replaceState(null, "", "/")', 'history.replaceState(null, "", location.pathname)', "history path");
 app = patch(app, "Takes about 10–20 min; you'll get a notification.", "Takes about 20–40 min on GitHub; follow it in Tasks.", "make toast");
 

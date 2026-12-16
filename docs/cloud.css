@@ -20,3 +20,5 @@ button.link[data-profile], [data-idea-prompt] { display: none !important; }
   .sidebar .side-head, .sidebar h4 { display: none; }
   .head-actions { flex-wrap: wrap; }
 }
+.drawer iframe.embed { display: block; width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 14px; background: #000; }
+.drawer iframe.embed.ig { aspect-ratio: auto; height: min(78vh, 720px); background: #fff; }

@@ -263,7 +263,7 @@ function renderDrawer(force) {
   const canPost = r.hasVideo && r.caption;
   $("#drawer").innerHTML = `<button class="close" id="closeDrawer" aria-label="Close">✕</button>
     <div class="drawer-inner">
-      <div>${r.hasVideo ? `<video controls playsinline preload="metadata" src="${esc(r.videoUrl || "")}"></video>` : `<div class="thumb"><div class="none">Not rendered yet${retryHtml(f, r) ? `<div style="margin-top:10px">${retryHtml(f, r)}</div>` : ""}</div></div>`}
+      <div>${r.hasVideo ? `<video controls playsinline preload="metadata" src="${esc(r.videoUrl || "")}"></video>` : cloudEmbed(r) || `<div class="thumb"><div class="none">Not rendered yet${retryHtml(f, r) ? `<div style="margin-top:10px">${retryHtml(f, r)}</div>` : ""}</div></div>`}
         ${r.archived ? `<div class="note">Showing saved version ${esc(r.version)}. The current render (out/${esc(r.id)}.mp4) is missing.</div>` : ""}</div>
       <div>
         <div class="muted small">${esc(f.name)}</div>

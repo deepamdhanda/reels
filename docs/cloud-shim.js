@@ -218,6 +218,14 @@
     const a = (accounts || cache.state?.accounts || []).find((x) => x.homeFolder === f.name || (f.defaultAccounts || []).includes(x.key) && x.platform === "instagram");
     return a?.profile?.picture || "";
   };
+  // Reels made on the Mac have no video file on GitHub: play the posted copy instead (YouTube first, then Instagram).
+  window.cloudEmbed = (r) => {
+    const yt = r.posts.map((p) => p.permalink?.match(/shorts\/([\w-]{6,})/)?.[1]).find(Boolean);
+    if (yt) return `<iframe class="embed" src="https://www.youtube.com/embed/${yt}?rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>`;
+    const ig = r.posts.map((p) => p.permalink?.match(/instagram\.com\/(?:reel|p)\/([\w-]+)/)?.[1]).find(Boolean);
+    if (ig) return `<iframe class="embed ig" src="https://www.instagram.com/reel/${ig}/embed" allowfullscreen loading="lazy" scrolling="no"></iframe>`;
+    return "";
+  };
   window.cloudHead = (one, folders) => {
     const list = (one ? [one] : folders).filter((f) => f.cloud);
     if (!list.length) return "";
