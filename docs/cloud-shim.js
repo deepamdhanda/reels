@@ -8,7 +8,10 @@
     return m && name ? `${m[1]}/${name}` : "";
   };
   const repo = () => localStorage.getItem("cloud.repo") || guessRepo();
-  const token = () => localStorage.getItem("cloud.token") || "";
+  // The GitHub token is unlocked with your password (see "password lock" below). Kept in memory, or on this
+  // device if you tick "Remember".
+  let sessionToken = "";
+  const token = () => sessionToken || localStorage.getItem("cloud.token") || "";
   const realFetch = window.fetch.bind(window);
   const reply = (obj, status = 200) => new Response(JSON.stringify(obj), { status, headers: { "Content-Type": "application/json" } });
   const fail = (msg, status = 400) => reply({ error: msg }, status);
@@ -19,35 +22,150 @@
     });
     if (res.status === 204) return {};
     const j = await res.json().catch(() => ({}));
-    if (!res.ok) throw new Error(res.status === 401 ? "The access token was refused. Open ⚙ Settings and paste a new one." : res.status === 403 && !token() ? "GitHub's limit for visitors without a token was reached. Add a token in ⚙ Settings." : j.message || `GitHub said ${res.status}`);
+    if (!res.ok) throw new Error(res.status === 401 ? "GitHub refused the saved token (expired or deleted). Use “Forgot the password? Set a new one” on the lock screen." : res.status === 403 && !token() ? "GitHub's limit for locked visitors was reached. Unlock with your password." : j.message || `GitHub said ${res.status}`);
     return j;
   };
 
-  // ---------- settings (repo + token, kept only in this browser) ----------
-  const openSettings = (why) => {
-    let dlg = document.getElementById("cloudSettings");
-    if (!dlg) {
-      dlg = document.createElement("dialog");
-      dlg.id = "cloudSettings"; dlg.className = "modal";
-      document.body.append(dlg);
+  const esc = (x) => String(x ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  const say = (text) => { const el = document.createElement("div"); el.className = "toast"; el.textContent = text; document.getElementById("toasts")?.append(el); setTimeout(() => el.remove(), 6000); };
+  // ---------- password lock ----------
+  // docs/lock.json holds the GitHub token encrypted with your password (PBKDF2 600k + AES-GCM, done in the
+  // browser). Only the encrypted form is ever saved; the password itself is never stored or sent anywhere.
+  const ITER = 600000;
+  const b64 = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf)));
+  const unb64 = (str) => Uint8Array.from(atob(str), (c) => c.charCodeAt(0));
+  const keyFrom = async (password, salt) => {
+    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(password), "PBKDF2", false, ["deriveKey"]);
+    return crypto.subtle.deriveKey({ name: "PBKDF2", salt, iterations: ITER, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
+  };
+  const seal = async (secret, password) => {
+    const salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+    const data = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, await keyFrom(password, salt), new TextEncoder().encode(secret));
+    return { v: 1, kdf: "PBKDF2-SHA256", iterations: ITER, salt: b64(salt), iv: b64(iv), data: b64(data), at: new Date().toISOString() };
+  };
+  const open = async (lock, password) => {
+    const key = await keyFrom(password, unb64(lock.salt));
+    const out = await crypto.subtle.decrypt({ name: "AES-GCM", iv: unb64(lock.iv) }, key, unb64(lock.data));
+    return new TextDecoder().decode(out);
+  };
+  const readLock = async () => {
+    // Straight from the repo (fresh), falling back to the published page.
+    for (const url of [`https://raw.githubusercontent.com/${repo()}/${BRANCH}/docs/lock.json?t=${Date.now()}`, `lock.json?t=${Date.now()}`]) {
+      try { const r = await realFetch(url, { cache: "no-store" }); if (r.ok) return await r.json(); } catch {}
     }
+    return null;
+  };
+  const checkToken = async (t) => {
+    const r = await realFetch(`https://api.github.com/repos/${repo()}`, { headers: { Authorization: `Bearer ${t}`, Accept: "application/vnd.github+json" } });
+    const j = await r.json().catch(() => ({}));
+    if (r.status === 401) throw new Error("GitHub refused that token (wrong, expired or deleted).");
+    if (!r.ok) throw new Error(`GitHub said ${r.status}: ${j.message || ""}`);
+    if (!j.permissions?.push) throw new Error("That token can't change this repo. Give it access to the reels repo with Contents and Actions set to Read and write.");
+  };
+  const saveLock = async (lock, t, message) => {
+    const path = "docs/lock.json";
+    const headers = { Authorization: `Bearer ${t}`, Accept: "application/vnd.github+json" };
+    const cur = await realFetch(`https://api.github.com/repos/${repo()}/contents/${path}?ref=${BRANCH}`, { headers });
+    const sha = cur.ok ? (await cur.json()).sha : undefined;
+    const r = await realFetch(`https://api.github.com/repos/${repo()}/contents/${path}`, { method: "PUT", headers,
+      body: JSON.stringify({ message, branch: BRANCH, sha, content: btoa(JSON.stringify(lock, null, 2) + "\n") }) });
+    if (!r.ok) throw new Error(`Couldn't save the lock (${r.status}). Check the token has Contents: Read and write.`);
+  };
+  const remember = (t, yes) => { sessionToken = t; yes ? localStorage.setItem("cloud.token", t) : localStorage.removeItem("cloud.token"); };
+  const unlocked = () => !!token();
+
+  const CREATE_LINK = `https://github.com/settings/personal-access-tokens/new?name=Reels%20Hub%20dashboard&description=Buttons%20on%20the%20Reels%20Hub%20dashboard&target_name=deepamdhanda&expires_in=365&actions=write&contents=write`;
+  const gateEl = () => {
+    let el = document.getElementById("cloudGate");
+    if (!el) { el = document.createElement("div"); el.id = "cloudGate"; document.body.append(el); }
+    return el;
+  };
+  const hideGate = () => { document.getElementById("cloudGate")?.remove(); document.body.classList.remove("gated"); };
+  const busy = (form, on, text) => { const b = form.querySelector("button[type=submit]"); b.disabled = on; if (text) b.textContent = text; };
+
+  const showUnlock = (lock, why) => {
+    const el = gateEl(); document.body.classList.add("gated");
+    el.innerHTML = `<form class="gate-card"><div class="gate-logo">▶</div><h2>Reels Hub</h2>
+      ${why ? `<div class="note">${esc(why)}</div>` : ""}
+      <label class="field"><span>Password</span><input id="gPass" type="password" autocomplete="current-password" autofocus required></label>
+      <label class="check"><input type="checkbox" id="gRemember" checked> Remember on this device</label>
+      <div class="gate-err" id="gErr"></div>
+      <button class="btn primary" type="submit">Open</button>
+      <button class="link small" type="button" id="gReset">Forgot the password? Set a new one</button></form>`;
+    const form = el.querySelector("form");
+    form.onsubmit = async (e) => {
+      e.preventDefault(); busy(form, true, "Opening…"); el.querySelector("#gErr").textContent = "";
+      try {
+        let t;
+        try { t = await open(lock, el.querySelector("#gPass").value); } catch { throw new Error("Wrong password."); }
+        remember(t, el.querySelector("#gRemember").checked);
+        hideGate(); cache.state = null; cache.runs = null; window.load?.().catch(() => {});
+      } catch (err) { el.querySelector("#gErr").textContent = err.message; busy(form, false, "Open"); }
+    };
+    el.querySelector("#gReset").onclick = () => showSetup("Make a new GitHub token (the old one can be deleted at github.com → Settings → Developer settings), then choose a new password.");
+    setTimeout(() => el.querySelector("#gPass")?.focus(), 50);
+  };
+
+  const showSetup = (why) => {
+    const el = gateEl(); document.body.classList.add("gated");
+    el.innerHTML = `<form class="gate-card"><div class="gate-logo">▶</div><h2>Set your password</h2>
+      <div class="muted small">${why ? esc(why) : "One time only. After this, every phone and laptop opens Reels Hub with just your password."}</div>
+      <ol class="gate-steps small">
+        <li><a href="${CREATE_LINK}" target="_blank" rel="noopener"><b>Create a GitHub token ↗</b></a>. On that page: Repository access → <b>Only select repositories → reels</b>; check <b>Actions</b> and <b>Contents</b> say Read and write; set Expiration to the longest offered; click <b>Generate token</b> and copy it.</li>
+        <li>Paste it here and choose your password.</li></ol>
+      <label class="field"><span>GitHub token</span><input id="gTok" type="password" autocomplete="off" placeholder="github_pat_…" required></label>
+      <label class="field"><span>Your password (10+ characters)</span><input id="gP1" type="password" autocomplete="new-password" minlength="10" required></label>
+      <label class="field"><span>Password again</span><input id="gP2" type="password" autocomplete="new-password" minlength="10" required></label>
+      <div class="gate-err" id="gErr"></div>
+      <button class="btn primary" type="submit">Save password</button></form>`;
+    const form = el.querySelector("form");
+    form.onsubmit = async (e) => {
+      e.preventDefault(); el.querySelector("#gErr").textContent = "";
+      const t = el.querySelector("#gTok").value.trim(), p1 = el.querySelector("#gP1").value, p2 = el.querySelector("#gP2").value;
+      if (p1 !== p2) return (el.querySelector("#gErr").textContent = "The two passwords don't match.");
+      if (p1.length < 10) return (el.querySelector("#gErr").textContent = "Use at least 10 characters.");
+      busy(form, true, "Checking the token…");
+      try {
+        await checkToken(t);
+        busy(form, true, "Locking it with your password…");
+        await saveLock(await seal(t, p1), t, "Dashboard password set");
+        remember(t, true);
+        hideGate(); cache.state = null; cache.runs = null; window.load?.().catch(() => {});
+        setTimeout(() => say("Password saved. Other devices can use it in about a minute."), 300);
+      } catch (err) { el.querySelector("#gErr").textContent = err.message; busy(form, false, "Save password"); }
+    };
+  };
+
+  const gate = async (why) => {
+    if (LOCAL) return;
+    const lock = await readLock();
+    if (lock) showUnlock(lock, why); else showSetup(why);
+  };
+
+  // ---------- settings: lock, change password ----------
+  const openSettings = () => {
+    let dlg = document.getElementById("cloudSettings");
+    if (!dlg) { dlg = document.createElement("dialog"); dlg.id = "cloudSettings"; dlg.className = "modal"; document.body.append(dlg); }
     dlg.innerHTML = `<form method="dialog"><div class="mbody"><h2>Settings</h2>
-      ${why ? `<div class="note">${why}</div>` : ""}
-      <label class="field"><span>GitHub repo</span><input id="csRepo" value="${repo()}" placeholder="owner/repo"></label>
-      <label class="field"><span>Access token (needed for buttons like Make next, Post, Retry)</span><input id="csToken" type="password" autocomplete="off" value="${token()}" placeholder="github_pat_…"></label>
-      <div class="muted small">One time per phone or browser: <a href="https://github.com/settings/personal-access-tokens/new?name=Reels%20Hub%20dashboard&description=Buttons%20on%20deepamdhanda.github.io%2Freels&target_name=deepamdhanda&expires_in=365&actions=write&contents=write" target="_blank" rel="noopener"><b>Create the token on GitHub ↗</b></a>. On that page set <b>Repository access → Only select repositories → reels</b>, check that <b>Actions</b> and <b>Contents</b> say Read and write, click <b>Generate token</b>, copy it and paste it here. It stays only in this browser.</div>
-      </div><div class="mfoot"><button class="btn" value="cancel">Cancel</button><button class="btn primary" id="csSave" value="ok">Save</button></div></form>`;
-    dlg.querySelector("#csSave").onclick = () => {
-      localStorage.setItem("cloud.repo", dlg.querySelector("#csRepo").value.trim());
-      const t = dlg.querySelector("#csToken").value.trim();
-      t ? localStorage.setItem("cloud.token", t) : localStorage.removeItem("cloud.token");
-      cache.state = null; cache.runs = null;
-      setTimeout(() => window.load?.().catch(() => {}), 50);
+      <div class="muted small">Repo: <b>${esc(repo())}</b> · ${unlocked() ? "Unlocked on this device" : "Locked"}</div>
+      <h3 style="margin-top:16px">Change password</h3>
+      <label class="field"><span>New password (10+ characters)</span><input id="csP1" type="password" autocomplete="new-password"></label>
+      <label class="field"><span>New password again</span><input id="csP2" type="password" autocomplete="new-password"></label>
+      <div class="gate-err" id="csErr"></div>
+      </div><div class="mfoot"><button class="btn ghost danger" type="button" id="csLock">🔒 Lock this device</button><span style="flex:1"></span><button class="btn" value="cancel">Close</button><button class="btn primary" type="button" id="csSave">Save new password</button></div></form>`;
+    dlg.querySelector("#csLock").onclick = () => { remember("", false); sessionToken = ""; dlg.close(); gate(); };
+    dlg.querySelector("#csSave").onclick = async () => {
+      const p1 = dlg.querySelector("#csP1").value, p2 = dlg.querySelector("#csP2").value, err = dlg.querySelector("#csErr");
+      if (!unlocked()) return (err.textContent = "Unlock first.");
+      if (p1.length < 10) return (err.textContent = "Use at least 10 characters.");
+      if (p1 !== p2) return (err.textContent = "The two passwords don't match.");
+      try { await saveLock(await seal(token(), p1), token(), "Dashboard password changed"); dlg.close(); say("Password changed. Use the new one on other devices in about a minute."); }
+      catch (e) { err.textContent = e.message; }
     };
     dlg.showModal();
   };
   window.cloudSettings = openSettings;
-  const needToken = () => { if (token()) return false; openSettings("Add an access token to use this button."); return true; };
+  const needToken = () => { if (token()) return false; gate("Enter your password to use this button."); return true; };
 
   const dispatch = async (workflow, inputs) => {
     await gh(`/actions/workflows/${workflow}/dispatches`, { method: "POST", body: JSON.stringify({ ref: BRANCH, inputs }) });
@@ -208,12 +326,11 @@
     const method = (init.method || "GET").toUpperCase();
     const h = handlers[`${method} ${u.pathname}`];
     if (!h) return fail("This is done on the Mac version only. The GitHub version makes, posts and shows reels.");
-    if (!repo() && !LOCAL) { openSettings("Enter your GitHub repo (owner/name)."); return fail("Set the repo in ⚙ Settings."); }
+    if (!repo() && !LOCAL) return fail("Open this page from its github.io address.");
     try { return await h(u, body(init)); } catch (e) { return fail(e.message); }
   };
 
   // ---------- extras drawn into Reels Hub's page ----------
-  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
   const fmt = (n) => (n == null ? "–" : n >= 1000 ? `${(n / 1000).toFixed(1)}K` : String(Math.round(n)));
   window.cloudPic = (f, accounts) => {
     const a = (accounts || cache.state?.accounts || []).find((x) => x.homeFolder === f.name || (f.defaultAccounts || []).includes(x.key) && x.platform === "instagram");
@@ -245,6 +362,7 @@
   document.addEventListener("DOMContentLoaded", () => {
     const btn = document.getElementById("cloudSettingsBtn");
     if (btn) btn.onclick = () => openSettings();
-    if (!repo() && !LOCAL) setTimeout(() => openSettings("Enter your GitHub repo (owner/name) to load the dashboard."), 300);
+    // Opening the portal needs the password (once per device if "Remember" is ticked).
+    if (!unlocked()) gate();
   });
 })();
