@@ -7,7 +7,17 @@
       "ok": true,
       "reelId": "c25-ghanta",
       "error": null
+    },
+    {
+      "at": "2026-12-16T19:24:13.926Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/49882467006",
+      "kind": "make",
+      "ok": false,
+      "reelId": null,
+      "claude": null,
+      "error": "Cancelled"
     }
   ],
-  "updatedAt": "2026-12-16T18:59:36.061Z"
+  "updatedAt": "2026-12-16T19:24:13.926Z",
+  "auto": null
 }

@@ -29,6 +29,7 @@ import * as r_c22_paheli_geela from "./c22-paheli-geela/Reel";
 import * as r_c23_behen_umar from "./c23-behen-umar/Reel";
 import * as r_c24_28_din from "./c24-28-din/Reel";
 import * as r_c25_ghanta from "./c25-ghanta/Reel";
+import * as r_c26_bakri from "./c26-bakri/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -66,6 +67,7 @@ export const REELS: ReelEntry[] = [
   { id: "c23-behen-umar", Component: r_c23_behen_umar.Reel, durationInFrames: r_c23_behen_umar.durationInFrames },
   { id: "c24-28-din", Component: r_c24_28_din.Reel, durationInFrames: r_c24_28_din.durationInFrames },
   { id: "c25-ghanta", Component: r_c25_ghanta.Reel, durationInFrames: r_c25_ghanta.durationInFrames },
+  { id: "c26-bakri", Component: r_c26_bakri.Reel, durationInFrames: r_c26_bakri.durationInFrames },
   // <new-reel-entries>
 ];
 
