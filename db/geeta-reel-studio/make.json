@@ -7,7 +7,47 @@
       "ok": true,
       "reelId": "q5-surya-se-manu",
       "error": null
+    },
+    {
+      "at": "2026-12-16T19:23:23.534Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/49882400030",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q6-rajarshi-4-2",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797463800,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.49,
+              "resetsAt": 1797463800,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.73,
+              "resetsAt": 1797512400,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-16T19:21:50.516Z",
+        "minutes": 3.5,
+        "turns": 31,
+        "tokens": 1109620,
+        "outputTokens": 16519,
+        "costUsd": 0.5056921
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-16T18:51:52.308Z"
+  "updatedAt": "2026-12-16T19:23:23.534Z",
+  "auto": null
 }
