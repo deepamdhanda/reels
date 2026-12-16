@@ -1,0 +1,382 @@
+[
+  {
+    "word": "Gita",
+    "start": 0,
+    "end": 0.3
+  },
+  {
+    "word": "ka",
+    "start": 0.3,
+    "end": 0.46
+  },
+  {
+    "word": "sabse",
+    "start": 0.46,
+    "end": 0.78
+  },
+  {
+    "word": "pehla",
+    "start": 0.78,
+    "end": 1.08
+  },
+  {
+    "word": "sawaal",
+    "start": 1.08,
+    "end": 1.44
+  },
+  {
+    "word": "kisne",
+    "start": 1.44,
+    "end": 1.76
+  },
+  {
+    "word": "poocha?",
+    "start": 1.76,
+    "end": 3.32
+  },
+  {
+    "word": "A:",
+    "start": 4.07,
+    "end": 4.12
+  },
+  {
+    "word": "Arjun.",
+    "start": 4.12,
+    "end": 4.42
+  },
+  {
+    "word": "B:",
+    "start": 5.14,
+    "end": 5.36
+  },
+  {
+    "word": "Dhritarashtra.",
+    "start": 5.89,
+    "end": 6.64
+  },
+  {
+    "word": "C:",
+    "start": 7.46,
+    "end": 7.7
+  },
+  {
+    "word": "Sanjay.",
+    "start": 8.38,
+    "end": 8.78
+  },
+  {
+    "word": "Paanch",
+    "start": 9.48,
+    "end": 9.78
+  },
+  {
+    "word": "second.",
+    "start": 9.78,
+    "end": 10.12
+  },
+  {
+    "word": "Comment",
+    "start": 10.66,
+    "end": 10.88
+  },
+  {
+    "word": "mein",
+    "start": 10.88,
+    "end": 11.12
+  },
+  {
+    "word": "likho!",
+    "start": 11.12,
+    "end": 11.42
+  },
+  {
+    "word": "Jawab",
+    "start": 16.9,
+    "end": 17.34
+  },
+  {
+    "word": "hai",
+    "start": 17.34,
+    "end": 17.52
+  },
+  {
+    "word": "B,",
+    "start": 17.52,
+    "end": 17.98
+  },
+  {
+    "word": "Dhritarashtra!",
+    "start": 18.24,
+    "end": 19
+  },
+  {
+    "word": "Gita,",
+    "start": 19.36,
+    "end": 19.76
+  },
+  {
+    "word": "adhyay",
+    "start": 20.12,
+    "end": 20.48
+  },
+  {
+    "word": "ek,",
+    "start": 20.48,
+    "end": 20.9
+  },
+  {
+    "word": "shlok",
+    "start": 21.26,
+    "end": 21.54
+  },
+  {
+    "word": "ek.",
+    "start": 21.54,
+    "end": 21.9
+  },
+  {
+    "word": "Andhe",
+    "start": 22.52,
+    "end": 22.82
+  },
+  {
+    "word": "raja",
+    "start": 22.82,
+    "end": 23.06
+  },
+  {
+    "word": "Dhritarashtra",
+    "start": 23.06,
+    "end": 23.8
+  },
+  {
+    "word": "Sanjay",
+    "start": 23.8,
+    "end": 24.18
+  },
+  {
+    "word": "se",
+    "start": 24.18,
+    "end": 24.32
+  },
+  {
+    "word": "poochte",
+    "start": 24.32,
+    "end": 24.7
+  },
+  {
+    "word": "hain:",
+    "start": 24.7,
+    "end": 24.92
+  },
+  {
+    "word": "Kurukshetra",
+    "start": 25.52,
+    "end": 26.14
+  },
+  {
+    "word": "mein",
+    "start": 26.14,
+    "end": 26.28
+  },
+  {
+    "word": "mere",
+    "start": 26.28,
+    "end": 26.54
+  },
+  {
+    "word": "bete",
+    "start": 26.54,
+    "end": 26.92
+  },
+  {
+    "word": "aur",
+    "start": 26.92,
+    "end": 27.18
+  },
+  {
+    "word": "Pandu",
+    "start": 27.18,
+    "end": 27.62
+  },
+  {
+    "word": "ke",
+    "start": 27.62,
+    "end": 27.74
+  },
+  {
+    "word": "bete",
+    "start": 27.74,
+    "end": 28.06
+  },
+  {
+    "word": "kya",
+    "start": 28.06,
+    "end": 28.28
+  },
+  {
+    "word": "kar",
+    "start": 28.28,
+    "end": 28.46
+  },
+  {
+    "word": "rahe",
+    "start": 28.46,
+    "end": 28.7
+  },
+  {
+    "word": "the?",
+    "start": 28.7,
+    "end": 28.8
+  },
+  {
+    "word": "Yaani",
+    "start": 29.12,
+    "end": 29.62
+  },
+  {
+    "word": "poori",
+    "start": 29.62,
+    "end": 30.26
+  },
+  {
+    "word": "Gita,",
+    "start": 30.26,
+    "end": 30.56
+  },
+  {
+    "word": "Sanjay",
+    "start": 31,
+    "end": 31.38
+  },
+  {
+    "word": "ki",
+    "start": 31.38,
+    "end": 31.54
+  },
+  {
+    "word": "zubaani",
+    "start": 31.54,
+    "end": 31.96
+  },
+  {
+    "word": "sunaayi",
+    "start": 31.96,
+    "end": 32.36
+  },
+  {
+    "word": "gayi",
+    "start": 32.36,
+    "end": 32.54
+  },
+  {
+    "word": "hai.",
+    "start": 32.54,
+    "end": 32.7
+  },
+  {
+    "word": "Tumhara",
+    "start": 33.15,
+    "end": 33.5
+  },
+  {
+    "word": "jawab",
+    "start": 33.5,
+    "end": 33.76
+  },
+  {
+    "word": "sahi",
+    "start": 33.76,
+    "end": 34.02
+  },
+  {
+    "word": "tha?",
+    "start": 34.02,
+    "end": 34.22
+  },
+  {
+    "word": "Comment",
+    "start": 34.84,
+    "end": 35.2
+  },
+  {
+    "word": "mein",
+    "start": 35.2,
+    "end": 35.42
+  },
+  {
+    "word": "likho",
+    "start": 35.42,
+    "end": 35.64
+  },
+  {
+    "word": "sahi.",
+    "start": 35.64,
+    "end": 35.98
+  },
+  {
+    "word": "Aur",
+    "start": 36.38,
+    "end": 36.52
+  },
+  {
+    "word": "us",
+    "start": 36.52,
+    "end": 36.66
+  },
+  {
+    "word": "dost",
+    "start": 36.66,
+    "end": 36.96
+  },
+  {
+    "word": "ko",
+    "start": 36.96,
+    "end": 37.08
+  },
+  {
+    "word": "bhejo",
+    "start": 37.08,
+    "end": 37.42
+  },
+  {
+    "word": "jo",
+    "start": 37.66,
+    "end": 37.9
+  },
+  {
+    "word": "bolega",
+    "start": 37.9,
+    "end": 38.32
+  },
+  {
+    "word": "Arjun!",
+    "start": 38.32,
+    "end": 38.68
+  },
+  {
+    "word": "Vasudev",
+    "start": 39.02,
+    "end": 39.48
+  },
+  {
+    "word": "Ki",
+    "start": 39.48,
+    "end": 39.6
+  },
+  {
+    "word": "Gita",
+    "start": 39.6,
+    "end": 39.88
+  },
+  {
+    "word": "follow",
+    "start": 39.88,
+    "end": 40.2
+  },
+  {
+    "word": "karo!",
+    "start": 40.2,
+    "end": 40.46
+  }
+]

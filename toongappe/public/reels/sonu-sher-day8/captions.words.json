@@ -1,0 +1,482 @@
+[
+  {
+    "word": "Kya",
+    "start": 0.0,
+    "end": 0.28
+  },
+  {
+    "word": "Sonu",
+    "start": 0.72,
+    "end": 0.907
+  },
+  {
+    "word": "jaadugar",
+    "start": 0.907,
+    "end": 1.28
+  },
+  {
+    "word": "ke",
+    "start": 1.28,
+    "end": 1.44
+  },
+  {
+    "word": "kile",
+    "start": 1.44,
+    "end": 1.76
+  },
+  {
+    "word": "mein",
+    "start": 1.76,
+    "end": 1.92
+  },
+  {
+    "word": "ghus",
+    "start": 1.92,
+    "end": 2.167
+  },
+  {
+    "word": "paayega?",
+    "start": 2.167,
+    "end": 2.66
+  },
+  {
+    "word": "Kal",
+    "start": 3.42,
+    "end": 3.82
+  },
+  {
+    "word": "pucha",
+    "start": 3.82,
+    "end": 4.2
+  },
+  {
+    "word": "tha,",
+    "start": 4.2,
+    "end": 4.4
+  },
+  {
+    "word": "jaadugar",
+    "start": 4.94,
+    "end": 5.44
+  },
+  {
+    "word": "kahaan",
+    "start": 5.44,
+    "end": 5.72
+  },
+  {
+    "word": "gaya?",
+    "start": 5.72,
+    "end": 6.06
+  },
+  {
+    "word": "Jawab",
+    "start": 6.56,
+    "end": 7.12
+  },
+  {
+    "word": "hai",
+    "start": 7.12,
+    "end": 7.66
+  },
+  {
+    "word": "A,",
+    "start": 8.28,
+    "end": 8.377
+  },
+  {
+    "word": "kila!",
+    "start": 8.377,
+    "end": 8.62
+  },
+  {
+    "word": "Sahi",
+    "start": 8.62,
+    "end": 9.64
+  },
+  {
+    "word": "bataya,",
+    "start": 9.64,
+    "end": 10.1
+  },
+  {
+    "word": "shabaash!",
+    "start": 10.36,
+    "end": 10.8
+  },
+  {
+    "word": "Naagraj",
+    "start": 11.96,
+    "end": 12.56
+  },
+  {
+    "word": "par",
+    "start": 12.56,
+    "end": 12.74
+  },
+  {
+    "word": "baithkar",
+    "start": 12.74,
+    "end": 13.2
+  },
+  {
+    "word": "sab",
+    "start": 13.2,
+    "end": 13.5
+  },
+  {
+    "word": "purane",
+    "start": 13.5,
+    "end": 13.9
+  },
+  {
+    "word": "kile",
+    "start": 13.9,
+    "end": 14.16
+  },
+  {
+    "word": "pahunche.",
+    "start": 14.16,
+    "end": 14.54
+  },
+  {
+    "word": "Par",
+    "start": 15.38,
+    "end": 15.68
+  },
+  {
+    "word": "bhaari",
+    "start": 15.68,
+    "end": 16.1
+  },
+  {
+    "word": "darwaza",
+    "start": 16.1,
+    "end": 16.62
+  },
+  {
+    "word": "bandh",
+    "start": 16.62,
+    "end": 16.96
+  },
+  {
+    "word": "tha!",
+    "start": 16.96,
+    "end": 17.18
+  },
+  {
+    "word": "Gajraj",
+    "start": 17.18,
+    "end": 18.64
+  },
+  {
+    "word": "ne",
+    "start": 18.64,
+    "end": 18.82
+  },
+  {
+    "word": "dhakka",
+    "start": 18.82,
+    "end": 19.2
+  },
+  {
+    "word": "maara,",
+    "start": 19.2,
+    "end": 19.52
+  },
+  {
+    "word": "par",
+    "start": 19.94,
+    "end": 20.08
+  },
+  {
+    "word": "darwaza",
+    "start": 20.08,
+    "end": 20.62
+  },
+  {
+    "word": "hila",
+    "start": 20.62,
+    "end": 20.98
+  },
+  {
+    "word": "bhi",
+    "start": 20.98,
+    "end": 21.12
+  },
+  {
+    "word": "nahi!",
+    "start": 21.12,
+    "end": 21.56
+  },
+  {
+    "word": "Tabhi",
+    "start": 22.18,
+    "end": 22.86
+  },
+  {
+    "word": "Naagraj",
+    "start": 22.86,
+    "end": 23.42
+  },
+  {
+    "word": "deewar",
+    "start": 23.42,
+    "end": 23.84
+  },
+  {
+    "word": "par",
+    "start": 23.84,
+    "end": 24.04
+  },
+  {
+    "word": "lipatkar",
+    "start": 24.04,
+    "end": 24.54
+  },
+  {
+    "word": "seedhi",
+    "start": 24.54,
+    "end": 24.96
+  },
+  {
+    "word": "ban",
+    "start": 24.96,
+    "end": 25.14
+  },
+  {
+    "word": "gaya!",
+    "start": 25.14,
+    "end": 25.68
+  },
+  {
+    "word": "Chhota",
+    "start": 25.68,
+    "end": 26.54
+  },
+  {
+    "word": "bachcha",
+    "start": 26.54,
+    "end": 26.88
+  },
+  {
+    "word": "upar",
+    "start": 26.88,
+    "end": 27.26
+  },
+  {
+    "word": "chadha,",
+    "start": 27.26,
+    "end": 27.498
+  },
+  {
+    "word": "aur",
+    "start": 27.498,
+    "end": 27.6
+  },
+  {
+    "word": "nanhi",
+    "start": 27.6,
+    "end": 28.52
+  },
+  {
+    "word": "khidki",
+    "start": 28.52,
+    "end": 28.94
+  },
+  {
+    "word": "se",
+    "start": 28.94,
+    "end": 29.16
+  },
+  {
+    "word": "andar",
+    "start": 29.16,
+    "end": 29.52
+  },
+  {
+    "word": "kooda!",
+    "start": 29.52,
+    "end": 29.92
+  },
+  {
+    "word": "Kundi",
+    "start": 29.92,
+    "end": 31.08
+  },
+  {
+    "word": "khuli,",
+    "start": 31.08,
+    "end": 31.38
+  },
+  {
+    "word": "darwaza",
+    "start": 31.38,
+    "end": 32.42
+  },
+  {
+    "word": "khul",
+    "start": 32.42,
+    "end": 32.66
+  },
+  {
+    "word": "gaya!",
+    "start": 32.66,
+    "end": 33.12
+  },
+  {
+    "word": "Andar",
+    "start": 33.12,
+    "end": 34.5
+  },
+  {
+    "word": "ek",
+    "start": 34.5,
+    "end": 34.82
+  },
+  {
+    "word": "jaadui",
+    "start": 34.82,
+    "end": 35.32
+  },
+  {
+    "word": "gola",
+    "start": 35.32,
+    "end": 35.74
+  },
+  {
+    "word": "chamak",
+    "start": 35.74,
+    "end": 36.028
+  },
+  {
+    "word": "raha",
+    "start": 36.028,
+    "end": 36.22
+  },
+  {
+    "word": "tha.",
+    "start": 36.22,
+    "end": 36.52
+  },
+  {
+    "word": "Gole",
+    "start": 36.52,
+    "end": 37.82
+  },
+  {
+    "word": "mein",
+    "start": 37.82,
+    "end": 38.06
+  },
+  {
+    "word": "koi",
+    "start": 38.06,
+    "end": 38.34
+  },
+  {
+    "word": "kaid",
+    "start": 38.34,
+    "end": 38.78
+  },
+  {
+    "word": "tha!",
+    "start": 38.78,
+    "end": 39.12
+  },
+  {
+    "word": "Kaun",
+    "start": 39.12,
+    "end": 40.16
+  },
+  {
+    "word": "tha?",
+    "start": 40.16,
+    "end": 41.66
+  },
+  {
+    "word": "A,",
+    "start": 41.66,
+    "end": 42.26
+  },
+  {
+    "word": "Maa",
+    "start": 42.26,
+    "end": 42.506
+  },
+  {
+    "word": "Sherni.",
+    "start": 42.506,
+    "end": 43.08
+  },
+  {
+    "word": "B,",
+    "start": 43.08,
+    "end": 44.3
+  },
+  {
+    "word": "bandar.",
+    "start": 44.98,
+    "end": 45.34
+  },
+  {
+    "word": "C,",
+    "start": 45.34,
+    "end": 46.82
+  },
+  {
+    "word": "Kaala",
+    "start": 47.42,
+    "end": 47.72
+  },
+  {
+    "word": "Thakur.",
+    "start": 47.72,
+    "end": 48.6
+  },
+  {
+    "word": "Comment",
+    "start": 48.6,
+    "end": 49.44
+  },
+  {
+    "word": "karo,",
+    "start": 49.44,
+    "end": 49.7
+  },
+  {
+    "word": "jawab",
+    "start": 49.7,
+    "end": 50.26
+  },
+  {
+    "word": "kal!",
+    "start": 50.26,
+    "end": 50.54
+  },
+  {
+    "word": "Follow",
+    "start": 50.54,
+    "end": 51.6
+  },
+  {
+    "word": "karo,",
+    "start": 51.6,
+    "end": 51.9
+  },
+  {
+    "word": "miss",
+    "start": 51.9,
+    "end": 52.254
+  },
+  {
+    "word": "mat",
+    "start": 52.254,
+    "end": 52.52
+  },
+  {
+    "word": "karna!",
+    "start": 52.52,
+    "end": 52.86
+  }
+]

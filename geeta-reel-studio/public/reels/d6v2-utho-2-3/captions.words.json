@@ -1,0 +1,622 @@
+[
+  {
+    "word": "Himmat",
+    "start": 0.08,
+    "end": 0.511
+  },
+  {
+    "word": "jawab",
+    "start": 0.511,
+    "end": 0.88
+  },
+  {
+    "word": "de",
+    "start": 0.88,
+    "end": 0.983
+  },
+  {
+    "word": "gayi?",
+    "start": 0.983,
+    "end": 1.24
+  },
+  {
+    "word": "Arjun",
+    "start": 2.07,
+    "end": 2.44
+  },
+  {
+    "word": "ki",
+    "start": 2.44,
+    "end": 2.58
+  },
+  {
+    "word": "bhi",
+    "start": 2.58,
+    "end": 2.7
+  },
+  {
+    "word": "de",
+    "start": 2.7,
+    "end": 2.967
+  },
+  {
+    "word": "gayi",
+    "start": 2.967,
+    "end": 3.5
+  },
+  {
+    "word": "thi.",
+    "start": 3.5,
+    "end": 3.57
+  },
+  {
+    "word": "Kal",
+    "start": 3.57,
+    "end": 3.74
+  },
+  {
+    "word": "pucha",
+    "start": 3.74,
+    "end": 4.46
+  },
+  {
+    "word": "tha:",
+    "start": 4.16,
+    "end": 4.49
+  },
+  {
+    "word": "Krishna",
+    "start": 5.16,
+    "end": 5.54
+  },
+  {
+    "word": "unse",
+    "start": 5.54,
+    "end": 5.92
+  },
+  {
+    "word": "kya",
+    "start": 5.92,
+    "end": 6.34
+  },
+  {
+    "word": "kehte",
+    "start": 6.34,
+    "end": 6.82
+  },
+  {
+    "word": "hain?",
+    "start": 6.82,
+    "end": 7.1
+  },
+  {
+    "word": "Guess",
+    "start": 7.37,
+    "end": 7.88
+  },
+  {
+    "word": "karo!",
+    "start": 7.88,
+    "end": 8.18
+  },
+  {
+    "word": "B,",
+    "start": 11.68,
+    "end": 11.91
+  },
+  {
+    "word": "utho!",
+    "start": 12.55,
+    "end": 12.75
+  },
+  {
+    "word": "Shukriya!",
+    "start": 13.32,
+    "end": 13.73
+  },
+  {
+    "word": "Gita,",
+    "start": 14.35,
+    "end": 14.73
+  },
+  {
+    "word": "adhyay",
+    "start": 15.31,
+    "end": 15.67
+  },
+  {
+    "word": "do,",
+    "start": 15.67,
+    "end": 15.87
+  },
+  {
+    "word": "shlok",
+    "start": 16.45,
+    "end": 16.85
+  },
+  {
+    "word": "teen.",
+    "start": 16.85,
+    "end": 17.13
+  },
+  {
+    "word": "Shri",
+    "start": 17.71,
+    "end": 17.863
+  },
+  {
+    "word": "Krishna",
+    "start": 17.863,
+    "end": 18.13
+  },
+  {
+    "word": "kehte",
+    "start": 18.13,
+    "end": 18.45
+  },
+  {
+    "word": "hain:",
+    "start": 18.45,
+    "end": 18.69
+  },
+  {
+    "word": "क्लैब्यं",
+    "start": 18.98,
+    "end": 19.53
+  },
+  {
+    "word": "मा",
+    "start": 19.53,
+    "end": 19.634
+  },
+  {
+    "word": "स्म",
+    "start": 19.634,
+    "end": 19.79
+  },
+  {
+    "word": "गमः",
+    "start": 19.79,
+    "end": 19.992
+  },
+  {
+    "word": "पार्थ",
+    "start": 19.992,
+    "end": 20.33
+  },
+  {
+    "word": "नैतत्त्वय्युपपद्यते।",
+    "start": 20.33,
+    "end": 21.63
+  },
+  {
+    "word": "क्षुद्रं",
+    "start": 22.03,
+    "end": 22.73
+  },
+  {
+    "word": "हृदयदौर्बल्यं",
+    "start": 22.73,
+    "end": 23.55
+  },
+  {
+    "word": "त्यक्त्वोत्तिष्ठ",
+    "start": 23.55,
+    "end": 23.85
+  },
+  {
+    "word": "परन्तप॥",
+    "start": 23.85,
+    "end": 24.65
+  },
+  {
+    "word": "Is",
+    "start": 24.99,
+    "end": 25.31
+  },
+  {
+    "word": "kaayarta",
+    "start": 25.31,
+    "end": 25.77
+  },
+  {
+    "word": "ko",
+    "start": 25.77,
+    "end": 25.91
+  },
+  {
+    "word": "mat",
+    "start": 25.91,
+    "end": 26.15
+  },
+  {
+    "word": "apnao,",
+    "start": 26.15,
+    "end": 26.57
+  },
+  {
+    "word": "Arjun.",
+    "start": 26.63,
+    "end": 26.95
+  },
+  {
+    "word": "Yeh",
+    "start": 27.48,
+    "end": 27.53
+  },
+  {
+    "word": "tumhe",
+    "start": 27.53,
+    "end": 27.73
+  },
+  {
+    "word": "shobha",
+    "start": 27.73,
+    "end": 28.07
+  },
+  {
+    "word": "nahi",
+    "start": 28.07,
+    "end": 28.25
+  },
+  {
+    "word": "deti.",
+    "start": 28.25,
+    "end": 28.55
+  },
+  {
+    "word": "Hriday",
+    "start": 29.1,
+    "end": 29.35
+  },
+  {
+    "word": "ki",
+    "start": 29.35,
+    "end": 29.49
+  },
+  {
+    "word": "is",
+    "start": 29.49,
+    "end": 29.63
+  },
+  {
+    "word": "chhoti",
+    "start": 29.63,
+    "end": 29.97
+  },
+  {
+    "word": "durbalta",
+    "start": 29.97,
+    "end": 30.43
+  },
+  {
+    "word": "ko",
+    "start": 30.43,
+    "end": 30.55
+  },
+  {
+    "word": "chhodo",
+    "start": 30.55,
+    "end": 30.93
+  },
+  {
+    "word": "aur",
+    "start": 30.93,
+    "end": 31.07
+  },
+  {
+    "word": "utho,",
+    "start": 31.07,
+    "end": 31.29
+  },
+  {
+    "word": "Parantap.",
+    "start": 31.29,
+    "end": 32.03
+  },
+  {
+    "word": "Meri",
+    "start": 33.23,
+    "end": 33.39
+  },
+  {
+    "word": "samajh",
+    "start": 33.39,
+    "end": 33.63
+  },
+  {
+    "word": "mein:",
+    "start": 33.63,
+    "end": 34.27
+  },
+  {
+    "word": "Krishna",
+    "start": 34.29,
+    "end": 34.586
+  },
+  {
+    "word": "ne",
+    "start": 34.586,
+    "end": 34.67
+  },
+  {
+    "word": "Arjun",
+    "start": 34.67,
+    "end": 34.91
+  },
+  {
+    "word": "ko",
+    "start": 34.91,
+    "end": 35.01
+  },
+  {
+    "word": "yaad",
+    "start": 35.01,
+    "end": 35.23
+  },
+  {
+    "word": "dilaya",
+    "start": 35.23,
+    "end": 35.53
+  },
+  {
+    "word": "ki",
+    "start": 35.53,
+    "end": 35.67
+  },
+  {
+    "word": "woh",
+    "start": 35.67,
+    "end": 35.79
+  },
+  {
+    "word": "kaun",
+    "start": 35.79,
+    "end": 36.29
+  },
+  {
+    "word": "hain.",
+    "start": 36.29,
+    "end": 36.79
+  },
+  {
+    "word": "Utho",
+    "start": 37.05,
+    "end": 37.27
+  },
+  {
+    "word": "matlab",
+    "start": 37.27,
+    "end": 37.71
+  },
+  {
+    "word": "bas",
+    "start": 37.71,
+    "end": 38.03
+  },
+  {
+    "word": "ek",
+    "start": 38.03,
+    "end": 38.23
+  },
+  {
+    "word": "chhota",
+    "start": 38.23,
+    "end": 38.51
+  },
+  {
+    "word": "kadam.",
+    "start": 38.51,
+    "end": 38.75
+  },
+  {
+    "word": "Aur",
+    "start": 39.2,
+    "end": 39.29
+  },
+  {
+    "word": "bahut",
+    "start": 39.29,
+    "end": 39.47
+  },
+  {
+    "word": "bhaari",
+    "start": 39.47,
+    "end": 39.71
+  },
+  {
+    "word": "lage,",
+    "start": 39.71,
+    "end": 39.89
+  },
+  {
+    "word": "to",
+    "start": 39.89,
+    "end": 40.33
+  },
+  {
+    "word": "kisi",
+    "start": 40.33,
+    "end": 40.53
+  },
+  {
+    "word": "apne",
+    "start": 40.53,
+    "end": 40.89
+  },
+  {
+    "word": "ya",
+    "start": 40.89,
+    "end": 41.07
+  },
+  {
+    "word": "counsellor",
+    "start": 41.07,
+    "end": 41.45
+  },
+  {
+    "word": "se",
+    "start": 41.45,
+    "end": 41.57
+  },
+  {
+    "word": "baat",
+    "start": 41.57,
+    "end": 41.73
+  },
+  {
+    "word": "karo.",
+    "start": 41.73,
+    "end": 41.97
+  },
+  {
+    "word": "Kal",
+    "start": 42.52,
+    "end": 42.65
+  },
+  {
+    "word": "ka",
+    "start": 42.65,
+    "end": 42.79
+  },
+  {
+    "word": "sawaal:",
+    "start": 42.79,
+    "end": 43.13
+  },
+  {
+    "word": "Krishna",
+    "start": 43.59,
+    "end": 43.83
+  },
+  {
+    "word": "ke",
+    "start": 43.83,
+    "end": 43.95
+  },
+  {
+    "word": "anusaar,",
+    "start": 43.95,
+    "end": 44.31
+  },
+  {
+    "word": "kya",
+    "start": 44.31,
+    "end": 44.59
+  },
+  {
+    "word": "aatma",
+    "start": 44.59,
+    "end": 44.93
+  },
+  {
+    "word": "marti",
+    "start": 44.93,
+    "end": 45.2
+  },
+  {
+    "word": "hai?",
+    "start": 45.2,
+    "end": 45.43
+  },
+  {
+    "word": "A,",
+    "start": 46.07,
+    "end": 46.4
+  },
+  {
+    "word": "haan.",
+    "start": 46.7,
+    "end": 46.99
+  },
+  {
+    "word": "B,",
+    "start": 47.37,
+    "end": 47.5
+  },
+  {
+    "word": "kabhi",
+    "start": 47.5,
+    "end": 47.7
+  },
+  {
+    "word": "nahi.",
+    "start": 47.7,
+    "end": 47.88
+  },
+  {
+    "word": "C,",
+    "start": 48.23,
+    "end": 48.42
+  },
+  {
+    "word": "kabhi",
+    "start": 48.42,
+    "end": 48.7
+  },
+  {
+    "word": "kabhi.",
+    "start": 48.7,
+    "end": 49
+  },
+  {
+    "word": "Jawab",
+    "start": 49.27,
+    "end": 49.67
+  },
+  {
+    "word": "kal!",
+    "start": 49.67,
+    "end": 49.89
+  },
+  {
+    "word": "Thake",
+    "start": 50.27,
+    "end": 50.53
+  },
+  {
+    "word": "hue",
+    "start": 50.53,
+    "end": 50.71
+  },
+  {
+    "word": "dost",
+    "start": 50.71,
+    "end": 51.05
+  },
+  {
+    "word": "ko",
+    "start": 51.05,
+    "end": 51.17
+  },
+  {
+    "word": "bhejo.",
+    "start": 51.17,
+    "end": 51.59
+  },
+  {
+    "word": "Vasudev",
+    "start": 52.6,
+    "end": 53.23
+  },
+  {
+    "word": "Ki",
+    "start": 53.23,
+    "end": 53.37
+  },
+  {
+    "word": "Gita",
+    "start": 53.37,
+    "end": 53.67
+  },
+  {
+    "word": "follow",
+    "start": 53.67,
+    "end": 54.01
+  },
+  {
+    "word": "karo!",
+    "start": 54.01,
+    "end": 54.27
+  }
+]

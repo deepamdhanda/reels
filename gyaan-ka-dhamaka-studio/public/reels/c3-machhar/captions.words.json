@@ -1,0 +1,467 @@
+[
+  {
+    "word": "Sirf",
+    "start": 0,
+    "end": 0.38
+  },
+  {
+    "word": "do",
+    "start": 0.38,
+    "end": 0.56
+  },
+  {
+    "word": "percent",
+    "start": 0.56,
+    "end": 0.92
+  },
+  {
+    "word": "log",
+    "start": 0.92,
+    "end": 1.2
+  },
+  {
+    "word": "hi",
+    "start": 1.2,
+    "end": 1.42
+  },
+  {
+    "word": "iska",
+    "start": 1.42,
+    "end": 1.7
+  },
+  {
+    "word": "sahi",
+    "start": 1.7,
+    "end": 1.96
+  },
+  {
+    "word": "jawab",
+    "start": 1.96,
+    "end": 2.28
+  },
+  {
+    "word": "de",
+    "start": 2.28,
+    "end": 2.42
+  },
+  {
+    "word": "paate",
+    "start": 2.42,
+    "end": 2.72
+  },
+  {
+    "word": "hain!",
+    "start": 2.72,
+    "end": 2.96
+  },
+  {
+    "word": "Paanch",
+    "start": 3.38,
+    "end": 3.64
+  },
+  {
+    "word": "second",
+    "start": 3.64,
+    "end": 3.92
+  },
+  {
+    "word": "mein",
+    "start": 3.92,
+    "end": 4.08
+  },
+  {
+    "word": "batao!",
+    "start": 4.08,
+    "end": 4.42
+  },
+  {
+    "word": "Duniya",
+    "start": 4.9,
+    "end": 5.2
+  },
+  {
+    "word": "mein",
+    "start": 5.2,
+    "end": 5.34
+  },
+  {
+    "word": "sabse",
+    "start": 5.34,
+    "end": 5.74
+  },
+  {
+    "word": "zyaada",
+    "start": 5.74,
+    "end": 6.1
+  },
+  {
+    "word": "insaanon",
+    "start": 6.1,
+    "end": 6.58
+  },
+  {
+    "word": "ki",
+    "start": 6.58,
+    "end": 6.7
+  },
+  {
+    "word": "jaan",
+    "start": 6.7,
+    "end": 7.04
+  },
+  {
+    "word": "kaun",
+    "start": 7.04,
+    "end": 7.44
+  },
+  {
+    "word": "leta",
+    "start": 7.44,
+    "end": 7.76
+  },
+  {
+    "word": "hai?",
+    "start": 7.76,
+    "end": 8.6
+  },
+  {
+    "word": "A:",
+    "start": 9.04,
+    "end": 9.09
+  },
+  {
+    "word": "shark.",
+    "start": 9.09,
+    "end": 9.38
+  },
+  {
+    "word": "B:",
+    "start": 9.99,
+    "end": 10.2
+  },
+  {
+    "word": "saanp.",
+    "start": 10.63,
+    "end": 11.22
+  },
+  {
+    "word": "C:",
+    "start": 11.46,
+    "end": 11.68
+  },
+  {
+    "word": "machhar.",
+    "start": 12.06,
+    "end": 12.48
+  },
+  {
+    "word": "Comment",
+    "start": 13,
+    "end": 13.22
+  },
+  {
+    "word": "mein",
+    "start": 13.22,
+    "end": 13.44
+  },
+  {
+    "word": "likho!",
+    "start": 13.44,
+    "end": 13.74
+  },
+  {
+    "word": "Time",
+    "start": 14.1,
+    "end": 14.24
+  },
+  {
+    "word": "shuru!",
+    "start": 14.24,
+    "end": 14.54
+  },
+  {
+    "word": "Jawab",
+    "start": 20.13,
+    "end": 20.57
+  },
+  {
+    "word": "hai",
+    "start": 20.57,
+    "end": 20.75
+  },
+  {
+    "word": "C,",
+    "start": 20.75,
+    "end": 21.05
+  },
+  {
+    "word": "machhar!",
+    "start": 21.39,
+    "end": 21.87
+  },
+  {
+    "word": "Shark",
+    "start": 22.33,
+    "end": 22.67
+  },
+  {
+    "word": "nahi!",
+    "start": 22.67,
+    "end": 23.17
+  },
+  {
+    "word": "Shark",
+    "start": 23.53,
+    "end": 23.91
+  },
+  {
+    "word": "se",
+    "start": 23.91,
+    "end": 24.15
+  },
+  {
+    "word": "saal",
+    "start": 24.15,
+    "end": 24.51
+  },
+  {
+    "word": "mein",
+    "start": 24.51,
+    "end": 24.63
+  },
+  {
+    "word": "sirf",
+    "start": 24.63,
+    "end": 24.91
+  },
+  {
+    "word": "gine-chune",
+    "start": 24.91,
+    "end": 25.43
+  },
+  {
+    "word": "log",
+    "start": 25.43,
+    "end": 25.67
+  },
+  {
+    "word": "marte",
+    "start": 25.67,
+    "end": 26.01
+  },
+  {
+    "word": "hain.",
+    "start": 26.01,
+    "end": 26.33
+  },
+  {
+    "word": "Saanp",
+    "start": 26.53,
+    "end": 27.05
+  },
+  {
+    "word": "se,",
+    "start": 27.05,
+    "end": 27.21
+  },
+  {
+    "word": "lagbhag",
+    "start": 27.45,
+    "end": 27.79
+  },
+  {
+    "word": "ek",
+    "start": 27.79,
+    "end": 28.11
+  },
+  {
+    "word": "lakh",
+    "start": 28.11,
+    "end": 28.43
+  },
+  {
+    "word": "tak.",
+    "start": 28.43,
+    "end": 28.71
+  },
+  {
+    "word": "Aur",
+    "start": 29.23,
+    "end": 29.35
+  },
+  {
+    "word": "machhar?",
+    "start": 29.35,
+    "end": 29.83
+  },
+  {
+    "word": "Saat",
+    "start": 30.14,
+    "end": 30.57
+  },
+  {
+    "word": "lakh",
+    "start": 30.57,
+    "end": 30.83
+  },
+  {
+    "word": "se",
+    "start": 30.83,
+    "end": 31.09
+  },
+  {
+    "word": "zyaada!",
+    "start": 31.09,
+    "end": 31.55
+  },
+  {
+    "word": "Malaria",
+    "start": 31.81,
+    "end": 32.31
+  },
+  {
+    "word": "aur",
+    "start": 32.31,
+    "end": 32.57
+  },
+  {
+    "word": "dengue",
+    "start": 32.57,
+    "end": 32.97
+  },
+  {
+    "word": "jaisi",
+    "start": 32.97,
+    "end": 33.29
+  },
+  {
+    "word": "bimariyon",
+    "start": 33.29,
+    "end": 33.79
+  },
+  {
+    "word": "se.",
+    "start": 33.79,
+    "end": 33.97
+  },
+  {
+    "word": "Ye",
+    "start": 34.33,
+    "end": 34.49
+  },
+  {
+    "word": "chhota",
+    "start": 34.49,
+    "end": 34.97
+  },
+  {
+    "word": "sa",
+    "start": 34.97,
+    "end": 35.13
+  },
+  {
+    "word": "machhar,",
+    "start": 35.13,
+    "end": 35.57
+  },
+  {
+    "word": "duniya",
+    "start": 35.57,
+    "end": 36.13
+  },
+  {
+    "word": "ka",
+    "start": 36.13,
+    "end": 36.27
+  },
+  {
+    "word": "sabse",
+    "start": 36.27,
+    "end": 36.71
+  },
+  {
+    "word": "khatarnak",
+    "start": 36.71,
+    "end": 37.19
+  },
+  {
+    "word": "jaanwar",
+    "start": 37.19,
+    "end": 37.59
+  },
+  {
+    "word": "hai!",
+    "start": 37.59,
+    "end": 37.77
+  },
+  {
+    "word": "Sahi",
+    "start": 38.04,
+    "end": 38.37
+  },
+  {
+    "word": "tha?",
+    "start": 38.37,
+    "end": 38.59
+  },
+  {
+    "word": "Comment",
+    "start": 39.02,
+    "end": 39.35
+  },
+  {
+    "word": "mein",
+    "start": 39.35,
+    "end": 39.53
+  },
+  {
+    "word": "likho",
+    "start": 39.53,
+    "end": 39.77
+  },
+  {
+    "word": "dhamaka.",
+    "start": 39.77,
+    "end": 40.33
+  },
+  {
+    "word": "Aur",
+    "start": 40.62,
+    "end": 40.83
+  },
+  {
+    "word": "us",
+    "start": 40.83,
+    "end": 41.03
+  },
+  {
+    "word": "dost",
+    "start": 41.03,
+    "end": 41.35
+  },
+  {
+    "word": "ko",
+    "start": 41.35,
+    "end": 41.47
+  },
+  {
+    "word": "bhejo",
+    "start": 41.47,
+    "end": 41.77
+  },
+  {
+    "word": "jo",
+    "start": 41.77,
+    "end": 41.95
+  },
+  {
+    "word": "bolega",
+    "start": 41.95,
+    "end": 42.39
+  },
+  {
+    "word": "shark!",
+    "start": 42.39,
+    "end": 42.81
+  }
+]

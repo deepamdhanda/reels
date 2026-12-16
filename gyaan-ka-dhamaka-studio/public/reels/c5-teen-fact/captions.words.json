@@ -1,0 +1,577 @@
+[
+  {
+    "word": "Ruko!",
+    "start": 0,
+    "end": 0.28
+  },
+  {
+    "word": "Teen",
+    "start": 0.64,
+    "end": 0.78
+  },
+  {
+    "word": "fact,",
+    "start": 0.78,
+    "end": 1.1
+  },
+  {
+    "word": "ek",
+    "start": 1.36,
+    "end": 1.5
+  },
+  {
+    "word": "jhooth!",
+    "start": 1.5,
+    "end": 1.9
+  },
+  {
+    "word": "Sirf",
+    "start": 2.36,
+    "end": 2.62
+  },
+  {
+    "word": "do",
+    "start": 2.62,
+    "end": 2.86
+  },
+  {
+    "word": "percent",
+    "start": 2.86,
+    "end": 3.2
+  },
+  {
+    "word": "log",
+    "start": 3.2,
+    "end": 3.48
+  },
+  {
+    "word": "hi",
+    "start": 3.48,
+    "end": 3.7
+  },
+  {
+    "word": "isko",
+    "start": 3.7,
+    "end": 3.88
+  },
+  {
+    "word": "pakad",
+    "start": 3.88,
+    "end": 4.12
+  },
+  {
+    "word": "paate",
+    "start": 4.12,
+    "end": 4.32
+  },
+  {
+    "word": "hain!",
+    "start": 4.32,
+    "end": 4.5
+  },
+  {
+    "word": "Ek:",
+    "start": 5.63,
+    "end": 5.84
+  },
+  {
+    "word": "octopus",
+    "start": 6.7,
+    "end": 7.22
+  },
+  {
+    "word": "ke",
+    "start": 7.22,
+    "end": 7.36
+  },
+  {
+    "word": "teen",
+    "start": 7.36,
+    "end": 7.66
+  },
+  {
+    "word": "dil",
+    "start": 7.66,
+    "end": 7.92
+  },
+  {
+    "word": "hote",
+    "start": 7.92,
+    "end": 8.16
+  },
+  {
+    "word": "hain.",
+    "start": 8.16,
+    "end": 8.34
+  },
+  {
+    "word": "Do:",
+    "start": 9.16,
+    "end": 9.36
+  },
+  {
+    "word": "shahad,",
+    "start": 10.22,
+    "end": 10.58
+  },
+  {
+    "word": "band",
+    "start": 10.94,
+    "end": 11.2
+  },
+  {
+    "word": "rakho",
+    "start": 11.2,
+    "end": 11.6
+  },
+  {
+    "word": "toh",
+    "start": 11.6,
+    "end": 12.02
+  },
+  {
+    "word": "saalon",
+    "start": 12.02,
+    "end": 12.2
+  },
+  {
+    "word": "tak",
+    "start": 12.2,
+    "end": 12.36
+  },
+  {
+    "word": "kharab",
+    "start": 12.36,
+    "end": 12.64
+  },
+  {
+    "word": "nahi",
+    "start": 12.64,
+    "end": 12.78
+  },
+  {
+    "word": "hota.",
+    "start": 12.78,
+    "end": 12.98
+  },
+  {
+    "word": "Teen:",
+    "start": 13.81,
+    "end": 14
+  },
+  {
+    "word": "sunehri",
+    "start": 14.74,
+    "end": 15.22
+  },
+  {
+    "word": "machhli",
+    "start": 15.22,
+    "end": 15.66
+  },
+  {
+    "word": "ki",
+    "start": 15.66,
+    "end": 15.84
+  },
+  {
+    "word": "yaaddasht",
+    "start": 15.84,
+    "end": 16.52
+  },
+  {
+    "word": "sirf",
+    "start": 16.52,
+    "end": 16.92
+  },
+  {
+    "word": "teen",
+    "start": 16.92,
+    "end": 17.18
+  },
+  {
+    "word": "second",
+    "start": 17.18,
+    "end": 17.52
+  },
+  {
+    "word": "ki",
+    "start": 17.52,
+    "end": 17.68
+  },
+  {
+    "word": "hoti",
+    "start": 17.68,
+    "end": 17.94
+  },
+  {
+    "word": "hai.",
+    "start": 17.94,
+    "end": 18.04
+  },
+  {
+    "word": "Kaunsa",
+    "start": 18.96,
+    "end": 19.2
+  },
+  {
+    "word": "jhooth",
+    "start": 19.2,
+    "end": 19.46
+  },
+  {
+    "word": "hai?",
+    "start": 19.46,
+    "end": 19.56
+  },
+  {
+    "word": "Comment",
+    "start": 20.15,
+    "end": 20.3
+  },
+  {
+    "word": "mein",
+    "start": 20.3,
+    "end": 20.44
+  },
+  {
+    "word": "likho,",
+    "start": 20.44,
+    "end": 20.7
+  },
+  {
+    "word": "ek,",
+    "start": 21.02,
+    "end": 21.24
+  },
+  {
+    "word": "do",
+    "start": 21.42,
+    "end": 21.68
+  },
+  {
+    "word": "ya",
+    "start": 21.68,
+    "end": 22.04
+  },
+  {
+    "word": "teen!",
+    "start": 22.04,
+    "end": 22.3
+  },
+  {
+    "word": "Time",
+    "start": 22.9,
+    "end": 23
+  },
+  {
+    "word": "shuru!",
+    "start": 23,
+    "end": 23.24
+  },
+  {
+    "word": "Jawab",
+    "start": 28.74,
+    "end": 29.01
+  },
+  {
+    "word": "hai",
+    "start": 29.01,
+    "end": 29.11
+  },
+  {
+    "word": "teen!",
+    "start": 29.11,
+    "end": 29.43
+  },
+  {
+    "word": "Machhli",
+    "start": 30.14,
+    "end": 30.51
+  },
+  {
+    "word": "ki",
+    "start": 30.51,
+    "end": 30.67
+  },
+  {
+    "word": "yaaddasht",
+    "start": 30.67,
+    "end": 31.41
+  },
+  {
+    "word": "teen",
+    "start": 31.41,
+    "end": 31.79
+  },
+  {
+    "word": "second",
+    "start": 31.79,
+    "end": 32.13
+  },
+  {
+    "word": "nahi,",
+    "start": 32.13,
+    "end": 32.47
+  },
+  {
+    "word": "mahinon",
+    "start": 32.77,
+    "end": 33.17
+  },
+  {
+    "word": "tak",
+    "start": 33.17,
+    "end": 33.33
+  },
+  {
+    "word": "chalti",
+    "start": 33.33,
+    "end": 33.67
+  },
+  {
+    "word": "hai!",
+    "start": 33.67,
+    "end": 33.75
+  },
+  {
+    "word": "Scientists",
+    "start": 34.46,
+    "end": 35.011
+  },
+  {
+    "word": "ne",
+    "start": 35.011,
+    "end": 35.169
+  },
+  {
+    "word": "goldfish",
+    "start": 35.169,
+    "end": 35.645
+  },
+  {
+    "word": "ko",
+    "start": 35.645,
+    "end": 35.803
+  },
+  {
+    "word": "lever",
+    "start": 35.803,
+    "end": 36.12
+  },
+  {
+    "word": "dabakar",
+    "start": 36.12,
+    "end": 36.542
+  },
+  {
+    "word": "khana",
+    "start": 36.542,
+    "end": 36.859
+  },
+  {
+    "word": "lena",
+    "start": 36.859,
+    "end": 37.123
+  },
+  {
+    "word": "sikhaya,",
+    "start": 37.123,
+    "end": 38.106
+  },
+  {
+    "word": "aur",
+    "start": 38.106,
+    "end": 38.317
+  },
+  {
+    "word": "teen",
+    "start": 38.317,
+    "end": 38.581
+  },
+  {
+    "word": "mahine",
+    "start": 38.581,
+    "end": 38.951
+  },
+  {
+    "word": "tak",
+    "start": 38.951,
+    "end": 39.162
+  },
+  {
+    "word": "woh",
+    "start": 39.162,
+    "end": 39.373
+  },
+  {
+    "word": "yaad",
+    "start": 39.373,
+    "end": 39.637
+  },
+  {
+    "word": "rakhti",
+    "start": 39.637,
+    "end": 40.667
+  },
+  {
+    "word": "rahi!",
+    "start": 40.667,
+    "end": 40.72
+  },
+  {
+    "word": "Baaki",
+    "start": 40.72,
+    "end": 41.248
+  },
+  {
+    "word": "do",
+    "start": 41.248,
+    "end": 41.406
+  },
+  {
+    "word": "bilkul",
+    "start": 41.406,
+    "end": 41.776
+  },
+  {
+    "word": "sach:",
+    "start": 41.776,
+    "end": 42.35
+  },
+  {
+    "word": "octopus",
+    "start": 42.35,
+    "end": 42.93
+  },
+  {
+    "word": "ke",
+    "start": 42.93,
+    "end": 43.13
+  },
+  {
+    "word": "teen",
+    "start": 43.13,
+    "end": 43.45
+  },
+  {
+    "word": "dil,",
+    "start": 43.45,
+    "end": 43.67
+  },
+  {
+    "word": "aur",
+    "start": 43.67,
+    "end": 44.03
+  },
+  {
+    "word": "neela",
+    "start": 44.03,
+    "end": 44.43
+  },
+  {
+    "word": "khoon!",
+    "start": 44.43,
+    "end": 44.79
+  },
+  {
+    "word": "Sahi",
+    "start": 45.25,
+    "end": 45.51
+  },
+  {
+    "word": "tha?",
+    "start": 45.51,
+    "end": 45.56
+  },
+  {
+    "word": "Comment",
+    "start": 45.56,
+    "end": 46.61
+  },
+  {
+    "word": "mein",
+    "start": 46.61,
+    "end": 46.79
+  },
+  {
+    "word": "likho",
+    "start": 46.79,
+    "end": 47.03
+  },
+  {
+    "word": "dhamaka.",
+    "start": 47.03,
+    "end": 47.21
+  },
+  {
+    "word": "Aur",
+    "start": 47.21,
+    "end": 48.51
+  },
+  {
+    "word": "us",
+    "start": 48.51,
+    "end": 48.59
+  },
+  {
+    "word": "dost",
+    "start": 48.59,
+    "end": 49.03
+  },
+  {
+    "word": "ko",
+    "start": 49.03,
+    "end": 49.13
+  },
+  {
+    "word": "bhejo",
+    "start": 49.13,
+    "end": 49.39
+  },
+  {
+    "word": "jo",
+    "start": 49.39,
+    "end": 49.53
+  },
+  {
+    "word": "kehta",
+    "start": 49.53,
+    "end": 49.79
+  },
+  {
+    "word": "hai,",
+    "start": 49.79,
+    "end": 49.99
+  },
+  {
+    "word": "meri",
+    "start": 49.99,
+    "end": 50.31
+  },
+  {
+    "word": "yaaddasht",
+    "start": 50.55,
+    "end": 50.71
+  },
+  {
+    "word": "toh",
+    "start": 50.71,
+    "end": 50.89
+  },
+  {
+    "word": "goldfish",
+    "start": 50.89,
+    "end": 51.35
+  },
+  {
+    "word": "jaisi",
+    "start": 51.35,
+    "end": 51.61
+  },
+  {
+    "word": "hai!",
+    "start": 51.61,
+    "end": 51.73
+  }
+]

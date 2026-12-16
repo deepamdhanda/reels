@@ -1,0 +1,672 @@
+[
+ {
+  "word": "Duniya",
+  "start": 0,
+  "end": 0.32
+ },
+ {
+  "word": "ka",
+  "start": 0.32,
+  "end": 0.44
+ },
+ {
+  "word": "sabse",
+  "start": 0.44,
+  "end": 0.82
+ },
+ {
+  "word": "bada",
+  "start": 0.82,
+  "end": 1
+ },
+ {
+  "word": "registaan",
+  "start": 1,
+  "end": 1.52
+ },
+ {
+  "word": "kaunsa",
+  "start": 1.52,
+  "end": 1.84
+ },
+ {
+  "word": "hai?",
+  "start": 1.84,
+  "end": 1.98
+ },
+ {
+  "word": "Sirf",
+  "start": 2.9,
+  "end": 3.14
+ },
+ {
+  "word": "do",
+  "start": 3.14,
+  "end": 3.34
+ },
+ {
+  "word": "percent",
+  "start": 3.34,
+  "end": 3.72
+ },
+ {
+  "word": "log",
+  "start": 3.72,
+  "end": 3.98
+ },
+ {
+  "word": "hi",
+  "start": 3.98,
+  "end": 4.2
+ },
+ {
+  "word": "iska",
+  "start": 4.2,
+  "end": 4.42
+ },
+ {
+  "word": "sahi",
+  "start": 4.42,
+  "end": 4.62
+ },
+ {
+  "word": "jawab",
+  "start": 4.62,
+  "end": 4.88
+ },
+ {
+  "word": "de",
+  "start": 4.88,
+  "end": 4.98
+ },
+ {
+  "word": "paate",
+  "start": 4.98,
+  "end": 5.22
+ },
+ {
+  "word": "hain!",
+  "start": 5.22,
+  "end": 5.42
+ },
+ {
+  "word": "Paanch",
+  "start": 5.81,
+  "end": 6.06
+ },
+ {
+  "word": "second",
+  "start": 6.06,
+  "end": 6.3
+ },
+ {
+  "word": "mein",
+  "start": 6.3,
+  "end": 6.46
+ },
+ {
+  "word": "batao!",
+  "start": 6.46,
+  "end": 6.78
+ },
+ {
+  "word": "Pehle,",
+  "start": 7.82,
+  "end": 8.08
+ },
+ {
+  "word": "kal",
+  "start": 8.94,
+  "end": 9.1
+ },
+ {
+  "word": "ka",
+  "start": 9.1,
+  "end": 9.24
+ },
+ {
+  "word": "jawab:",
+  "start": 9.24,
+  "end": 9.58
+ },
+ {
+  "word": "B,",
+  "start": 10.1,
+  "end": 10.3
+ },
+ {
+  "word": "jhooth!",
+  "start": 10.8,
+  "end": 11.42
+ },
+ {
+  "word": "Shutarmurg",
+  "start": 11.94,
+  "end": 12.42
+ },
+ {
+  "word": "ret",
+  "start": 12.42,
+  "end": 12.7
+ },
+ {
+  "word": "mein",
+  "start": 12.7,
+  "end": 12.9
+ },
+ {
+  "word": "sir",
+  "start": 12.9,
+  "end": 13.1
+ },
+ {
+  "word": "nahi",
+  "start": 13.1,
+  "end": 13.34
+ },
+ {
+  "word": "chhupata.",
+  "start": 13.34,
+  "end": 13.62
+ },
+ {
+  "word": "Khatra",
+  "start": 14.18,
+  "end": 14.32
+ },
+ {
+  "word": "ho,",
+  "start": 14.32,
+  "end": 14.56
+ },
+ {
+  "word": "toh",
+  "start": 14.64,
+  "end": 15.04
+ },
+ {
+  "word": "zameen",
+  "start": 15.04,
+  "end": 15.32
+ },
+ {
+  "word": "pe",
+  "start": 15.32,
+  "end": 15.44
+ },
+ {
+  "word": "lait",
+  "start": 15.44,
+  "end": 15.62
+ },
+ {
+  "word": "jaata",
+  "start": 15.62,
+  "end": 15.86
+ },
+ {
+  "word": "hai,",
+  "start": 15.86,
+  "end": 15.96
+ },
+ {
+  "word": "gardan",
+  "start": 16.04,
+  "end": 16.28
+ },
+ {
+  "word": "zameen",
+  "start": 16.28,
+  "end": 16.58
+ },
+ {
+  "word": "pe",
+  "start": 16.58,
+  "end": 16.68
+ },
+ {
+  "word": "seedhi.",
+  "start": 16.68,
+  "end": 16.96
+ },
+ {
+  "word": "Door",
+  "start": 17.34,
+  "end": 17.54
+ },
+ {
+  "word": "se",
+  "start": 17.54,
+  "end": 17.66
+ },
+ {
+  "word": "lagta",
+  "start": 17.66,
+  "end": 17.88
+ },
+ {
+  "word": "hai,",
+  "start": 17.88,
+  "end": 17.98
+ },
+ {
+  "word": "sir",
+  "start": 18.06,
+  "end": 18.14
+ },
+ {
+  "word": "ret",
+  "start": 18.14,
+  "end": 18.36
+ },
+ {
+  "word": "mein",
+  "start": 18.36,
+  "end": 18.52
+ },
+ {
+  "word": "hai!",
+  "start": 18.52,
+  "end": 18.64
+ },
+ {
+  "word": "Sahi",
+  "start": 19.64,
+  "end": 19.82
+ },
+ {
+  "word": "bataane",
+  "start": 19.82,
+  "end": 20.04
+ },
+ {
+  "word": "waalon,",
+  "start": 20.04,
+  "end": 20.22
+ },
+ {
+  "word": "shukriya!",
+  "start": 20.58,
+  "end": 21.02
+ },
+ {
+  "word": "Ab",
+  "start": 21.48,
+  "end": 21.58
+ },
+ {
+  "word": "aaj",
+  "start": 21.58,
+  "end": 21.74
+ },
+ {
+  "word": "ka",
+  "start": 21.74,
+  "end": 21.84
+ },
+ {
+  "word": "sawaal.",
+  "start": 21.84,
+  "end": 22.12
+ },
+ {
+  "word": "Registaan",
+  "start": 22.96,
+  "end": 23.44
+ },
+ {
+  "word": "sunte",
+  "start": 23.44,
+  "end": 23.72
+ },
+ {
+  "word": "hi",
+  "start": 23.72,
+  "end": 23.8
+ },
+ {
+  "word": "dimaag",
+  "start": 23.8,
+  "end": 24.06
+ },
+ {
+  "word": "mein",
+  "start": 24.06,
+  "end": 24.12
+ },
+ {
+  "word": "aata",
+  "start": 24.12,
+  "end": 24.26
+ },
+ {
+  "word": "hai:",
+  "start": 24.26,
+  "end": 24.36
+ },
+ {
+  "word": "ret,",
+  "start": 24.91,
+  "end": 25.16
+ },
+ {
+  "word": "garmi",
+  "start": 25.48,
+  "end": 25.76
+ },
+ {
+  "word": "aur",
+  "start": 25.76,
+  "end": 26.3
+ },
+ {
+  "word": "oont!",
+  "start": 26.3,
+  "end": 26.6
+ },
+ {
+  "word": "Par",
+  "start": 27.55,
+  "end": 27.62
+ },
+ {
+  "word": "hint",
+  "start": 27.62,
+  "end": 27.78
+ },
+ {
+  "word": "suno:",
+  "start": 27.78,
+  "end": 27.98
+ },
+ {
+  "word": "registaan",
+  "start": 28.34,
+  "end": 28.84
+ },
+ {
+  "word": "ka",
+  "start": 28.84,
+  "end": 28.9
+ },
+ {
+  "word": "matlab",
+  "start": 28.9,
+  "end": 29.12
+ },
+ {
+  "word": "garmi",
+  "start": 29.12,
+  "end": 29.36
+ },
+ {
+  "word": "nahi.",
+  "start": 29.36,
+  "end": 29.46
+ },
+ {
+  "word": "Registaan",
+  "start": 29.95,
+  "end": 30.36
+ },
+ {
+  "word": "matlab,",
+  "start": 30.36,
+  "end": 30.7
+ },
+ {
+  "word": "jahan",
+  "start": 30.7,
+  "end": 31.22
+ },
+ {
+  "word": "baarish",
+  "start": 31.22,
+  "end": 31.4
+ },
+ {
+  "word": "bahut",
+  "start": 31.4,
+  "end": 31.62
+ },
+ {
+  "word": "kam",
+  "start": 31.62,
+  "end": 31.74
+ },
+ {
+  "word": "ho!",
+  "start": 31.74,
+  "end": 31.86
+ },
+ {
+  "word": "Toh",
+  "start": 33.06,
+  "end": 33.22
+ },
+ {
+  "word": "batao,",
+  "start": 33.22,
+  "end": 33.62
+ },
+ {
+  "word": "sabse",
+  "start": 34.02,
+  "end": 34.28
+ },
+ {
+  "word": "bada",
+  "start": 34.44,
+  "end": 34.563
+ },
+ {
+  "word": "registaan",
+  "start": 34.563,
+  "end": 34.84
+ },
+ {
+  "word": "kaunsa?",
+  "start": 34.84,
+  "end": 35.16
+ },
+ {
+  "word": "A:",
+  "start": 35.59,
+  "end": 35.76
+ },
+ {
+  "word": "Sahara!",
+  "start": 36.17,
+  "end": 36.57
+ },
+ {
+  "word": "B:",
+  "start": 37.33,
+  "end": 37.45
+ },
+ {
+  "word": "Gobi!",
+  "start": 37.45,
+  "end": 37.81
+ },
+ {
+  "word": "C:",
+  "start": 38.2,
+  "end": 38.42
+ },
+ {
+  "word": "Antarctica!",
+  "start": 38.42,
+  "end": 39.21
+ },
+ {
+  "word": "Comment",
+  "start": 40.36,
+  "end": 40.58
+ },
+ {
+  "word": "mein",
+  "start": 40.58,
+  "end": 40.7
+ },
+ {
+  "word": "likho,",
+  "start": 40.7,
+  "end": 40.92
+ },
+ {
+  "word": "A,",
+  "start": 40.92,
+  "end": 41.16
+ },
+ {
+  "word": "B",
+  "start": 41.16,
+  "end": 41.28
+ },
+ {
+  "word": "ya",
+  "start": 41.28,
+  "end": 41.48
+ },
+ {
+  "word": "C!",
+  "start": 41.7,
+  "end": 41.807
+ },
+ {
+  "word": "Time",
+  "start": 41.807,
+  "end": 42.02
+ },
+ {
+  "word": "shuru!",
+  "start": 42.02,
+  "end": 42.28
+ },
+ {
+  "word": "Jawab?",
+  "start": 47.75,
+  "end": 48.13
+ },
+ {
+  "word": "Kal",
+  "start": 48.64,
+  "end": 48.77
+ },
+ {
+  "word": "ki",
+  "start": 48.77,
+  "end": 48.89
+ },
+ {
+  "word": "reel",
+  "start": 48.89,
+  "end": 49.07
+ },
+ {
+  "word": "mein!",
+  "start": 49.07,
+  "end": 49.33
+ },
+ {
+  "word": "Us",
+  "start": 49.35,
+  "end": 49.47
+ },
+ {
+  "word": "dost",
+  "start": 49.47,
+  "end": 49.71
+ },
+ {
+  "word": "ko",
+  "start": 49.71,
+  "end": 49.79
+ },
+ {
+  "word": "bhejo",
+  "start": 49.79,
+  "end": 49.99
+ },
+ {
+  "word": "jo",
+  "start": 49.99,
+  "end": 50.11
+ },
+ {
+  "word": "kehta",
+  "start": 50.11,
+  "end": 50.33
+ },
+ {
+  "word": "hai",
+  "start": 50.33,
+  "end": 50.53
+ },
+ {
+  "word": "registaan",
+  "start": 50.53,
+  "end": 51.15
+ },
+ {
+  "word": "matlab",
+  "start": 51.15,
+  "end": 51.37
+ },
+ {
+  "word": "sirf",
+  "start": 51.37,
+  "end": 51.57
+ },
+ {
+  "word": "ret!",
+  "start": 51.57,
+  "end": 51.79
+ },
+ {
+  "word": "Aapka",
+  "start": 52.29,
+  "end": 52.49
+ },
+ {
+  "word": "guess?",
+  "start": 52.49,
+  "end": 52.75
+ },
+ {
+  "word": "Jawab",
+  "start": 53.2,
+  "end": 53.45
+ },
+ {
+  "word": "kal!",
+  "start": 53.45,
+  "end": 53.67
+ },
+ {
+  "word": "Follow",
+  "start": 54.16,
+  "end": 54.4
+ },
+ {
+  "word": "karo,",
+  "start": 54.4,
+  "end": 54.6
+ },
+ {
+  "word": "miss",
+  "start": 54.63,
+  "end": 54.75
+ },
+ {
+  "word": "mat",
+  "start": 54.75,
+  "end": 54.85
+ },
+ {
+  "word": "karna!",
+  "start": 54.85,
+  "end": 55.13
+ }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "word": "Gita",
+    "start": 0,
+    "end": 0.44
+  },
+  {
+    "word": "padhi",
+    "start": 0.44,
+    "end": 0.8
+  },
+  {
+    "word": "hai?",
+    "start": 0.8,
+    "end": 0.96
+  },
+  {
+    "word": "Toh",
+    "start": 1.37,
+    "end": 1.58
+  },
+  {
+    "word": "paanch",
+    "start": 1.58,
+    "end": 1.84
+  },
+  {
+    "word": "second",
+    "start": 1.84,
+    "end": 2.12
+  },
+  {
+    "word": "mein",
+    "start": 2.12,
+    "end": 2.28
+  },
+  {
+    "word": "batao!",
+    "start": 2.28,
+    "end": 2.64
+  },
+  {
+    "word": "Gita",
+    "start": 3,
+    "end": 3.3
+  },
+  {
+    "word": "ka",
+    "start": 3.3,
+    "end": 3.42
+  },
+  {
+    "word": "sabse",
+    "start": 3.42,
+    "end": 3.76
+  },
+  {
+    "word": "pehla",
+    "start": 3.76,
+    "end": 4.02
+  },
+  {
+    "word": "sawaal",
+    "start": 4.02,
+    "end": 4.38
+  },
+  {
+    "word": "kisne",
+    "start": 4.38,
+    "end": 4.68
+  },
+  {
+    "word": "poocha?",
+    "start": 4.68,
+    "end": 5.7
+  },
+  {
+    "word": "A:",
+    "start": 6.06,
+    "end": 6.11
+  },
+  {
+    "word": "Arjun.",
+    "start": 6.11,
+    "end": 6.3
+  },
+  {
+    "word": "B:",
+    "start": 6.66,
+    "end": 6.9
+  },
+  {
+    "word": "Dhritarashtra.",
+    "start": 7.31,
+    "end": 8.02
+  },
+  {
+    "word": "C:",
+    "start": 8.36,
+    "end": 8.64
+  },
+  {
+    "word": "Sanjay.",
+    "start": 9,
+    "end": 9.4
+  },
+  {
+    "word": "Comment",
+    "start": 9.86,
+    "end": 10.08
+  },
+  {
+    "word": "mein",
+    "start": 10.08,
+    "end": 10.3
+  },
+  {
+    "word": "likho!",
+    "start": 10.3,
+    "end": 10.56
+  },
+  {
+    "word": "Time",
+    "start": 10.87,
+    "end": 11
+  },
+  {
+    "word": "shuru!",
+    "start": 11,
+    "end": 11.24
+  },
+  {
+    "word": "Jawab",
+    "start": 16.77,
+    "end": 17.11
+  },
+  {
+    "word": "hai",
+    "start": 17.11,
+    "end": 17.25
+  },
+  {
+    "word": "B,",
+    "start": 17.25,
+    "end": 17.51
+  },
+  {
+    "word": "Dhritarashtra!",
+    "start": 17.71,
+    "end": 18.41
+  },
+  {
+    "word": "Arjun",
+    "start": 18.67,
+    "end": 18.95
+  },
+  {
+    "word": "nahi!",
+    "start": 18.95,
+    "end": 19.31
+  },
+  {
+    "word": "Hastinapur",
+    "start": 19.55,
+    "end": 20.11
+  },
+  {
+    "word": "ka",
+    "start": 20.11,
+    "end": 20.23
+  },
+  {
+    "word": "mahal.",
+    "start": 20.23,
+    "end": 20.55
+  },
+  {
+    "word": "Andhe",
+    "start": 21.07,
+    "end": 21.35
+  },
+  {
+    "word": "raja",
+    "start": 21.35,
+    "end": 21.59
+  },
+  {
+    "word": "Dhritarashtra.",
+    "start": 21.59,
+    "end": 22.39
+  },
+  {
+    "word": "Saath",
+    "start": 22.83,
+    "end": 23.13
+  },
+  {
+    "word": "mein",
+    "start": 23.13,
+    "end": 23.23
+  },
+  {
+    "word": "Sanjay,",
+    "start": 23.23,
+    "end": 23.69
+  },
+  {
+    "word": "jinhe",
+    "start": 24.11,
+    "end": 24.29
+  },
+  {
+    "word": "Vyas",
+    "start": 24.29,
+    "end": 24.61
+  },
+  {
+    "word": "ji",
+    "start": 24.61,
+    "end": 24.79
+  },
+  {
+    "word": "ne",
+    "start": 24.79,
+    "end": 24.91
+  },
+  {
+    "word": "divya",
+    "start": 24.91,
+    "end": 25.31
+  },
+  {
+    "word": "drishti",
+    "start": 25.31,
+    "end": 25.65
+  },
+  {
+    "word": "di",
+    "start": 25.65,
+    "end": 25.79
+  },
+  {
+    "word": "thi.",
+    "start": 25.79,
+    "end": 25.99
+  },
+  {
+    "word": "Raja",
+    "start": 26.42,
+    "end": 26.63
+  },
+  {
+    "word": "poochte",
+    "start": 26.63,
+    "end": 27.05
+  },
+  {
+    "word": "hain:",
+    "start": 27.05,
+    "end": 27.33
+  },
+  {
+    "word": "Kurukshetra",
+    "start": 27.75,
+    "end": 28.41
+  },
+  {
+    "word": "mein",
+    "start": 28.41,
+    "end": 28.53
+  },
+  {
+    "word": "mere",
+    "start": 28.53,
+    "end": 28.77
+  },
+  {
+    "word": "bete",
+    "start": 28.77,
+    "end": 29.19
+  },
+  {
+    "word": "aur",
+    "start": 29.19,
+    "end": 29.39
+  },
+  {
+    "word": "Pandu",
+    "start": 29.39,
+    "end": 29.81
+  },
+  {
+    "word": "ke",
+    "start": 29.81,
+    "end": 29.93
+  },
+  {
+    "word": "bete",
+    "start": 29.93,
+    "end": 30.23
+  },
+  {
+    "word": "kya",
+    "start": 30.23,
+    "end": 30.45
+  },
+  {
+    "word": "kar",
+    "start": 30.45,
+    "end": 30.63
+  },
+  {
+    "word": "rahe",
+    "start": 30.63,
+    "end": 30.83
+  },
+  {
+    "word": "the?",
+    "start": 30.83,
+    "end": 30.95
+  },
+  {
+    "word": "Gita,",
+    "start": 31.54,
+    "end": 32.01
+  },
+  {
+    "word": "adhyay",
+    "start": 32.01,
+    "end": 32.79
+  },
+  {
+    "word": "ek,",
+    "start": 32.79,
+    "end": 33.19
+  },
+  {
+    "word": "shlok",
+    "start": 33.49,
+    "end": 33.87
+  },
+  {
+    "word": "ek.",
+    "start": 33.87,
+    "end": 34.45
+  },
+  {
+    "word": "Yaani",
+    "start": 34.81,
+    "end": 35.13
+  },
+  {
+    "word": "poori",
+    "start": 35.13,
+    "end": 35.51
+  },
+  {
+    "word": "Gita,",
+    "start": 35.51,
+    "end": 35.91
+  },
+  {
+    "word": "Sanjay",
+    "start": 35.91,
+    "end": 36.67
+  },
+  {
+    "word": "ki",
+    "start": 36.67,
+    "end": 36.87
+  },
+  {
+    "word": "zubaani",
+    "start": 36.87,
+    "end": 37.39
+  },
+  {
+    "word": "hai!",
+    "start": 37.39,
+    "end": 37.65
+  },
+  {
+    "word": "Sahi",
+    "start": 37.96,
+    "end": 38.27
+  },
+  {
+    "word": "tha?",
+    "start": 38.27,
+    "end": 38.63
+  },
+  {
+    "word": "Comment",
+    "start": 38.97,
+    "end": 39.31
+  },
+  {
+    "word": "mein",
+    "start": 39.31,
+    "end": 39.49
+  },
+  {
+    "word": "likho",
+    "start": 39.49,
+    "end": 39.67
+  },
+  {
+    "word": "sahi.",
+    "start": 39.67,
+    "end": 40.01
+  },
+  {
+    "word": "Aur",
+    "start": 40.45,
+    "end": 40.71
+  },
+  {
+    "word": "us",
+    "start": 40.71,
+    "end": 40.89
+  },
+  {
+    "word": "dost",
+    "start": 40.89,
+    "end": 41.21
+  },
+  {
+    "word": "ko",
+    "start": 41.21,
+    "end": 41.31
+  },
+  {
+    "word": "bhejo",
+    "start": 41.31,
+    "end": 41.65
+  },
+  {
+    "word": "jo",
+    "start": 41.65,
+    "end": 41.77
+  },
+  {
+    "word": "bolega",
+    "start": 41.77,
+    "end": 42.15
+  },
+  {
+    "word": "Arjun!",
+    "start": 42.15,
+    "end": 42.53
+  }
+]

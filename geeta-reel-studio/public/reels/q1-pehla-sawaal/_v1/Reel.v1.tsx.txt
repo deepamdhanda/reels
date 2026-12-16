@@ -1,0 +1,118 @@
+// Gita Quiz #1: who asks the first question in the Gita? (Gita 1.1, Dhritarashtra to Sanjay)
+// Puzzle reel, Format B in STRATEGY.md. Word indices come from projects/q1-pehla-sawaal/captions.txt.
+// Timed from the real voice (synced 2026-11-13, sentence starts snapped). Silence after "likho": 11.42-16.90 s.
+//  0 Gita  7 A  9 B  11 C  13 Paanch  15 Comment  17 likho  [5 s silence]  18 Jawab  20 B  21 Dhritarashtra
+// 22 Gita  27 Andhe  34 Kurukshetra  46 Yaani  49 Sanjay  55 Tumhara  59 Comment  62 sahi  63 Aur  67 bhejo  71 Vasudev
+import React from "react";
+import { brand as myBrand } from "../../brand";
+import { EndCard, SceneBlock, Sfx, Sticker, Title, type ReelProps } from "../../components";
+import { SAFE } from "../../layout";
+import { box } from "../../motion";
+import { AnswerCard, CommentBanner, Countdown, CountdownTicks, PuzzleReelShell, QuestionCard } from "../../puzzle";
+import { timing } from "../../timing";
+import words from "../../../public/reels/q1-pehla-sawaal/captions.words.json";
+
+export const t = timing(words);
+export const AUDIO = "reels/q1-pehla-sawaal/vo.wav";
+export const durationInFrames = t.duration(0.8, 35);
+
+const SECONDS = 5;
+const COUNT_AT = t.end(17, 7.2); // countdown runs in the silence after "likho"
+const REVEAL = t.at(18, 12.2); // "Jawab"
+const LIGHT_UP = t.at(20, 13); // the right option lights on the spoken "B"
+
+const S = {
+  question: [0, t.at(13, 5.2)],
+  countdown: [t.at(13, 5.2), REVEAL],
+  reveal: [REVEAL, t.at(27, 15.8)],
+  why: [t.at(27, 15.8), t.at(46, 23.4)],
+  twist: [t.at(46, 23.4), t.at(55, 27)],
+  end: [t.at(55, 27), durationInFrames],
+} as const;
+
+const HITS = [t.at(20, 13), t.at(46, 23.4)];
+const OPTIONS_AT = [t.at(7, 2.8), t.at(9, 3.6), t.at(11, 4.4)];
+
+const Q = {
+  label: "Gita Quiz #1",
+  question: "Gita ka sabse pehla sawaal kisne poocha?",
+  options: ["Arjun", "Dhritarashtra", "Sanjay"],
+  correct: 1,
+};
+
+const SoundEffects: React.FC = () => (
+  <>
+    <Sfx name="whoosh" at={OPTIONS_AT[0]} />
+    <Sfx name="dhol" at={OPTIONS_AT[0]} />
+    <Sfx name="dhol" at={OPTIONS_AT[1]} />
+    <Sfx name="dhol" at={OPTIONS_AT[2]} />
+    <Sfx name="clang" at={t.at(15, 6.2)} volume={0.4} />
+    <CountdownTicks at={COUNT_AT} seconds={SECONDS} />
+    <Sfx name="boom" at={t.at(20, 13)} />
+    <Sfx name="whoosh" at={S.why[0]} />
+    <Sfx name="dhol" at={t.at(34, 18.6)} />
+    <Sfx name="whoosh" at={S.twist[0]} />
+    <Sfx name="clang" at={S.twist[0]} volume={0.5} />
+    <Sfx name="whoosh" at={S.end[0]} />
+    <Sfx name="shankh" at={t.at(71, 33.4)} volume={0.3} />
+  </>
+);
+
+export const Reel: React.FC<ReelProps> = ({ brand = myBrand, debugSafeZones, probe }) => (
+  <PuzzleReelShell
+    brand={brand}
+    debugSafeZones={debugSafeZones}
+    probe={probe}
+    words={words}
+    audio={AUDIO}
+    hits={HITS}
+    cuts={[S.why[0], S.twist[0], S.end[0]]}
+    keywords={["pehla", "sawaal", "Dhritarashtra!", "Sanjay", "Kurukshetra", "Comment", "bhejo", "follow"]}
+    sounds={<SoundEffects />}
+  >
+    {/* Question, countdown and reveal draw the same card at the same place, so it never jumps. */}
+    {(["question", "countdown", "reveal"] as const).map((name) => (
+      <SceneBlock key={name} name={name} from={S[name][0]} to={S[name][1]}>
+        <div style={box(SAFE.top + 10)}>
+          <QuestionCard {...Q} at={-10} optionsAt={OPTIONS_AT} revealAt={LIGHT_UP} />
+        </div>
+      </SceneBlock>
+    ))}
+
+    <SceneBlock name="countdown-extras" from={S.countdown[0]} to={S.countdown[1]}>
+      <div style={{ position: "absolute", left: (1080 - 60 - 260) / 2, top: 960 }}>
+        <Countdown at={COUNT_AT - 6} seconds={SECONDS} size={260} />
+      </div>
+      <div style={box(1240)}>
+        <CommentBanner at={t.at(15, 6.2)} />
+      </div>
+    </SceneBlock>
+
+    <SceneBlock name="reveal-extras" from={S.reveal[0]} to={S.reveal[1]}>
+      <div style={box(1000)}>
+        <Title text="Arjun nahi!" highlight="nahi!" at={t.at(20, 13)} size={110} showHandle={false} />
+      </div>
+    </SceneBlock>
+
+    <SceneBlock name="why" from={S.why[0]} to={S.why[1]}>
+      <div style={box(SAFE.top + 30)}>
+        <AnswerCard answer="Dhritarashtra" why="Sanjay se poocha: Kurukshetra mein kya hua?" source="Gita 1.1 · adhyay 1, shlok 1" at={S.why[0]} />
+      </div>
+    </SceneBlock>
+
+    <SceneBlock name="twist" from={S.twist[0]} to={S.twist[1]}>
+      <div style={box(SAFE.top + 20)}>
+        <Sticker text="Twist" at={S.twist[0]} rotate={-3} style={{ width: "fit-content" }} />
+      </div>
+      <div style={box(400)}>
+        <Title text="Poori Gita, Sanjay ki zubaani" highlight="Sanjay ki zubaani" at={S.twist[0] + 4} size={110} showHandle={false} />
+      </div>
+    </SceneBlock>
+
+    <SceneBlock name="end" from={S.end[0]} to={S.end[1]}>
+      <div style={box(SAFE.top + 20)}>
+        <EndCard keyword="SAHI" lead="Tumhara jawab sahi tha?" sub="Us dost ko bhejo jo bolega Arjun" at={S.end[0]} />
+      </div>
+    </SceneBlock>
+  </PuzzleReelShell>
+);

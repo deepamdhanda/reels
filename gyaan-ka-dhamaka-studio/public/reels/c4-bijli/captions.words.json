@@ -1,0 +1,487 @@
+[
+  {
+    "word": "Sirf",
+    "start": 0,
+    "end": 0.4
+  },
+  {
+    "word": "do",
+    "start": 0.4,
+    "end": 0.58
+  },
+  {
+    "word": "percent",
+    "start": 0.58,
+    "end": 0.92
+  },
+  {
+    "word": "log",
+    "start": 0.92,
+    "end": 1.16
+  },
+  {
+    "word": "hi",
+    "start": 1.16,
+    "end": 1.38
+  },
+  {
+    "word": "iska",
+    "start": 1.38,
+    "end": 1.6
+  },
+  {
+    "word": "sahi",
+    "start": 1.6,
+    "end": 1.88
+  },
+  {
+    "word": "jawab",
+    "start": 1.88,
+    "end": 2.18
+  },
+  {
+    "word": "de",
+    "start": 2.18,
+    "end": 2.32
+  },
+  {
+    "word": "paate",
+    "start": 2.32,
+    "end": 2.6
+  },
+  {
+    "word": "hain!",
+    "start": 2.6,
+    "end": 2.82
+  },
+  {
+    "word": "Paanch",
+    "start": 3.13,
+    "end": 3.34
+  },
+  {
+    "word": "second",
+    "start": 3.34,
+    "end": 3.6
+  },
+  {
+    "word": "mein",
+    "start": 3.6,
+    "end": 3.74
+  },
+  {
+    "word": "batao!",
+    "start": 3.74,
+    "end": 4.04
+  },
+  {
+    "word": "Bijli",
+    "start": 4.34,
+    "end": 4.66
+  },
+  {
+    "word": "ek",
+    "start": 4.66,
+    "end": 4.84
+  },
+  {
+    "word": "jagah",
+    "start": 4.84,
+    "end": 5.14
+  },
+  {
+    "word": "par",
+    "start": 5.14,
+    "end": 5.3
+  },
+  {
+    "word": "do",
+    "start": 5.3,
+    "end": 5.48
+  },
+  {
+    "word": "baar",
+    "start": 5.48,
+    "end": 5.72
+  },
+  {
+    "word": "nahi",
+    "start": 5.72,
+    "end": 5.94
+  },
+  {
+    "word": "girti.",
+    "start": 5.94,
+    "end": 6.24
+  },
+  {
+    "word": "Sach",
+    "start": 6.79,
+    "end": 7
+  },
+  {
+    "word": "ya",
+    "start": 7,
+    "end": 7.2
+  },
+  {
+    "word": "jhooth?",
+    "start": 7.2,
+    "end": 7.48
+  },
+  {
+    "word": "Comment",
+    "start": 7.94,
+    "end": 8.16
+  },
+  {
+    "word": "mein",
+    "start": 8.16,
+    "end": 8.44
+  },
+  {
+    "word": "likho,",
+    "start": 8.44,
+    "end": 8.8
+  },
+  {
+    "word": "sach",
+    "start": 9.12,
+    "end": 9.3
+  },
+  {
+    "word": "ya",
+    "start": 9.3,
+    "end": 9.5
+  },
+  {
+    "word": "jhooth!",
+    "start": 9.5,
+    "end": 9.82
+  },
+  {
+    "word": "Time",
+    "start": 10.22,
+    "end": 10.46
+  },
+  {
+    "word": "shuru!",
+    "start": 10.46,
+    "end": 10.8
+  },
+  {
+    "word": "Jawab",
+    "start": 16.27,
+    "end": 16.75
+  },
+  {
+    "word": "hai",
+    "start": 16.75,
+    "end": 16.99
+  },
+  {
+    "word": "jhooth!",
+    "start": 16.99,
+    "end": 17.73
+  },
+  {
+    "word": "Bijli",
+    "start": 18.13,
+    "end": 18.49
+  },
+  {
+    "word": "ek",
+    "start": 18.49,
+    "end": 18.83
+  },
+  {
+    "word": "hi",
+    "start": 18.83,
+    "end": 18.97
+  },
+  {
+    "word": "jagah",
+    "start": 18.97,
+    "end": 19.29
+  },
+  {
+    "word": "par",
+    "start": 19.29,
+    "end": 19.49
+  },
+  {
+    "word": "baar",
+    "start": 19.49,
+    "end": 19.91
+  },
+  {
+    "word": "baar",
+    "start": 19.91,
+    "end": 20.19
+  },
+  {
+    "word": "gir",
+    "start": 20.19,
+    "end": 20.35
+  },
+  {
+    "word": "sakti",
+    "start": 20.35,
+    "end": 20.73
+  },
+  {
+    "word": "hai.",
+    "start": 20.73,
+    "end": 20.87
+  },
+  {
+    "word": "Unchi",
+    "start": 21.41,
+    "end": 21.71
+  },
+  {
+    "word": "imaratein",
+    "start": 21.71,
+    "end": 22.43
+  },
+  {
+    "word": "uska",
+    "start": 22.43,
+    "end": 22.71
+  },
+  {
+    "word": "pasandida",
+    "start": 22.71,
+    "end": 23.21
+  },
+  {
+    "word": "nishana",
+    "start": 23.21,
+    "end": 23.67
+  },
+  {
+    "word": "hain.",
+    "start": 23.67,
+    "end": 23.97
+  },
+  {
+    "word": "New",
+    "start": 24.24,
+    "end": 24.43
+  },
+  {
+    "word": "York",
+    "start": 24.43,
+    "end": 24.71
+  },
+  {
+    "word": "ki",
+    "start": 24.71,
+    "end": 24.91
+  },
+  {
+    "word": "Empire",
+    "start": 24.91,
+    "end": 25.37
+  },
+  {
+    "word": "State",
+    "start": 25.37,
+    "end": 25.71
+  },
+  {
+    "word": "Building",
+    "start": 25.71,
+    "end": 26.07
+  },
+  {
+    "word": "par",
+    "start": 26.07,
+    "end": 26.39
+  },
+  {
+    "word": "har",
+    "start": 26.39,
+    "end": 26.65
+  },
+  {
+    "word": "saal",
+    "start": 26.65,
+    "end": 27.05
+  },
+  {
+    "word": "lagbhag",
+    "start": 27.05,
+    "end": 27.45
+  },
+  {
+    "word": "bees",
+    "start": 27.45,
+    "end": 27.79
+  },
+  {
+    "word": "se",
+    "start": 27.79,
+    "end": 28.07
+  },
+  {
+    "word": "pacchees",
+    "start": 28.07,
+    "end": 28.67
+  },
+  {
+    "word": "baar",
+    "start": 28.67,
+    "end": 28.97
+  },
+  {
+    "word": "bijli",
+    "start": 28.97,
+    "end": 29.27
+  },
+  {
+    "word": "girti",
+    "start": 29.27,
+    "end": 29.65
+  },
+  {
+    "word": "hai!",
+    "start": 29.65,
+    "end": 29.81
+  },
+  {
+    "word": "Isliye",
+    "start": 30.23,
+    "end": 30.67
+  },
+  {
+    "word": "toofan",
+    "start": 30.67,
+    "end": 31.15
+  },
+  {
+    "word": "mein",
+    "start": 31.15,
+    "end": 31.31
+  },
+  {
+    "word": "unchi",
+    "start": 31.31,
+    "end": 31.65
+  },
+  {
+    "word": "jagah",
+    "start": 31.65,
+    "end": 32.03
+  },
+  {
+    "word": "aur",
+    "start": 32.03,
+    "end": 32.27
+  },
+  {
+    "word": "akele",
+    "start": 32.27,
+    "end": 32.69
+  },
+  {
+    "word": "ped",
+    "start": 32.69,
+    "end": 32.87
+  },
+  {
+    "word": "ke",
+    "start": 32.87,
+    "end": 33.05
+  },
+  {
+    "word": "neeche",
+    "start": 33.05,
+    "end": 33.31
+  },
+  {
+    "word": "mat",
+    "start": 33.31,
+    "end": 33.47
+  },
+  {
+    "word": "khade",
+    "start": 33.47,
+    "end": 33.69
+  },
+  {
+    "word": "ho.",
+    "start": 33.69,
+    "end": 33.85
+  },
+  {
+    "word": "Sahi",
+    "start": 34.33,
+    "end": 34.63
+  },
+  {
+    "word": "tha?",
+    "start": 34.63,
+    "end": 34.83
+  },
+  {
+    "word": "Comment",
+    "start": 35.08,
+    "end": 35.41
+  },
+  {
+    "word": "mein",
+    "start": 35.41,
+    "end": 35.59
+  },
+  {
+    "word": "likho",
+    "start": 35.59,
+    "end": 35.79
+  },
+  {
+    "word": "dhamaka.",
+    "start": 35.79,
+    "end": 36.41
+  },
+  {
+    "word": "Aur",
+    "start": 36.65,
+    "end": 36.81
+  },
+  {
+    "word": "us",
+    "start": 36.81,
+    "end": 36.95
+  },
+  {
+    "word": "dost",
+    "start": 36.95,
+    "end": 37.23
+  },
+  {
+    "word": "ko",
+    "start": 37.23,
+    "end": 37.33
+  },
+  {
+    "word": "bhejo",
+    "start": 37.33,
+    "end": 37.63
+  },
+  {
+    "word": "jo",
+    "start": 37.63,
+    "end": 37.81
+  },
+  {
+    "word": "bolega",
+    "start": 37.81,
+    "end": 38.19
+  },
+  {
+    "word": "sach!",
+    "start": 38.19,
+    "end": 38.53
+  }
+]

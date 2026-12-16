@@ -79,6 +79,14 @@ jobs:
           [ -x tools/.venv/bin/python ] || bash tools/setup-captions.sh
           mkdir -p out
 
+      - name: Get the picture library (Toon Gappe)
+        if: matrix.page == 'toongappe'
+        run: |
+          gh release download videos --pattern toongappe-picture-library.tar --dir "$RUNNER_TEMP"
+          tar -xf "$RUNNER_TEMP/toongappe-picture-library.tar" -C toongappe
+        env:
+          GH_TOKEN: ${{ github.token }}
+
       - name: Install Claude Code
         run: npm install -g @anthropic-ai/claude-code
 

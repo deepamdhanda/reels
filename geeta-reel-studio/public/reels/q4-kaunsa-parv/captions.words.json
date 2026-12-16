@@ -1,0 +1,372 @@
+[
+  {
+    "word": "Asli",
+    "start": 0,
+    "end": 0.36
+  },
+  {
+    "word": "Gita",
+    "start": 0.36,
+    "end": 0.68
+  },
+  {
+    "word": "fan",
+    "start": 0.68,
+    "end": 1.04
+  },
+  {
+    "word": "hi",
+    "start": 1.04,
+    "end": 1.24
+  },
+  {
+    "word": "yeh",
+    "start": 1.24,
+    "end": 1.46
+  },
+  {
+    "word": "jaanta",
+    "start": 1.46,
+    "end": 1.76
+  },
+  {
+    "word": "hai!",
+    "start": 1.76,
+    "end": 2.02
+  },
+  {
+    "word": "Pehle",
+    "start": 2.4,
+    "end": 2.74
+  },
+  {
+    "word": "kal",
+    "start": 2.74,
+    "end": 3.02
+  },
+  {
+    "word": "ka",
+    "start": 3.02,
+    "end": 3.2
+  },
+  {
+    "word": "jawab:",
+    "start": 3.2,
+    "end": 3.54
+  },
+  {
+    "word": "atharah!",
+    "start": 4.04,
+    "end": 4.48
+  },
+  {
+    "word": "Saat",
+    "start": 5.04,
+    "end": 5.44
+  },
+  {
+    "word": "aur",
+    "start": 5.44,
+    "end": 5.66
+  },
+  {
+    "word": "gyaarah,",
+    "start": 5.66,
+    "end": 6.04
+  },
+  {
+    "word": "atharah",
+    "start": 6.46,
+    "end": 6.98
+  },
+  {
+    "word": "akshauhini.",
+    "start": 6.98,
+    "end": 7.8
+  },
+  {
+    "word": "Ab",
+    "start": 8.44,
+    "end": 8.62
+  },
+  {
+    "word": "naya",
+    "start": 8.62,
+    "end": 8.96
+  },
+  {
+    "word": "sawaal.",
+    "start": 8.96,
+    "end": 9.44
+  },
+  {
+    "word": "Gita,",
+    "start": 9.93,
+    "end": 10.32
+  },
+  {
+    "word": "Mahabharata",
+    "start": 10.74,
+    "end": 11.3
+  },
+  {
+    "word": "ke",
+    "start": 11.3,
+    "end": 11.46
+  },
+  {
+    "word": "kis",
+    "start": 11.46,
+    "end": 11.64
+  },
+  {
+    "word": "parv",
+    "start": 11.64,
+    "end": 11.92
+  },
+  {
+    "word": "mein",
+    "start": 11.92,
+    "end": 12.1
+  },
+  {
+    "word": "hai?",
+    "start": 12.1,
+    "end": 13.1
+  },
+  {
+    "word": "A,",
+    "start": 13.3,
+    "end": 13.412
+  },
+  {
+    "word": "Adi",
+    "start": 13.412,
+    "end": 13.58
+  },
+  {
+    "word": "Parv.",
+    "start": 13.58,
+    "end": 13.94
+  },
+  {
+    "word": "B,",
+    "start": 14.32,
+    "end": 14.54
+  },
+  {
+    "word": "Bhishma",
+    "start": 15.06,
+    "end": 15.44
+  },
+  {
+    "word": "Parv.",
+    "start": 15.44,
+    "end": 15.82
+  },
+  {
+    "word": "C,",
+    "start": 16.24,
+    "end": 16.52
+  },
+  {
+    "word": "Shanti",
+    "start": 17.02,
+    "end": 17.24
+  },
+  {
+    "word": "Parv.",
+    "start": 17.24,
+    "end": 17.68
+  },
+  {
+    "word": "Paanch",
+    "start": 18.1,
+    "end": 18.42
+  },
+  {
+    "word": "second.",
+    "start": 18.42,
+    "end": 18.76
+  },
+  {
+    "word": "Comment",
+    "start": 19.32,
+    "end": 19.54
+  },
+  {
+    "word": "karo!",
+    "start": 19.54,
+    "end": 19.96
+  },
+  {
+    "word": "Sahi",
+    "start": 25.46,
+    "end": 25.86
+  },
+  {
+    "word": "jawab:",
+    "start": 25.86,
+    "end": 26.3
+  },
+  {
+    "word": "B,",
+    "start": 26.67,
+    "end": 26.94
+  },
+  {
+    "word": "Bhishma",
+    "start": 27.26,
+    "end": 27.76
+  },
+  {
+    "word": "Parv!",
+    "start": 27.76,
+    "end": 28.24
+  },
+  {
+    "word": "Yeh",
+    "start": 28.6,
+    "end": 28.84
+  },
+  {
+    "word": "Mahabharata",
+    "start": 28.84,
+    "end": 29.5
+  },
+  {
+    "word": "ka",
+    "start": 29.5,
+    "end": 29.66
+  },
+  {
+    "word": "chhatha",
+    "start": 29.66,
+    "end": 30.04
+  },
+  {
+    "word": "parv",
+    "start": 30.04,
+    "end": 30.4
+  },
+  {
+    "word": "hai,",
+    "start": 30.4,
+    "end": 30.56
+  },
+  {
+    "word": "aur",
+    "start": 30.98,
+    "end": 31.04
+  },
+  {
+    "word": "Gita",
+    "start": 31.04,
+    "end": 31.44
+  },
+  {
+    "word": "ke",
+    "start": 31.44,
+    "end": 31.62
+  },
+  {
+    "word": "atharah",
+    "start": 31.62,
+    "end": 32.14
+  },
+  {
+    "word": "adhyay",
+    "start": 32.14,
+    "end": 32.68
+  },
+  {
+    "word": "isi",
+    "start": 32.68,
+    "end": 33.1
+  },
+  {
+    "word": "ke",
+    "start": 33.1,
+    "end": 33.24
+  },
+  {
+    "word": "andar",
+    "start": 33.24,
+    "end": 33.46
+  },
+  {
+    "word": "hain.",
+    "start": 33.46,
+    "end": 33.74
+  },
+  {
+    "word": "Sahi",
+    "start": 34.15,
+    "end": 34.6
+  },
+  {
+    "word": "tha?",
+    "start": 34.6,
+    "end": 34.84
+  },
+  {
+    "word": "Comment",
+    "start": 35.37,
+    "end": 35.74
+  },
+  {
+    "word": "mein",
+    "start": 35.74,
+    "end": 35.76
+  },
+  {
+    "word": "likho",
+    "start": 35.76,
+    "end": 36.2
+  },
+  {
+    "word": "Bhishma.",
+    "start": 36.2,
+    "end": 36.66
+  },
+  {
+    "word": "Us",
+    "start": 36.99,
+    "end": 37.18
+  },
+  {
+    "word": "dost",
+    "start": 37.18,
+    "end": 37.58
+  },
+  {
+    "word": "ko",
+    "start": 37.58,
+    "end": 37.7
+  },
+  {
+    "word": "bhejo",
+    "start": 37.7,
+    "end": 38.08
+  },
+  {
+    "word": "jo",
+    "start": 38.08,
+    "end": 38.54
+  },
+  {
+    "word": "bolega",
+    "start": 38.54,
+    "end": 39.02
+  },
+  {
+    "word": "Shanti",
+    "start": 39.02,
+    "end": 39.478
+  },
+  {
+    "word": "Parv!",
+    "start": 39.478,
+    "end": 39.86
+  }
+]

@@ -1,0 +1,562 @@
+[
+  {
+    "word": "Title",
+    "start": 0,
+    "end": 0.48
+  },
+  {
+    "word": "dekh",
+    "start": 0.48,
+    "end": 0.8
+  },
+  {
+    "word": "ke",
+    "start": 0.8,
+    "end": 0.96
+  },
+  {
+    "word": "izzat?",
+    "start": 0.96,
+    "end": 1.78
+  },
+  {
+    "word": "Gita",
+    "start": 2.15,
+    "end": 2.55
+  },
+  {
+    "word": "ka",
+    "start": 2.55,
+    "end": 2.69
+  },
+  {
+    "word": "jawab",
+    "start": 2.69,
+    "end": 3.23
+  },
+  {
+    "word": "do",
+    "start": 3.23,
+    "end": 4.3
+  },
+  {
+    "word": "shabd.",
+    "start": 4.3,
+    "end": 4.82
+  },
+  {
+    "word": "Guess",
+    "start": 5.5,
+    "end": 5.87
+  },
+  {
+    "word": "karo!",
+    "start": 5.87,
+    "end": 6.21
+  },
+  {
+    "word": "Delivery",
+    "start": 7.16,
+    "end": 7.63
+  },
+  {
+    "word": "wale",
+    "start": 7.63,
+    "end": 7.93
+  },
+  {
+    "word": "se",
+    "start": 7.93,
+    "end": 8.23
+  },
+  {
+    "word": "alag",
+    "start": 8.23,
+    "end": 8.63
+  },
+  {
+    "word": "tone.",
+    "start": 8.63,
+    "end": 9.11
+  },
+  {
+    "word": "Boss",
+    "start": 9.93,
+    "end": 10.31
+  },
+  {
+    "word": "se",
+    "start": 10.31,
+    "end": 10.61
+  },
+  {
+    "word": "alag",
+    "start": 10.61,
+    "end": 11.11
+  },
+  {
+    "word": "tone.",
+    "start": 11.11,
+    "end": 11.79
+  },
+  {
+    "word": "Gyani",
+    "start": 12.54,
+    "end": 13
+  },
+  {
+    "word": "sabko",
+    "start": 13,
+    "end": 13.74
+  },
+  {
+    "word": "kis",
+    "start": 13.74,
+    "end": 14.16
+  },
+  {
+    "word": "drishti",
+    "start": 14.16,
+    "end": 14.58
+  },
+  {
+    "word": "se",
+    "start": 14.58,
+    "end": 14.76
+  },
+  {
+    "word": "dekhte",
+    "start": 14.76,
+    "end": 15.3
+  },
+  {
+    "word": "hain?",
+    "start": 15.3,
+    "end": 15.62
+  },
+  {
+    "word": "Samaan",
+    "start": 18.99,
+    "end": 19.35
+  },
+  {
+    "word": "drishti!",
+    "start": 19.35,
+    "end": 19.73
+  },
+  {
+    "word": "Gita,",
+    "start": 20.35,
+    "end": 20.71
+  },
+  {
+    "word": "adhyay",
+    "start": 20.71,
+    "end": 21.21
+  },
+  {
+    "word": "paanch,",
+    "start": 21.21,
+    "end": 21.64
+  },
+  {
+    "word": "shlok",
+    "start": 22.13,
+    "end": 22.45
+  },
+  {
+    "word": "atharah.",
+    "start": 22.45,
+    "end": 22.85
+  },
+  {
+    "word": "Shri",
+    "start": 23.55,
+    "end": 23.6
+  },
+  {
+    "word": "Krishna",
+    "start": 23.6,
+    "end": 23.94
+  },
+  {
+    "word": "kehte",
+    "start": 23.94,
+    "end": 24.22
+  },
+  {
+    "word": "hain:",
+    "start": 24.22,
+    "end": 24.74
+  },
+  {
+    "word": "विद्याविनयसम्पन्ने",
+    "start": 25.24,
+    "end": 26.26
+  },
+  {
+    "word": "ब्राह्मणे",
+    "start": 26.26,
+    "end": 26.82
+  },
+  {
+    "word": "गवि",
+    "start": 26.82,
+    "end": 27.04
+  },
+  {
+    "word": "हस्तिनि।",
+    "start": 27.04,
+    "end": 27.5
+  },
+  {
+    "word": "शुनि",
+    "start": 28.02,
+    "end": 28.36
+  },
+  {
+    "word": "चैव",
+    "start": 28.36,
+    "end": 28.62
+  },
+  {
+    "word": "श्वपाके",
+    "start": 28.62,
+    "end": 29.08
+  },
+  {
+    "word": "च",
+    "start": 29.08,
+    "end": 29.24
+  },
+  {
+    "word": "पण्डिताः",
+    "start": 29.24,
+    "end": 29.68
+  },
+  {
+    "word": "समदर्शिनः॥",
+    "start": 29.68,
+    "end": 30.16
+  },
+  {
+    "word": "Vidya",
+    "start": 30.16,
+    "end": 31.86
+  },
+  {
+    "word": "aur",
+    "start": 31.86,
+    "end": 32.14
+  },
+  {
+    "word": "vinay",
+    "start": 32.14,
+    "end": 32.4
+  },
+  {
+    "word": "se",
+    "start": 32.4,
+    "end": 32.54
+  },
+  {
+    "word": "sampann",
+    "start": 32.54,
+    "end": 32.92
+  },
+  {
+    "word": "brahman",
+    "start": 32.92,
+    "end": 33.36
+  },
+  {
+    "word": "ho.",
+    "start": 33.36,
+    "end": 33.54
+  },
+  {
+    "word": "Gaay",
+    "start": 33.87,
+    "end": 34.16
+  },
+  {
+    "word": "ho,",
+    "start": 34.16,
+    "end": 34.32
+  },
+  {
+    "word": "haathi",
+    "start": 34.44,
+    "end": 34.68
+  },
+  {
+    "word": "ho,",
+    "start": 34.68,
+    "end": 34.88
+  },
+  {
+    "word": "kutta",
+    "start": 35,
+    "end": 35.3
+  },
+  {
+    "word": "ho.",
+    "start": 35.3,
+    "end": 35.56
+  },
+  {
+    "word": "Ya",
+    "start": 36.02,
+    "end": 36.16
+  },
+  {
+    "word": "shvapaak,",
+    "start": 36.16,
+    "end": 36.8
+  },
+  {
+    "word": "jise",
+    "start": 37.3,
+    "end": 37.5
+  },
+  {
+    "word": "samaaj",
+    "start": 37.5,
+    "end": 37.96
+  },
+  {
+    "word": "neecha",
+    "start": 37.96,
+    "end": 38.78
+  },
+  {
+    "word": "maanta",
+    "start": 38.78,
+    "end": 39.24
+  },
+  {
+    "word": "tha.",
+    "start": 39.24,
+    "end": 39.29
+  },
+  {
+    "word": "Gyani",
+    "start": 39.81,
+    "end": 40.12
+  },
+  {
+    "word": "sabko",
+    "start": 40.12,
+    "end": 40.52
+  },
+  {
+    "word": "samaan",
+    "start": 40.52,
+    "end": 41.02
+  },
+  {
+    "word": "drishti",
+    "start": 41.02,
+    "end": 41.34
+  },
+  {
+    "word": "se",
+    "start": 41.34,
+    "end": 41.48
+  },
+  {
+    "word": "dekhte",
+    "start": 41.48,
+    "end": 41.84
+  },
+  {
+    "word": "hain.",
+    "start": 41.84,
+    "end": 42.22
+  },
+  {
+    "word": "Meri",
+    "start": 42.67,
+    "end": 42.86
+  },
+  {
+    "word": "samajh",
+    "start": 42.86,
+    "end": 43.1
+  },
+  {
+    "word": "mein:",
+    "start": 43.1,
+    "end": 43.58
+  },
+  {
+    "word": "hum",
+    "start": 43.94,
+    "end": 44.07
+  },
+  {
+    "word": "aaj",
+    "start": 44.07,
+    "end": 44.27
+  },
+  {
+    "word": "bhi",
+    "start": 44.27,
+    "end": 44.43
+  },
+  {
+    "word": "title",
+    "start": 44.43,
+    "end": 44.77
+  },
+  {
+    "word": "dekh",
+    "start": 44.77,
+    "end": 44.97
+  },
+  {
+    "word": "kar",
+    "start": 44.97,
+    "end": 45.11
+  },
+  {
+    "word": "izzat",
+    "start": 45.11,
+    "end": 45.35
+  },
+  {
+    "word": "dete",
+    "start": 45.35,
+    "end": 45.69
+  },
+  {
+    "word": "hain.",
+    "start": 45.69,
+    "end": 45.99
+  },
+  {
+    "word": "Tone",
+    "start": 46.54,
+    "end": 46.93
+  },
+  {
+    "word": "ek",
+    "start": 46.93,
+    "end": 47.01
+  },
+  {
+    "word": "rakho,",
+    "start": 47.01,
+    "end": 47.23
+  },
+  {
+    "word": "sabke",
+    "start": 47.82,
+    "end": 48.12
+  },
+  {
+    "word": "liye.",
+    "start": 48.12,
+    "end": 48.4
+  },
+  {
+    "word": "Us",
+    "start": 49.25,
+    "end": 49.4
+  },
+  {
+    "word": "dost",
+    "start": 49.37,
+    "end": 49.69
+  },
+  {
+    "word": "ko",
+    "start": 49.69,
+    "end": 49.77
+  },
+  {
+    "word": "bhejo",
+    "start": 49.77,
+    "end": 50.07
+  },
+  {
+    "word": "jo",
+    "start": 50.35,
+    "end": 50.47
+  },
+  {
+    "word": "sabse",
+    "start": 50.47,
+    "end": 50.83
+  },
+  {
+    "word": "izzat",
+    "start": 50.83,
+    "end": 51.11
+  },
+  {
+    "word": "se",
+    "start": 51.11,
+    "end": 51.31
+  },
+  {
+    "word": "baat",
+    "start": 51.31,
+    "end": 51.47
+  },
+  {
+    "word": "karta",
+    "start": 51.47,
+    "end": 51.79
+  },
+  {
+    "word": "hai.",
+    "start": 51.79,
+    "end": 51.95
+  },
+  {
+    "word": "Comment",
+    "start": 52.64,
+    "end": 52.96
+  },
+  {
+    "word": "mein",
+    "start": 52.96,
+    "end": 53.16
+  },
+  {
+    "word": "likho",
+    "start": 53.16,
+    "end": 53.34
+  },
+  {
+    "word": "samdrishti.",
+    "start": 53.34,
+    "end": 54.02
+  },
+  {
+    "word": "Vasudev",
+    "start": 54.76,
+    "end": 55.23
+  },
+  {
+    "word": "Ki",
+    "start": 55.23,
+    "end": 55.35
+  },
+  {
+    "word": "Gita",
+    "start": 55.35,
+    "end": 55.65
+  },
+  {
+    "word": "follow",
+    "start": 55.65,
+    "end": 56.05
+  },
+  {
+    "word": "karo!",
+    "start": 56.05,
+    "end": 56.27
+  }
+]

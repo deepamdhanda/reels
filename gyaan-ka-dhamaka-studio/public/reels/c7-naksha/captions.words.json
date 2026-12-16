@@ -1,0 +1,627 @@
+[
+  {
+    "word": "Shahar",
+    "start": 0,
+    "end": 0.36
+  },
+  {
+    "word": "hai,",
+    "start": 0.36,
+    "end": 0.46
+  },
+  {
+    "word": "par",
+    "start": 0.5,
+    "end": 0.58
+  },
+  {
+    "word": "ghar",
+    "start": 0.58,
+    "end": 0.82
+  },
+  {
+    "word": "nahi?",
+    "start": 0.82,
+    "end": 1.02
+  },
+  {
+    "word": "Kaise?!",
+    "start": 1.51,
+    "end": 1.72
+  },
+  {
+    "word": "Sirf",
+    "start": 2.64,
+    "end": 2.88
+  },
+  {
+    "word": "do",
+    "start": 2.88,
+    "end": 3.1
+  },
+  {
+    "word": "percent",
+    "start": 3.1,
+    "end": 3.48
+  },
+  {
+    "word": "log",
+    "start": 3.48,
+    "end": 3.72
+  },
+  {
+    "word": "hi",
+    "start": 3.72,
+    "end": 3.86
+  },
+  {
+    "word": "iska",
+    "start": 3.86,
+    "end": 4.06
+  },
+  {
+    "word": "sahi",
+    "start": 4.06,
+    "end": 4.22
+  },
+  {
+    "word": "jawab",
+    "start": 4.22,
+    "end": 4.46
+  },
+  {
+    "word": "de",
+    "start": 4.46,
+    "end": 4.54
+  },
+  {
+    "word": "paate",
+    "start": 4.54,
+    "end": 4.76
+  },
+  {
+    "word": "hain!",
+    "start": 4.76,
+    "end": 4.88
+  },
+  {
+    "word": "Paanch",
+    "start": 5.36,
+    "end": 5.66
+  },
+  {
+    "word": "second",
+    "start": 5.66,
+    "end": 6
+  },
+  {
+    "word": "mein",
+    "start": 6,
+    "end": 6.14
+  },
+  {
+    "word": "batao!",
+    "start": 6.14,
+    "end": 6.5
+  },
+  {
+    "word": "Mere",
+    "start": 7.14,
+    "end": 7.26
+  },
+  {
+    "word": "paas",
+    "start": 7.26,
+    "end": 7.46
+  },
+  {
+    "word": "shahar",
+    "start": 7.46,
+    "end": 7.78
+  },
+  {
+    "word": "hain,",
+    "start": 7.78,
+    "end": 8.08
+  },
+  {
+    "word": "par",
+    "start": 8.28,
+    "end": 8.38
+  },
+  {
+    "word": "ghar",
+    "start": 8.38,
+    "end": 8.58
+  },
+  {
+    "word": "nahi.",
+    "start": 8.58,
+    "end": 8.84
+  },
+  {
+    "word": "Jungle",
+    "start": 9.36,
+    "end": 9.64
+  },
+  {
+    "word": "hain,",
+    "start": 9.64,
+    "end": 9.92
+  },
+  {
+    "word": "par",
+    "start": 9.96,
+    "end": 10.04
+  },
+  {
+    "word": "ped",
+    "start": 10.04,
+    "end": 10.28
+  },
+  {
+    "word": "nahi.",
+    "start": 10.28,
+    "end": 10.58
+  },
+  {
+    "word": "Samundar",
+    "start": 10.94,
+    "end": 11.4
+  },
+  {
+    "word": "hain,",
+    "start": 11.4,
+    "end": 11.64
+  },
+  {
+    "word": "par",
+    "start": 11.74,
+    "end": 11.82
+  },
+  {
+    "word": "paani",
+    "start": 11.82,
+    "end": 12.12
+  },
+  {
+    "word": "nahi.",
+    "start": 12.12,
+    "end": 12.48
+  },
+  {
+    "word": "Main",
+    "start": 13.61,
+    "end": 13.72
+  },
+  {
+    "word": "kya",
+    "start": 13.72,
+    "end": 13.9
+  },
+  {
+    "word": "hoon?",
+    "start": 13.9,
+    "end": 15.18
+  },
+  {
+    "word": "A:",
+    "start": 15.74,
+    "end": 15.79
+  },
+  {
+    "word": "sapna.",
+    "start": 15.79,
+    "end": 16.2
+  },
+  {
+    "word": "B:",
+    "start": 17.18,
+    "end": 17.23
+  },
+  {
+    "word": "naksha.",
+    "start": 17.23,
+    "end": 17.9
+  },
+  {
+    "word": "C:",
+    "start": 18.8,
+    "end": 18.85
+  },
+  {
+    "word": "tasveer.",
+    "start": 18.85,
+    "end": 19.44
+  },
+  {
+    "word": "Comment",
+    "start": 20.23,
+    "end": 20.4
+  },
+  {
+    "word": "mein",
+    "start": 20.4,
+    "end": 20.56
+  },
+  {
+    "word": "likho,",
+    "start": 20.56,
+    "end": 21.12
+  },
+  {
+    "word": "A,",
+    "start": 21.16,
+    "end": 21.227
+  },
+  {
+    "word": "B",
+    "start": 21.227,
+    "end": 21.26
+  },
+  {
+    "word": "ya",
+    "start": 21.26,
+    "end": 21.36
+  },
+  {
+    "word": "C!",
+    "start": 21.36,
+    "end": 21.54
+  },
+  {
+    "word": "Time",
+    "start": 22.29,
+    "end": 22.42
+  },
+  {
+    "word": "shuru!",
+    "start": 22.42,
+    "end": 22.68
+  },
+  {
+    "word": "Jawab",
+    "start": 28.23,
+    "end": 28.56
+  },
+  {
+    "word": "hai",
+    "start": 28.56,
+    "end": 28.68
+  },
+  {
+    "word": "B,",
+    "start": 28.68,
+    "end": 28.94
+  },
+  {
+    "word": "naksha!",
+    "start": 29.44,
+    "end": 29.9
+  },
+  {
+    "word": "Nakshe",
+    "start": 30.57,
+    "end": 30.9
+  },
+  {
+    "word": "pe",
+    "start": 30.9,
+    "end": 31
+  },
+  {
+    "word": "shahar,",
+    "start": 31,
+    "end": 31.36
+  },
+  {
+    "word": "bas",
+    "start": 31.82,
+    "end": 31.98
+  },
+  {
+    "word": "ek",
+    "start": 31.98,
+    "end": 32.24
+  },
+  {
+    "word": "bindu.",
+    "start": 32.24,
+    "end": 32.64
+  },
+  {
+    "word": "Jungle,",
+    "start": 33.28,
+    "end": 33.52
+  },
+  {
+    "word": "sirf",
+    "start": 34.06,
+    "end": 34.3
+  },
+  {
+    "word": "hara",
+    "start": 34.3,
+    "end": 34.54
+  },
+  {
+    "word": "rang.",
+    "start": 34.54,
+    "end": 34.68
+  },
+  {
+    "word": "Aur",
+    "start": 34.78,
+    "end": 35.6
+  },
+  {
+    "word": "samundar?",
+    "start": 35.6,
+    "end": 35.65
+  },
+  {
+    "word": "Bas",
+    "start": 35.65,
+    "end": 36.84
+  },
+  {
+    "word": "neela",
+    "start": 36.84,
+    "end": 37.1
+  },
+  {
+    "word": "rang!",
+    "start": 37.1,
+    "end": 37.34
+  },
+  {
+    "word": "Sapne",
+    "start": 37.81,
+    "end": 38.12
+  },
+  {
+    "word": "aur",
+    "start": 38.12,
+    "end": 38.22
+  },
+  {
+    "word": "tasveer",
+    "start": 38.22,
+    "end": 38.6
+  },
+  {
+    "word": "mein",
+    "start": 38.6,
+    "end": 38.76
+  },
+  {
+    "word": "toh",
+    "start": 38.76,
+    "end": 38.8
+  },
+  {
+    "word": "ghar",
+    "start": 38.8,
+    "end": 38.94
+  },
+  {
+    "word": "bhi",
+    "start": 38.94,
+    "end": 39.08
+  },
+  {
+    "word": "dikhte",
+    "start": 39.08,
+    "end": 39.34
+  },
+  {
+    "word": "hain.",
+    "start": 39.34,
+    "end": 39.98
+  },
+  {
+    "word": "Ab",
+    "start": 40.17,
+    "end": 40.36
+  },
+  {
+    "word": "twist!",
+    "start": 40.36,
+    "end": 40.43
+  },
+  {
+    "word": "Bharat",
+    "start": 40.43,
+    "end": 41.54
+  },
+  {
+    "word": "ka",
+    "start": 41.54,
+    "end": 41.68
+  },
+  {
+    "word": "naksha",
+    "start": 41.68,
+    "end": 41.94
+  },
+  {
+    "word": "banane",
+    "start": 41.94,
+    "end": 42.22
+  },
+  {
+    "word": "wala",
+    "start": 42.22,
+    "end": 42.46
+  },
+  {
+    "word": "Survey",
+    "start": 42.46,
+    "end": 42.7
+  },
+  {
+    "word": "of",
+    "start": 42.7,
+    "end": 42.92
+  },
+  {
+    "word": "India,",
+    "start": 42.92,
+    "end": 43.28
+  },
+  {
+    "word": "satrah",
+    "start": 43.28,
+    "end": 43.66
+  },
+  {
+    "word": "sau",
+    "start": 43.66,
+    "end": 43.8
+  },
+  {
+    "word": "sadsath",
+    "start": 43.8,
+    "end": 44.18
+  },
+  {
+    "word": "mein",
+    "start": 44.18,
+    "end": 44.28
+  },
+  {
+    "word": "bana.",
+    "start": 44.28,
+    "end": 44.48
+  },
+  {
+    "word": "Aur",
+    "start": 45.7,
+    "end": 45.86
+  },
+  {
+    "word": "Mount",
+    "start": 45.86,
+    "end": 46.22
+  },
+  {
+    "word": "Everest",
+    "start": 46.22,
+    "end": 46.5
+  },
+  {
+    "word": "ka",
+    "start": 46.5,
+    "end": 46.6
+  },
+  {
+    "word": "naam?",
+    "start": 46.6,
+    "end": 46.9
+  },
+  {
+    "word": "Isi",
+    "start": 47.28,
+    "end": 47.4
+  },
+  {
+    "word": "Survey",
+    "start": 47.4,
+    "end": 47.7
+  },
+  {
+    "word": "ke",
+    "start": 47.7,
+    "end": 47.82
+  },
+  {
+    "word": "purane",
+    "start": 47.82,
+    "end": 48.12
+  },
+  {
+    "word": "boss,",
+    "start": 48.12,
+    "end": 48.4
+  },
+  {
+    "word": "George",
+    "start": 48.4,
+    "end": 48.94
+  },
+  {
+    "word": "Everest",
+    "start": 48.94,
+    "end": 49.26
+  },
+  {
+    "word": "pe!",
+    "start": 49.26,
+    "end": 49.42
+  },
+  {
+    "word": "Sahi",
+    "start": 49.85,
+    "end": 50.04
+  },
+  {
+    "word": "tha?",
+    "start": 50.04,
+    "end": 50.24
+  },
+  {
+    "word": "Comment",
+    "start": 50.64,
+    "end": 50.86
+  },
+  {
+    "word": "mein",
+    "start": 50.86,
+    "end": 50.96
+  },
+  {
+    "word": "likho",
+    "start": 50.96,
+    "end": 51.12
+  },
+  {
+    "word": "dhamaka.",
+    "start": 51.12,
+    "end": 51.6
+  },
+  {
+    "word": "Aur",
+    "start": 51.96,
+    "end": 52.1
+  },
+  {
+    "word": "sapna",
+    "start": 52.1,
+    "end": 52.38
+  },
+  {
+    "word": "bolne",
+    "start": 52.38,
+    "end": 52.602
+  },
+  {
+    "word": "wale",
+    "start": 52.602,
+    "end": 52.78
+  },
+  {
+    "word": "dost",
+    "start": 52.78,
+    "end": 53.02
+  },
+  {
+    "word": "ko",
+    "start": 53.02,
+    "end": 53.1
+  },
+  {
+    "word": "bhejo!",
+    "start": 53.1,
+    "end": 53.36
+  }
+]

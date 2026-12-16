@@ -35,3 +35,12 @@ __pycache__/
 !/reels-hub/data/analytics.json
 !/reels-hub/data/thumbs/
 *.log
+
+# Old reels' heavy files stay off GitHub: only their small caption/timing .json files are needed to build.
+# (Toon Gappe's picture library is a file on the "videos" release instead, fetched when it makes a reel.)
+/*/public/reels/**/*.wav
+/*/public/reels/**/*.mp3
+/*/public/reels/**/*.mp4
+/*/public/reels/**/*.png
+/*/public/reels/**/*.jpg
+/*/public/reels/**/*.v1
