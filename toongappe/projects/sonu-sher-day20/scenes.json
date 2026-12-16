@@ -1,0 +1,302 @@
+{
+  "music": "playful",
+  "keywords": [
+    "pahaad",
+    "bhaalu",
+    "Gajraj",
+    "bandar",
+    "line",
+    "jawab:",
+    "shahad.",
+    "phool.",
+    "patthar.",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj",
+        "sonu",
+        "cub"
+      ],
+      "image": "Gajraj climbs a steep rocky mountain path wrapped in mist, Sonu and the cub on his back.",
+      "title": "Bhaalu ATKA!",
+      "highlight": "ATKA!",
+      "titleWord": 0,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0
+        },
+        {
+          "name": "boom",
+          "word": 4,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        4
+      ],
+      "reuse": "sonu-sher-day5/gufa"
+    },
+    {
+      "name": "naksha",
+      "fromWord": 11,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "naksha"
+      ],
+      "image": "Sonu holds the old magic map that glows bright gold in the dark misty jungle.",
+      "title": "NAKSHA chamka!",
+      "highlight": "NAKSHA",
+      "titleWord": 11,
+      "sticker": {
+        "text": "PAHAAD!",
+        "word": 14,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "word": 11
+        },
+        {
+          "name": "whoosh",
+          "word": 14,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day8/gola"
+    },
+    {
+      "name": "atka",
+      "fromWord": 16,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "A tiny frightened creature with teary eyes sits in Sonu's gentle open palm.",
+      "title": "Nanha BHAALU",
+      "highlight": "BHAALU",
+      "titleWord": 18,
+      "sticker": {
+        "text": "RO RAHA!",
+        "word": 23,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 18
+        },
+        {
+          "name": "tick",
+          "word": 23
+        }
+      ],
+      "hits": [
+        20
+      ],
+      "reuse": "sonu-sher-day13/pinjra"
+    },
+    {
+      "name": "soond",
+      "fromWord": 26,
+      "motion": "zoom-out",
+      "cast": [
+        "gajraj",
+        "maa-sherni"
+      ],
+      "image": "Gajraj the giant elephant steps into the moonlight, heroic low angle, trunk stretching up.",
+      "title": "Soond chhoti!",
+      "highlight": "chhoti!",
+      "titleWord": 31,
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 26,
+          "volume": 0.5
+        },
+        {
+          "name": "boing",
+          "word": 31
+        }
+      ],
+      "reuse": "sonu-sher-day10/sniff"
+    },
+    {
+      "name": "bandar",
+      "fromWord": 33,
+      "motion": "pan-up",
+      "cast": [
+        "monkeys",
+        "gajraj"
+      ],
+      "image": "Playful monkeys pull and hold the chain together, a long line of monkeys.",
+      "title": "BANDAR ki line!",
+      "highlight": "BANDAR",
+      "titleWord": 34,
+      "sticker": {
+        "text": "TEAM!",
+        "word": 41,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 33,
+          "volume": 0.6
+        },
+        {
+          "name": "pop",
+          "word": 38
+        },
+        {
+          "name": "boing",
+          "word": 41
+        }
+      ],
+      "hits": [
+        41
+      ],
+      "reuse": "sonu-sher-day16/jawab"
+    },
+    {
+      "name": "bachaya",
+      "fromWord": 43,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "gajraj",
+        "cub"
+      ],
+      "image": "Sonu rides happily on Gajraj's back holding a little cub, jungle animals cheering around.",
+      "title": "Bachcha SAFE!",
+      "highlight": "SAFE!",
+      "titleWord": 45,
+      "sticker": {
+        "text": "YAYYY!",
+        "word": 49,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "word": 43
+        },
+        {
+          "name": "dhol",
+          "word": 49
+        },
+        {
+          "name": "trumpet",
+          "word": 50,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day2/rakshak"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 51,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "The sunny waterfall pool with the team standing happily beside it (yesterday's answer: pahaad).",
+      "title": "Jawab: B, PAHAAD!",
+      "highlight": "PAHAAD!",
+      "titleWord": 54,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 56,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 54
+        },
+        {
+          "name": "sparkle",
+          "word": 56
+        }
+      ],
+      "hits": [
+        55
+      ],
+      "reuse": "sonu-sher-day11/nikaali"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 57,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Sonu holds the cub on a moonlit hill with a thinking face, Gajraj beside him.",
+      "title": "Bhaalu ka TOHFA?",
+      "highlight": "TOHFA?",
+      "titleWord": 62,
+      "sticker": {
+        "text": "A, B ya C?",
+        "word": 63,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 57,
+          "volume": 0.5
+        },
+        {
+          "name": "tick",
+          "word": 62
+        },
+        {
+          "name": "pop",
+          "word": 64
+        },
+        {
+          "name": "pop",
+          "word": 66
+        },
+        {
+          "name": "pop",
+          "word": 68
+        }
+      ],
+      "reuse": "sonu-sher-day4/end"
+    },
+    {
+      "name": "end",
+      "fromWord": 70,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu sitting on a rock at sunset hugging the little lion cub, both smiling.",
+      "end": {
+        "keyword": "A, B ya C?",
+        "lead": "Bhaalu ka tohfa kya?",
+        "sub": "Jawab KAL! Follow karo"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 72
+        }
+      ],
+      "reuse": "sonu-sher-day5/end"
+    }
+  ]
+}
