@@ -431,25 +431,115 @@
   window.cloudHead = (one, folders) => {
     const list = (one ? [one] : folders).filter((f) => f.cloud);
     if (!list.length) return "";
+    const nowMin = (() => { const p = new Intl.DateTimeFormat("en-GB", { timeZone: cache.state?.cloud?.timezone || "Asia/Kolkata", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date()).split(":"); return +p[0] * 60 + +p[1]; })();
+    const mins = (t) => { const [h, m] = t.split(":").map(Number); return h * 60 + m; };
     return `<div class="cloud-time">${list.map((f) => {
-      const c = f.cloud, t = c.timing || {};
-      const posted = f.reels.some((r) => r.posts.some((p) => p.at && p.at.slice(0, 10) === cache.state?.cloud?.today));
-      const next = posted ? "Posted today" : c.queue.length ? `Next post today at <b>${esc(t.today || "the chosen time")}</b> (${c.queue.length} ready)` : `<span class="bad-t">Nothing ready to post today</span>`;
-      const rows = c.slots.map((s) => { const v = t.summary?.[s] || {}; return `<span class="slot${t.best === s ? " best" : ""}${t.today === s ? " today" : ""}" title="${v.n || 0} posts measured">${s}<b>${fmt(v.median)}</b><i>${v.n || 0}/${c.samplesPerSlot}</i></span>`; }).join("");
-      // The queue, in posting order: one reel a day per page.
-      const ago = (iso) => { const m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 60 ? `${m} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} d ago`; };
+      const c = f.cloud, t = c.timing || {}, P = c.posting || { perDay: 1, times: c.slots, mode: "test", samples: c.samplesPerSlot };
+      const today = [].concat(t.today || []), done = t.postedToday || [];
+      const left = today.filter((s) => !done.includes(s) && mins(s) + 30 > nowMin);
+      // When each queued reel goes out: today's remaining times, then perDay a day.
+      const later = t.mode === "fixed" ? P.times : t.mode === "best" ? [].concat(t.best || []) : null;
       const dayName = (n) => n === 0 ? "Today" : n === 1 ? "Tomorrow" : new Date(Date.now() + n * 864e5).toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" });
-      const when = (i) => { const n = i + (posted ? 1 : 0); return n === 0 ? `Today at ${esc(t.today || "the chosen time")}` : `${dayName(n)}${t.mode === "best" ? ` at ${esc(t.best)}` : " · time picked that day"}`; };
+      const when = (i) => {
+        if (i < left.length) return `Today at ${esc(left[i])}`;
+        const k = i - left.length, day = 1 + Math.floor(k / P.perDay), slot = later?.[k % P.perDay];
+        return `${dayName(day)}${slot ? ` at ${esc(slot)}` : P.perDay > 1 ? ` · post ${(k % P.perDay) + 1} of ${P.perDay}` : " · time picked that day"}`;
+      };
+      const next = !today.length ? "" : left.length ? (c.queue.length ? `Next post today at <b>${esc(left[0])}</b>` : `<span class="bad-t">Nothing ready for ${esc(left[0])}</span>`) : `Done for today (${done.filter((x) => x !== "manual").length}/${today.length})`;
+      const modeText = t.mode === "fixed" ? `Posting ${P.perDay}× a day at fixed times` : t.mode === "best" ? `Best time${P.perDay > 1 ? "s" : ""}: <b>${[].concat(t.best || []).map(esc).join(", ")}</b> · ${P.perDay}× a day · re-tests every ${c.exploreEvery}th day` : `Testing ${P.times.length} times · ${P.perDay}× a day · ${P.samples} posts per time · median Instagram views at 24 h`;
+      const rows = c.slots.map((s) => { const v = t.summary?.[s] || {}; const isBest = [].concat(t.best || []).includes(s); return `<span class="slot${isBest ? " best" : ""}${today.includes(s) ? " today" : ""}${done.includes(s) ? " done" : ""}" title="${today.includes(s) ? (done.includes(s) ? "Posted today" : "Posting today") : ""} · ${v.n || 0} posts measured">${s}<b>${t.mode === "fixed" ? (done.includes(s) ? "✓" : today.includes(s) ? "today" : "") : fmt(v.median)}</b>${t.mode === "fixed" ? "" : `<i>${v.n || 0}/${P.samples}</i>`}</span>`; }).join("");
+      const ago = (iso) => { const m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 60 ? `${m} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} d ago`; };
       const queue = c.queue.length ? `<div class="cq">${c.queue.map((q, i) => `<button class="cq-item" data-open="${esc(f.name)}|${esc(q.id)}">
           <span class="cq-n">${i + 1}</span>${q.thumbUrl ? `<img src="${esc(q.thumbUrl)}" alt="" loading="lazy">` : ""}
           <span class="cq-txt"><b>${esc(q.title)}</b><span class="muted small">${esc(q.id)}${q.seconds ? ` · ${q.seconds}s` : ""} · made ${ago(q.madeAt)}</span><span class="cq-when">📅 ${when(i)}</span></span></button>`).join("")}</div>`
-        : `<div class="muted small">Queue is empty. The next reel is made at 01:00, or press ⚡ Make next.</div>`;
+        : `<div class="muted small">Queue is empty. A reel is made every night at 01:00, or use ⚡ Make next / 🔁 Auto make.</div>`;
+      const days = c.queue.length ? Math.ceil(Math.max(0, c.queue.length - left.length) / P.perDay) : 0;
+      const auto = c.auto ? `<span class="auto-on">🔁 Auto make: ${c.auto.done} of ${c.auto.total} made<button class="btn sm" data-cloud-autostop="${esc(f.name)}">Stop</button></span>`
+        : `<button class="btn sm" data-cloud-auto="${esc(f.name)}" title="Make several reels one after another">🔁 Auto make</button>`;
       return `<div class="ct-row">${folders.length > 1 && !one ? `<b class="ct-name">${esc(f.name)}</b>` : ""}<span>⏰ ${next}</span>
-        <span class="muted small">${t.mode === "best" ? `Best time: <b>${esc(t.best)}</b> (re-tests every ${c.exploreEvery}th day)` : "Testing post times · median Instagram views at 24 h"}</span>
+        <span class="muted small">${modeText}</span>
         <span class="slots">${rows}</span>
-        <div class="cq-wrap"><div class="cq-head">📦 Queue <span class="muted">${c.queue.length}</span></div>${queue}</div></div>`;
+        <span class="ct-actions"><button class="btn sm" data-cloud-posting="${esc(f.name)}">⚙ Posting settings</button>${auto}</span>
+        <div class="cq-wrap"><div class="cq-head">📦 Queue <span class="muted">${c.queue.length}${c.queue.length ? ` · lasts until ${esc(dayName(days).toLowerCase() === "today" ? "tonight" : dayName(days))}` : ""}</span></div>${queue}</div></div>`;
     }).join("")}</div>`;
   };
+
+  // ---------- ⚙ posting settings and 🔁 auto make ----------
+  const folderOf = (name) => cache.state?.folders.find((x) => x.name === name);
+  const putJson = async (path, obj, message) => {
+    let sha; try { sha = (await gh(`/contents/${path}?ref=${BRANCH}`)).sha; } catch {}
+    await gh(`/contents/${path}`, { method: "PUT", body: JSON.stringify({ message, sha, branch: BRANCH, content: btoa(unescape(encodeURIComponent(JSON.stringify(obj, null, 2) + "\n"))) }) });
+  };
+  const modal = (id, html) => {
+    let dlg = document.getElementById(id);
+    if (!dlg) { dlg = document.createElement("dialog"); dlg.id = id; dlg.className = "modal"; document.body.append(dlg); }
+    dlg.innerHTML = html; dlg.showModal(); return dlg;
+  };
+  const openPosting = (name) => {
+    if (needToken()) return;
+    const f = folderOf(name), P = f.cloud.posting;
+    const dlg = modal("cloudPosting", `<form method="dialog"><div class="mbody"><h2>Posting settings</h2><div class="muted small">${esc(name)}</div>
+      <label class="field"><span>How to pick the times</span>
+        <select id="psMode"><option value="test"${P.mode === "test" ? " selected" : ""}>Test these times, then post at the best ones</option><option value="fixed"${P.mode === "fixed" ? " selected" : ""}>Always post at exactly these times</option></select></label>
+      <div class="field"><span>Times (India time)</span><div id="psTimes" class="ps-times">${P.times.map((t) => `<span class="ps-t"><input type="time" value="${t}"><button type="button" class="x" title="Remove">✕</button></span>`).join("")}<button type="button" class="btn sm" id="psAdd">+ Add time</button></div></div>
+      <label class="field" id="psPerWrap"><span>Posts per day</span><input id="psPer" type="number" min="1" max="8" value="${P.perDay}"></label>
+      <label class="field" id="psSampWrap"><span>Posts to measure at each time before choosing</span><input id="psSamp" type="number" min="1" max="10" value="${P.samples}"></label>
+      <div class="muted small" id="psHelp"></div><div class="gate-err" id="psErr"></div>
+      </div><div class="mfoot"><button class="btn" value="cancel">Cancel</button><button class="btn primary" type="button" id="psSave">Save</button></div></form>`);
+    const times = () => [...dlg.querySelectorAll("#psTimes input")].map((i) => i.value).filter(Boolean);
+    const sync = () => {
+      const fixed = dlg.querySelector("#psMode").value === "fixed", n = times().length;
+      dlg.querySelector("#psPerWrap").hidden = fixed; dlg.querySelector("#psSampWrap").hidden = fixed;
+      const per = Math.min(+dlg.querySelector("#psPer").value || 1, n || 1), samp = +dlg.querySelector("#psSamp").value || 3;
+      dlg.querySelector("#psHelp").innerHTML = fixed ? `Posts <b>${n}</b> reels a day, at each time above.`
+        : `Posts <b>${per}</b> reel${per > 1 ? "s" : ""} a day, rotating through the ${n} times. After each time has ${samp} measured posts (about <b>${Math.ceil((n * samp) / per)} days</b>), it posts at the best ${per > 1 ? `${per} times` : "time"} and re-tests now and then.`;
+    };
+    dlg.querySelector("#psAdd").onclick = () => { const span = document.createElement("span"); span.className = "ps-t"; span.innerHTML = `<input type="time" value="20:00"><button type="button" class="x" title="Remove">✕</button>`; dlg.querySelector("#psAdd").before(span); sync(); };
+    dlg.addEventListener("click", (e) => { if (e.target.matches(".ps-t .x")) { e.target.parentElement.remove(); sync(); } });
+    dlg.addEventListener("input", sync); sync();
+    dlg.querySelector("#psSave").onclick = async () => {
+      const ts = [...new Set(times())].sort(), mode = dlg.querySelector("#psMode").value, err = dlg.querySelector("#psErr");
+      if (!ts.length) return (err.textContent = "Add at least one time.");
+      const next = { mode, times: ts, perDay: mode === "fixed" ? ts.length : Math.max(1, Math.min(ts.length, +dlg.querySelector("#psPer").value || 1)), samples: Math.max(1, Math.min(10, +dlg.querySelector("#psSamp").value || 3)) };
+      try {
+        err.textContent = "Saving…";
+        await putJson(`db/${name}/posting.json`, next, `Posting settings for ${name}`);
+        f.cloud.posting = { ...P, ...next }; f.cloud.slots = ts;
+        dlg.close(); say("Saved. Posting uses the new times from the next run (the dashboard updates in a minute or two)."); window.render?.();
+      } catch (e) { err.textContent = e.message; }
+    };
+  };
+  const openAuto = (name) => {
+    if (needToken()) return;
+    const dlg = modal("cloudAuto", `<form method="dialog"><div class="mbody"><h2>🔁 Auto make</h2><div class="muted small">${esc(name)}</div>
+      <label class="field"><span>How many reels to make?</span><input id="amN" type="number" min="2" max="30" value="10"></label>
+      <div class="muted small">Claude makes them one after another on GitHub (about 20–40 min each) and each joins the queue as soon as it's ready. You can stop any time.</div>
+      <div class="gate-err" id="amErr"></div></div><div class="mfoot"><button class="btn" value="cancel">Cancel</button><button class="btn primary" type="button" id="amGo">Start</button></div></form>`);
+    dlg.querySelector("#amGo").onclick = async () => {
+      const n = Math.max(2, Math.min(30, +dlg.querySelector("#amN").value || 0));
+      try { await dispatch("make.yml", { page: name, count: String(n), total: String(n) }); dlg.close(); say(`Auto make started: ${n} reels for ${name}. Follow it in Tasks.`); }
+      catch (e) { dlg.querySelector("#amErr").textContent = e.message; }
+    };
+  };
+  const stopAuto = async (name) => {
+    if (needToken()) return;
+    if (!confirm(`Stop auto make for ${name}? The reel being made now is cancelled; reels already made stay in the queue.`)) return;
+    const runs = (await gh(`/actions/workflows/make.yml/runs?per_page=15`)).workflow_runs || [];
+    for (const r of runs.filter((x) => x.status !== "completed")) {
+      const jobs = await gh(`/actions/runs/${r.id}/jobs`).catch(() => ({ jobs: [] }));
+      if ((jobs.jobs || []).some((j) => j.name === name || j.name === "next")) await gh(`/actions/runs/${r.id}/cancel`, { method: "POST" }).catch(() => {});
+    }
+    const f = folderOf(name); if (f) f.cloud.auto = null;
+    say("Auto make stopped."); window.render?.();
+  };
+  document.addEventListener("click", (e) => {
+    const t = e.target.closest("[data-cloud-posting],[data-cloud-auto],[data-cloud-autostop]");
+    if (!t) return;
+    e.preventDefault(); e.stopPropagation();
+    if (t.dataset.cloudPosting) openPosting(t.dataset.cloudPosting);
+    else if (t.dataset.cloudAuto) openAuto(t.dataset.cloudAuto);
+    else stopAuto(t.dataset.cloudAutostop);
+  }, true);
 
   // Header: Settings instead of the Mac-only Accounts button; refresh data every 30 s without reloading.
   document.addEventListener("DOMContentLoaded", () => {

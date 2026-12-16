@@ -14,9 +14,20 @@ on:
         description: "Optional idea for the reel (leave empty to let Claude pick)"
         type: string
         required: false
+      count:
+        description: "Auto make: how many reels to make one after another (each joins the queue)"
+        type: string
+        default: "1"
+      total:
+        description: "(set by auto make) the batch size"
+        type: string
+        required: false
+
+run-name: ${{ inputs.count && inputs.count != '1' && format('Make reels · auto make {0} left', inputs.count) || 'Make reels' }}
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   pages:
@@ -109,6 +120,9 @@ jobs:
       - name: Record the result
         if: always()
         run: node cloud/make.mjs record ${{ matrix.page }} ${{ job.status }}
+        env:
+          AUTO_LEFT: ${{ inputs.count || '1' }}
+          AUTO_TOTAL: ${{ inputs.total || inputs.count || '1' }}
 
       - name: Save to the repo
         if: always()
@@ -118,3 +132,19 @@ jobs:
         env:
           ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+
+  # Auto make: start the next reel of the batch (the same page), until the count runs out. Stop = cancel the run.
+  next:
+    needs: [pages, make]
+    if: ${{ !cancelled() && inputs.count && fromJSON(inputs.count) > 1 }}
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Start the next reel
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PAGE: ${{ inputs.page }}
+          LEFT: ${{ inputs.count }}
+          TOTAL: ${{ inputs.total || inputs.count }}
+        run: |
+          gh workflow run make.yml -R "$GITHUB_REPOSITORY" -f page="$PAGE" -f count="$((LEFT - 1))" -f total="$TOTAL"
+          echo "Started the next one: $((TOTAL - LEFT + 2)) of $TOTAL."

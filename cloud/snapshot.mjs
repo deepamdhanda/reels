@@ -3,7 +3,7 @@
 //   node cloud/snapshot.mjs [--analytics]     --analytics also re-reads every account's views first
 import fs from "node:fs";
 import path from "node:path";
-import { config, loadDb, loadMake, localDate, queueOf, ROOT } from "./lib.mjs";
+import { config, loadDb, loadMake, localDate, postingOf, queueOf, ROOT, slotsFor, timingSummary } from "./lib.mjs";
 
 const HUB = process.env.HUB || "http://127.0.0.1:4545";
 const repo = process.env.GITHUB_REPOSITORY || "";
@@ -59,12 +59,14 @@ for (const folder of state.folders) {
     if (ig) { folder.handle = ig.handle; ig.homeFolder = ig.homeFolder || folder.name; }
   }
   folder.cloud = page ? {
-    slots: config.timing.slots,
-    timing: { mode: db.timing?.mode, best: db.timing?.best, summary: db.timing?.summary || {}, today: db.timing?.plan?.[today] || null },
-    samplesPerSlot: config.timing.samplesPerSlot,
+    posting: postingOf(folder.name),
+    slots: postingOf(folder.name).times,
+    timing: { ...(() => { const t = timingSummary(db, postingOf(folder.name)); return { mode: t.mode, best: t.best, summary: Object.fromEntries(Object.entries(t.summary).map(([k, v]) => [k, { n: v.n, median: v.median }])) }; })(), today: db.timing?.plan?.[today] ? [].concat(db.timing.plan[today]) : slotsFor(JSON.parse(JSON.stringify(db)), today, postingOf(folder.name)), postedToday: db.posts.filter((p) => p.date === today).map((p) => p.slot) },
+    samplesPerSlot: postingOf(folder.name).samples,
     exploreEvery: config.timing.exploreEvery,
     queue: queue.map((q) => ({ id: q.id, title: q.title, madeAt: q.madeAt, seconds: q.seconds, thumbUrl: q.url?.replace(/\.mp4$/, ".jpg") })),
     lastMake: make.runs.at(-1) || null,
+    auto: make.auto || null,
     makeRuns: make.runs.slice(-10),
     postRuns: db.runs.slice(-10),
     posts: db.posts.slice(-15).map(({ caption, ...p }) => p),

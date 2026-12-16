@@ -89,14 +89,29 @@ export const titleOf = (folder, id) => {
   return heading || id.replace(/^[a-z]\d+v?\d*-/, "").replace(/-/g, " ");
 };
 
-// ---------- the posting-time test ----------
-// Each page tries every slot until each has `samplesPerSlot` posts with a 24-hour view count. Then it posts at the
-// best slot (highest median), except every `exploreEvery`-th day, when it re-tests the slot with the fewest samples.
+// ---------- posting settings + the posting-time test ----------
+// db/<folder>/posting.json (edited from the dashboard's ⚙ Posting settings):
+//   perDay  how many reels to post a day
+//   times   the times to use, "HH:MM" India time
+//   mode    "test": try every time until each has `samples` posts with a 24-hour view count, then post at the
+//           best `perDay` times (re-testing one time every `exploreEvery`-th day);
+//           "fixed": always post at exactly these times (perDay = how many times are listed).
 const median = (xs) => { const s = [...xs].sort((a, b) => a - b); const n = s.length; return n ? (n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2) : null; };
+const HHMM = /^([01]\d|2[0-3]):[0-5]\d$/;
 
-export const timingSummary = (db) => {
-  const { slots } = config.timing;
-  const summary = Object.fromEntries(slots.map((s) => [s, { n: 0, median: null, views: [] }]));
+export const postingOf = (folder) => {
+  let saved = {};
+  try { saved = JSON.parse(fs.readFileSync(path.join(ROOT, "db", folder, "posting.json"), "utf8")); } catch {}
+  const times = [...new Set((saved.times || config.timing.slots).filter((t) => HHMM.test(t)))].sort();
+  const mode = saved.mode === "fixed" ? "fixed" : "test";
+  const perDay = mode === "fixed" ? times.length : Math.max(1, Math.min(times.length, Number(saved.perDay) || 1));
+  const samples = Math.max(1, Math.min(10, Number(saved.samples) || config.timing.samplesPerSlot));
+  return { perDay, times: times.length ? times : config.timing.slots, mode, samples, exploreEvery: config.timing.exploreEvery };
+};
+
+export const timingSummary = (db, posting) => {
+  const { times, samples } = posting;
+  const summary = Object.fromEntries(times.map((s) => [s, { n: 0, median: null, views: [] }]));
   for (const p of db.posts || []) {
     if (!p.onTime || !summary[p.slot]) continue;
     const ig = (p.results || []).find((r) => r.platform === "instagram" && r.permalink);
@@ -104,31 +119,43 @@ export const timingSummary = (db) => {
     if (typeof v === "number") summary[p.slot].views.push(v);
   }
   for (const s of Object.values(summary)) { s.n = s.views.length; s.median = median(s.views); }
-  const ready = slots.every((s) => summary[s].n >= config.timing.samplesPerSlot);
-  const best = ready ? slots.reduce((a, b) => (summary[b].median > summary[a].median ? b : a)) : null;
-  return { summary, best, mode: ready ? "best" : "testing" };
+  const ready = posting.mode === "test" && times.every((s) => summary[s].n >= samples);
+  const ranked = ready ? [...times].sort((a, b) => summary[b].median - summary[a].median) : [];
+  const best = ready ? ranked.slice(0, posting.perDay).sort() : null;
+  return { summary, best, mode: posting.mode === "fixed" ? "fixed" : ready ? "best" : "testing" };
 };
 
-export const slotFor = (db, date) => {
+/** The times a page posts at on `date` (planned once per day, then kept). */
+export const slotsFor = (db, date, posting) => {
   db.timing = db.timing || { plan: {} };
   db.timing.plan = db.timing.plan || {};
-  if (db.timing.plan[date]) return db.timing.plan[date];
-  const { summary, best, mode } = timingSummary(db);
-  const { slots, exploreEvery } = config.timing;
-  // Slots already planned but not yet measured count too, so the test spreads evenly.
-  const planned = Object.fromEntries(slots.map((s) => [s, 0]));
-  for (const [d, s] of Object.entries(db.timing.plan)) if (d < date && planned[s] !== undefined) planned[s]++;
-  const fewest = () => slots.reduce((a, b) => (planned[b] < planned[a] ? b : a));
-  const dayNo = Math.floor(Date.parse(date) / 864e5);
-  const slot = mode === "best" && dayNo % exploreEvery !== 0 ? best : fewest();
-  db.timing.plan[date] = slot;
+  // Keep today's plan, unless the posting settings changed since it was made.
+  const known = db.timing.plan[date] && [].concat(db.timing.plan[date]);
+  if (known && known.every((t) => posting.times.includes(t)) && known.length === posting.perDay) return known;
+  const { best, mode } = timingSummary(db, posting);
+  const { times, perDay, exploreEvery } = posting;
+  let pick;
+  if (mode === "fixed") pick = [...times];
+  else {
+    // Times already planned but not yet measured count too, so the test spreads evenly.
+    const planned = Object.fromEntries(times.map((s) => [s, 0]));
+    for (const [d, v] of Object.entries(db.timing.plan)) if (d < date) for (const s of [].concat(v)) if (planned[s] !== undefined) planned[s]++;
+    const fewest = (n, not = []) => times.filter((t) => !not.includes(t)).sort((a, b) => planned[a] - planned[b] || times.indexOf(a) - times.indexOf(b)).slice(0, n);
+    const dayNo = Math.floor(Date.parse(date) / 864e5);
+    if (mode === "best") {
+      pick = [...best];
+      if (dayNo % exploreEvery === 0 && times.length > perDay) { pick.pop(); pick.push(...fewest(1, pick)); }
+    } else pick = fewest(perDay);
+  }
+  pick = [...new Set(pick)].sort();
+  db.timing.plan[date] = pick;
   // Keep the plan short: the last 120 days.
   const keys = Object.keys(db.timing.plan).sort();
   for (const k of keys.slice(0, Math.max(0, keys.length - 120))) delete db.timing.plan[k];
-  return slot;
+  return pick;
 };
 
-export const refreshTiming = (db) => {
-  const t = timingSummary(db);
+export const refreshTiming = (db, folder) => {
+  const t = timingSummary(db, postingOf(folder));
   db.timing = { ...(db.timing || {}), summary: Object.fromEntries(Object.entries(t.summary).map(([k, v]) => [k, { n: v.n, median: v.median }])), best: t.best, mode: t.mode };
 };

@@ -123,6 +123,9 @@ const record = () => {
   const stage = fs.existsSync(stageFile) ? fs.readFileSync(stageFile, "utf8").trim() : "setup";
   const db = loadMake(folder);
   const label = { setup: "Setting up", write: "Writing (Claude)", render: "Rendering", check: "Self-check", store: "Storing the video" }[stage] || stage;
+  // Auto make progress, shown on the dashboard.
+  const left = Number(process.env.AUTO_LEFT || 1), total = Number(process.env.AUTO_TOTAL || 1);
+  db.auto = total > 1 && left > 1 && status !== "cancelled" ? { total, done: total - left + 1, at: new Date().toISOString() } : null;
   addRun(db, { kind: "make", ok: status === "success", reelId: id, error: status === "success" ? null : status === "cancelled" ? "Cancelled" : `Failed while: ${label}. Open the run for details.` });
   saveMake(folder, db);
 };

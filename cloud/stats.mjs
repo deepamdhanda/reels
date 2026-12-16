@@ -69,7 +69,7 @@ for (const folder of Object.keys(config.pages)) {
       } catch (e) { console.log(`::warning::${folder} ${r.handle}: ${e.message}`); }
     }
   }
-  refreshTiming(db);
+  refreshTiming(db, folder);
   saveDb(folder, db);
   const t = db.timing;
   console.log(`${folder}: ${t.mode === "best" ? `best time ${t.best}` : "still testing"} — ${Object.entries(t.summary).map(([s, v]) => `${s}: ${v.n} posts, median ${v.median ?? "-"}`).join("; ")}`);

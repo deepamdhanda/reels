@@ -47,3 +47,12 @@ body.gated { overflow: hidden; }
 .cq-when { font-size: 12px; }
 /* Chat: replies come from GitHub, so they take a minute or two. */
 .cmsg.bot code { word-break: break-all; }
+.ct-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.btn.sm { padding: 5px 10px; font-size: 13px; }
+.auto-on { display: inline-flex; gap: 8px; align-items: center; font-size: 13px; padding: 4px 4px 4px 10px; border-radius: 999px; background: color-mix(in srgb, var(--accent, #d6466a) 12%, transparent); }
+.slot.done { opacity: .6; }
+.ps-times { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.ps-t { display: inline-flex; align-items: center; gap: 2px; border: 1px solid var(--line, #ddd); border-radius: 10px; padding: 2px 4px 2px 8px; }
+.ps-t input { border: 0; background: transparent; font: inherit; color: inherit; }
+.ps-t .x { border: 0; background: none; cursor: pointer; color: var(--muted, #888); }
+#cloudPosting select, #cloudAuto input, #cloudPosting input[type=number] { padding: 10px; border-radius: 10px; border: 1px solid var(--line, #ddd); font: inherit; background: transparent; color: inherit; width: 100%; }

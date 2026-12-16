@@ -1,11 +1,11 @@
 // Posts each page's next queued reel at that day's chosen time (runs every 30 minutes on GitHub Actions).
 //   node cloud/post.mjs                     scheduled run: posts what's due, retries failed accounts
-//   node cloud/post.mjs --now <folder>      posts that page's next reel right away (counts as today's post)
+//   node cloud/post.mjs --now <folder>      posts that page's next reel right away (an extra post; today's times still post)
 //   node cloud/post.mjs --now <folder> --reel <id> [--accounts k1,k2]   posts that reel (queued or posted before) by hand
 // One post per page per day. Every result is written to db/<folder>.json.
 import fs from "node:fs";
 import path from "node:path";
-import { addRun, config, isMadeForKids, loadAccounts, loadDb, localDate, localMinutes, pageAccounts, queueOf, refreshTiming, removeFromQueue, ROOT, saveDb, slotFor, slotMinutes } from "./lib.mjs";
+import { addRun, config, isMadeForKids, loadAccounts, loadDb, localDate, localMinutes, pageAccounts, queueOf, postingOf, refreshTiming, removeFromQueue, ROOT, saveDb, slotsFor, slotMinutes } from "./lib.mjs";
 
 const args = process.argv.slice(2);
 const opt = (name) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] || "" : ""; };
@@ -80,52 +80,57 @@ for (const folder of Object.keys(config.pages)) {
   if (nowFolder && folder !== nowFolder) continue;
   const db = loadDb(folder);
   const date = localDate();
-  const slot = slotFor(db, date);
-  let entry = db.posts.find((p) => p.date === date);
-  let changed = false;
+  const slots = slotsFor(db, date, postingOf(folder));
+  const today = db.posts.filter((p) => p.date === date);
+  const touched = [];
 
-  if (pickReel) {
-    // By hand from the dashboard: that reel, to the chosen accounts (or the page's defaults).
-    const queued = queueOf(folder).find((q) => q.id === pickReel);
-    const before = [...db.posts].reverse().find((p) => p.id === pickReel && p.url);
+  if (pickReel || nowFolder) {
+    // By hand from the dashboard: a chosen reel (or the queue's next one) right now. It is an extra post: it
+    // doesn't use up one of today's times, and it doesn't count in the time test.
+    const queued = pickReel ? queueOf(folder).find((q) => q.id === pickReel) : queueOf(folder)[0];
+    const before = pickReel && [...db.posts].reverse().find((p) => p.id === pickReel && p.url);
     const src = queued || before;
-    if (!src) { console.log(`::error::${pickReel} has no stored video on GitHub (only reels made here can be posted from here).`); process.exitCode = 1; continue; }
-    const manual = { id: pickReel, title: src.title, caption: src.caption, url: src.url, asset: src.asset, madeAt: src.madeAt, date, slot: "manual", onTime: false, postedAt: new Date().toISOString(), results: [], views: {}, accounts: pickAccounts.length ? pickAccounts : undefined };
+    if (!src) { console.log(pickReel ? `::error::${pickReel} has no stored video on GitHub (only reels made here can be posted from here).` : `::warning::${folder}: nothing in the queue to post.`); process.exitCode = pickReel ? 1 : 0; continue; }
+    const manual = { id: src.id, title: src.title, caption: src.caption, url: src.url, asset: src.asset, madeAt: src.madeAt, date, slot: "manual", onTime: false, postedAt: new Date().toISOString(), results: [], views: {}, accounts: pickAccounts.length ? pickAccounts : undefined };
     db.posts.push(manual);
-    if (queued) removeFromQueue(folder, pickReel);
-    console.log(`${folder}: posting ${pickReel} by hand`);
+    if (queued) removeFromQueue(folder, src.id);
+    console.log(`${folder}: posting ${src.id} by hand`);
     await postTo(folder, manual);
-    entry = manual; changed = true;
-  } else if (entry && !finished(folder, entry)) {
-    console.log(`${folder}: retrying accounts that failed for ${entry.id}`);
-    await postTo(folder, entry);
-    changed = true;
-  } else if (!entry) {
-    const due = nowFolder || localMinutes() >= slotMinutes(slot);
-    if (!due) { console.log(`${folder}: today's post is at ${slot}.`); saveDb(folder, db); continue; }
-    const next = queueOf(folder)[0];
-    if (!next) {
-      if (!db.runs.some((r) => r.kind === "post" && r.date === date && r.empty)) { addRun(db, { kind: "post", date, ok: false, empty: true, error: "No reel was ready to post today." }); changed = true; }
-      console.log(`::warning::${folder}: nothing in the queue to post.`);
-    } else {
-      const late = localMinutes() - slotMinutes(slot);
-      entry = { id: next.id, title: next.title, caption: next.caption, url: next.url, asset: next.asset, madeAt: next.madeAt, date, slot: nowFolder ? "manual" : slot, onTime: !nowFolder && late <= 75, postedAt: new Date().toISOString(), results: [], views: {} };
-      db.posts.push(entry);
-      removeFromQueue(folder, next.id);
-      console.log(`${folder}: posting ${next.id} (${nowFolder ? "right now, by hand" : `slot ${slot}`})`);
-      await postTo(folder, entry);
-      changed = true;
-    }
+    touched.push(manual);
   } else {
-    console.log(`${folder}: already posted today (${entry.id}).`);
+    // Retry today's posts whose accounts failed.
+    for (const e of today.filter((p) => !finished(folder, p))) { console.log(`${folder}: retrying accounts that failed for ${e.id}`); await postTo(folder, e); touched.push(e); }
+    // The latest of today's times that has come and isn't posted yet. Earlier missed times are skipped, so a late
+    // run never posts several reels at once.
+    const now = localMinutes();
+    const scheduledToday = today.filter((p) => p.slot !== "manual").length;
+    const due = scheduledToday >= slots.length ? [] : slots.filter((s) => now >= slotMinutes(s) && !today.some((p) => p.slot === s));
+    const slot = due.at(-1);
+    if (!slot) console.log(`${folder}: today's times ${slots.join(", ")}; ${today.length} posted so far.`);
+    else {
+      for (const s of due.slice(0, -1)) console.log(`${folder}: skipped ${s} (missed).`);
+      const next = queueOf(folder)[0];
+      if (!next) {
+        if (!db.runs.some((r) => r.kind === "post" && r.date === date && r.slot === slot && r.empty)) { addRun(db, { kind: "post", date, slot, ok: false, empty: true, error: `No reel was ready to post at ${slot}.` }); touched.push(null); }
+        console.log(`::warning::${folder}: nothing in the queue to post at ${slot}.`);
+      } else {
+        const late = now - slotMinutes(slot);
+        const entry = { id: next.id, title: next.title, caption: next.caption, url: next.url, asset: next.asset, madeAt: next.madeAt, date, slot, onTime: late <= 75, postedAt: new Date().toISOString(), results: [], views: {} };
+        db.posts.push(entry);
+        removeFromQueue(folder, next.id);
+        console.log(`${folder}: posting ${next.id} (time ${slot})`);
+        await postTo(folder, entry);
+        touched.push(entry);
+      }
+    }
   }
 
-  if (changed && entry) {
+  for (const entry of touched.filter(Boolean)) {
     const bad = entry.results.filter((r) => !r.permalink);
     if (bad.length) failures++;
-    addRun(db, { kind: "post", date, reelId: entry.id, ok: !bad.length, error: bad.length ? bad.map((r) => `${r.handle}: ${r.error || "not posted"}`).join(" | ") : null });
+    addRun(db, { kind: "post", date, slot: entry.slot, reelId: entry.id, ok: !bad.length, error: bad.length ? bad.map((r) => `${r.handle}: ${r.error || "not posted"}`).join(" | ") : null });
   }
-  refreshTiming(db);
+  refreshTiming(db, folder);
   saveDb(folder, db);
 }
 if (failures) process.exitCode = 1;
