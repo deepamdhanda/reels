@@ -1,0 +1,300 @@
+{
+  "music": "playful",
+  "keywords": [
+    "Sonu",
+    "banyan",
+    "pankh",
+    "mor",
+    "seeti",
+    "naachne",
+    "jawab:",
+    "nadi.",
+    "pahaad.",
+    "gufa.",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu stands still in the dark jungle among big tree roots, staring at something hiding in the bushes.",
+      "title": "Kaun CHHUPA?",
+      "highlight": "CHHUPA?",
+      "titleWord": 0,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0
+        },
+        {
+          "name": "boom",
+          "word": 10,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        10
+      ],
+      "reuse": "sonu-sher-day13/pinjra"
+    },
+    {
+      "name": "naksha",
+      "fromWord": 11,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "naksha"
+      ],
+      "image": "The magic map glows bright gold in front of Sonu and the cub, pointing to the banyan tree.",
+      "title": "NAKSHA chamka!",
+      "highlight": "NAKSHA",
+      "titleWord": 11,
+      "sticker": {
+        "text": "BANYAN!",
+        "word": 13,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "word": 11
+        },
+        {
+          "name": "whoosh",
+          "word": 13,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day12/kya-diya"
+    },
+    {
+      "name": "pankh",
+      "fromWord": 18,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu points up with a clever smile as a beam of light shines down from above.",
+      "title": "Neela PANKH!",
+      "highlight": "PANKH!",
+      "titleWord": 21,
+      "sticker": {
+        "text": "UPAR!",
+        "word": 22,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 18
+        },
+        {
+          "name": "ding",
+          "word": 22
+        }
+      ],
+      "hits": [
+        22
+      ],
+      "reuse": "sonu-sher-day12/hook"
+    },
+    {
+      "name": "mor",
+      "fromWord": 23,
+      "motion": "zoom-in",
+      "cast": [
+        "jaadugar-frog",
+        "sonu"
+      ],
+      "image": "A tiny frightened creature with teary eyes sits in Sonu's gentle open palm.",
+      "title": "Nanha MOR!",
+      "highlight": "MOR!",
+      "titleWord": 25,
+      "sticker": {
+        "text": "DARR GAYA",
+        "word": 26,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 25
+        },
+        {
+          "name": "sparkle",
+          "word": 28,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day16/jawab"
+    },
+    {
+      "name": "seeti",
+      "fromWord": 30,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu softly whistles with a gentle grin, tiny music notes floating.",
+      "title": "Dheere se SEETI",
+      "highlight": "SEETI",
+      "titleWord": 34,
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 30
+        },
+        {
+          "name": "sparkle",
+          "word": 34
+        }
+      ],
+      "reuse": "sonu-sher-day1/whistle"
+    },
+    {
+      "name": "naacha",
+      "fromWord": 36,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj",
+        "monkeys"
+      ],
+      "image": "Everyone celebrates in the green jungle, monkeys dancing, Gajraj trunk up, Sonu cheering.",
+      "title": "PANKH phaile, NAACHA!",
+      "highlight": "NAACHA!",
+      "titleWord": 39,
+      "sticker": {
+        "text": "YAYYY!",
+        "word": 45,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "word": 36
+        },
+        {
+          "name": "dhol",
+          "word": 43
+        },
+        {
+          "name": "trumpet",
+          "word": 45,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day2/rakshak"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 47,
+      "motion": "zoom-in",
+      "cast": [
+        "monkeys"
+      ],
+      "image": "A bright jungle clearing with colourful birds and a spotted deer (yesterday's answer: mor).",
+      "title": "Jawab: A, MOR!",
+      "highlight": "MOR!",
+      "titleWord": 51,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 52,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 50
+        },
+        {
+          "name": "sparkle",
+          "word": 52
+        }
+      ],
+      "hits": [
+        51
+      ],
+      "reuse": "sonu-sher-day15/end"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 53,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Sonu holds the cub on a moonlit hill with a thinking face, Gajraj beside him.",
+      "title": "Agla NISHAAN?",
+      "highlight": "NISHAAN?",
+      "titleWord": 57,
+      "sticker": {
+        "text": "A, B ya C?",
+        "word": 59,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 53,
+          "volume": 0.5
+        },
+        {
+          "name": "boom",
+          "word": 55,
+          "volume": 0.6
+        },
+        {
+          "name": "tick",
+          "word": 56
+        },
+        {
+          "name": "pop",
+          "word": 59
+        },
+        {
+          "name": "pop",
+          "word": 61
+        },
+        {
+          "name": "pop",
+          "word": 63
+        }
+      ],
+      "reuse": "sonu-sher-day4/end",
+      "hits": [
+        55
+      ]
+    },
+    {
+      "name": "end",
+      "fromWord": 65,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu sitting on a rock at sunset hugging the little lion cub, both smiling.",
+      "end": {
+        "keyword": "A, B ya C?",
+        "lead": "Agla nishaan kahaan?",
+        "sub": "Jawab KAL! Follow karo"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 67
+        }
+      ],
+      "reuse": "sonu-sher-day5/end"
+    }
+  ]
+}
