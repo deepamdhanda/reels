@@ -99,9 +99,11 @@ jobs:
         continue-on-error: true
         run: |
           mkdir -p "$RUNNER_TEMP/lib"
-          gh release download videos --pattern 'toongappe-picture-library.tar.part*' --dir "$RUNNER_TEMP/lib"
-          cat "$RUNNER_TEMP"/lib/toongappe-picture-library.tar.part* | tar -x -C toongappe
-          echo "Pictures in the library: $(find toongappe/public -name '*.png' | wc -l)"
+          gh release download videos --pattern 'toongappe-picture-library-jpg.tar.part*' --dir "$RUNNER_TEMP/lib"
+          cat "$RUNNER_TEMP"/lib/toongappe-picture-library-jpg.tar.part* | tar -x -C toongappe
+          # Stored as JPEG to keep the download small; the studio expects PNG.
+          find toongappe/public/reels -path '*/img/*.jpg' | while read f; do ffmpeg -loglevel error -y -i "$f" "${f%.jpg}.png" && rm "$f"; done
+          echo "Pictures in the library: $(find toongappe/public/reels -path '*/img/*.png' | wc -l)"
         env:
           GH_TOKEN: ${{ github.token }}
 
