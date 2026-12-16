@@ -35,7 +35,7 @@
       ${why ? `<div class="note">${why}</div>` : ""}
       <label class="field"><span>GitHub repo</span><input id="csRepo" value="${repo()}" placeholder="owner/repo"></label>
       <label class="field"><span>Access token (needed for buttons like Make next, Post, Retry)</span><input id="csToken" type="password" autocomplete="off" value="${token()}" placeholder="github_pat_…"></label>
-      <div class="muted small">Make one at github.com → Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate. Repository access: <b>Only select repositories</b> → this repo. Permissions: <b>Actions: Read and write</b> and <b>Contents: Read and write</b>. It stays only in this browser.</div>
+      <div class="muted small">One time per phone or browser: <a href="https://github.com/settings/personal-access-tokens/new?name=Reels%20Hub%20dashboard&description=Buttons%20on%20deepamdhanda.github.io%2Freels&target_name=deepamdhanda&expires_in=365&actions=write&contents=write" target="_blank" rel="noopener"><b>Create the token on GitHub ↗</b></a>. On that page set <b>Repository access → Only select repositories → reels</b>, check that <b>Actions</b> and <b>Contents</b> say Read and write, click <b>Generate token</b>, copy it and paste it here. It stays only in this browser.</div>
       </div><div class="mfoot"><button class="btn" value="cancel">Cancel</button><button class="btn primary" id="csSave" value="ok">Save</button></div></form>`;
     dlg.querySelector("#csSave").onclick = () => {
       localStorage.setItem("cloud.repo", dlg.querySelector("#csRepo").value.trim());
