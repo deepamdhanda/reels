@@ -1,0 +1,31 @@
+name: Clock
+# Keeps time for everything (post every 30 min, stats every 3 h, make at 01:00 India time), because GitHub's own
+# schedule can start hours late on a new repo. One Clock run lives ~5 h 40 min, then starts the next one.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7 */2 * * *"   # backup: restarts the clock if it ever stops (waits if one is running)
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: clock
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: cloud
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Keep time
+        run: node cloud/clock.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}

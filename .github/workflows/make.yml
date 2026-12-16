@@ -1,8 +1,6 @@
 name: Make reels
-# Every night Claude writes one reel per page, then the runner renders, checks and queues it for posting.
+# Every night (started by the Clock at 01:00 India time) Claude writes one reel per page, then the runner renders, checks and queues it for posting.
 on:
-  schedule:
-    - cron: "30 19 * * *"   # 01:00 India time
   workflow_dispatch:
     inputs:
       page:
@@ -14,6 +12,10 @@ on:
         description: "Optional idea for the reel (leave empty to let Claude pick)"
         type: string
         required: false
+      nightly:
+        description: "(set by the Clock) the nightly make"
+        type: string
+        required: false
       count:
         description: "Auto make: how many reels to make one after another (each joins the queue)"
         type: string
@@ -23,7 +25,7 @@ on:
         type: string
         required: false
 
-run-name: ${{ inputs.count && inputs.count != '1' && format('Make reels · auto make {0} left', inputs.count) || 'Make reels' }}
+run-name: ${{ inputs.nightly == 'true' && 'Make reels · nightly' || inputs.count && inputs.count != '1' && format('Make reels · auto make {0} left', inputs.count) || 'Make reels' }}
 
 permissions:
   contents: write
