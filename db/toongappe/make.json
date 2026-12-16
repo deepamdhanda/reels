@@ -1,0 +1,19 @@
+{
+  "runs": [
+    {
+      "at": "2026-12-16T19:18:49.438Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/49882504570",
+      "kind": "make",
+      "ok": false,
+      "reelId": null,
+      "claude": null,
+      "error": "Failed while: Setting up. Open the run for details."
+    }
+  ],
+  "auto": {
+    "total": 6,
+    "done": 1,
+    "at": "2026-12-16T19:18:49.437Z"
+  },
+  "updatedAt": "2026-12-16T19:18:49.438Z"
+}
