@@ -2,7 +2,7 @@ name: Dashboard
 # Rebuilds the dashboard's data (db/state.json) after every make/post/stats run, and re-reads analytics every 3 hours.
 on:
   workflow_run:
-    workflows: ["Make reels", "Post reels", "Stats"]
+    workflows: ["Make reels", "Post reels", "Stats", "Chat"]
     types: [completed]
   push:
     branches: [main]

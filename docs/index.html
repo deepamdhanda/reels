@@ -4,13 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Reels Hub</title>
-  <link rel="stylesheet" href="styles.css?v=4d2e8105"><link rel="stylesheet" href="cloud.css?v=d367c32a"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0d0f14">
+  <link rel="stylesheet" href="styles.css?v=4d2e8105"><link rel="stylesheet" href="cloud.css?v=27ae32bb"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0d0f14">
 </head>
 <body>
   <header class="top">
     <div class="brand"><span class="logo">▶</span> Reels Hub</div>
     <div class="accounts" id="accounts"></div>
-    <button class="btn" id="cloudSettingsBtn" title="Repo and access token">⚙ Settings</button>
+    <button class="btn" data-chat="__project" title="Chat with Claude about the whole project">💬 Chat</button>
+    <button class="btn" id="cloudSettingsBtn" title="Password and lock">⚙ Settings</button>
     <button class="btn" id="connectBtn">Accounts · + Add</button>
     <button class="btn" id="tasksBtn" title="Everything running, paused, failed and done">📋 Tasks</button>
     <div class="sync">
@@ -45,7 +46,7 @@
   <dialog class="modal" id="postModal"></dialog>
   <div class="toasts" id="toasts"></div>
 
-  <script src="cloud-shim.js?v=7f59ccff"></script>
-  <script src="app.js?v=d61d6d7b"></script>
+  <script src="cloud-shim.js?v=bdeb67da"></script>
+  <script src="app.js?v=a7d432d5"></script>
 </body>
 </html>

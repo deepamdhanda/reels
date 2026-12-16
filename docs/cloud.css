@@ -1,5 +1,5 @@
 /* GitHub version: hide what only works on the Mac (connecting accounts, chat, voices, usage, new folders, pausing). */
-#connectBtn, #bell, [data-action="new-folder"], .usage-link, .side-sep, [data-chat], [data-voice], .x[data-disconnect],
+#connectBtn, #bell, [data-action="new-folder"], .usage-link, .side-sep, [data-voice], .x[data-disconnect],
 [data-makestop], [data-taskstop], [data-taskcontinue], [data-makecontinue], [data-postctl], [data-reconnect],
 button.link[data-profile], [data-idea-prompt] { display: none !important; }
 .fh-pic { pointer-events: none; }
@@ -45,3 +45,5 @@ body.gated { overflow: hidden; }
 .cq-txt { display: grid; gap: 2px; min-width: 0; }
 .cq-txt b, .cq-txt .muted { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .cq-when { font-size: 12px; }
+/* Chat: replies come from GitHub, so they take a minute or two. */
+.cmsg.bot code { word-break: break-all; }

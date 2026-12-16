@@ -1368,21 +1368,21 @@ function closeChat() {
 async function loadChat() {
   clearTimeout(chatUi.timer);
   const f = chatUi.folder;
-  if (!f || f === "__usage" || !data.folders.some((x) => x.name === f)) return drawChat();
+  if (!f || f === "__usage" || (f !== "__project" && !data.folders.some((x) => x.name === f))) return drawChat();
   try { chatUi.data = await api(`/api/chat?folder=${encodeURIComponent(f)}`); } catch (e) { chatUi.data = { turns: [], error: e.message }; }
   if (f !== chatUi.folder) return;
   drawChat();
-  if (chatUi.data?.running) chatUi.timer = setTimeout(loadChat, 1500);
+  if (chatUi.data?.running) chatUi.timer = setTimeout(loadChat, 5000);
 }
 
 function drawChat() {
   const p = $("#chatPanel");
   if (p.hidden) return;
-  const f = data.folders.find((x) => x.name === chatUi.folder);
+  const f = data.folders.find((x) => x.name === chatUi.folder) || (chatUi.folder === "__project" ? { name: "Whole project", main: true } : null);
   if (!f) {
     p.innerHTML = `<div class="cp-head"><b>💬 Chat</b><button class="btn ghost" id="chatClose" title="Close">✕</button></div>
       <div class="muted small" style="padding:8px 2px">Pick a folder to chat about:</div>
-      ${data.folders.map((x) => `<button class="btn cp-pick" data-chat="${esc(x.name)}">${esc(x.name)}</button>`).join("")}`;
+      <button class="btn cp-pick" data-chat="__project">🌐 Whole project</button>${data.folders.map((x) => `<button class="btn cp-pick" data-chat="${esc(x.name)}">${esc(x.name)}</button>`).join("")}`;
     return;
   }
   const d = chatUi.data;
@@ -1396,9 +1396,9 @@ function drawChat() {
       ${t.error ? `<div class="small">${esc(t.error)}</div>` : ""}
     </div>`).join("");
   const running = d?.running;
-  p.innerHTML = `<div class="cp-head">${f.picture ? `<img class="cp-av" src="${esc(cloudPic(f, data.accounts))}" alt="">` : ""}<b title="${esc(f.name)}">💬 ${esc(f.name)}</b>
-      <button class="btn ghost" id="chatNew" title="Start a new conversation (the old one is kept on this Mac)">New chat</button><button class="btn ghost" id="chatClose" title="Close">✕</button></div>
-    <div class="cp-msgs" id="chatMsgs">${d ? msgs || `<div class="muted small cp-empty">Ask anything about <b>${esc(f.name)}</b>: "agli reel ka idea do", "Day 3 ki script dikhao", "is hafte kaunsi reel sabse achhi chali?". Claude works inside this folder and follows its rules. It won't post anything.</div>` : `<div class="busy"><span class="spin"></span>Loading…</div>`}</div>
+  p.innerHTML = `<div class="cp-head">${!f.main && cloudPic(f) ? `<img class="cp-av" src="${esc(cloudPic(f))}" alt="">` : ""}<b title="${esc(f.name)}">💬 ${esc(f.name)}</b>
+      <button class="btn ghost" id="chatNew" title="Start a new conversation (the old one stays saved in the repo)">New chat</button><button class="btn ghost" id="chatClose" title="Close">✕</button></div>
+    <div class="cp-msgs" id="chatMsgs">${d ? msgs || `<div class="muted small cp-empty">${f.main ? `Ask or change anything in the <b>whole project</b>: "sab pages ke liye reels 35 sec se chhoti karo", "posting time test kaise chal raha hai?", "dashboard mein ... add karo".` : `Ask or change anything in <b>${esc(f.name)}</b>: "skill mein hook rule update karo", "agli reel ka idea do", "STRATEGY mein yeh add karo".`} Claude runs on GitHub, so each reply takes 1–3 minutes. Changes are saved automatically and used for every future reel. It won't post anything.</div>` : `<div class="busy"><span class="spin"></span>Loading…</div>`}</div>
     <div class="cp-input">
       <textarea id="chatIn" rows="2" placeholder="${running ? "Claude is replying…" : `Message about ${esc(f.name)}…`}"></textarea>
       ${running ? `<button class="btn" id="chatStop">Stop</button>` : `<button class="btn primary" id="chatSend">Send</button>`}
@@ -1420,7 +1420,7 @@ async function sendChat() {
   catch (e) { ta.value = text; toast(e.message); }
   chatUi.sending = false;
   drawChat();
-  if (chatUi.data?.running) chatUi.timer = setTimeout(loadChat, 1200);
+  if (chatUi.data?.running) chatUi.timer = setTimeout(loadChat, 4000);
 }
 
 document.addEventListener("click", async (e) => {
@@ -1430,7 +1430,7 @@ document.addEventListener("click", async (e) => {
   if (t.id === "chatSend") return sendChat();
   if (t.id === "chatStop") { await post("/api/chat/stop", { folder: chatUi.folder }); return loadChat(); }
   if (t.id === "chatNew") {
-    if (!confirm(`Start a new chat for ${chatUi.folder}? Claude won't remember this conversation (it stays saved on this Mac).`)) return;
+    if (!confirm(`Start a new chat for ${chatUi.folder}? Claude won't remember this conversation (it stays saved in the repo).`)) return;
     await post("/api/chat/new", { folder: chatUi.folder }); return loadChat();
   }
 });

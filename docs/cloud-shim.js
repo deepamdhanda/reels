@@ -252,6 +252,59 @@
   };
 
   // ---------- the /api answers ----------
+  // ---------- chat helpers ----------
+  const pending = (f) => { try { return JSON.parse(localStorage.getItem(`cloud.chat.${f}`) || "[]"); } catch { return []; } };
+  const setPending = (f, list) => localStorage.setItem(`cloud.chat.${f}`, JSON.stringify(list));
+  const chatCache = new Map();
+  let chatRunsCache = { at: 0, runs: [] };
+  const chatRuns = async () => {
+    if (Date.now() - chatRunsCache.at < 4000) return chatRunsCache.runs;
+    const j = await gh(`/actions/workflows/chat.yml/runs?per_page=20`).catch(() => ({ workflow_runs: [] }));
+    chatRunsCache = { at: Date.now(), runs: j.workflow_runs || [] };
+    return chatRunsCache.runs;
+  };
+  const CHAT_STEP = { "Install Claude Code": "Starting Claude on GitHub…", "Claude replies": "Claude is reading the files and replying…", "Save the reply and any changes": "Saving the reply and changes…" };
+  const chatHistory = async (folder) => {
+    let file = { turns: [] };
+    const c = chatCache.get(folder);
+    if (c && Date.now() - c.at < 4000) file = c.file;
+    else {
+      try { file = await gh(`/contents/db/chat/${folder}.json?ref=${BRANCH}`, { headers: { Accept: "application/vnd.github.raw+json" } }); } catch {}
+      chatCache.set(folder, { at: Date.now(), file });
+    }
+    const shown = (file.turns || []).filter((t) => t.at > (file.resetAt || 0));
+    const turns = shown.map((t) => ({
+      user: t.user, at: t.at, done: true, steps: t.steps || [], error: t.error,
+      text: (t.text || "") + (t.changed?.length ? `\n\n**Changed and saved:** ${t.changed.map((x) => `\`${x}\``).join(", ")}` : ""),
+    }));
+    // Messages still on their way (sent from this device).
+    const have = new Set((file.turns || []).map((t) => t.id));
+    let waiting = pending(folder).filter((p) => !have.has(p.id));
+    if (waiting.length) {
+      const runs = await chatRuns();
+      const keep = [];
+      for (const p of waiting) {
+        const run = runs.find((x) => x.display_title?.endsWith(` ${p.id}`));
+        let step = "Waiting for GitHub to start…", error = null;
+        if (run?.status === "completed") {
+          if (run.conclusion === "success") { step = "Saving the reply…"; chatCache.delete(folder); if (Date.now() - Date.parse(run.updated_at) > 180000) error = "The reply was saved but couldn't be read. Refresh the page."; }
+          else error = run.conclusion === "cancelled" ? "Stopped." : `GitHub couldn't finish this reply (${run.conclusion}). Open the run: ${run.html_url}`;
+        } else if (run?.status === "in_progress") {
+          const jobs = await gh(`/actions/runs/${run.id}/jobs`).catch(() => ({ jobs: [] }));
+          const st = jobs.jobs?.[0]?.steps?.find((x) => x.status === "in_progress")?.name;
+          step = CHAT_STEP[st] || "Starting Claude on GitHub…";
+        } else if (!run && Date.now() - p.at > 10 * 60000) error = "GitHub never started this reply. Try sending it again.";
+        if (error) { turns.push({ user: p.user, at: p.at, done: true, steps: [], text: "", error }); continue; }
+        keep.push(p);
+        const mins = Math.max(0, Math.round((Date.now() - p.at) / 60000));
+        turns.push({ user: p.user, at: p.at, done: false, steps: [`${step} (${mins} min)`], text: "" });
+      }
+      setPending(folder, keep);
+    } else if (pending(folder).length) setPending(folder, []);
+    turns.sort((a, b) => a.at - b.at);
+    return { turns, running: turns.some((t) => !t.done) };
+  };
+
   const body = (init) => { try { return JSON.parse(init?.body || "{}"); } catch { return {}; } };
   const handlers = {
     "GET /api/state": async () => reply(await withLive()),
@@ -293,6 +346,37 @@
       if (!b.idea?.trim()) throw new Error("Write what the reel is about.");
       await dispatch("make.yml", { page: b.folder, idea });
       return reply({ prompt: "" });
+    },
+    // ---------- 💬 chat: each message is one "Chat" run on GitHub ----------
+    "GET /api/chat": async (u) => reply(await chatHistory(u.searchParams.get("folder"))),
+    "POST /api/chat": async (u, b) => {
+      if (needToken()) throw new Error("Unlock with your password first.");
+      const text = String(b.text || "").trim();
+      if (!text) throw new Error("Type a message first.");
+      if (text.length > 20000) throw new Error("That message is too long.");
+      const h = await chatHistory(b.folder);
+      if (h.running) throw new Error("Claude is still replying. Wait for it, or press Stop.");
+      const id = `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
+      await dispatch("chat.yml", { scope: b.folder, message: text, turn: id });
+      setPending(b.folder, [...pending(b.folder), { id, user: text, at: Date.now() }]);
+      return reply(await chatHistory(b.folder));
+    },
+    "POST /api/chat/stop": async (u, b) => {
+      if (needToken()) throw new Error("Unlock with your password first.");
+      const runs = await chatRuns();
+      for (const p of pending(b.folder)) { const r = runs.find((x) => x.display_title?.endsWith(` ${p.id}`)); if (r && r.status !== "completed") await gh(`/actions/runs/${r.id}/cancel`, { method: "POST" }).catch(() => {}); }
+      setPending(b.folder, []);
+      return reply({ ok: true });
+    },
+    "POST /api/chat/new": async (u, b) => {
+      if (needToken()) throw new Error("Unlock with your password first.");
+      const path = `db/chat/${b.folder}.json`;
+      let cur = null; try { cur = await gh(`/contents/${path}?ref=${BRANCH}`); } catch {}
+      const json = cur ? JSON.parse(decodeURIComponent(escape(atob(cur.content.replace(/\n/g, ""))))) : { turns: [] };
+      json.resetAt = Date.now();
+      await gh(`/contents/${path}`, { method: "PUT", body: JSON.stringify({ message: `New chat (${b.folder})`, sha: cur?.sha, branch: BRANCH, content: btoa(unescape(encodeURIComponent(JSON.stringify(json, null, 1) + "\n"))) }) });
+      setPending(b.folder, []); chatCache.delete(b.folder);
+      return reply({ ok: true });
     },
     "POST /api/open-claude": async () => reply({ ok: true }),
     "POST /api/analytics/refresh": async () => { if (needToken()) throw new Error("Add a token first."); await dispatch("dashboard.yml", { analytics: true }); return reply({ ok: true, at: Date.now(), errors: {}, started: true }); },

@@ -1,0 +1,57 @@
+name: Chat
+# One message from the dashboard's 💬 Chat: Claude answers inside a studio folder (or the whole project),
+# can change skills, strategy and scripts, and the reply + changes are saved to the repo.
+run-name: "Chat ${{ inputs.scope }} ${{ inputs.turn }}"
+on:
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: "Folder to chat about, or __project for the whole project"
+        type: choice
+        options: [__project, geeta-reel-studio, gyaan-ka-dhamaka-studio, toongappe]
+        default: __project
+      message:
+        description: "Your message"
+        type: string
+        required: true
+      turn:
+        description: "Turn id (set by the dashboard)"
+        type: string
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chat-${{ inputs.scope }}
+  cancel-in-progress: false
+
+jobs:
+  chat:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code >/dev/null
+      - name: Claude replies
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CHAT_MESSAGE: ${{ inputs.message }}
+          SCOPE: ${{ inputs.scope }}
+          TURN: ${{ inputs.turn || github.run_id }}
+        run: node cloud/chat.mjs "$SCOPE" "${TURN//[^a-zA-Z0-9_-]/}"
+      - name: Save the reply and any changes
+        if: always()
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          SCOPE: ${{ inputs.scope }}
+        run: |
+          if [ "$SCOPE" = "__project" ]; then
+            bash cloud/save.sh "Chat (whole project)" . ':!**/.env' ':!**/.instagram/**'
+          else
+            bash cloud/save.sh "Chat ($SCOPE)" "$SCOPE" db/chat ':!**/.env' ':!**/.instagram/**'
+          fi

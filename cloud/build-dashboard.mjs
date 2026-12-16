@@ -30,10 +30,21 @@ app = patch(app, "Takes about 10–20 min; you'll get a notification.", "Takes a
 app = patch(app, '["folder", "Default order"], ', '["folder", "Default order"], ["made", "Generated first"], ', "sort: generated first");
 app = patch(app, '    case "recent": return lastPosted(r);', '    case "made": return r.madeAt ? Date.parse(r.madeAt) : 0;\n    case "recent": return lastPosted(r);', "sort value: generated first");
 
+// 💬 Chat: one per folder plus a main chat for the whole project (scope "__project"), answered on GitHub.
+app = patch(app, 'if (!f || f === "__usage" || !data.folders.some((x) => x.name === f)) return drawChat();', 'if (!f || f === "__usage" || (f !== "__project" && !data.folders.some((x) => x.name === f))) return drawChat();', "chat: main chat loads");
+app = patch(app, 'const f = data.folders.find((x) => x.name === chatUi.folder);\n  if (!f) {', 'const f = data.folders.find((x) => x.name === chatUi.folder) || (chatUi.folder === "__project" ? { name: "Whole project", main: true } : null);\n  if (!f) {', "chat: main chat draws");
+app = patch(app, '${data.folders.map((x) => `<button class="btn cp-pick" data-chat="${esc(x.name)}">${esc(x.name)}</button>`).join("")}`;', '<button class="btn cp-pick" data-chat="__project">🌐 Whole project</button>${data.folders.map((x) => `<button class="btn cp-pick" data-chat="${esc(x.name)}">${esc(x.name)}</button>`).join("")}`;', "chat: picker has main chat");
+app = patch(app, '${f.picture ? `<img class="cp-av" src="${esc(cloudPic(f, data.accounts))}" alt="">` : ""}', '${!f.main && cloudPic(f) ? `<img class="cp-av" src="${esc(cloudPic(f))}" alt="">` : ""}', "chat: avatar");
+app = patch(app, '(the old one is kept on this Mac)', '(the old one stays saved in the repo)', "chat: new chat title");
+app = patch(app, "Claude won't remember this conversation (it stays saved on this Mac).", "Claude won't remember this conversation (it stays saved in the repo).", "chat: new chat confirm");
+app = patch(app, /Ask anything about <b>\$\{esc\(f\.name\)\}<\/b>:[^`]*It won't post anything\./, '${f.main ? `Ask or change anything in the <b>whole project</b>: "sab pages ke liye reels 35 sec se chhoti karo", "posting time test kaise chal raha hai?", "dashboard mein ... add karo".` : `Ask or change anything in <b>${esc(f.name)}</b>: "skill mein hook rule update karo", "agli reel ka idea do", "STRATEGY mein yeh add karo".`} Claude runs on GitHub, so each reply takes 1–3 minutes. Changes are saved automatically and used for every future reel. It won\'t post anything.', "chat: intro text");
+app = patch(app, "chatUi.timer = setTimeout(loadChat, 1500);", "chatUi.timer = setTimeout(loadChat, 5000);", "chat: poll every 5 s");
+app = patch(app, "chatUi.timer = setTimeout(loadChat, 1200);", "chatUi.timer = setTimeout(loadChat, 4000);", "chat: poll after send");
+
 let html = fs.readFileSync(path.join(SRC, "index.html"), "utf8");
 html = patch(html, 'href="/styles.css"', 'href="styles.css"><link rel="stylesheet" href="cloud.css"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0d0f14"', "css");
 html = patch(html, '<script src="/app.js"></script>', '<script src="cloud-shim.js"></script>\n  <script src="app.js"></script>', "scripts");
-html = patch(html, '<button class="btn" id="connectBtn">', '<button class="btn" id="cloudSettingsBtn" title="Repo and access token">⚙ Settings</button>\n    <button class="btn" id="connectBtn">', "settings button");
+html = patch(html, '<button class="btn" id="connectBtn">', '<button class="btn" data-chat="__project" title="Chat with Claude about the whole project">💬 Chat</button>\n    <button class="btn" id="cloudSettingsBtn" title="Password and lock">⚙ Settings</button>\n    <button class="btn" id="connectBtn">', "settings + main chat buttons");
 html = patch(html, "<title>Reels Hub</title>", "<title>Reels Hub</title>", "title");
 
 // Version stamps, so phones load the new files right after an update instead of a cached copy.
