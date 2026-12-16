@@ -101,7 +101,7 @@
       const live = makeJobs(runs).find(({ job }) => job.name === f.name && job.status !== "completed");
       if (live) {
         const name = jobStep(live.job);
-        const [step, stages] = STEP[name] || [name, []];
+        const [step, stages] = STEP[name] || ["Setting up the machine", []];
         f.making = { id: String(live.run.id), state: "running", step, stages, startedAt: Date.parse(live.job.started_at || live.run.run_started_at), lastActivity: Date.now(), reelId: null };
         continue;
       }
@@ -122,7 +122,7 @@
       const rec = f?.cloud?.makeRuns?.find((m) => m.runUrl && m.runUrl.endsWith(`/runs/${run.id}`));
       const state = job.status !== "completed" ? "running" : job.conclusion === "success" ? "done" : job.conclusion === "cancelled" ? "cancelled" : "failed";
       out.push({ key: `make-${job.id}`, id: String(run.id), kind: "make", folder: job.name, title: rec?.reelId || "Next reel", state,
-        step: state === "running" ? (STEP[jobStep(job)]?.[0] || jobStep(job)) : state === "failed" ? (rec?.error || "Failed. Open the run on GitHub for details.") : state === "done" ? `Made ${rec?.reelId || "a reel"}` : "Cancelled",
+        step: state === "running" ? (STEP[jobStep(job)]?.[0] || "Setting up the machine") : state === "failed" ? (rec?.error || "Failed. Open the run on GitHub for details.") : state === "done" ? `Made ${rec?.reelId || "a reel"}` : "Cancelled",
         startedAt: Date.parse(job.started_at || run.run_started_at), endedAt: job.completed_at ? Date.parse(job.completed_at) : null, lastActivity: Date.now() });
     }
     for (const run of runs.filter((r) => r.name === "Post reels" && r.status !== "completed")) out.push({ key: `post-${run.id}`, id: String(run.id), kind: "post", folder: "all pages", title: "Posting what's due", state: "running", step: "Uploading", startedAt: Date.parse(run.run_started_at), live: true });
@@ -170,7 +170,8 @@
     "POST /api/reels/retry": async (u, b) => { if (needToken()) throw new Error("Add a token first."); await dispatch("make.yml", { page: b.folder }); return reply({ how: "claude" }); },
     "POST /api/ideas": async (u, b) => {
       if (needToken()) throw new Error("Add a token first.");
-      const idea = [b.idea, b.format ? `Format: ${b.format}` : "", b.notes ? `Notes: ${b.notes}` : ""].filter(Boolean).join(". ");
+      const idea = [b.idea, b.format ? `Format: ${b.format}` : "", b.notes ? `Notes: ${b.notes}` : "",
+        b.notes && b.saveToStrategy ? "Also add these notes to STRATEGY.md (in your own words, under a dated heading) so every future reel follows them" : ""].filter(Boolean).join(". ");
       if (!b.idea?.trim()) throw new Error("Write what the reel is about.");
       await dispatch("make.yml", { page: b.folder, idea });
       return reply({ prompt: "" });
