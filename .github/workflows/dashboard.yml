@@ -4,6 +4,9 @@ on:
   workflow_run:
     workflows: ["Make reels", "Post reels", "Stats"]
     types: [completed]
+  push:
+    branches: [main]
+    paths: ["db/*/queue/**", "reels-hub/data/settings.json", "cloud/snapshot.mjs"]
   schedule:
     - cron: "45 */3 * * *"
   workflow_dispatch:

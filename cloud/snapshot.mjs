@@ -49,6 +49,11 @@ for (const folder of state.folders) {
     r.posting = [];
   }
   folder.making = null;
+  // On GitHub there is no studio .env, so the home account is the folder's default Instagram account.
+  if (!folder.handle) {
+    const ig = (folder.defaultAccounts || []).map((k) => state.accounts.find((a) => a.key === k)).find((a) => a?.platform === "instagram");
+    if (ig) { folder.handle = ig.handle; ig.homeFolder = ig.homeFolder || folder.name; }
+  }
   folder.cloud = page ? {
     slots: config.timing.slots,
     timing: { mode: db.timing?.mode, best: db.timing?.best, summary: db.timing?.summary || {}, today: db.timing?.plan?.[today] || null },

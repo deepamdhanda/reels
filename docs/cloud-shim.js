@@ -70,7 +70,7 @@
   };
   const loadRuns = async () => {
     if (LOCAL) return [];
-    if (cache.runs && Date.now() - cache.runsAt < (token() ? 10000 : 120000)) return cache.runs;
+    if (cache.runs && Date.now() - cache.runsAt < (token() ? 10000 : 240000)) return cache.runs;
     const r = await gh(`/actions/runs?per_page=25`);
     const runs = r.workflow_runs || [];
     // Jobs (one per page) for running make runs and the last few finished ones.
