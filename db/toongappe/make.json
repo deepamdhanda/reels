@@ -26,8 +26,17 @@
       "reelId": null,
       "claude": null,
       "error": "Failed while: Setting up. Open the run for details."
+    },
+    {
+      "at": "2026-12-16T19:48:37.176Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/49888691188",
+      "kind": "make",
+      "ok": false,
+      "reelId": null,
+      "claude": null,
+      "error": "Failed while: Setting up. Open the run for details."
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-16T19:37:13.358Z"
+  "updatedAt": "2026-12-16T19:48:37.176Z"
 }
