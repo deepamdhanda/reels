@@ -428,8 +428,34 @@
     if (ig) return `<iframe class="embed ig" src="https://www.instagram.com/reel/${ig}/embed" allowfullscreen loading="lazy" scrolling="no"></iframe>`;
     return "";
   };
+  // All pages: one simple "Today" card each. Tap a card to open that page.
+  const todayCards = (folders) => {
+    const list = folders.filter((f) => f.cloud);
+    const nowMin = (() => { const p = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date()).split(":"); return +p[0] * 60 + +p[1]; })();
+    const mins = (t) => { const [h, m] = t.split(":").map(Number); return h * 60 + m; };
+    return `<div class="today"><div class="today-title">Today</div><div class="today-grid">${list.map((f) => {
+      const c = f.cloud, t = c.timing || {};
+      const times = [].concat(t.today || []), done = t.postedToday || [];
+      const left = times.filter((x) => !done.includes(x) && mins(x) + 30 > nowMin);
+      const m = f.making;
+      let status, tone = "ok";
+      if (m?.state === "running") { status = `🎬 Making a reel: ${esc(m.step || "starting")}`; tone = "busy"; }
+      else if (m?.state === "failed") { status = `❌ Last reel didn't finish. ${esc(String(m.step || "").replace(/ Open the run.*$/, ""))}`; tone = "bad"; }
+      else if (!c.queue.length) { status = "⚠️ Nothing in the queue. A reel is made at 01:00, or tap Make one now."; tone = "warn"; }
+      else status = c.auto ? `🔁 Auto make: ${c.auto.done} of ${c.auto.total} made` : "✅ All good";
+      const next = left.length ? (c.queue.length ? `Next post <b>today ${esc(left[0])}</b>` : `<b>Nothing to post at ${esc(left[0])}</b>`) : times.length ? "Done for today" : "No post today";
+      return `<div class="tcard t-${tone}" data-folder="${esc(f.name)}" role="button">
+        <div class="tc-top">${cloudPic(f) ? `<img src="${esc(cloudPic(f))}" alt="">` : `<span class="tc-av">▶</span>`}<b>${esc(f.cloud?.title || f.name.replace(/-studio$/, "").replace(/-/g, " "))}</b><span class="tc-arrow">›</span></div>
+        <div class="tc-next">${next}</div>
+        <div class="muted small">📦 ${c.queue.length} ready to post · ${done.filter((x) => x !== "manual").length}/${times.length} posted today</div>
+        <div class="tc-status">${status}</div>
+        ${tone === "bad" || tone === "warn" ? `<button class="btn sm primary" data-makenext="${esc(f.name)}">${tone === "bad" ? "Try again" : "Make one now"}</button>` : ""}
+      </div>`;
+    }).join("")}</div></div>`;
+  };
   window.cloudHead = (one, folders) => {
-    const list = (one ? [one] : folders).filter((f) => f.cloud);
+    if (!one) return todayCards(folders);
+    const list = [one].filter((f) => f.cloud);
     if (!list.length) return "";
     const nowMin = (() => { const p = new Intl.DateTimeFormat("en-GB", { timeZone: cache.state?.cloud?.timezone || "Asia/Kolkata", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date()).split(":"); return +p[0] * 60 + +p[1]; })();
     const mins = (t) => { const [h, m] = t.split(":").map(Number); return h * 60 + m; };
@@ -586,6 +612,27 @@
   // Header: Settings instead of the Mac-only Accounts button; refresh data every 30 s without reloading.
   document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("cloudLimitsBtn")?.addEventListener("click", openLimits);
+    // ↻ Refresh: tap = fresh data; hold = hard refresh (reload every file, skip all caches).
+    const rb = document.createElement("button");
+    rb.className = "btn ghost refresh-btn"; rb.title = "Tap: refresh · Hold: hard refresh"; rb.innerHTML = "<span>↻</span>";
+    document.querySelector("header.top")?.append(rb);
+    let holdTimer = null, held = false;
+    const hard = async () => {
+      held = true; rb.classList.add("spin-on"); say("Hard refresh…");
+      try { if (window.caches) for (const k of await caches.keys()) await caches.delete(k); } catch {}
+      const u = new URL(location.href); u.searchParams.set("r", Date.now()); location.replace(u.toString());
+    };
+    const soft = async () => {
+      rb.classList.add("spin-on");
+      cache.state = null; cache.runs = null; cache.jobs.clear?.(); chatCache.clear();
+      try { await window.load?.(); window.loadTasks?.(); say("Up to date."); } catch { say("Couldn't refresh. Check the internet."); }
+      rb.classList.remove("spin-on");
+    };
+    const down = (e) => { held = false; rb.classList.add("pressing"); holdTimer = setTimeout(hard, 700); };
+    const up = () => { rb.classList.remove("pressing"); clearTimeout(holdTimer); if (!held) soft(); };
+    rb.addEventListener("pointerdown", down); rb.addEventListener("pointerup", up);
+    rb.addEventListener("pointerleave", () => { rb.classList.remove("pressing"); clearTimeout(holdTimer); });
+    rb.addEventListener("contextmenu", (e) => e.preventDefault());
     // iPhone: a bottom tab bar (Home, Chat, Tasks, Limits, Settings).
     const bar = document.createElement("nav");
     bar.className = "tabbar";

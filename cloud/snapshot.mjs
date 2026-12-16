@@ -59,6 +59,7 @@ for (const folder of state.folders) {
     if (ig) { folder.handle = ig.handle; ig.homeFolder = ig.homeFolder || folder.name; }
   }
   folder.cloud = page ? {
+    title: config.pages[folder.name]?.name || folder.name,
     posting: postingOf(folder.name),
     slots: postingOf(folder.name).times,
     timing: { ...(() => { const t = timingSummary(db, postingOf(folder.name)); return { mode: t.mode, best: t.best, summary: Object.fromEntries(Object.entries(t.summary).map(([k, v]) => [k, { n: v.n, median: v.median }])) }; })(), today: db.timing?.plan?.[today] ? [].concat(db.timing.plan[today]) : slotsFor(JSON.parse(JSON.stringify(db)), today, postingOf(folder.name)), postedToday: db.posts.filter((p) => p.date === today).map((p) => p.slot) },

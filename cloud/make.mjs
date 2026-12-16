@@ -131,12 +131,12 @@ const record = () => {
   const id = fs.existsSync(idFile) ? fs.readFileSync(idFile, "utf8").trim() : null;
   const stage = fs.existsSync(stageFile) ? fs.readFileSync(stageFile, "utf8").trim() : "setup";
   const db = loadMake(folder);
-  const label = { setup: "Setting up", write: "Writing (Claude)", render: "Rendering", check: "Self-check", store: "Storing the video" }[stage] || stage;
+  const label = { setup: "getting the machine ready", write: "Claude writing the script, voice and scenes", render: "rendering the video", check: "the video's self-check", store: "saving the video" }[stage] || stage;
   // Auto make progress, shown on the dashboard.
   const left = Number(process.env.AUTO_LEFT || 1), total = Number(process.env.AUTO_TOTAL || 1);
   db.auto = total > 1 && left > 1 && status !== "cancelled" ? { total, done: total - left + 1, at: new Date().toISOString() } : null;
   let claude = null; try { claude = JSON.parse(fs.readFileSync(claudeFile, "utf8")); } catch {}
-  addRun(db, { kind: "make", ok: status === "success", reelId: id, claude, error: status === "success" ? null : status === "cancelled" ? "Cancelled" : `Failed while: ${label}. Open the run for details.` });
+  addRun(db, { kind: "make", ok: status === "success", reelId: id, claude, error: status === "success" ? null : status === "cancelled" ? "Cancelled" : `Stopped while ${label}. It tries again with the next reel; tap Try again to retry now.` });
   saveMake(folder, db);
 };
 
