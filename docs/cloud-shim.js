@@ -140,7 +140,7 @@
     "GET /api/tasks": async () => reply(await tasks()),
     "GET /api/jobs": async () => reply([]),
     "GET /api/events": async () => reply([]),
-    "GET /api/usage": async () => reply({}),
+    "GET /api/usage": async () => reply({ reels: [], folders: [], at: Date.now() }),
     "GET /api/wizard/draft": async () => reply({}),
     "GET /api/check": async (u) => {
       const s = await loadState();
