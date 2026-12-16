@@ -445,7 +445,7 @@
         const k = i - left.length, day = 1 + Math.floor(k / P.perDay), slot = later?.[k % P.perDay];
         return `${dayName(day)}${slot ? ` at ${esc(slot)}` : P.perDay > 1 ? ` · post ${(k % P.perDay) + 1} of ${P.perDay}` : " · time picked that day"}`;
       };
-      const next = !today.length ? "" : left.length ? (c.queue.length ? `Next post today at <b>${esc(left[0])}</b>` : `<span class="bad-t">Nothing ready for ${esc(left[0])}</span>`) : `Done for today (${done.filter((x) => x !== "manual").length}/${today.length})`;
+      const next = !today.length ? "" : left.length ? (c.queue.length ? `Next post today at <b>${esc(left[0])}</b>` : `<span class="bad-t">Nothing ready for ${esc(left[0])}</span>`) : (done.filter((x) => x !== "manual").length >= today.length ? `Done for today (${today.length}/${today.length})` : `Next post tomorrow`);
       const modeText = t.mode === "fixed" ? `Posting ${P.perDay}× a day at fixed times` : t.mode === "best" ? `Best time${P.perDay > 1 ? "s" : ""}: <b>${[].concat(t.best || []).map(esc).join(", ")}</b> · ${P.perDay}× a day · re-tests every ${c.exploreEvery}th day` : `Testing ${P.times.length} times · ${P.perDay}× a day · ${P.samples} posts per time · median Instagram views at 24 h`;
       const rows = c.slots.map((s) => { const v = t.summary?.[s] || {}; const isBest = [].concat(t.best || []).includes(s); return `<span class="slot${isBest ? " best" : ""}${today.includes(s) ? " today" : ""}${done.includes(s) ? " done" : ""}" title="${today.includes(s) ? (done.includes(s) ? "Posted today" : "Posting today") : ""} · ${v.n || 0} posts measured">${s}<b>${t.mode === "fixed" ? (done.includes(s) ? "✓" : today.includes(s) ? "today" : "") : fmt(v.median)}</b>${t.mode === "fixed" ? "" : `<i>${v.n || 0}/${P.samples}</i>`}</span>`; }).join("");
       const ago = (iso) => { const m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 60 ? `${m} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} d ago`; };
@@ -541,8 +541,51 @@
     else stopAuto(t.dataset.cloudAutostop);
   }, true);
 
+  // ---------- 📊 Limits ----------
+  const bar = (used, limit, label, note = "") => {
+    const pct = limit ? Math.min(100, Math.round((used / limit) * 100)) : 0;
+    const cls = pct >= 90 ? "hot" : pct >= 70 ? "warm" : "";
+    return `<div class="lim-row"><div class="lim-top"><span>${label}</span><b>${limit ? `${fmt(limit - used)} left` : "Unlimited"}</b></div>
+      ${limit ? `<div class="lim-bar ${cls}"><i style="width:${pct}%"></i></div>` : ""}
+      <div class="muted small">${limit ? `${fmt(used)} of ${fmt(limit)} used` : `${fmt(used)} used`}${note ? ` · ${note}` : ""}</div></div>`;
+  };
+  const when = (iso) => { if (!iso) return ""; const ms = Date.parse(iso) - Date.now(); const h = Math.round(Math.abs(ms) / 36e5); return ms > 0 ? (h < 1 ? "in under an hour" : h < 48 ? `in ${h} h` : `in ${Math.round(h / 24)} days`) : (h < 1 ? "just now" : h < 48 ? `${h} h ago` : `${Math.round(h / 24)} days ago`); };
+  const openLimits = async () => {
+    const s = await loadState().catch(() => cache.state);
+    const L = s?.limits;
+    const card = (title, body) => `<section class="lim-card"><h3>${title}</h3>${body}</section>`;
+    const err = (x) => x?.error ? `<div class="bad-t small">Couldn't read: ${esc(x.error)}</div>` : "";
+    let html = "";
+    if (!L) html = `<div class="muted">The limits are read every time the dashboard data rebuilds (after each make, post or stats run). Check back in a few minutes.</div>`;
+    else {
+      const g = L.github || {};
+      html += card("GitHub", err(g) + (g.error ? "" :
+        bar(g.minutesUsed || 0, g.minutesLimit, "Actions minutes this month", g.public ? "free and unlimited for a public repo" : "") +
+        bar(g.cacheMB || 0, g.cacheLimitMB, "Build cache (MB)", "old caches are removed automatically") +
+        bar(g.repoMB || 0, g.repoSoftLimitMB, "Repo size (MB)", "GitHub asks to stay under about 1 GB") +
+        `<div class="lim-row"><div class="lim-top"><span>Videos stored</span><b>${fmt(g.videos)} · ${fmt(g.videosMB)} MB</b></div><div class="muted small">On the "videos" release, no total limit (2 GB per file)</div></div>` +
+        `<div class="lim-row"><div class="lim-top"><span>Runs this month</span><b>${fmt(g.runs)}</b></div><div class="muted small">${Object.entries(g.byWorkflow || {}).map(([k, v]) => `${esc(k)}: ${v.runs} (${v.minutes} min${v.failed ? `, ${v.failed} failed` : ""})`).join(" · ")}</div></div>` +
+        `<div class="muted small">Each run can last up to ${g.maxJobHours} h; up to ${g.concurrentJobs} run at once.</div>`));
+      const c = L.claude || {};
+      const rl = c.rateLimit;
+      const rlText = rl ? `${rl.status === "allowed" ? "✅ Within the plan limit" : rl.status === "allowed_warning" ? "⚠️ Close to the plan limit" : "⛔ Plan limit reached"}${rl.rateLimitType ? ` (${esc(String(rl.rateLimitType).replace(/_/g, " "))})` : ""}${rl.utilization != null ? ` · ${Math.round(rl.utilization * 100)}% used` : ""}${rl.resetsAt ? ` · resets ${when(new Date(rl.resetsAt * (rl.resetsAt < 1e12 ? 1000 : 1)).toISOString())}` : ""}` : "No limit warnings from Claude so far.";
+      const win = (w, label) => `<div class="lim-row"><div class="lim-top"><span>${label}</span><b>${fmt(w?.runs || 0)} runs</b></div><div class="muted small">${fmt(w?.minutes || 0)} min of Claude time · ${fmt(w?.tokens || 0)} tokens${w?.apiValueUsd ? ` · worth $${w.apiValueUsd} at API prices (included in your plan)` : ""}</div></div>`;
+      html += card("Claude (your plan)", err(c) + (c.error ? "" : `<div class="lim-row"><div class="lim-top"><span>Plan limit</span></div><div class="small">${rlText}</div>${c.rateLimitAt ? `<div class="muted small">Checked ${when(c.rateLimitAt)}</div>` : ""}</div>` +
+        win(c.last5h, "Last 5 hours") + win(c.today, "Last 24 hours") + win(c.week, "Last 7 days") +
+        (c.limitHits?.length ? `<div class="bad-t small">Recent limit stops: ${c.limitHits.map((h) => `${esc(h.page)} ${when(h.at)}`).join(", ")}</div>` : "") +
+        `<div class="muted small">Claude's plan resets every 5 hours plus a weekly cap. Runs are never paused by the dashboard: if a limit is hit, that run fails and the next one tries again.</div>`));
+      html += card("Instagram", (L.instagram || []).map((a) => a.error ? `<div class="lim-row"><b>@${esc(a.handle)}</b>${err(a)}</div>` : bar(a.used || 0, a.limit || 50, `@${esc(a.handle)} posts`, `per ${a.windowHours || 24} h`)).join("") || `<div class="muted small">No accounts.</div>`);
+      html += card("YouTube", (L.youtube || []).map((p) => bar(p.unitsUsed, p.unitsLimit, `Upload quota · ${p.accounts.map((h) => esc(h)).join(", ")}`, `about ${p.uploadsLeft} more uploads today · resets ${esc(p.resets)}`)).join("") || `<div class="muted small">No accounts.</div>`);
+      html += card("ElevenLabs (voices)", (L.elevenlabs || []).map((e) => e.error ? `<div class="lim-row"><b>${e.pages.map(esc).join(", ")}</b>${err(e)}</div>` : bar(e.used || 0, e.limit || 0, `${e.pages.map(esc).join(", ")}${e.tier ? ` · ${esc(e.tier)}` : ""}`, `characters${e.resetsAt ? ` · resets ${when(e.resetsAt)}` : ""}`)).join("") || `<div class="muted small">No ElevenLabs keys found.</div>`);
+      html += `<div class="muted small" style="text-align:center">Updated ${when(L.at)} · nothing is stopped automatically when a limit runs out</div>`;
+    }
+    modal("cloudLimits", `<form method="dialog" class="sheet"><div class="cp-head"><b>📊 Limits</b><button class="btn ghost" value="close" title="Close">✕</button></div><div class="mbody lim">${html}</div></form>`).classList.add("sheet-dlg");
+  };
+  window.cloudLimits = openLimits;
+
   // Header: Settings instead of the Mac-only Accounts button; refresh data every 30 s without reloading.
   document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("cloudLimitsBtn")?.addEventListener("click", openLimits);
     const btn = document.getElementById("cloudSettingsBtn");
     if (btn) btn.onclick = () => openSettings();
     // Opening the portal needs the password (once per device if "Remember" is ticked).

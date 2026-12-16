@@ -56,3 +56,14 @@ body.gated { overflow: hidden; }
 .ps-t input { border: 0; background: transparent; font: inherit; color: inherit; }
 .ps-t .x { border: 0; background: none; cursor: pointer; color: var(--muted, #888); }
 #cloudPosting select, #cloudAuto input, #cloudPosting input[type=number] { padding: 10px; border-radius: 10px; border: 1px solid var(--line, #ddd); font: inherit; background: transparent; color: inherit; width: 100%; }
+/* Limits screen */
+.lim { display: grid; gap: 14px; }
+.lim-card { border: 1px solid var(--line, #e3e3de); border-radius: 16px; padding: 14px 16px; display: grid; gap: 12px; background: var(--surface, #fff); }
+.lim-card h3 { margin: 0; font-size: 16px; }
+.lim-row { display: grid; gap: 5px; }
+.lim-top { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; }
+.lim-bar { height: 8px; border-radius: 99px; background: color-mix(in srgb, var(--text, #222) 10%, transparent); overflow: hidden; }
+.lim-bar i { display: block; height: 100%; border-radius: inherit; background: #2f9e44; }
+.lim-bar.warm i { background: #f08c00; }
+.lim-bar.hot i { background: #e03131; }
+dialog.sheet-dlg { width: min(640px, 100vw); max-height: 92vh; }

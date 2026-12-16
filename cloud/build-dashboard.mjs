@@ -44,7 +44,7 @@ app = patch(app, "chatUi.timer = setTimeout(loadChat, 1200);", "chatUi.timer = s
 let html = fs.readFileSync(path.join(SRC, "index.html"), "utf8");
 html = patch(html, 'href="/styles.css"', 'href="styles.css"><link rel="stylesheet" href="cloud.css"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0d0f14"', "css");
 html = patch(html, '<script src="/app.js"></script>', '<script src="cloud-shim.js"></script>\n  <script src="app.js"></script>', "scripts");
-html = patch(html, '<button class="btn" id="connectBtn">', '<button class="btn" data-chat="__project" title="Chat with Claude about the whole project">💬 Chat</button>\n    <button class="btn" id="cloudSettingsBtn" title="Password and lock">⚙ Settings</button>\n    <button class="btn" id="connectBtn">', "settings + main chat buttons");
+html = patch(html, '<button class="btn" id="connectBtn">', '<button class="btn" data-chat="__project" title="Chat with Claude about the whole project">💬 Chat</button>\n    <button class="btn" id="cloudLimitsBtn" title="What is used and left on GitHub, Claude, Instagram, YouTube and ElevenLabs">📊 Limits</button>\n    <button class="btn" id="cloudSettingsBtn" title="Password and lock">⚙ Settings</button>\n    <button class="btn" id="connectBtn">', "settings + main chat buttons");
 html = patch(html, "<title>Reels Hub</title>", "<title>Reels Hub</title>", "title");
 
 // Version stamps, so phones load the new files right after an update instead of a cached copy.

@@ -67,7 +67,11 @@ await new Promise((resolve) => {
         if (c.type === "text" && c.text.trim()) texts.push(c.text.trim());
         if (c.type === "tool_use") { const s = describe(c); if (turn.steps.at(-1) !== s) { turn.steps.push(s); console.log("•", s); } }
       }
+      if (ev.type === "rate_limit_event" || ev.rate_limit_info) turn.claude = { ...(turn.claude || {}), rateLimit: ev.rate_limit_info || ev };
       if (ev.type === "result") {
+        const u = ev.usage || {};
+        turn.claude = { ...(turn.claude || {}), at: new Date().toISOString(), minutes: Math.round((ev.duration_ms || 0) / 6000) / 10, turns: ev.num_turns || 0,
+          tokens: (u.input_tokens || 0) + (u.output_tokens || 0) + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0), outputTokens: u.output_tokens || 0, costUsd: ev.total_cost_usd || null };
         if (ev.is_error) turn.error = String(ev.result || ev.subtype || "Claude stopped with an error.").slice(0, 400);
         else if (ev.result) texts.push(String(ev.result).trim());
       }

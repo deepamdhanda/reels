@@ -15,6 +15,9 @@ const tmp = process.env.RUNNER_TEMP || "/tmp";
 const idFile = path.join(tmp, "reel-id");
 const stageFile = path.join(tmp, "stage");
 const setStage = (s) => fs.writeFileSync(stageFile, s);
+// Claude's usage for this run (tokens, time, plan limit status), saved with the run for the Limits screen.
+const claudeFile = path.join(tmp, "claude-usage.json");
+const claudeInfo = {};
 
 const TOOLS = ["Read", "Write", "Edit", "MultiEdit", "Glob", "Grep", "WebSearch", "WebFetch", "TodoWrite", "Skill",
   "Bash(npm run:*)", "Bash(npm install:*)", "Bash(node:*)", "Bash(npx remotion:*)", "Bash(ffmpeg:*)", "Bash(ffprobe:*)",
@@ -69,11 +72,17 @@ const write = async () => {
       let ev; try { ev = JSON.parse(line); } catch { continue; }
       if (ev.type === "assistant") for (const c of ev.message?.content || []) { if (c.type === "tool_use") { const d = describe(c); if (d) console.log(d); } }
       if (ev.type === "result") result = ev;
+      if (ev.type === "rate_limit_event" || ev.rate_limit_info) claudeInfo.rateLimit = ev.rate_limit_info || ev;
     }
   });
   const code = await new Promise((res) => proc.on("close", res));
   log.end();
   const text = String(result?.result || "");
+  const u = result?.usage || {};
+  Object.assign(claudeInfo, { at: new Date().toISOString(), minutes: Math.round((result?.duration_ms || 0) / 6000) / 10, turns: result?.num_turns || 0,
+    tokens: (u.input_tokens || 0) + (u.output_tokens || 0) + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0), outputTokens: u.output_tokens || 0,
+    costUsd: result?.total_cost_usd || null, limited: /limit|usage/i.test(result?.is_error ? text : "") || undefined });
+  fs.writeFileSync(claudeFile, JSON.stringify(claudeInfo));
   if (result) console.log(`\nClaude finished in ${Math.round((result.duration_ms || 0) / 60000)} min, ${result.num_turns} turns.\n${text.slice(-600)}`);
   const failed = text.match(/FAILED\s+(.+)/)?.[1];
   if (failed) throw new Error(`Claude stopped: ${failed}`);
@@ -126,7 +135,8 @@ const record = () => {
   // Auto make progress, shown on the dashboard.
   const left = Number(process.env.AUTO_LEFT || 1), total = Number(process.env.AUTO_TOTAL || 1);
   db.auto = total > 1 && left > 1 && status !== "cancelled" ? { total, done: total - left + 1, at: new Date().toISOString() } : null;
-  addRun(db, { kind: "make", ok: status === "success", reelId: id, error: status === "success" ? null : status === "cancelled" ? "Cancelled" : `Failed while: ${label}. Open the run for details.` });
+  let claude = null; try { claude = JSON.parse(fs.readFileSync(claudeFile, "utf8")); } catch {}
+  addRun(db, { kind: "make", ok: status === "success", reelId: id, claude, error: status === "success" ? null : status === "cancelled" ? "Cancelled" : `Failed while: ${label}. Open the run for details.` });
   saveMake(folder, db);
 };
 

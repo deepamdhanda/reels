@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: dashboard
@@ -43,6 +44,14 @@ jobs:
       - name: Build the dashboard data
         run: |
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.analytics }}" = "true" ]; then node cloud/snapshot.mjs --analytics; else node cloud/snapshot.mjs; fi
+      - name: Read the limits (GitHub, Claude, Instagram, YouTube, ElevenLabs)
+        continue-on-error: true
+        run: node cloud/limits.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ENV_GEETA: ${{ secrets.ENV_GEETA }}
+          ENV_GYAAN: ${{ secrets.ENV_GYAAN }}
+          ENV_TOONGAPPE: ${{ secrets.ENV_TOONGAPPE }}
       - name: Save to the repo
         if: always()
         run: |
@@ -50,3 +59,6 @@ jobs:
           bash cloud/save.sh "Dashboard update" db/state.json reels-hub/data/analytics.json
         env:
           ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}
+          ENV_GEETA: ${{ secrets.ENV_GEETA }}
+          ENV_GYAAN: ${{ secrets.ENV_GYAAN }}
+          ENV_TOONGAPPE: ${{ secrets.ENV_TOONGAPPE }}
