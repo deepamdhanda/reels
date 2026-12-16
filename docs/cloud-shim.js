@@ -192,7 +192,7 @@
     const r = await gh(`/actions/runs?per_page=25`);
     const runs = r.workflow_runs || [];
     // Jobs (one per page) for running make runs and the last few finished ones.
-    const makes = runs.filter((x) => x.name === "Make reels").slice(0, 6);
+    const makes = runs.filter((x) => x.name.startsWith("Make reels")).slice(0, 6);
     await Promise.all(makes.map(async (run) => {
       const hit = cache.jobs.get(run.id);
       if (hit && run.status === "completed" && hit.done) return;
@@ -208,7 +208,7 @@
     "Render and check the video": ["Rendering the video", ["Researching the topic", "Writing the script", "Recording the voiceover", "Syncing captions to the voice", "Building the scenes"]],
     "Store the video and queue it": ["Self-checking the video", ["Researching the topic", "Writing the script", "Recording the voiceover", "Syncing captions to the voice", "Building the scenes", "Rendering the video", "Writing the caption and hashtags"]],
   };
-  const makeJobs = (runs) => runs.filter((x) => x.name === "Make reels").flatMap((run) => (cache.jobs.get(run.id)?.jobs || []).filter((j) => j.name && j.name !== "pages").map((j) => ({ run, job: j })));
+  const makeJobs = (runs) => runs.filter((x) => x.name.startsWith("Make reels")).flatMap((run) => (cache.jobs.get(run.id)?.jobs || []).filter((j) => j.name && j.name !== "pages").map((j) => ({ run, job: j })));
   const jobStep = (j) => (j.steps || []).find((s) => s.status === "in_progress")?.name || (j.status === "queued" ? "Waiting for a machine" : "Setting up the machine");
 
   const withLive = async () => {
@@ -243,7 +243,7 @@
         step: state === "running" ? (STEP[jobStep(job)]?.[0] || "Setting up the machine") : state === "failed" ? (rec?.error || "Failed. Open the run on GitHub for details.") : state === "done" ? `Made ${rec?.reelId || "a reel"}` : "Cancelled",
         startedAt: Date.parse(job.started_at || run.run_started_at), endedAt: job.completed_at ? Date.parse(job.completed_at) : null, lastActivity: Date.now() });
     }
-    for (const run of runs.filter((r) => r.name === "Post reels" && r.status !== "completed")) out.push({ key: `post-${run.id}`, id: String(run.id), kind: "post", folder: "all pages", title: "Posting what's due", state: "running", step: "Uploading", startedAt: Date.parse(run.run_started_at), live: true });
+    for (const run of runs.filter((r) => r.name.startsWith("Post reels") && r.status !== "completed")) out.push({ key: `post-${run.id}`, id: String(run.id), kind: "post", folder: "all pages", title: "Posting what's due", state: "running", step: "Uploading", startedAt: Date.parse(run.run_started_at), live: true });
     for (const f of s.folders) for (const p of f.cloud?.posts || []) for (const r of p.results || []) {
       out.push({ key: `post-${p.id}-${r.account}`, id: `${p.id}-${r.account}`, kind: "post", folder: f.name, title: p.title, account: r.handle, platform: r.platform, live: true,
         state: r.permalink ? "done" : "failed", step: r.permalink ? `Published: ${r.permalink}` : r.error, permalink: r.permalink, startedAt: Date.parse(p.postedAt), endedAt: Date.parse(r.at || p.postedAt) });
@@ -586,6 +586,27 @@
   // Header: Settings instead of the Mac-only Accounts button; refresh data every 30 s without reloading.
   document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("cloudLimitsBtn")?.addEventListener("click", openLimits);
+    // iPhone: a bottom tab bar (Home, Chat, Tasks, Limits, Settings).
+    const bar = document.createElement("nav");
+    bar.className = "tabbar";
+    bar.innerHTML = [["home", "🏠", "Home"], ["chat", "💬", "Chat"], ["tasks", "📋", "Tasks"], ["limits", "📊", "Limits"], ["settings", "⚙️", "Settings"]]
+      .map(([k, ic, t]) => `<button data-tab="${k}"${k === "home" ? ' class="on"' : ""}><span class="ic">${ic}</span>${t}</button>`).join("");
+    document.body.append(bar);
+    const mark = (k) => bar.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.tab === k));
+    const closeAll = () => { window.closeChat?.(); if (document.body.classList.contains("tasks-on")) document.getElementById("tasksBtn")?.click(); document.querySelectorAll("dialog[open]").forEach((d) => d.close()); };
+    bar.addEventListener("click", (e) => {
+      const k = e.target.closest("[data-tab]")?.dataset.tab;
+      if (!k) return;
+      closeAll(); mark(k);
+      if (k === "chat") window.openChat?.((() => { const cur = typeof ui !== "undefined" ? ui.folder : null; return cache.state?.folders.some((f) => f.name === cur) ? cur : "__project"; })());
+      if (k === "tasks") document.getElementById("tasksBtn")?.click();
+      if (k === "limits") openLimits();
+      if (k === "settings") openSettings();
+      if (k === "home") window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    document.addEventListener("close", () => { if (!document.querySelector("dialog[open]") && !document.body.classList.contains("chat-on") && !document.body.classList.contains("tasks-on")) mark("home"); }, true);
+    // Badge: how many runs are going right now.
+    setInterval(() => { const n = document.querySelector("#tasksBtn .tbadge.run")?.textContent.match(/\d+/)?.[0]; const t = bar.querySelector('[data-tab="tasks"]'); t.querySelector(".badge")?.remove(); if (n && +n) t.insertAdjacentHTML("beforeend", `<span class="badge">${n}</span>`); }, 3000);
     const btn = document.getElementById("cloudSettingsBtn");
     if (btn) btn.onclick = () => openSettings();
     // Opening the portal needs the password (once per device if "Remember" is ticked).

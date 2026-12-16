@@ -32,7 +32,7 @@ const github = await safe(async () => {
   }
   const mins = (x) => (x.run_started_at && x.updated_at ? Math.max(0, (Date.parse(x.updated_at) - Date.parse(x.run_started_at)) / 60000) : 0);
   const byWorkflow = {};
-  for (const x of runs) { const w = (byWorkflow[x.name] ||= { runs: 0, minutes: 0, failed: 0 }); w.runs++; w.minutes += mins(x); if (x.conclusion === "failure") w.failed++; }
+  for (const x of runs) { const w = (byWorkflow[x.name.replace(/^Chat .*/, "Chat").replace(/^Make reels .*/, "Make reels")] ||= { runs: 0, minutes: 0, failed: 0 }); w.runs++; w.minutes += mins(x); if (x.conclusion === "failure") w.failed++; }
   for (const w of Object.values(byWorkflow)) w.minutes = Math.round(w.minutes);
   const cache = await gh(`/repos/${repo}/actions/cache/usage`).catch(() => ({}));
   const rel = await gh(`/repos/${repo}/releases/tags/videos`).catch(() => ({ assets: [] }));

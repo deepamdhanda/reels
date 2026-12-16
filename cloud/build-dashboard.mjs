@@ -46,6 +46,8 @@ html = patch(html, 'href="/styles.css"', 'href="styles.css"><link rel="styleshee
 html = patch(html, '<script src="/app.js"></script>', '<script src="cloud-shim.js"></script>\n  <script src="app.js"></script>', "scripts");
 html = patch(html, '<button class="btn" id="connectBtn">', '<button class="btn" data-chat="__project" title="Chat with Claude about the whole project">💬 Chat</button>\n    <button class="btn" id="cloudLimitsBtn" title="What is used and left on GitHub, Claude, Instagram, YouTube and ElevenLabs">📊 Limits</button>\n    <button class="btn" id="cloudSettingsBtn" title="Password and lock">⚙ Settings</button>\n    <button class="btn" id="connectBtn">', "settings + main chat buttons");
 html = patch(html, "<title>Reels Hub</title>", "<title>Reels Hub</title>", "title");
+html = patch(html, '<meta name="viewport" content="width=device-width, initial-scale=1">', '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n  <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">\n  <meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Reels Hub">\n  <link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">\n  <meta name="color-scheme" content="light dark">', "iPhone app meta");
+html = patch(html, '<meta name="theme-color" content="#0d0f14"', '<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1b1a" media="(prefers-color-scheme: dark)"', "theme colour");
 
 // Version stamps, so phones load the new files right after an update instead of a cached copy.
 const crypto = await import("node:crypto");
