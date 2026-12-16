@@ -225,7 +225,7 @@
       }
       const last = f.cloud?.lastMake;
       const age = last ? Date.now() - Date.parse(last.at) : Infinity;
-      if (last && !last.ok && age < 24 * 3600e3) f.making = { id: last.runUrl || "x", state: "failed", step: last.error, startedAt: Date.parse(last.at), endedAt: Date.parse(last.at), stages: [] };
+      if (last && !last.ok && last.error !== "Cancelled" && age < 24 * 3600e3) f.making = { id: last.runUrl || "x", state: "failed", step: last.error, startedAt: Date.parse(last.at), endedAt: Date.parse(last.at), stages: [] };
       else if (last?.ok && age < 3 * 3600e3) f.making = { id: last.runUrl || "x", state: "done", reelId: last.reelId, startedAt: Date.parse(last.at) - 20 * 60e3, endedAt: Date.parse(last.at) };
     }
     return s;
@@ -417,7 +417,10 @@
   // ---------- extras drawn into Reels Hub's page ----------
   const fmt = (n) => (n == null ? "–" : n >= 1000 ? `${(n / 1000).toFixed(1)}K` : String(Math.round(n)));
   window.cloudPic = (f, accounts) => {
-    const a = (accounts || cache.state?.accounts || []).find((x) => x.homeFolder === f.name || (f.defaultAccounts || []).includes(x.key) && x.platform === "instagram");
+    // YouTube's picture links last; Instagram's expire after a few days, so they're the fallback.
+    const all = accounts || cache.state?.accounts || [];
+    const mine = all.filter((x) => x.homeFolder === f.name || (f.defaultAccounts || []).includes(x.key));
+    const a = mine.find((x) => x.platform === "youtube" && x.profile?.picture) || mine.find((x) => x.profile?.picture);
     return a?.profile?.picture || "";
   };
   // Reels made on the Mac have no video file on GitHub: play the posted copy instead (YouTube first, then Instagram).
