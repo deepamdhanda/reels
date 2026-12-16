@@ -33,6 +33,12 @@ html = patch(html, '<script src="/app.js"></script>', '<script src="cloud-shim.j
 html = patch(html, '<button class="btn" id="connectBtn">', '<button class="btn" id="cloudSettingsBtn" title="Repo and access token">⚙ Settings</button>\n    <button class="btn" id="connectBtn">', "settings button");
 html = patch(html, "<title>Reels Hub</title>", "<title>Reels Hub</title>", "title");
 
+// Version stamps, so phones load the new files right after an update instead of a cached copy.
+const crypto = await import("node:crypto");
+const stamp = (text) => crypto.createHash("sha1").update(text).digest("hex").slice(0, 8);
+const files = { "app.js": app, "styles.css": fs.readFileSync(path.join(SRC, "styles.css"), "utf8"), "cloud-shim.js": fs.readFileSync(path.join(OUT, "cloud-shim.js"), "utf8"), "cloud.css": fs.readFileSync(path.join(OUT, "cloud.css"), "utf8") };
+for (const [name, text] of Object.entries(files)) html = patch(html, `"${name}"`, `"${name}?v=${stamp(text)}"`, `stamp ${name}`);
+
 fs.mkdirSync(OUT, { recursive: true });
 for (const f of ["style.css"]) fs.rmSync(path.join(OUT, f), { force: true }); // the first, simpler dashboard
 fs.writeFileSync(path.join(OUT, "app.js"), app);
