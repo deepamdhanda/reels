@@ -146,3 +146,7 @@ body { -webkit-tap-highlight-color: transparent; }
 .refresh-btn.spin-on span { display: inline-block; animation: rspin .8s linear infinite; }
 @keyframes rspin { to { transform: rotate(360deg); } }
 @media (min-width: 761px) { .refresh-btn { order: 99; } }
+
+/* Deep analytics shortcut, fixed at the bottom */
+#deepBtn { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 40; box-shadow: 0 4px 14px rgba(0,0,0,.25); border-radius: 999px; padding: 10px 18px; }
+body.chat-on #deepBtn { display: none; }
