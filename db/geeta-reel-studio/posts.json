@@ -31,10 +31,83 @@
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q"
       ],
       "note": "Posted from the Mac before the move"
+    },
+    {
+      "id": "d9v2-mahabaho-3-43",
+      "title": "Day 9 · Verse 2",
+      "caption": "Arjun se pehle, Krishna ne yeh yog kise sikhaya tha?\nA) Surya\nB) Bhishma\nC) Vidur\nComment mein guess karo 👇 Jawab kal!\n\nKrishna ne Arjun ko kya bulaya? Partha, Mahabaho ya Kaunteya? 3 second mein guess kiya?\n\nDay 9 · Verse 2 | Gita 3.43, Shri Krishna to Arjun (adhyay 3 ka aakhri shlok):\n\"jahi śatruṁ mahā-bāho kāma-rūpaṁ durāsadam\"\nHe Mahabaho (taqatvar baahon wale), kaam, yaani ichha roopi is shatru ko maaro, jise jeetna kathin hai.\n\nKal ka jawab: B, kathin. Jinhone sahi bataya, shukriya!\n\nKathin hai. Par Krishna yeh ladaai Arjun ko hi saunpte hain.\n\nUs dost ko bhejo jo har ichha ke aage haar jaata hai 😄\n\n@VasudevKiGita follow karo. Roz ek shlok, roz ek reel.\n\n#bhagavadgita #geeta #krishna #arjun #gitaquiz #selfcontrol #mahabharata #genz",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/geeta-reel-studio--d9v2-mahabaho-3-43.mp4",
+      "asset": "geeta-reel-studio--d9v2-mahabaho-3-43.mp4",
+      "madeAt": "2026-12-16T18:38:24.626Z",
+      "date": "2026-12-17",
+      "slot": "manual",
+      "onTime": false,
+      "postedAt": "2026-12-16T19:05:22.857Z",
+      "results": [
+        {
+          "account": "instagram:vasudevkigita",
+          "platform": "instagram",
+          "handle": "vasudevkigita",
+          "tries": 1,
+          "at": "2026-12-16T19:05:23.302Z",
+          "permalink": "https://www.instagram.com/reel/DhBUFTatF5H/",
+          "error": null
+        },
+        {
+          "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+          "platform": "youtube",
+          "handle": "vasudekigita",
+          "tries": 1,
+          "at": "2026-12-16T19:06:27.742Z",
+          "permalink": "https://www.youtube.com/shorts/TPW87YP9xJg",
+          "error": null
+        }
+      ],
+      "views": {},
+      "accounts": [
+        "instagram:vasudevkigita",
+        "youtube:UC95U_mv1DdhhzgBW4JN5k2Q"
+      ]
     }
   ],
-  "runs": [],
+  "runs": [
+    {
+      "at": "2026-12-16T19:06:29.734Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/49879879081",
+      "kind": "post",
+      "date": "2026-12-17",
+      "slot": "manual",
+      "reelId": "d9v2-mahabaho-3-43",
+      "ok": true,
+      "error": null
+    }
+  ],
   "timing": {
-    "plan": {}
-  }
+    "plan": {
+      "2026-12-17": [
+        "08:00"
+      ]
+    },
+    "summary": {
+      "08:00": {
+        "n": 0,
+        "median": null
+      },
+      "12:30": {
+        "n": 0,
+        "median": null
+      },
+      "18:00": {
+        "n": 0,
+        "median": null
+      },
+      "21:00": {
+        "n": 0,
+        "median": null
+      }
+    },
+    "best": null,
+    "mode": "testing"
+  },
+  "updatedAt": "2026-12-16T19:06:29.734Z"
 }
