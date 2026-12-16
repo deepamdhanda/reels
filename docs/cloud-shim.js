@@ -352,9 +352,18 @@
       const posted = f.reels.some((r) => r.posts.some((p) => p.at && p.at.slice(0, 10) === cache.state?.cloud?.today));
       const next = posted ? "Posted today" : c.queue.length ? `Next post today at <b>${esc(t.today || "the chosen time")}</b> (${c.queue.length} ready)` : `<span class="bad-t">Nothing ready to post today</span>`;
       const rows = c.slots.map((s) => { const v = t.summary?.[s] || {}; return `<span class="slot${t.best === s ? " best" : ""}${t.today === s ? " today" : ""}" title="${v.n || 0} posts measured">${s}<b>${fmt(v.median)}</b><i>${v.n || 0}/${c.samplesPerSlot}</i></span>`; }).join("");
+      // The queue, in posting order: one reel a day per page.
+      const ago = (iso) => { const m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 60 ? `${m} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} d ago`; };
+      const dayName = (n) => n === 0 ? "Today" : n === 1 ? "Tomorrow" : new Date(Date.now() + n * 864e5).toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" });
+      const when = (i) => { const n = i + (posted ? 1 : 0); return n === 0 ? `Today at ${esc(t.today || "the chosen time")}` : `${dayName(n)}${t.mode === "best" ? ` at ${esc(t.best)}` : " · time picked that day"}`; };
+      const queue = c.queue.length ? `<div class="cq">${c.queue.map((q, i) => `<button class="cq-item" data-open="${esc(f.name)}|${esc(q.id)}">
+          <span class="cq-n">${i + 1}</span>${q.thumbUrl ? `<img src="${esc(q.thumbUrl)}" alt="" loading="lazy">` : ""}
+          <span class="cq-txt"><b>${esc(q.title)}</b><span class="muted small">${esc(q.id)}${q.seconds ? ` · ${q.seconds}s` : ""} · made ${ago(q.madeAt)}</span><span class="cq-when">📅 ${when(i)}</span></span></button>`).join("")}</div>`
+        : `<div class="muted small">Queue is empty. The next reel is made at 01:00, or press ⚡ Make next.</div>`;
       return `<div class="ct-row">${folders.length > 1 && !one ? `<b class="ct-name">${esc(f.name)}</b>` : ""}<span>⏰ ${next}</span>
         <span class="muted small">${t.mode === "best" ? `Best time: <b>${esc(t.best)}</b> (re-tests every ${c.exploreEvery}th day)` : "Testing post times · median Instagram views at 24 h"}</span>
-        <span class="slots">${rows}</span></div>`;
+        <span class="slots">${rows}</span>
+        <div class="cq-wrap"><div class="cq-head">📦 Queue <span class="muted">${c.queue.length}</span></div>${queue}</div></div>`;
     }).join("")}</div>`;
   };
 

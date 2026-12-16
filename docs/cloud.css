@@ -34,3 +34,14 @@ body.gated { overflow: hidden; }
 .gate-steps { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
 .gate-err { color: #e03131; font-size: 14px; min-height: 1em; }
 .gate-card .link { background: none; border: 0; color: var(--muted, #777); text-decoration: underline; cursor: pointer; justify-self: center; }
+/* Queue list in each folder's header */
+.cq-wrap { flex-basis: 100%; display: grid; gap: 8px; margin-top: 4px; }
+.cq-head { font-weight: 600; font-size: 14px; }
+.cq { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; }
+.cq-item { display: flex; gap: 10px; align-items: center; text-align: left; padding: 8px; border: 1px solid var(--line, #e3e3de); border-radius: 12px; background: var(--surface, #fff); color: inherit; font: inherit; cursor: pointer; }
+.cq-item:hover { border-color: var(--accent, #d6466a); }
+.cq-item img { width: 40px; height: 71px; object-fit: cover; border-radius: 6px; flex: none; background: #000; }
+.cq-n { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; flex: none; font-size: 12px; font-weight: 700; background: var(--accent, #d6466a); color: #fff; }
+.cq-txt { display: grid; gap: 2px; min-width: 0; }
+.cq-txt b, .cq-txt .muted { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cq-when { font-size: 12px; }

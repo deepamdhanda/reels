@@ -27,6 +27,9 @@ app = patch(app, ': `<div class="thumb"><div class="none">Not rendered yet${retr
 app = patch(app, 'history.replaceState(null, "", "/")', 'history.replaceState(null, "", location.pathname)', "history path");
 app = patch(app, "Takes about 10–20 min; you'll get a notification.", "Takes about 20–40 min on GitHub; follow it in Tasks.", "make toast");
 
+app = patch(app, '["folder", "Default order"], ', '["folder", "Default order"], ["made", "Generated first"], ', "sort: generated first");
+app = patch(app, '    case "recent": return lastPosted(r);', '    case "made": return r.madeAt ? Date.parse(r.madeAt) : 0;\n    case "recent": return lastPosted(r);', "sort value: generated first");
+
 let html = fs.readFileSync(path.join(SRC, "index.html"), "utf8");
 html = patch(html, 'href="/styles.css"', 'href="styles.css"><link rel="stylesheet" href="cloud.css"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0d0f14"', "css");
 html = patch(html, '<script src="/app.js"></script>', '<script src="cloud-shim.js"></script>\n  <script src="app.js"></script>', "scripts");

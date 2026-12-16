@@ -90,7 +90,7 @@ for (const folder of Object.keys(config.pages)) {
     const before = [...db.posts].reverse().find((p) => p.id === pickReel && p.url);
     const src = queued || before;
     if (!src) { console.log(`::error::${pickReel} has no stored video on GitHub (only reels made here can be posted from here).`); process.exitCode = 1; continue; }
-    const manual = { id: pickReel, title: src.title, caption: src.caption, url: src.url, asset: src.asset, date, slot: "manual", onTime: false, postedAt: new Date().toISOString(), results: [], views: {}, accounts: pickAccounts.length ? pickAccounts : undefined };
+    const manual = { id: pickReel, title: src.title, caption: src.caption, url: src.url, asset: src.asset, madeAt: src.madeAt, date, slot: "manual", onTime: false, postedAt: new Date().toISOString(), results: [], views: {}, accounts: pickAccounts.length ? pickAccounts : undefined };
     db.posts.push(manual);
     if (queued) removeFromQueue(folder, pickReel);
     console.log(`${folder}: posting ${pickReel} by hand`);
@@ -109,7 +109,7 @@ for (const folder of Object.keys(config.pages)) {
       console.log(`::warning::${folder}: nothing in the queue to post.`);
     } else {
       const late = localMinutes() - slotMinutes(slot);
-      entry = { id: next.id, title: next.title, caption: next.caption, url: next.url, asset: next.asset, date, slot: nowFolder ? "manual" : slot, onTime: !nowFolder && late <= 75, postedAt: new Date().toISOString(), results: [], views: {} };
+      entry = { id: next.id, title: next.title, caption: next.caption, url: next.url, asset: next.asset, madeAt: next.madeAt, date, slot: nowFolder ? "manual" : slot, onTime: !nowFolder && late <= 75, postedAt: new Date().toISOString(), results: [], views: {} };
       db.posts.push(entry);
       removeFromQueue(folder, next.id);
       console.log(`${folder}: posting ${next.id} (${nowFolder ? "right now, by hand" : `slot ${slot}`})`);

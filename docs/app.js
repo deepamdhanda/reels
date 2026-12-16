@@ -13,7 +13,7 @@ const store = { get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)
 const STATUS = { posted: "Posted", ready: "Ready to post", "no-video": "Not rendered", "no-caption": "No caption", posting: "Posting…" };
 const FILTERS = [["all", "All"], ["posted", "Posted"], ["ready", "Ready to post"], ["queued", "In queue"], ["posting", "Posting now"], ["unready", "Not ready"]];
 const SORTS = [
-  ["folder", "Default order"], ["recent", "Recently posted"], ["oldest", "Oldest posted"],
+  ["folder", "Default order"], ["made", "Generated first"], ["recent", "Recently posted"], ["oldest", "Oldest posted"],
   ["views", "Most views"], ["reach", "Most reach"], ["likes", "Most likes"], ["comments", "Most comments"],
   ["shares", "Most shares"], ["saved", "Most saves"], ["watch", "Longest avg watch"], ["engagement", "Best engagement rate"],
   ["accounts", "Most accounts"], ["title", "Title A–Z"],
@@ -138,6 +138,7 @@ const firstPosted = (r) => { const t = scopedPosts(r).map((p) => (p.at ? Date.pa
 const sortValue = (r) => {
   const ps = scopedPosts(r);
   switch (ui.sort) {
+    case "made": return r.madeAt ? Date.parse(r.madeAt) : 0;
     case "recent": return lastPosted(r);
     case "oldest": return -firstPosted(r);
     case "watch": { const w = ps.filter((p) => p.metrics?.ig_reels_avg_watch_time); return w.length ? sum(w, "ig_reels_avg_watch_time") / w.length : -1; }

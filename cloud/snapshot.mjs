@@ -23,10 +23,11 @@ const state = await call("/api/state");
 
 // Covers made on the Mac (reels-hub/data/thumbs/<folder>__<id>__<time>.jpg): newest per reel.
 const thumbs = new Map();
+const renderedAt = new Map(); // when the Mac rendered each reel (from the cover's file name)
 const tdir = path.join(ROOT, "reels-hub", "data", "thumbs");
 for (const f of fs.existsSync(tdir) ? fs.readdirSync(tdir).sort() : []) {
   const m = f.match(/^(.+?)__(.+)__\d+\.jpg$/);
-  if (m) thumbs.set(`${m[1]}|${m[2]}`, raw(`reels-hub/data/thumbs/${f}`));
+  if (m) { thumbs.set(`${m[1]}|${m[2]}`, raw(`reels-hub/data/thumbs/${f}`)); renderedAt.set(`${m[1]}|${m[2]}`, +f.match(/__(\d+)\.jpg$/)[1]); }
 }
 
 const today = localDate();
@@ -44,6 +45,9 @@ for (const folder of state.folders) {
     r.hasVideo = !!r.videoUrl;
     r.thumbUrl = r.videoUrl ? r.videoUrl.replace(/\.mp4$/, ".jpg") : thumbs.get(`${folder.name}|${r.id}`) || null;
     r.queued = queue.some((q) => q.id === r.id);
+    // When the reel was made: from GitHub's records, else when the Mac rendered it, else its first post.
+    const firstPost = r.posts.map((p) => p.at).filter(Boolean).sort()[0];
+    r.madeAt = s?.madeAt || (renderedAt.has(`${folder.name}|${r.id}`) ? new Date(renderedAt.get(`${folder.name}|${r.id}`)).toISOString() : firstPost || null);
     if (r.status !== "posted") r.status = r.hasVideo ? (r.caption ? "ready" : "no-caption") : "no-video";
     r.retry = null;
     r.posting = [];
@@ -59,7 +63,7 @@ for (const folder of state.folders) {
     timing: { mode: db.timing?.mode, best: db.timing?.best, summary: db.timing?.summary || {}, today: db.timing?.plan?.[today] || null },
     samplesPerSlot: config.timing.samplesPerSlot,
     exploreEvery: config.timing.exploreEvery,
-    queue: queue.map((q) => ({ id: q.id, title: q.title, madeAt: q.madeAt })),
+    queue: queue.map((q) => ({ id: q.id, title: q.title, madeAt: q.madeAt, seconds: q.seconds, thumbUrl: q.url?.replace(/\.mp4$/, ".jpg") })),
     lastMake: make.runs.at(-1) || null,
     makeRuns: make.runs.slice(-10),
     postRuns: db.runs.slice(-10),
