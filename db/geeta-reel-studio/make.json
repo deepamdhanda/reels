@@ -103,8 +103,47 @@
         "costUsd": 0.5996807000000001
       },
       "error": null
+    },
+    {
+      "at": "2026-12-17T19:38:03.403Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50138820229",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q9-bahut-janm-4-5",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797553800,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.13,
+              "resetsAt": 1797553800,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.1,
+              "resetsAt": 1798117200,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-17T19:35:59.105Z",
+        "minutes": 4.7,
+        "turns": 33,
+        "tokens": 1341977,
+        "outputTokens": 15669,
+        "costUsd": 0.5318575
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-17T13:22:52.103Z",
+  "updatedAt": "2026-12-17T19:38:03.404Z",
   "auto": null
 }
