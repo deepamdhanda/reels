@@ -22,7 +22,7 @@
         "instagram:gyaankadhamaka": {
           "latest": 135,
           "reach": 109,
-          "at": "2026-12-17T03:45:16.129Z"
+          "at": "2026-12-17T06:45:16.974Z"
         }
       },
       "accounts": [
@@ -64,13 +64,13 @@
       ],
       "views": {
         "instagram:gyaankadhamaka": {
-          "latest": 51,
-          "reach": 8,
-          "at": "2026-12-17T03:45:16.810Z"
+          "latest": 132,
+          "reach": 105,
+          "at": "2026-12-17T06:45:17.300Z"
         },
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw": {
-          "latest": 0,
-          "at": "2026-12-17T03:45:16.955Z"
+          "latest": 51,
+          "at": "2026-12-17T06:45:17.444Z"
         }
       }
     }
@@ -114,5 +114,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-17T06:30:33.680Z"
+  "updatedAt": "2026-12-17T06:45:17.444Z"
 }

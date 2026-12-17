@@ -20,9 +20,9 @@
       ],
       "views": {
         "instagram:toongappe": {
-          "latest": 103,
+          "latest": 104,
           "reach": 96,
-          "at": "2026-12-17T03:45:17.551Z"
+          "at": "2026-12-17T06:45:17.766Z"
         }
       },
       "accounts": [
@@ -64,13 +64,13 @@
       ],
       "views": {
         "instagram:toongappe": {
-          "latest": 12,
-          "reach": 3,
-          "at": "2026-12-17T03:45:18.184Z"
+          "latest": 39,
+          "reach": 35,
+          "at": "2026-12-17T06:45:18.038Z"
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-17T03:45:18.339Z"
+          "at": "2026-12-17T06:45:18.173Z"
         }
       }
     }
@@ -114,5 +114,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-17T06:30:33.681Z"
+  "updatedAt": "2026-12-17T06:45:18.174Z"
 }
