@@ -137,8 +137,47 @@
         "costUsd": 0.7235788999999999
       },
       "error": null
+    },
+    {
+      "at": "2026-12-17T13:09:08.547Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50059136418",
+      "kind": "make",
+      "ok": true,
+      "reelId": "sonu-sher-day21",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797514200,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.43,
+              "resetsAt": 1797514200,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.01,
+              "resetsAt": 1798117200,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-17T13:07:33.680Z",
+        "minutes": 3.4,
+        "turns": 33,
+        "tokens": 1438899,
+        "outputTokens": 17299,
+        "costUsd": 0.5479207999999999
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-16T22:38:03.737Z"
+  "updatedAt": "2026-12-17T13:09:08.547Z"
 }

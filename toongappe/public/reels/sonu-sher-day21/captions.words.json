@@ -1,0 +1,392 @@
+[
+  {
+    "word": "Kya",
+    "start": 0.0,
+    "end": 0.22
+  },
+  {
+    "word": "Sonu",
+    "start": 0.22,
+    "end": 0.7
+  },
+  {
+    "word": "shahad",
+    "start": 0.7,
+    "end": 1.12
+  },
+  {
+    "word": "ka",
+    "start": 1.12,
+    "end": 1.24
+  },
+  {
+    "word": "matka",
+    "start": 1.24,
+    "end": 1.58
+  },
+  {
+    "word": "akela",
+    "start": 1.58,
+    "end": 2.04
+  },
+  {
+    "word": "kha",
+    "start": 2.04,
+    "end": 2.24
+  },
+  {
+    "word": "jaayega?",
+    "start": 2.24,
+    "end": 2.52
+  },
+  {
+    "word": "Bhaalu",
+    "start": 2.98,
+    "end": 3.44
+  },
+  {
+    "word": "Sonu",
+    "start": 3.44,
+    "end": 3.86
+  },
+  {
+    "word": "ke",
+    "start": 3.86,
+    "end": 3.98
+  },
+  {
+    "word": "liye",
+    "start": 3.98,
+    "end": 4.18
+  },
+  {
+    "word": "shahad",
+    "start": 4.18,
+    "end": 4.52
+  },
+  {
+    "word": "ka",
+    "start": 4.52,
+    "end": 4.66
+  },
+  {
+    "word": "matka",
+    "start": 4.66,
+    "end": 4.92
+  },
+  {
+    "word": "laaya!",
+    "start": 4.92,
+    "end": 5.16
+  },
+  {
+    "word": "Tabhi",
+    "start": 5.7,
+    "end": 5.9
+  },
+  {
+    "word": "nanha",
+    "start": 5.9,
+    "end": 6.22
+  },
+  {
+    "word": "Golu",
+    "start": 6.22,
+    "end": 6.52
+  },
+  {
+    "word": "bandar",
+    "start": 6.52,
+    "end": 6.78
+  },
+  {
+    "word": "kooda,",
+    "start": 6.78,
+    "end": 7.22
+  },
+  {
+    "word": "aur",
+    "start": 7.34,
+    "end": 7.64
+  },
+  {
+    "word": "chhap!",
+    "start": 7.64,
+    "end": 7.9
+  },
+  {
+    "word": "Uska",
+    "start": 8.4,
+    "end": 8.7
+  },
+  {
+    "word": "poora",
+    "start": 8.7,
+    "end": 9.06
+  },
+  {
+    "word": "haath",
+    "start": 9.06,
+    "end": 9.4
+  },
+  {
+    "word": "shahad",
+    "start": 9.4,
+    "end": 9.7
+  },
+  {
+    "word": "mein!",
+    "start": 9.7,
+    "end": 9.86
+  },
+  {
+    "word": "Haath",
+    "start": 10.5,
+    "end": 11.1
+  },
+  {
+    "word": "chipak",
+    "start": 11.1,
+    "end": 11.34
+  },
+  {
+    "word": "gaye,",
+    "start": 11.34,
+    "end": 11.74
+  },
+  {
+    "word": "poonch",
+    "start": 11.86,
+    "end": 12.16
+  },
+  {
+    "word": "bhi",
+    "start": 12.16,
+    "end": 12.24
+  },
+  {
+    "word": "chipak",
+    "start": 12.24,
+    "end": 12.46
+  },
+  {
+    "word": "gayi!",
+    "start": 12.46,
+    "end": 12.72
+  },
+  {
+    "word": "Sab",
+    "start": 13.12,
+    "end": 13.34
+  },
+  {
+    "word": "hanste",
+    "start": 13.34,
+    "end": 13.7
+  },
+  {
+    "word": "hanste",
+    "start": 13.7,
+    "end": 14.0
+  },
+  {
+    "word": "lot-pot!",
+    "start": 14.0,
+    "end": 14.5
+  },
+  {
+    "word": "Tab",
+    "start": 14.98,
+    "end": 15.1
+  },
+  {
+    "word": "Sonu",
+    "start": 15.1,
+    "end": 15.4
+  },
+  {
+    "word": "bola,",
+    "start": 15.4,
+    "end": 15.56
+  },
+  {
+    "word": "mil",
+    "start": 16.14,
+    "end": 16.32
+  },
+  {
+    "word": "baantkar",
+    "start": 16.32,
+    "end": 16.72
+  },
+  {
+    "word": "khaate",
+    "start": 16.72,
+    "end": 16.98
+  },
+  {
+    "word": "hain!",
+    "start": 16.98,
+    "end": 17.24
+  },
+  {
+    "word": "Sabko",
+    "start": 17.56,
+    "end": 18.04
+  },
+  {
+    "word": "ek",
+    "start": 18.04,
+    "end": 18.24
+  },
+  {
+    "word": "ek",
+    "start": 18.24,
+    "end": 18.42
+  },
+  {
+    "word": "boond,",
+    "start": 18.42,
+    "end": 18.72
+  },
+  {
+    "word": "sab",
+    "start": 19.02,
+    "end": 19.22
+  },
+  {
+    "word": "khush!",
+    "start": 19.22,
+    "end": 19.58
+  },
+  {
+    "word": "Kal",
+    "start": 20.08,
+    "end": 20.26
+  },
+  {
+    "word": "ka",
+    "start": 20.26,
+    "end": 20.4
+  },
+  {
+    "word": "jawab:",
+    "start": 20.4,
+    "end": 21.28
+  },
+  {
+    "word": "A,",
+    "start": 21.72,
+    "end": 21.804
+  },
+  {
+    "word": "shahad!",
+    "start": 21.804,
+    "end": 22.1
+  },
+  {
+    "word": "Shabaash!",
+    "start": 22.6,
+    "end": 23.08
+  },
+  {
+    "word": "Naksha",
+    "start": 23.08,
+    "end": 24.0
+  },
+  {
+    "word": "par",
+    "start": 24.0,
+    "end": 24.2
+  },
+  {
+    "word": "agla",
+    "start": 24.2,
+    "end": 24.52
+  },
+  {
+    "word": "nishaan!",
+    "start": 24.52,
+    "end": 24.9
+  },
+  {
+    "word": "Wahan",
+    "start": 25.32,
+    "end": 25.54
+  },
+  {
+    "word": "kaun",
+    "start": 25.54,
+    "end": 25.84
+  },
+  {
+    "word": "phansa",
+    "start": 25.84,
+    "end": 26.12
+  },
+  {
+    "word": "hai?",
+    "start": 26.12,
+    "end": 26.94
+  },
+  {
+    "word": "A,",
+    "start": 27.38,
+    "end": 27.5
+  },
+  {
+    "word": "tota.",
+    "start": 27.5,
+    "end": 27.8
+  },
+  {
+    "word": "B,",
+    "start": 28.16,
+    "end": 28.54
+  },
+  {
+    "word": "kachhua.",
+    "start": 28.92,
+    "end": 29.38
+  },
+  {
+    "word": "C,",
+    "start": 29.78,
+    "end": 30.1
+  },
+  {
+    "word": "khargosh.",
+    "start": 30.54,
+    "end": 31.0
+  },
+  {
+    "word": "Comment",
+    "start": 31.38,
+    "end": 31.7
+  },
+  {
+    "word": "karo,",
+    "start": 31.7,
+    "end": 31.92
+  },
+  {
+    "word": "jawab",
+    "start": 31.92,
+    "end": 32.46
+  },
+  {
+    "word": "kal!",
+    "start": 32.46,
+    "end": 32.68
+  },
+  {
+    "word": "Follow",
+    "start": 33.12,
+    "end": 33.4
+  },
+  {
+    "word": "karo!",
+    "start": 33.4,
+    "end": 33.64
+  }
+]
