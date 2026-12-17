@@ -25,8 +25,47 @@
       "reelId": null,
       "claude": null,
       "error": "Cancelled"
+    },
+    {
+      "at": "2026-12-17T13:07:58.103Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50059124824",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q7-uttam-rahasya-4-3",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797514200,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.41,
+              "resetsAt": 1797514200,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.01,
+              "resetsAt": 1798117200,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-17T13:06:21.760Z",
+        "minutes": 2.7,
+        "turns": 28,
+        "tokens": 1337634,
+        "outputTokens": 14465,
+        "costUsd": 0.5135795
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-16T19:34:24.863Z",
+  "updatedAt": "2026-12-17T13:07:58.104Z",
   "auto": null
 }

@@ -2,11 +2,11 @@
 
 ## Caption
 
-Arjun ko kis par sawaal uthta hai? 🤔 Comment mein guess karo 👇 Jawab kal!
+Arjun kal kis par sawaal uthayenge? 🤔 Comment mein guess karo 👇 Jawab kal!
 
-A) Surya ko yog dena
-B) Yuddh ki tithi
-C) Rath ka rang
+A) Krishna ka janm
+B) Rath ka rang
+C) Yuddh ki tithi
 
 .
 .
