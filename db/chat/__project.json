@@ -126,6 +126,64 @@
    },
    "seconds": 26,
    "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/49932086391"
+  },
+  {
+   "id": "mxrkhyng8wnx",
+   "user": "Deep analytics karo: har page ke reels ke views, likes, comments, shares, saves ka analysis, best/worst reels aur kyun, best posting time, aur agle reels ke liye 5 concrete suggestions. Kuch badalna nahi, sirf report.",
+   "at": 1797512458188,
+   "text": "# Deep analytics (17 Dec, sirf report, kuch badla nahi)\n\n**Pehle data ki seema:**\n- IG ke likes, comments, shares aur saves sirf naye reels ke hain. Purane studio-posts (Geeta/Gyaan ke IG) mein metrics khaali hain.\n- Purane reels ka poora data sirf YouTube ka hai.\n- **Shares aur saves har jagah 0 hain.** Isse koi trend nahi nikalta.\n- Likes bahut kam hain (zyadatar 0–4), isliye asli signal views aur comments hain.\n- Posting-time ka test abhi 0/12 pe hai, isliye best time pakka nahi bata sakta.\n\n## 1. Gyaan Ka Dhamaka (sabse strong)\n- **YouTube:** 22 reels, views 24 se 1323 tak. Median lagbhag 150.\n- **Best:**\n  - #15 chhota-desh: 1323 views, 11 likes, 12 comments.\n  - #19 daud-race: 1322 views, 12 comments.\n  - #23 behen-umar: 981 views, 7 comments.\n  - #2 machines: 390 views.\n- **Worst:** #9 (24), #10 (25), #21 (37), #11 (39).\n- **Kyun chale:** inme seedha \"A/B/C guess karo\" wala sawaal hai aur jawab sochne mein trick hai (desh ka size, race, umar ka hisaab). Isliye comments aate hain aur reel aage badhti hai.\n- **Kyun na chale:** #9, #10 aur #21 mein yeh dumdaar trick nahi tha.\n- **IG:** #22 ko 24 ghante mein 138 views mile. #24 ko 10 ghante mein 132 views, 1 comment aur 105 reach mili.\n- **Galti mili:** #11 galti se Toon Gappe ke accounts pe gaya tha (IG pe sirf 8 views). Isko dekh lena.\n\n## 2. Vasudev Ki Geeta (sabse kamzor)\n- **Verse reels** (Day 1–9): YouTube pe zyadatar 0–50 views, median lagbhag 10. IG pe naye Day 9 ke reels ko sirf 2–6 views mile.\n- **Quiz reels:** Quiz #3 ko 1133 views mile, jo verse reels se 20 guna zyada hai. Quiz #5 ko IG pe 10 ghante mein 85 views (ab 117), 2 likes aur 1 comment mile. Yeh Geeta ka sabse achha IG numbers hai.\n- **Seekh:** is page pe sawaal-wala (quiz) format chalta hai, shlok-wala nahi. Geeta ka teesra reel ab quiz ban chuka hai (#6 aur #7 queue mein).\n\n## 3. Toon Gappe (stable, par girawat)\n- **IG:** 18 reels, median lagbhag 73 views, reach views ke lagbhag barabar (yaani zyadatar naye log nahi, wahi audience).\n- **Best:** Day 2, 3, 7 (lagbhag 120 views), Day 4, 6 (lagbhag 116–118), Day 16 (104).\n- **Worst:** Day 1 (6), Day 10 (19), Day 8 (32).\n- **Trend:** shuru ke reels (Day 2–7) ka average lagbhag 115 tha. Day 10–15 ka lagbhag 55 hai, yaani girawat aayi hai.\n- **YouTube:** lagbhag har reel pe 0 views. Wahan koi kaam nahi kar raha.\n- **Day 17 aur 18** abhi 24 ghante ke nahi hue, isliye unke numbers adhure hain.\n\n## 4. Best posting time\n- **Pakka nahi bata sakta.** Test abhi shuru hua hai (08:00 slot pe har page ka pehla sample).\n- **Hint 1:** Gyaan ke top YouTube reels (#15, #19, #23) lagbhag 17:30–19:00 IST pe gaye the. 05:54 aur 21:43 waale kamzor the.\n- **Hint 2:** aaj ka 08:00 slot: Gyaan ko 10 ghante mein 132 views mile, jo purane sham waale reel (138 in 24h) ke lagbhag barabar hai. Yeh sirf ek sample hai.\n- **Salah:** 12 measured posts hone tak rukna padega. Tab tak 18:00 slot ko khaas dhyan se dekho.\n\n## 5. Agle reels ke liye 5 concrete suggestions\n1. **Gyaan:** \"desh/size/race\" jaise trick-sawaal zyada banao (#15, #19 jaisa). Aise sawaal banao jahan log apna jawab comment mein likhein. Seedhe facts wale reels (#9, #10) band karo.\n2. **Geeta:** verse reels ki jagah **quiz reels** pe zyada jao. Har quiz mein 3 clear options (A/B/C) aur \"comment karo\" ka call rakho.\n3. **Toon Gappe:** Day 2–7 jaisa shuruaat ka hook wapas lao. Pehle 2 second mein jaanwar ka sawaal ya khatra dikhao (\"kaun chhupa hai?\"). Abhi ke reels ke hook kamzor lag rahe hain.\n4. **Toon Gappe ka YouTube:** ya to Shorts ke liye alag title/thumbnail try karo ya YouTube pe posting band karke time bachao. 18 reels mein ek bhi views nahi mila.\n5. **Shares/saves badhane ke liye:** caption ke end mein ek hi line rakho, jaise \"Isse apne dost ko bhejo jo [kuch] mein fas jaata hai.\" Abhi shares 0 hain, to yeh kaafi asaani se test ho jayega.\n\nAgar chaho to main inme se kuch (jaise Geeta ka quiz-first strategy ya Toon Gappe ka hook) strategy files mein likh dun. Bas bol do.",
+   "steps": [
+    "Ran cd /home/runner/work/reels/reels; cat cloud/config.json | he",
+    "Ran cd /home/runner/work/reels/reels; ls -a; ls */ | head -60; f",
+    "Ran cd /home/runner/work/reels/reels/db; cat geeta-reel-studio/p",
+    "Ran cd /home/runner/work/reels/reels/db; for p in geeta-reel-stu",
+    "Ran cd /home/runner/work/reels/reels/db; cat > /tmp/a.js <<'EOF'",
+    "Wrote ../../../../../tmp/a.js",
+    "Ran node /tmp/a.js",
+    "Ran cd /home/runner/work/reels/reels/db; grep -o '\"\\(likes\\|comm",
+    "Wrote ../../../../../tmp/c.js",
+    "Ran node /tmp/c.js 2>&1 | head -120",
+    "Wrote ../../../../../tmp/d.js",
+    "Ran node /tmp/d.js 2>&1 | head -80",
+    "Wrote ../../../../../tmp/e.js",
+    "Ran node /tmp/e.js | grep -v \"^yo.* 0 0 0 0\" | head -150"
+   ],
+   "changed": [],
+   "done": true,
+   "error": null,
+   "claude": {
+    "rateLimit": {
+     "status": "allowed",
+     "resetsAt": 1797514200,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.25,
+       "resetsAt": 1797514200,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0,
+       "resetsAt": 1798117200,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    },
+    "at": "2026-12-17T13:01:55.341Z",
+    "minutes": 0.9,
+    "turns": 15,
+    "tokens": 371943,
+    "outputTokens": 6526,
+    "costUsd": 0.2513013
+   },
+   "seconds": 57,
+   "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50058750580"
   }
  ]
 }
