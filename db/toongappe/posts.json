@@ -22,7 +22,7 @@
         "instagram:toongappe": {
           "latest": 104,
           "reach": 96,
-          "at": "2026-12-17T21:45:23.488Z",
+          "at": "2026-12-17T22:09:14.001Z",
           "h24": 104,
           "h24At": 22.7
         }
@@ -68,11 +68,11 @@
         "instagram:toongappe": {
           "latest": 105,
           "reach": 100,
-          "at": "2026-12-17T21:45:23.929Z"
+          "at": "2026-12-17T22:09:14.335Z"
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-17T21:45:24.132Z"
+          "at": "2026-12-17T22:09:14.491Z"
         }
       }
     }
@@ -119,5 +119,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-17T22:00:29.482Z"
+  "updatedAt": "2026-12-17T22:09:14.492Z"
 }
