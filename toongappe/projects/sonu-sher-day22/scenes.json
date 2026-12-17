@@ -1,0 +1,301 @@
+{
+  "music": "playful",
+  "keywords": [
+    "kachhua",
+    "Gajraj",
+    "seedha",
+    "dhakka",
+    "jawab:",
+    "phool.",
+    "moti.",
+    "patthar.",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "A tiny creature with teary eyes sits upside down, waving little legs, in Sonu's gentle hands.",
+      "title": "ULTA kachhua?",
+      "highlight": "ULTA",
+      "titleWord": 0,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0
+        },
+        {
+          "name": "pop",
+          "word": 2
+        }
+      ],
+      "hits": [
+        2
+      ],
+      "reuse": "sonu-sher-day12/tarr"
+    },
+    {
+      "name": "nishaan",
+      "fromWord": 6,
+      "motion": "pan-right",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu and the cub peek carefully at a riverbank, eyes wide.",
+      "title": "Nanha KACHHUA",
+      "highlight": "KACHHUA",
+      "titleWord": 11,
+      "sticker": {
+        "text": "ARRE!",
+        "word": 13,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 6,
+          "volume": 0.6
+        },
+        {
+          "name": "pop",
+          "word": 13
+        }
+      ],
+      "reuse": "sonu-sher-day8/gola"
+    },
+    {
+      "name": "hilaye",
+      "fromWord": 16,
+      "motion": "zoom-in",
+      "cast": [
+        "golu",
+        "monkeys",
+        "gajraj"
+      ],
+      "image": "Tiny worried baby animals with big shiny eyes, Gajraj beside them.",
+      "title": "Seedha NA HO!",
+      "highlight": "NA HO!",
+      "titleWord": 21,
+      "sticker": {
+        "text": "HELP!",
+        "word": 18,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 17
+        },
+        {
+          "name": "boing",
+          "word": 21
+        }
+      ],
+      "reuse": "sonu-sher-day3/gajraj-stone"
+    },
+    {
+      "name": "dhakka",
+      "fromWord": 24,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "monkeys"
+      ],
+      "image": "Sonu looks surprised and tries hard, monkeys jump around him.",
+      "title": "Sonu ka DHAKKA",
+      "highlight": "DHAKKA",
+      "titleWord": 26,
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 26
+        },
+        {
+          "name": "boing",
+          "word": 30
+        }
+      ],
+      "hits": [
+        26
+      ],
+      "reuse": "sonu-sher-day14/abc"
+    },
+    {
+      "name": "gajraj",
+      "fromWord": 31,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "Close-up of Gajraj the huge gentle elephant, trunk raised high.",
+      "title": "Gajraj ki SOOND",
+      "highlight": "SOOND",
+      "titleWord": 34,
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 32,
+          "volume": 0.5
+        },
+        {
+          "name": "whoosh",
+          "word": 38
+        }
+      ],
+      "reuse": "sonu-sher-day9/gajraj"
+    },
+    {
+      "name": "seedha",
+      "fromWord": 41,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj",
+        "monkeys"
+      ],
+      "image": "Everyone cheers happily together in the sunny jungle.",
+      "title": "SEEDHA!",
+      "highlight": "SEEDHA!",
+      "titleWord": 41,
+      "sticker": {
+        "text": "YAYYY!",
+        "word": 43,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 41
+        },
+        {
+          "name": "dhol",
+          "word": 43
+        }
+      ],
+      "hits": [
+        41
+      ],
+      "reuse": "sonu-sher-day4/end"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 46,
+      "motion": "zoom-in",
+      "cast": [
+        "maa-sherni",
+        "monkeys"
+      ],
+      "image": "Green sparkles and golden light in the jungle (yesterday's answer: kachhua).",
+      "title": "Jawab: B, KACHHUA!",
+      "highlight": "KACHHUA!",
+      "titleWord": 50,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 51,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 49
+        },
+        {
+          "name": "sparkle",
+          "word": 51
+        }
+      ],
+      "hits": [
+        50
+      ],
+      "reuse": "sonu-sher-day9/jawab"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 52,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu holds the glowing map with a thinking face.",
+      "title": "Kachhue ka TOHFA?",
+      "highlight": "TOHFA?",
+      "titleWord": 57,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 52,
+          "volume": 0.5
+        },
+        {
+          "name": "tick",
+          "word": 57
+        }
+      ],
+      "reuse": "sonu-sher-day10/roshni"
+    },
+    {
+      "name": "options",
+      "fromWord": 59,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj",
+        "monkeys"
+      ],
+      "image": "Sonu and the cub ride on Gajraj's back under the moon with monkeys around them.",
+      "title": "A, B ya C?",
+      "highlight": "C?",
+      "titleWord": 63,
+      "sticker": {
+        "text": "A, B ya C?",
+        "word": 59,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 59
+        },
+        {
+          "name": "pop",
+          "word": 61
+        },
+        {
+          "name": "pop",
+          "word": 63
+        }
+      ],
+      "reuse": "sonu-sher-day14/end"
+    },
+    {
+      "name": "end",
+      "fromWord": 65,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu sitting on a rock at sunset hugging the little lion cub, both smiling.",
+      "end": {
+        "keyword": "A, B ya C?",
+        "lead": "Kachhue ne kya diya?",
+        "sub": "Jawab KAL! Follow karo"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 66
+        }
+      ],
+      "reuse": "sonu-sher-day5/end"
+    }
+  ]
+}
