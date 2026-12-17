@@ -90,6 +90,39 @@
         "instagram:vasudevkigita",
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q"
       ]
+    },
+    {
+      "id": "q5-surya-se-manu",
+      "title": "Gita Quiz #5",
+      "caption": "Yeh yog bahut samay baad kya hua? 🤔 Comment mein guess karo 👇 Jawab kal!\n\nA) Kho gaya\nB) Dugna hua\nC) Badal gaya\n\n.\n.\n.\n\nAaj ka quiz: Gita 4.1 mein Krishna batate hain ki unhone yeh yog Vivasvan (Surya) ko bataya. Phir Surya ne aage kise bataya? Sahi jawab: Manu, aur Manu ne Ikshvaku ko.\n\nKal ka jawab: Surya! Jinhone sahi bataya, dil se shukriya 🙏\n\nGita ke sawaal pasand hain? Kisi dost ko bhejo. Roz ek shlok, roz ek reel. Follow @VasudevKiGita\n\n#bhagavadgita #gitaquiz #gita #mahabharat #krishna #quiz #hinduism #sanatan",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/geeta-reel-studio--q5-surya-se-manu.mp4",
+      "asset": "geeta-reel-studio--q5-surya-se-manu.mp4",
+      "madeAt": "2026-12-16T18:51:52.236Z",
+      "date": "2026-12-17",
+      "slot": "08:00",
+      "onTime": true,
+      "postedAt": "2026-12-17T02:30:26.749Z",
+      "results": [
+        {
+          "account": "instagram:vasudevkigita",
+          "platform": "instagram",
+          "handle": "vasudevkigita",
+          "tries": 1,
+          "at": "2026-12-17T02:30:27.399Z",
+          "permalink": "https://www.instagram.com/reel/DhCHBCWOOcK/",
+          "error": null
+        },
+        {
+          "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+          "platform": "youtube",
+          "handle": "vasudekigita",
+          "tries": 1,
+          "at": "2026-12-17T02:31:32.341Z",
+          "permalink": "https://www.youtube.com/shorts/ilDZjx9Gs0w",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -100,6 +133,16 @@
       "date": "2026-12-17",
       "slot": "manual",
       "reelId": "d9v2-mahabaho-3-43",
+      "ok": true,
+      "error": null
+    },
+    {
+      "at": "2026-12-17T02:31:34.510Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/49959809309",
+      "kind": "post",
+      "date": "2026-12-17",
+      "slot": "08:00",
+      "reelId": "q5-surya-se-manu",
       "ok": true,
       "error": null
     }
@@ -131,5 +174,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-17T02:00:23.832Z"
+  "updatedAt": "2026-12-17T02:31:34.511Z"
 }
