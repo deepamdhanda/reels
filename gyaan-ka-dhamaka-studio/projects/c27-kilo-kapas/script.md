@@ -48,4 +48,4 @@ The puzzle itself. Answer **C) Barabar** (working above). c28 must open with its
 One-letter answer ✔ · type differs from c26 ✔ · trap answer (iron) ✔ · solved twice ✔ · first 2 s question only ✔ · yesterday's answer near end, matches log ✔ · answer not in caption/pinned/reel ✔ · respectful ✔ · 25-35 s target.
 
 ## Status
-Script written and self-checked 2026-12-16 (approval given in advance for this scheduled run).
+Script written and self-checked 2026-12-16 (approval given in advance for this scheduled run). 2026-12-17: voice (ElevenLabs, 26.3 s), caption sync (63/63 matched), scenes built, pre-render self-check passed (27.1 s). Voice pronunciation not heard by a human. Not rendered yet.
