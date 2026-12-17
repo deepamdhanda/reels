@@ -30,11 +30,15 @@
         "instagram:vasudevkigita": {
           "latest": 6,
           "reach": 2,
-          "at": "2026-12-17T12:45:38.266Z"
+          "at": "2026-12-17T15:45:17.458Z",
+          "h24": 6,
+          "h24At": 22.8
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 0,
-          "at": "2026-12-17T12:45:38.541Z"
+          "at": "2026-12-17T15:45:17.760Z",
+          "h24": 0,
+          "h24At": 22.8
         }
       },
       "accounts": [
@@ -79,11 +83,15 @@
         "instagram:vasudevkigita": {
           "latest": 2,
           "reach": 2,
-          "at": "2026-12-17T12:45:38.959Z"
+          "at": "2026-12-17T15:45:18.069Z",
+          "h24": 2,
+          "h24At": 20.7
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 3,
-          "at": "2026-12-17T12:45:39.069Z"
+          "at": "2026-12-17T15:45:18.186Z",
+          "h24": 3,
+          "h24At": 20.7
         }
       },
       "accounts": [
@@ -125,13 +133,13 @@
       ],
       "views": {
         "instagram:vasudevkigita": {
-          "latest": 117,
-          "reach": 97,
-          "at": "2026-12-17T12:45:39.444Z"
+          "latest": 118,
+          "reach": 98,
+          "at": "2026-12-17T15:45:18.597Z"
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 2,
-          "at": "2026-12-17T12:45:39.631Z"
+          "at": "2026-12-17T15:45:18.682Z"
         }
       }
     }
@@ -185,5 +193,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-17T15:30:15.644Z"
+  "updatedAt": "2026-12-17T15:45:18.683Z"
 }
