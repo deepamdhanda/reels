@@ -1,0 +1,287 @@
+{
+  "music": "playful",
+  "keywords": [
+    "moti",
+    "bhoot",
+    "Golu",
+    "parchhai",
+    "jawab:",
+    "tota.",
+    "khargosh.",
+    "ullu.",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu holds a glowing pearl in the dark, amazed.",
+      "title": "MOTI kyun chamka?",
+      "highlight": "MOTI",
+      "titleWord": 3,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0
+        },
+        {
+          "name": "sparkle",
+          "word": 4
+        }
+      ],
+      "hits": [
+        4
+      ],
+      "reuse": "sonu-sher-day10/roshni"
+    },
+    {
+      "name": "naksha",
+      "fromWord": 7,
+      "motion": "pan-right",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu places the glowing pearl on the old map and a red cross lights up.",
+      "title": "Naksha par MOTI",
+      "highlight": "MOTI",
+      "titleWord": 9,
+      "sticker": {
+        "text": "CHAMAK!",
+        "word": 14,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 7,
+          "volume": 0.6
+        },
+        {
+          "name": "sparkle",
+          "word": 14
+        },
+        {
+          "name": "ding",
+          "word": 17
+        }
+      ],
+      "hits": [
+        14
+      ],
+      "reuse": "sonu-sher-day12/kya-diya"
+    },
+    {
+      "name": "chale",
+      "fromWord": 19,
+      "motion": "pan-left",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Sonu, the cub and Gajraj walk through the dark jungle lit by the pearl.",
+      "title": "Andhera jungle",
+      "highlight": "Andhera",
+      "titleWord": 24,
+      "sfx": [
+        {
+          "name": "steps",
+          "word": 19,
+          "volume": 0.6
+        },
+        {
+          "name": "tick",
+          "word": 24
+        }
+      ],
+      "reuse": "sonu-sher-day2/rakshak"
+    },
+    {
+      "name": "bhoot",
+      "fromWord": 28,
+      "motion": "zoom-in",
+      "cast": [
+        "dhuan-raakshas"
+      ],
+      "image": "A huge spooky shadow looms in the dark.",
+      "title": "BHOOT!",
+      "highlight": "BHOOT!",
+      "titleWord": 31,
+      "sticker": {
+        "text": "AAAH!",
+        "word": 32,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 30
+        },
+        {
+          "name": "riser",
+          "word": 28,
+          "volume": 0.5
+        }
+      ],
+      "hits": [
+        31,
+        32
+      ],
+      "reuse": "sonu-sher-day5/hook"
+    },
+    {
+      "name": "parchhai",
+      "fromWord": 34,
+      "motion": "zoom-out",
+      "cast": [
+        "golu",
+        "monkeys"
+      ],
+      "image": "Little monkey Golu waving, his shadow big on the wall.",
+      "title": "Golu ki PARCHHAI",
+      "highlight": "PARCHHAI",
+      "titleWord": 38,
+      "sticker": {
+        "text": "HAHA!",
+        "word": 41,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 36
+        },
+        {
+          "name": "boing",
+          "word": 39
+        },
+        {
+          "name": "dhol",
+          "word": 41
+        }
+      ],
+      "hits": [
+        39
+      ],
+      "reuse": "sonu-sher-day4/end"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 43,
+      "motion": "zoom-in",
+      "cast": [
+        "maa-sherni"
+      ],
+      "image": "Golden sparkles in the jungle (yesterday answer: moti).",
+      "title": "Jawab: B, MOTI!",
+      "highlight": "MOTI!",
+      "titleWord": 47,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 48,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 46
+        },
+        {
+          "name": "sparkle",
+          "word": 48
+        }
+      ],
+      "hits": [
+        47
+      ],
+      "reuse": "sonu-sher-day9/jawab"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 49,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu holds the glowing map, thinking.",
+      "title": "Ped mein KAUN?",
+      "highlight": "KAUN?",
+      "titleWord": 52,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 49,
+          "volume": 0.5
+        },
+        {
+          "name": "tick",
+          "word": 52
+        }
+      ],
+      "reuse": "sonu-sher-day10/roshni"
+    },
+    {
+      "name": "options",
+      "fromWord": 56,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj",
+        "monkeys"
+      ],
+      "image": "Sonu and the cub ride Gajraj under the moon with monkeys around.",
+      "title": "A, B ya C?",
+      "highlight": "C?",
+      "titleWord": 60,
+      "sticker": {
+        "text": "A, B ya C?",
+        "word": 56,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 56
+        },
+        {
+          "name": "pop",
+          "word": 58
+        },
+        {
+          "name": "pop",
+          "word": 60
+        }
+      ],
+      "reuse": "sonu-sher-day14/abc"
+    },
+    {
+      "name": "end",
+      "fromWord": 62,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu on a rock at sunset hugging the lion cub.",
+      "end": {
+        "keyword": "A, B ya C?",
+        "lead": "Ped mein kaun roya?",
+        "sub": "Jawab KAL! Follow karo"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 63
+        }
+      ],
+      "reuse": "sonu-sher-day5/end"
+    }
+  ]
+}
