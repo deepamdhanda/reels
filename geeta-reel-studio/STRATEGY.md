@@ -44,6 +44,13 @@ What the numbers say (Instagram views / avg watch, from Reels Hub):
 | Week | Best reel (views) | Worst | What changes next week |
 |---|---|---|---|
 | 2026-12-15 | see table above | see table above | rules 1-6 above |
+| 2026-12-18 | Quiz #3 (1,133 YT), Quiz #5 (117 IG, 1 comment) | Verse reels Day 9 (2-6 IG) | Quiz is the default format; verse reels only as a guess question, max 1 in 4 |
+### Update 2026-12-18 (deep analytics)
+
+- Quiz reels beat verse reels about 20x (Quiz #3: 1,133 views vs a verse-reel median of about 10). Quiz #5 is our best IG reel of the new batch (117 views, 2 likes, 1 comment).
+- **Default = quiz/number puzzle from the Mahabharata or Gita** with a concrete fact. At most 1 verse reel in 4, and it must open on a guess question (see section 0) and stay under 35 s.
+- Instagram shares and saves read 0 everywhere, so do not use them as a signal. Judge by views, comments and avg watch.
+- The posting-time test is at 0/12, so no best time yet. Do not change slots by hand.
 
 
 ## 0. What our own numbers say (read this first)

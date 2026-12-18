@@ -30,6 +30,14 @@ What the numbers say (from Reels Hub):
 | Week | Best reel (views) | Worst | What changes next week |
 |---|---|---|---|
 | 2026-12-15 | see table above | see table above | rules 1-6 above |
+| 2026-12-18 | Day 2, 3, 7 (about 120 IG) | Day 1 (6), Day 10 (19), Day 8 (32) | Stand-alone episodes only, 30-35 s, one twist |
+### Update 2026-12-18 (deep analytics)
+
+- IG median is about 73 views and reach is about equal to views, so we reach the same audience, not new people. Days 2-7 averaged about 115; Days 10-15 about 55.
+- Day 16 (104) recovered after the stand-alone, short format. Keep it: one-line setup, one question, one complete mini-story with a twist, 30-35 s.
+- To reach new people, make the **hook visual and a question** (a funny character moment in frame 0 plus a 5-word question), not a cliffhanger from the last episode.
+- YouTube is about 0 views per Short. Do not spend effort there until the duplicate uploads are deleted and Made for kids is set.
+- Day 17 and 18 numbers are not final yet. Review them after 24 h.
 
 
 ## Page

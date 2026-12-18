@@ -184,6 +184,59 @@
    },
    "seconds": 57,
    "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50058750580"
+  },
+  {
+   "id": "mxsxpe3x1npa",
+   "user": "update all accordingly",
+   "at": 1797595108027,
+   "text": "Teeno pages ki `STRATEGY.md` update kar di hain. Nightly run ab inhe padhega. Maine kuch chalaya nahi.\n\n- **Geeta** (`geeta-reel-studio/STRATEGY.md`):\n  - Quiz ya number-puzzle ab default format hai.\n  - Verse reel 4 mein se maximum 1 hoga. Woh guess-question se shuru hoga aur 35 s se chhota rahega.\n- **Gyaan** (`gyaan-ka-dhamaka-studio/STRATEGY.md`):\n  - Sirf trap-wale puzzle banenge, jaise desh ka size, race ya umar ka hisaab.\n  - Question aur galat answer pehle 2 s mein aayenge. Plain GK nahi banega.\n  - Note likha hai ki #11 galat page pe gaya tha.\n- **Toon Gappe** (`toongappe/STRATEGY.md`):\n  - Har episode khud mein poora hoga: 30–35 s, ek setup, ek twist.\n  - Hook visual aur sawaal wala hoga, pichhle episode ka cliffhanger nahi.\n  - YouTube pe abhi effort nahi, jab tak duplicate uploads delete na hon.\n\nTeeno mein ek line aur hai: shares aur saves 0 aate hain, isliye unhe signal na maanein. Weekly log mein 18 Dec ki row bhi jod di hai.\n\nPosting slots nahi badle, test abhi 0/12 pe hai. Skills aur `cloud/config.json` bhi nahi chhue. Strategy ke rules un files ko override karte hain, to alag se badalne ki zaroorat nahi lagi.",
+   "steps": [
+    "Ran cd /home/runner/work/reels/reels; ls; for d in geeta-reel-st",
+    "Ran ls /home/runner/work/reels/reels; ls /home/runner/work/reels",
+    "Ran cd /home/runner/work/reels/reels; wc -l */STRATEGY.md */CLAU",
+    "Ran cd /home/runner/work/reels/reels; cat gyaan-ka-dhamaka-studi",
+    "Ran cd /home/runner/work/reels/reels\npython3 - <<'E'\nimport re\nd"
+   ],
+   "changed": [
+    "geeta-reel-studio/STRATEGY.md",
+    "gyaan-ka-dhamaka-studio/STRATEGY.md",
+    "toongappe/STRATEGY.md"
+   ],
+   "done": true,
+   "error": null,
+   "claude": {
+    "rateLimit": {
+     "status": "allowed",
+     "resetsAt": 1797600600,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.1,
+       "resetsAt": 1797600600,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.15,
+       "resetsAt": 1798117200,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    },
+    "at": "2026-12-18T11:58:52.155Z",
+    "minutes": 0.4,
+    "turns": 6,
+    "tokens": 137082,
+    "outputTokens": 2801,
+    "costUsd": 0.1168948
+   },
+   "seconds": 24,
+   "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50290485887"
   }
  ]
 }

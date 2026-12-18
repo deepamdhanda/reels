@@ -46,6 +46,14 @@ What the numbers say (from Reels Hub):
 | Week | Best reel (views) | Worst | What changes next week |
 |---|---|---|---|
 | 2026-12-15 | see table above | see table above | rules 1-6 above |
+| 2026-12-18 | c15 chhota-desh (1,323), c19 daud-race (1,322), c23 behen-umar (981) | c9 (24), c10 (25), c21 (37), c11 (39) | Only trap-answer puzzles; no plain GK |
+### Update 2026-12-18 (deep analytics)
+
+- Winners all have a **trap**: a size, a race or an age sum where the obvious answer is wrong (c15, c19, c23, c2). Losers (c9, c10, c21) had no trap. Median is about 150 YouTube views, so a reel under that needs a stronger trap.
+- Every reel: state the A/B/C or number question in the first 2 s, and name the trap answer most people pick.
+- IG c22 got 138 views in 24 h and c24 132 views with 1 comment, so IG is alive again; keep posting both.
+- c11 (Oxford/Aztec) went to the wrong page by mistake. Never publish this page's reels to another folder's accounts.
+- Shares and saves read 0 everywhere, so do not use them as a signal. The posting-time test is at 0/12, so no best time yet.
 
 
 ## 1. What Instagram rewards (design every reel around these)
