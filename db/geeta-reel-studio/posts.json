@@ -146,6 +146,39 @@
           "h24At": 22.2
         }
       }
+    },
+    {
+      "id": "q6-rajarshi-4-2",
+      "title": "Gita Quiz #6",
+      "caption": "Krishna Arjun ko yog kyun dete hain? 🤔 Comment mein guess karo 👇 Jawab kal!\n\nA) Bhakt aur sakha\nB) Raja\nC) Yodha\n\n.\n.\n.\n\nAaj ka quiz: Gita 4.2 mein parampara se mile is yog ko \"rajarshi\" jaante the. Rajarshi = raja bhi, rishi bhi: sant raja. Sahi jawab: Dono.\n\nKal ka jawab: Kho gaya! Jinhone sahi bataya, dil se shukriya 🙏\n\nGita ke sawaal pasand hain? Kisi dost ko bhejo. Roz ek shlok, roz ek reel. Follow @VasudevKiGita\n\n#bhagavadgita #gitaquiz #gita #mahabharat #krishna #quiz #hinduism #sanatan",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/geeta-reel-studio--q6-rajarshi-4-2.mp4",
+      "asset": "geeta-reel-studio--q6-rajarshi-4-2.mp4",
+      "madeAt": "2026-12-16T19:23:23.481Z",
+      "date": "2026-12-18",
+      "slot": "12:30",
+      "onTime": true,
+      "postedAt": "2026-12-18T07:00:21.066Z",
+      "results": [
+        {
+          "account": "instagram:vasudevkigita",
+          "platform": "instagram",
+          "handle": "vasudevkigita",
+          "tries": 1,
+          "at": "2026-12-18T07:00:21.524Z",
+          "permalink": "https://www.instagram.com/reel/DhFKsy8h9B-/",
+          "error": null
+        },
+        {
+          "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+          "platform": "youtube",
+          "handle": "vasudekigita",
+          "tries": 1,
+          "at": "2026-12-18T07:01:26.560Z",
+          "permalink": "https://www.youtube.com/shorts/qeALLrRDRMk",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -166,6 +199,16 @@
       "date": "2026-12-17",
       "slot": "08:00",
       "reelId": "q5-surya-se-manu",
+      "ok": true,
+      "error": null
+    },
+    {
+      "at": "2026-12-18T07:01:28.547Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50244458908",
+      "kind": "post",
+      "date": "2026-12-18",
+      "slot": "12:30",
+      "reelId": "q6-rajarshi-4-2",
       "ok": true,
       "error": null
     }
@@ -200,5 +243,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-18T06:45:24.439Z"
+  "updatedAt": "2026-12-18T07:01:28.547Z"
 }

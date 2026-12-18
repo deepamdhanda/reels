@@ -79,6 +79,39 @@
           "h24At": 22.2
         }
       }
+    },
+    {
+      "id": "c25-ghanta",
+      "title": "5-Second Challenge #25",
+      "caption": "Ghanta 3 baar bajne mein 6 second leta hai (barabar gap se). Toh 6 baar bajne mein kitne second? Comment karo 👇 Jawab kal!\n\nA) 12 second\nB) 15 second\nC) 18 second\n\nSirf 2% log hi iska sahi jawab de paate hain! (challenge 😄)\nJaldi mat karna, gap pe dhyaan do 😉\n\nKal ke sawaal ka jawab: C, 12! 📅 Har mahine mein kam se kam 28 din hote hain, isliye saare 12 mahinon mein 28 din hain. Sahi bataane waalon, shukriya 🙏\n\nApne sabse smart dost ko bhejo, dekhte hain woh kya bolta hai 😄\nRoz ek 5-Second Challenge. Follow @gyaankadhamaka, miss mat karna!\n\n#gyaankadhamaka #5secondchallenge #trickquestion",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--c25-ghanta.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--c25-ghanta.mp4",
+      "madeAt": "2026-12-16T18:59:36.009Z",
+      "date": "2026-12-18",
+      "slot": "12:30",
+      "onTime": true,
+      "postedAt": "2026-12-18T07:01:28.548Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-18T07:01:29.044Z",
+          "permalink": "https://www.instagram.com/reel/DhFK1FbBhgI/",
+          "error": null
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-18T07:03:06.587Z",
+          "permalink": "https://www.youtube.com/shorts/qcBkzcX3BAM",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -89,6 +122,16 @@
       "date": "2026-12-17",
       "slot": "08:00",
       "reelId": "c24-28-din",
+      "ok": true,
+      "error": null
+    },
+    {
+      "at": "2026-12-18T07:03:08.954Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50244458908",
+      "kind": "post",
+      "date": "2026-12-18",
+      "slot": "12:30",
+      "reelId": "c25-ghanta",
       "ok": true,
       "error": null
     }
@@ -123,5 +166,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-18T06:45:25.732Z"
+  "updatedAt": "2026-12-18T07:03:08.954Z"
 }
