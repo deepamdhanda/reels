@@ -30,13 +30,13 @@
         "instagram:vasudevkigita": {
           "latest": 6,
           "reach": 2,
-          "at": "2026-12-18T15:45:24.629Z",
+          "at": "2026-12-18T18:45:17.995Z",
           "h24": 6,
           "h24At": 22.8
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 0,
-          "at": "2026-12-18T15:45:24.964Z",
+          "at": "2026-12-18T18:45:18.322Z",
           "h24": 0,
           "h24At": 22.8
         }
@@ -83,13 +83,13 @@
         "instagram:vasudevkigita": {
           "latest": 2,
           "reach": 2,
-          "at": "2026-12-18T15:45:25.463Z",
+          "at": "2026-12-18T18:45:18.743Z",
           "h24": 2,
           "h24At": 20.7
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
-          "latest": 3,
-          "at": "2026-12-18T15:45:25.560Z",
+          "latest": 4,
+          "at": "2026-12-18T18:45:18.880Z",
           "h24": 3,
           "h24At": 20.7
         }
@@ -135,13 +135,13 @@
         "instagram:vasudevkigita": {
           "latest": 118,
           "reach": 98,
-          "at": "2026-12-18T15:45:26.633Z",
+          "at": "2026-12-18T18:45:19.229Z",
           "h24": 118,
           "h24At": 22.2
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 3,
-          "at": "2026-12-18T15:45:26.705Z",
+          "at": "2026-12-18T18:45:19.313Z",
           "h24": 3,
           "h24At": 22.2
         }
@@ -181,13 +181,13 @@
       ],
       "views": {
         "instagram:vasudevkigita": {
-          "latest": 118,
-          "reach": 107,
-          "at": "2026-12-18T15:45:27.077Z"
+          "latest": 119,
+          "reach": 108,
+          "at": "2026-12-18T18:45:19.697Z"
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
-          "latest": 12,
-          "at": "2026-12-18T15:45:27.223Z"
+          "latest": 13,
+          "at": "2026-12-18T18:45:19.793Z"
         }
       }
     }
@@ -257,5 +257,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-18T18:30:17.595Z"
+  "updatedAt": "2026-12-18T18:45:19.794Z"
 }
