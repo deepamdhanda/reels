@@ -612,6 +612,41 @@
   };
   window.cloudLimits = openLimits;
 
+  // Visual analytics: per page, views per reel as bars, totals, best/worst, and views by posting hour (IST).
+  const openAnalytics = async () => {
+    const s = await loadState().catch(() => cache.state);
+    const med = (a) => { if (!a.length) return 0; const b = [...a].sort((x, y) => x - y), m = b.length >> 1; return b.length % 2 ? b[m] : (b[m - 1] + b[m]) / 2; };
+    const istHour = (iso) => +new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", hourCycle: "h23" }).format(new Date(iso));
+    let html = "";
+    for (const f of (s?.folders || [])) {
+      const rows = [];
+      for (const r of f.reels) for (const p of r.posts || []) if (p.metrics && p.metrics.views != null) rows.push({ t: r.title || r.id, pf: p.platform === "youtube" ? "YT" : "IG", at: p.at, v: p.metrics.views || 0, l: p.metrics.likes || 0, c: p.metrics.comments || 0, sh: p.metrics.shares || 0, sv: p.metrics.saved || 0 });
+      const name = esc(f.cloud?.title || f.name.replace(/-studio$/, "").replace(/-/g, " "));
+      if (!rows.length) { html += `<section class="lim-card"><h3>${name}</h3><div class="muted small">No view numbers yet.</div></section>`; continue; }
+      rows.sort((a, b) => Date.parse(a.at) - Date.parse(b.at));
+      const tot = (k) => rows.reduce((t, x) => t + x[k], 0), max = Math.max(...rows.map((x) => x.v), 1);
+      const best = [...rows].sort((a, b) => b.v - a.v).slice(0, 3), worst = [...rows].sort((a, b) => a.v - b.v).slice(0, 3);
+      const li = (x) => `<div class="an-li"><span>${esc(String(x.t).slice(0, 34))} <i>${x.pf}</i></span><b>${fmt(x.v)}</b></div>`;
+      const hrs = {};
+      for (const x of rows) if (x.pf === "IG") (hrs[istHour(x.at)] ||= []).push(x.v);
+      const hk = Object.keys(hrs).sort((a, b) => a - b), hmax = Math.max(...hk.map((h) => med(hrs[h])), 1);
+      html += `<section class="lim-card"><h3>${name}</h3>
+        <div class="an-tiles"><div><b>${fmt(tot("v"))}</b><span>views</span></div><div><b>${fmt(med(rows.map((x) => x.v)))}</b><span>median</span></div><div><b>${fmt(tot("l"))}</b><span>likes</span></div><div><b>${fmt(tot("c"))}</b><span>comments</span></div></div>
+        <div class="muted small">Views per reel, oldest to newest (${rows.length} posts). Shares and saves are ${tot("sh") + tot("sv") ? fmt(tot("sh")) + " / " + fmt(tot("sv")) : "0 everywhere, so ignore them"}.</div>
+        <div class="an-bars">${rows.map((x) => `<i class="${x.pf === "YT" ? "yt" : ""}" style="height:${Math.max(3, Math.round((x.v / max) * 100))}%" title="${esc(x.t)} · ${x.pf} · ${x.v} views"></i>`).join("")}</div>
+        <div class="muted small"><span class="an-dot"></span> Instagram <span class="an-dot yt"></span> YouTube</div>
+        <div class="an-two"><div><b class="small">🏆 Best</b>${best.map(li).join("")}</div><div><b class="small">📉 Weakest</b>${worst.map(li).join("")}</div></div>
+        ${hk.length ? `<b class="small">Instagram: median views by posting hour (IST)</b>${hk.map((h) => `<div class="an-hr"><span>${String(h).padStart(2, "0")}:00</span><div><i style="width:${Math.round((med(hrs[h]) / hmax) * 100)}%"></i></div><b>${fmt(med(hrs[h]))}</b><em>${hrs[h].length}</em></div>`).join("")}<div class="muted small">Last number = posts in that hour. Under 3 posts is not a reliable result.</div>` : ""}
+      </section>`;
+    }
+    if (!html) html = `<div class="muted">No data yet.</div>`;
+    html += `<button class="btn primary" type="button" id="anAsk">💬 Ask Claude for a written report</button>`;
+    const dlg = modal("cloudAnalytics", `<form method="dialog" class="sheet"><div class="cp-head"><b>🔬 Deep analytics</b><button class="btn ghost" value="close" title="Close">✕</button></div><div class="mbody lim">${html}</div></form>`);
+    dlg.classList.add("sheet-dlg");
+    dlg.querySelector("#anAsk")?.addEventListener("click", () => { dlg.close(); window.askDeepAnalytics?.(); });
+  };
+  window.cloudAnalytics = openAnalytics;
+
   // Header: Settings instead of the Mac-only Accounts button; refresh data every 30 s without reloading.
   document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("cloudLimitsBtn")?.addEventListener("click", openLimits);
@@ -639,7 +674,7 @@
     // iPhone: a bottom tab bar (Home, Chat, Tasks, Limits, Settings).
     const bar = document.createElement("nav");
     bar.className = "tabbar";
-    bar.innerHTML = [["home", "🏠", "Home"], ["chat", "💬", "Chat"], ["tasks", "📋", "Tasks"], ["limits", "📊", "Limits"], ["settings", "⚙️", "Settings"]]
+    bar.innerHTML = [["home", "🏠", "Home"], ["chat", "💬", "Chat"], ["tasks", "📋", "Tasks"], ["analytics", "🔬", "Analytics"], ["limits", "📊", "Limits"], ["settings", "⚙️", "Settings"]]
       .map(([k, ic, t]) => `<button data-tab="${k}"${k === "home" ? ' class="on"' : ""}><span class="ic">${ic}</span>${t}</button>`).join("");
     document.body.append(bar);
     const mark = (k) => bar.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.tab === k));
@@ -650,6 +685,7 @@
       closeAll(); mark(k);
       if (k === "chat") window.openChat?.((() => { const cur = typeof ui !== "undefined" ? ui.folder : null; return cache.state?.folders.some((f) => f.name === cur) ? cur : "__project"; })());
       if (k === "tasks") document.getElementById("tasksBtn")?.click();
+      if (k === "analytics") openAnalytics();
       if (k === "limits") openLimits();
       if (k === "settings") openSettings();
       if (k === "home") window.scrollTo({ top: 0, behavior: "smooth" });

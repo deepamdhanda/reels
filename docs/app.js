@@ -1435,9 +1435,8 @@ document.addEventListener("click", async (e) => {
   }
 });
 
-// Deep analytics: opens the whole-project chat with a ready prompt (you press Send).
-document.addEventListener("click", (e) => {
-  if (!e.target.closest("#deepBtn")) return;
+// Deep analytics written report: opens the whole-project chat with a ready prompt (you press Send).
+window.askDeepAnalytics = () => {
   openChat("__project");
   const fill = setInterval(() => {
     const ta = $("#chatIn");
@@ -1447,7 +1446,7 @@ document.addEventListener("click", (e) => {
     ta.focus();
   }, 200);
   setTimeout(() => clearInterval(fill), 8000);
-});
+};
 
 // Reopen the chat after a reload, once the dashboard's data is in.
 if (store.get("chatOpen", false)) { const wait = setInterval(() => { if (data?.folders) { clearInterval(wait); openChat(data.folders.some((x) => x.name === ui.folder) ? ui.folder : null); } }, 300); }
