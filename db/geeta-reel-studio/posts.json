@@ -30,13 +30,13 @@
         "instagram:vasudevkigita": {
           "latest": 6,
           "reach": 2,
-          "at": "2026-12-18T06:45:23.413Z",
+          "at": "2026-12-18T09:45:22.043Z",
           "h24": 6,
           "h24At": 22.8
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 0,
-          "at": "2026-12-18T06:45:23.610Z",
+          "at": "2026-12-18T09:45:22.222Z",
           "h24": 0,
           "h24At": 22.8
         }
@@ -83,13 +83,13 @@
         "instagram:vasudevkigita": {
           "latest": 2,
           "reach": 2,
-          "at": "2026-12-18T06:45:23.896Z",
+          "at": "2026-12-18T09:45:22.561Z",
           "h24": 2,
           "h24At": 20.7
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 3,
-          "at": "2026-12-18T06:45:23.989Z",
+          "at": "2026-12-18T09:45:22.662Z",
           "h24": 3,
           "h24At": 20.7
         }
@@ -135,13 +135,13 @@
         "instagram:vasudevkigita": {
           "latest": 118,
           "reach": 98,
-          "at": "2026-12-18T06:45:24.329Z",
+          "at": "2026-12-18T09:45:22.966Z",
           "h24": 118,
           "h24At": 22.2
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 3,
-          "at": "2026-12-18T06:45:24.438Z",
+          "at": "2026-12-18T09:45:23.056Z",
           "h24": 3,
           "h24At": 22.2
         }
@@ -166,7 +166,8 @@
           "tries": 1,
           "at": "2026-12-18T07:00:21.524Z",
           "permalink": "https://www.instagram.com/reel/DhFKsy8h9B-/",
-          "error": null
+          "error": null,
+          "mediaId": "18198917545399953"
         },
         {
           "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
@@ -178,7 +179,17 @@
           "error": null
         }
       ],
-      "views": {}
+      "views": {
+        "instagram:vasudevkigita": {
+          "latest": 116,
+          "reach": 105,
+          "at": "2026-12-18T09:45:23.671Z"
+        },
+        "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
+          "latest": 2,
+          "at": "2026-12-18T09:45:23.741Z"
+        }
+      }
     }
   ],
   "runs": [
@@ -243,5 +254,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-18T09:30:21.289Z"
+  "updatedAt": "2026-12-18T09:45:23.742Z"
 }
