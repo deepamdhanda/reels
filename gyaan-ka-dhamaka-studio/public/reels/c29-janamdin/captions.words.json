@@ -1,0 +1,322 @@
+[
+  {
+    "word": "Sirf",
+    "start": 0,
+    "end": 0.28
+  },
+  {
+    "word": "teis",
+    "start": 0.28,
+    "end": 0.72
+  },
+  {
+    "word": "log",
+    "start": 0.72,
+    "end": 1.04
+  },
+  {
+    "word": "ek",
+    "start": 1.04,
+    "end": 1.34
+  },
+  {
+    "word": "kamre",
+    "start": 1.34,
+    "end": 1.62
+  },
+  {
+    "word": "mein.",
+    "start": 1.62,
+    "end": 2.49
+  },
+  {
+    "word": "Do",
+    "start": 2.49,
+    "end": 2.754
+  },
+  {
+    "word": "logon",
+    "start": 2.754,
+    "end": 2.94
+  },
+  {
+    "word": "ka",
+    "start": 2.94,
+    "end": 3.08
+  },
+  {
+    "word": "birthday",
+    "start": 3.08,
+    "end": 3.46
+  },
+  {
+    "word": "same",
+    "start": 3.46,
+    "end": 3.68
+  },
+  {
+    "word": "hone",
+    "start": 3.68,
+    "end": 3.88
+  },
+  {
+    "word": "ka",
+    "start": 3.88,
+    "end": 4
+  },
+  {
+    "word": "chance",
+    "start": 4,
+    "end": 4.32
+  },
+  {
+    "word": "pachaas",
+    "start": 4.32,
+    "end": 4.74
+  },
+  {
+    "word": "percent.",
+    "start": 4.74,
+    "end": 5.16
+  },
+  {
+    "word": "Sach",
+    "start": 5.69,
+    "end": 6.8
+  },
+  {
+    "word": "ya",
+    "start": 6.8,
+    "end": 6.902
+  },
+  {
+    "word": "jhooth?",
+    "start": 6.902,
+    "end": 7.26
+  },
+  {
+    "word": "Sirf",
+    "start": 7.94,
+    "end": 8.22
+  },
+  {
+    "word": "do",
+    "start": 8.22,
+    "end": 8.48
+  },
+  {
+    "word": "percent",
+    "start": 8.48,
+    "end": 8.98
+  },
+  {
+    "word": "log",
+    "start": 8.98,
+    "end": 9.3
+  },
+  {
+    "word": "hi",
+    "start": 9.3,
+    "end": 9.46
+  },
+  {
+    "word": "iska",
+    "start": 9.46,
+    "end": 9.76
+  },
+  {
+    "word": "sahi",
+    "start": 9.76,
+    "end": 9.98
+  },
+  {
+    "word": "jawab",
+    "start": 9.98,
+    "end": 10.22
+  },
+  {
+    "word": "de",
+    "start": 10.22,
+    "end": 10.34
+  },
+  {
+    "word": "paate",
+    "start": 10.34,
+    "end": 10.6
+  },
+  {
+    "word": "hain!",
+    "start": 10.6,
+    "end": 11.98
+  },
+  {
+    "word": "A:",
+    "start": 12.64,
+    "end": 13.183
+  },
+  {
+    "word": "sach!",
+    "start": 13.61,
+    "end": 13.64
+  },
+  {
+    "word": "B:",
+    "start": 13.64,
+    "end": 13.86
+  },
+  {
+    "word": "jhooth!",
+    "start": 14.54,
+    "end": 14.98
+  },
+  {
+    "word": "Comment",
+    "start": 15.61,
+    "end": 15.88
+  },
+  {
+    "word": "mein",
+    "start": 15.88,
+    "end": 16.02
+  },
+  {
+    "word": "likho,",
+    "start": 16.02,
+    "end": 17
+  },
+  {
+    "word": "A",
+    "start": 17,
+    "end": 17.08
+  },
+  {
+    "word": "ya",
+    "start": 17.42,
+    "end": 17.56
+  },
+  {
+    "word": "B!",
+    "start": 17.56,
+    "end": 17.61
+  },
+  {
+    "word": "Time",
+    "start": 17.61,
+    "end": 19.02
+  },
+  {
+    "word": "shuru!",
+    "start": 19.02,
+    "end": 19.56
+  },
+  {
+    "word": "Kal",
+    "start": 24.83,
+    "end": 24.98
+  },
+  {
+    "word": "ka",
+    "start": 24.98,
+    "end": 25.12
+  },
+  {
+    "word": "jawab:",
+    "start": 25.12,
+    "end": 25.5
+  },
+  {
+    "word": "B,",
+    "start": 26.06,
+    "end": 26.18
+  },
+  {
+    "word": "baaees!",
+    "start": 26.18,
+    "end": 26.68
+  },
+  {
+    "word": "Aaj",
+    "start": 26.94,
+    "end": 27.2
+  },
+  {
+    "word": "ka",
+    "start": 27.2,
+    "end": 27.32
+  },
+  {
+    "word": "jawab?",
+    "start": 27.32,
+    "end": 27.7
+  },
+  {
+    "word": "Kal",
+    "start": 28.1,
+    "end": 28.24
+  },
+  {
+    "word": "ki",
+    "start": 28.24,
+    "end": 28.4
+  },
+  {
+    "word": "reel",
+    "start": 28.4,
+    "end": 28.62
+  },
+  {
+    "word": "mein!",
+    "start": 28.62,
+    "end": 29.04
+  },
+  {
+    "word": "Sabse",
+    "start": 29.18,
+    "end": 29.52
+  },
+  {
+    "word": "smart",
+    "start": 29.52,
+    "end": 29.92
+  },
+  {
+    "word": "dost",
+    "start": 29.92,
+    "end": 30.2
+  },
+  {
+    "word": "ko",
+    "start": 30.2,
+    "end": 30.3
+  },
+  {
+    "word": "bhejo!",
+    "start": 30.3,
+    "end": 30.54
+  },
+  {
+    "word": "Follow",
+    "start": 30.92,
+    "end": 31.18
+  },
+  {
+    "word": "karo,",
+    "start": 31.18,
+    "end": 31.38
+  },
+  {
+    "word": "miss",
+    "start": 31.74,
+    "end": 31.911
+  },
+  {
+    "word": "mat",
+    "start": 31.911,
+    "end": 32.04
+  },
+  {
+    "word": "karna!",
+    "start": 32.04,
+    "end": 32.38
+  }
+]
