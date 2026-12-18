@@ -30,13 +30,13 @@
         "instagram:vasudevkigita": {
           "latest": 6,
           "reach": 2,
-          "at": "2026-12-18T09:45:22.043Z",
+          "at": "2026-12-18T12:45:26.059Z",
           "h24": 6,
           "h24At": 22.8
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 0,
-          "at": "2026-12-18T09:45:22.222Z",
+          "at": "2026-12-18T12:45:26.230Z",
           "h24": 0,
           "h24At": 22.8
         }
@@ -83,13 +83,13 @@
         "instagram:vasudevkigita": {
           "latest": 2,
           "reach": 2,
-          "at": "2026-12-18T09:45:22.561Z",
+          "at": "2026-12-18T12:45:26.536Z",
           "h24": 2,
           "h24At": 20.7
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 3,
-          "at": "2026-12-18T09:45:22.662Z",
+          "at": "2026-12-18T12:45:26.632Z",
           "h24": 3,
           "h24At": 20.7
         }
@@ -135,13 +135,13 @@
         "instagram:vasudevkigita": {
           "latest": 118,
           "reach": 98,
-          "at": "2026-12-18T09:45:22.966Z",
+          "at": "2026-12-18T12:45:27.046Z",
           "h24": 118,
           "h24At": 22.2
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 3,
-          "at": "2026-12-18T09:45:23.056Z",
+          "at": "2026-12-18T12:45:27.116Z",
           "h24": 3,
           "h24At": 22.2
         }
@@ -181,13 +181,13 @@
       ],
       "views": {
         "instagram:vasudevkigita": {
-          "latest": 116,
-          "reach": 105,
-          "at": "2026-12-18T09:45:23.671Z"
+          "latest": 118,
+          "reach": 107,
+          "at": "2026-12-18T12:45:27.492Z"
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
-          "latest": 2,
-          "at": "2026-12-18T09:45:23.741Z"
+          "latest": 12,
+          "at": "2026-12-18T12:45:27.558Z"
         }
       }
     }
@@ -254,5 +254,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-18T12:30:22.151Z"
+  "updatedAt": "2026-12-18T12:45:27.558Z"
 }
