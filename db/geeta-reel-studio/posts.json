@@ -30,13 +30,13 @@
         "instagram:vasudevkigita": {
           "latest": 6,
           "reach": 2,
-          "at": "2026-12-19T09:18:45.976Z",
+          "at": "2026-12-19T09:45:19.074Z",
           "h24": 6,
           "h24At": 22.8
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 0,
-          "at": "2026-12-19T09:18:46.242Z",
+          "at": "2026-12-19T09:45:19.232Z",
           "h24": 0,
           "h24At": 22.8
         }
@@ -83,13 +83,13 @@
         "instagram:vasudevkigita": {
           "latest": 2,
           "reach": 2,
-          "at": "2026-12-19T09:18:46.618Z",
+          "at": "2026-12-19T09:45:19.588Z",
           "h24": 2,
           "h24At": 20.7
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 4,
-          "at": "2026-12-19T09:18:46.683Z",
+          "at": "2026-12-19T09:45:19.635Z",
           "h24": 3,
           "h24At": 20.7
         }
@@ -135,13 +135,13 @@
         "instagram:vasudevkigita": {
           "latest": 118,
           "reach": 98,
-          "at": "2026-12-19T09:18:47.057Z",
+          "at": "2026-12-19T09:45:20.007Z",
           "h24": 118,
           "h24At": 22.2
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 3,
-          "at": "2026-12-19T09:18:47.128Z",
+          "at": "2026-12-19T09:45:20.055Z",
           "h24": 3,
           "h24At": 22.2
         }
@@ -183,13 +183,13 @@
         "instagram:vasudevkigita": {
           "latest": 119,
           "reach": 108,
-          "at": "2026-12-19T09:18:47.489Z",
+          "at": "2026-12-19T09:45:20.389Z",
           "h24": 119,
           "h24At": 20.7
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 13,
-          "at": "2026-12-19T09:18:47.545Z",
+          "at": "2026-12-19T09:45:20.442Z",
           "h24": 13,
           "h24At": 20.7
         }
@@ -261,5 +261,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-19T09:30:16.734Z"
+  "updatedAt": "2026-12-19T09:45:20.443Z"
 }
