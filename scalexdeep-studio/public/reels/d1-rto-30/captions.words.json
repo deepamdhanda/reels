@@ -1,0 +1,372 @@
+[
+  {
+    "word": "30%",
+    "start": 0,
+    "end": 0.3
+  },
+  {
+    "word": "RTO",
+    "start": 0.3,
+    "end": 1.2
+  },
+  {
+    "word": "normal",
+    "start": 1.2,
+    "end": 1.54
+  },
+  {
+    "word": "hai?",
+    "start": 1.54,
+    "end": 1.82
+  },
+  {
+    "word": "Chalo",
+    "start": 2.44,
+    "end": 2.64
+  },
+  {
+    "word": "calculate",
+    "start": 2.64,
+    "end": 2.84
+  },
+  {
+    "word": "karte",
+    "start": 2.84,
+    "end": 3.3
+  },
+  {
+    "word": "hain.",
+    "start": 3.3,
+    "end": 3.66
+  },
+  {
+    "word": "Example:",
+    "start": 4.1,
+    "end": 5.19
+  },
+  {
+    "word": "1000",
+    "start": 5.19,
+    "end": 5.6
+  },
+  {
+    "word": "COD",
+    "start": 5.6,
+    "end": 6
+  },
+  {
+    "word": "orders,",
+    "start": 6,
+    "end": 6.34
+  },
+  {
+    "word": "30%",
+    "start": 6.64,
+    "end": 6.88
+  },
+  {
+    "word": "RTO,",
+    "start": 6.88,
+    "end": 7.76
+  },
+  {
+    "word": "matlab",
+    "start": 8.08,
+    "end": 8.44
+  },
+  {
+    "word": "300",
+    "start": 8.44,
+    "end": 8.76
+  },
+  {
+    "word": "return.",
+    "start": 8.76,
+    "end": 9.22
+  },
+  {
+    "word": "Har",
+    "start": 10.16,
+    "end": 10.22
+  },
+  {
+    "word": "RTO",
+    "start": 10.22,
+    "end": 10.6
+  },
+  {
+    "word": "pe",
+    "start": 10.6,
+    "end": 10.76
+  },
+  {
+    "word": "aana",
+    "start": 10.76,
+    "end": 10.94
+  },
+  {
+    "word": "60",
+    "start": 10.94,
+    "end": 11.32
+  },
+  {
+    "word": "rupaye,",
+    "start": 11.32,
+    "end": 11.78
+  },
+  {
+    "word": "jaana",
+    "start": 12.18,
+    "end": 12.34
+  },
+  {
+    "word": "60",
+    "start": 12.34,
+    "end": 12.66
+  },
+  {
+    "word": "rupaye,",
+    "start": 12.66,
+    "end": 13.16
+  },
+  {
+    "word": "packing",
+    "start": 13.52,
+    "end": 13.72
+  },
+  {
+    "word": "20",
+    "start": 13.72,
+    "end": 14.06
+  },
+  {
+    "word": "rupaye.",
+    "start": 14.06,
+    "end": 14.56
+  },
+  {
+    "word": "Total",
+    "start": 15.07,
+    "end": 15.24
+  },
+  {
+    "word": "140",
+    "start": 15.24,
+    "end": 15.58
+  },
+  {
+    "word": "rupaye.",
+    "start": 15.58,
+    "end": 16.44
+  },
+  {
+    "word": "300",
+    "start": 17.18,
+    "end": 17.38
+  },
+  {
+    "word": "guna",
+    "start": 17.38,
+    "end": 17.72
+  },
+  {
+    "word": "140,",
+    "start": 17.72,
+    "end": 18.02
+  },
+  {
+    "word": "42,000",
+    "start": 18.7,
+    "end": 18.88
+  },
+  {
+    "word": "rupaye.",
+    "start": 18.88,
+    "end": 20.02
+  },
+  {
+    "word": "Har",
+    "start": 20.9,
+    "end": 21.02
+  },
+  {
+    "word": "mahine,",
+    "start": 21.02,
+    "end": 21.34
+  },
+  {
+    "word": "sirf",
+    "start": 21.58,
+    "end": 21.88
+  },
+  {
+    "word": "RTO",
+    "start": 21.88,
+    "end": 22.28
+  },
+  {
+    "word": "se.",
+    "start": 22.28,
+    "end": 22.46
+  },
+  {
+    "word": "Fix",
+    "start": 23.3,
+    "end": 23.44
+  },
+  {
+    "word": "ek:",
+    "start": 23.44,
+    "end": 23.72
+  },
+  {
+    "word": "COD",
+    "start": 24.57,
+    "end": 24.86
+  },
+  {
+    "word": "pe",
+    "start": 24.86,
+    "end": 24.98
+  },
+  {
+    "word": "WhatsApp",
+    "start": 24.98,
+    "end": 25.24
+  },
+  {
+    "word": "confirmation.",
+    "start": 25.24,
+    "end": 25.8
+  },
+  {
+    "word": "Do:",
+    "start": 26.85,
+    "end": 27
+  },
+  {
+    "word": "repeat",
+    "start": 27.76,
+    "end": 28
+  },
+  {
+    "word": "RTO",
+    "start": 28,
+    "end": 28.42
+  },
+  {
+    "word": "pincode",
+    "start": 28.42,
+    "end": 28.88
+  },
+  {
+    "word": "pe",
+    "start": 28.88,
+    "end": 29.02
+  },
+  {
+    "word": "sirf",
+    "start": 29.02,
+    "end": 29.34
+  },
+  {
+    "word": "prepaid.",
+    "start": 29.34,
+    "end": 29.38
+  },
+  {
+    "word": "Teen:",
+    "start": 29.38,
+    "end": 30.72
+  },
+  {
+    "word": "prepaid",
+    "start": 30.72,
+    "end": 31.94
+  },
+  {
+    "word": "pe",
+    "start": 31.94,
+    "end": 32.06
+  },
+  {
+    "word": "chhota",
+    "start": 32.32,
+    "end": 32.408
+  },
+  {
+    "word": "discount.",
+    "start": 32.408,
+    "end": 32.54
+  },
+  {
+    "word": "Tumhara",
+    "start": 33.86,
+    "end": 34.12
+  },
+  {
+    "word": "RTO",
+    "start": 34.12,
+    "end": 34.48
+  },
+  {
+    "word": "kitna",
+    "start": 34.48,
+    "end": 34.8
+  },
+  {
+    "word": "hai?",
+    "start": 34.8,
+    "end": 34.96
+  },
+  {
+    "word": "Comment",
+    "start": 35.76,
+    "end": 35.88
+  },
+  {
+    "word": "RTO,",
+    "start": 35.88,
+    "end": 36.42
+  },
+  {
+    "word": "free",
+    "start": 36.42,
+    "end": 37.04
+  },
+  {
+    "word": "RTO",
+    "start": 37.04,
+    "end": 37.4
+  },
+  {
+    "word": "checklist",
+    "start": 37.4,
+    "end": 38.3
+  },
+  {
+    "word": "DM",
+    "start": 38.3,
+    "end": 38.448
+  },
+  {
+    "word": "karunga.",
+    "start": 38.448,
+    "end": 39.9
+  },
+  {
+    "word": "Day",
+    "start": 39.9,
+    "end": 40.22
+  },
+  {
+    "word": "2",
+    "start": 40.22,
+    "end": 40.26
+  },
+  {
+    "word": "kal.",
+    "start": 40.26,
+    "end": 40.42
+  }
+]

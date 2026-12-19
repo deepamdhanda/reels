@@ -4,6 +4,7 @@ import type { ReelProps } from "../components";
 import type { Word } from "../timing";
 import { PRESETS } from "../presets";
 import * as preview from "./preview/Reel";
+import * as r_d1_rto_30 from "./d1-rto-30/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -16,6 +17,7 @@ export type ReelEntry = {
 
 export const REELS: ReelEntry[] = [
   { id: "Preview", Component: preview.Reel, durationInFrames: preview.durationInFrames, variants: [{ suffix: "Day", props: { brand: PRESETS.ledgerDay } }] },
+  { id: "d1-rto-30", Component: r_d1_rto_30.Reel, durationInFrames: r_d1_rto_30.durationInFrames },
   // <new-reel-entries>
 ];
 

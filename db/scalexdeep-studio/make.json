@@ -1,0 +1,45 @@
+{
+  "runs": [
+    {
+      "at": "2026-12-19T13:37:09.648Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50493001738",
+      "kind": "make",
+      "ok": false,
+      "reelId": "d1-rto-30",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797702600,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.24,
+              "resetsAt": 1797702600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.25,
+              "resetsAt": 1798117200,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-19T13:34:59.418Z",
+        "minutes": 6.8,
+        "turns": 28,
+        "tokens": 632472,
+        "outputTokens": 9028,
+        "costUsd": 0.28400770000000003
+      },
+      "error": "Stopped while saving the video. It tries again with the next reel; tap Try again to retry now."
+    }
+  ],
+  "auto": null,
+  "updatedAt": "2026-12-19T13:37:09.649Z"
+}
