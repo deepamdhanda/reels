@@ -238,6 +238,39 @@
           "at": "2026-12-19T15:45:35.935Z"
         }
       }
+    },
+    {
+      "id": "q8-arjun-ka-sawaal-4-4",
+      "title": "Gita Quiz #8",
+      "caption": "Kiske bahut janm beet chuke? 🤔 Comment mein guess karo 👇 Jawab kal!\n\nA) Sirf Krishna\nB) Krishna aur Arjun\nC) Sirf Surya\n\n.\n.\n.\n\nAaj ka quiz: Gita 4.4 mein Arjun ke anusaar pehle kiska janm hua? Sahi jawab: Vivasvan (Surya). Arjun yeh Krishna ko samajhne ke liye poochte hain, shak se nahi.\n\nKal ka jawab: Krishna ka janm! Jinhone sahi bataya, dil se shukriya 🙏\n\nGita ke sawaal pasand hain? Kisi dost ko bhejo. Roz ek shlok, roz ek reel. Follow @VasudevKiGita\n\n#bhagavadgita #gitaquiz #gita #mahabharat #krishna #quiz #hinduism #sanatan",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/geeta-reel-studio--q8-arjun-ka-sawaal-4-4.mp4",
+      "asset": "geeta-reel-studio--q8-arjun-ka-sawaal-4-4.mp4",
+      "madeAt": "2026-12-17T13:22:52.041Z",
+      "date": "2026-12-19",
+      "slot": "21:00",
+      "onTime": true,
+      "postedAt": "2026-12-19T16:00:16.530Z",
+      "results": [
+        {
+          "account": "instagram:vasudevkigita",
+          "platform": "instagram",
+          "handle": "vasudevkigita",
+          "tries": 1,
+          "at": "2026-12-19T16:00:17.028Z",
+          "permalink": "https://www.instagram.com/reel/DhItSHyJB7C/",
+          "error": null
+        },
+        {
+          "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+          "platform": "youtube",
+          "handle": "vasudekigita",
+          "tries": 1,
+          "at": "2026-12-19T16:01:23.493Z",
+          "permalink": "https://www.youtube.com/shorts/oEFuV33Ky8Y",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -280,6 +313,16 @@
       "reelId": "q7-uttam-rahasya-4-3",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-19T16:01:25.863Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50508178672",
+      "kind": "post",
+      "date": "2026-12-19",
+      "slot": "21:00",
+      "reelId": "q8-arjun-ka-sawaal-4-4",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -291,7 +334,8 @@
         "12:30"
       ],
       "2026-12-19": [
-        "18:00"
+        "18:00",
+        "21:00"
       ]
     },
     "summary": {
@@ -315,5 +359,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-19T15:45:35.936Z"
+  "updatedAt": "2026-12-19T16:01:25.863Z"
 }
