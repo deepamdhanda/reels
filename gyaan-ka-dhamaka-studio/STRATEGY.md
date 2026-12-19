@@ -56,6 +56,15 @@ What the numbers say (from Reels Hub):
 - Shares and saves read 0 everywhere, so do not use them as a signal. The posting-time test is at 0/12, so no best time yet.
 
 
+### Update 2026-12-19 (outside review by Muse, approved by owner)
+
+These override the question-loop skill and older rules where they clash.
+1. **No "jawab kal".** Give the answer in the same reel: question, a 5 s countdown card, then the answer and one-line why. 17 of 24 captions held the answer back and the page has 3 followers; no payoff means no trust.
+2. **Length 20-30 s** (overrides 25-35). Median was 51 s for a "5-Second Challenge".
+3. **Keep the riddle/trap topics** that lead: Monty Hall, race overtake, smallest country, 3 facts 1 lie.
+4. **Different ending every day.** Do not end every reel with the same "comment karo, jawab kal, follow karo" line. Rotate: a challenge, a "send to a friend who...", a one-word comment ask, a reveal-and-tease. Keep the same closing line at most 2 days in a row.
+5. **Bio (owner changes it in Instagram):** it still says "ek shloka, ek seekh", which doesn't match quiz content. Suggested: "Roz ek dimaag ghumane wali paheli | 5 second mein jawab do | Jawab usi reel mein".
+
 ## 1. What Instagram rewards (design every reel around these)
 
 In order of weight:

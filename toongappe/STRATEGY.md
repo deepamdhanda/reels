@@ -40,6 +40,12 @@ What the numbers say (from Reels Hub):
 - Day 17 and 18 numbers are not final yet. Review them after 24 h.
 
 
+### Update 2026-12-19 (outside review by Muse, approved by owner)
+
+1. **No A/B/C "bachche se poochho aur comment karo" ask in captions.** 0 comments on 21 reels says it is too much friction. Use a simple one-line ask or none.
+2. **Every episode is standalone** (no "Day X" needed to understand it), funny moment in the first 3 s, 30-35 s.
+3. **Different ending every day.** Do not end every reel with the same "comment karo, jawab kal, follow karo" line. Rotate: a challenge, a "send to a friend who...", a one-word comment ask, a reveal-and-tease. Keep the same closing line at most 2 days in a row.
+
 ## Page
 
 - **Instagram:** @toongappe

@@ -53,6 +53,11 @@ What the numbers say (Instagram views / avg watch, from Reels Hub):
 - The posting-time test is at 0/12, so no best time yet. Do not change slots by hand.
 
 
+### Update 2026-12-19 (outside review by Muse, approved by owner)
+
+1. **Different ending every day.** Do not end every reel with the same "comment karo, jawab kal, follow karo" line. Rotate: a challenge, a "send to a friend who...", a one-word comment ask, a reveal-and-tease. Keep the same closing line at most 2 days in a row.
+2. Muse could not find the handle "@vasudevkigeeta". Owner to check the exact Instagram handle; nothing to change in files.
+
 ## 0. What our own numbers say (read this first)
 
 Updated 2026-11-14. These come from @VasudevKiGita's own insights, not from the internet.

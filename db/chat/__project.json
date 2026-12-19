@@ -338,6 +338,59 @@
    },
    "seconds": 15,
    "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50491786825"
+  },
+  {
+   "id": "mxufzp5uk9dz",
+   "user": "go on",
+   "at": 1797686288543,
+   "text": "Teeno `STRATEGY.md` mein \"Update 2026-12-19\" block add kar diya hai. Maine kuch chalaya nahi, aur aaj raat ka run inhe padhega.\n\n- **Gyaan** (`gyaan-ka-dhamaka-studio/STRATEGY.md`):\n  - \"Jawab kal\" band. Jawab usi reel mein 5 second ke countdown ke baad aayega.\n  - Length 20–30 s. Yeh purane 25–35 s ke rule ko override karta hai.\n  - Riddle aur trap topics chalte rahenge.\n  - Roz alag ending.\n  - Bio ki ek suggested line bhi likhi hai: \"Roz ek dimaag ghumane wali paheli | 5 second mein jawab do | Jawab usi reel mein\". Bio aapko Instagram pe khud badalni hogi.\n- **Toon Gappe** (`toongappe/STRATEGY.md`):\n  - Caption mein A/B/C comment ask hata diya.\n  - Har episode standalone, pehle 3 s mein funny moment, 30–35 s.\n  - Roz alag ending.\n- **Geeta** (`geeta-reel-studio/STRATEGY.md`):\n  - Roz alag ending.\n  - Ek note likha hai ki Muse ko `@vasudevkigeeta` handle nahi mila, to exact handle ek baar check kar lo.\n\nGeeta aur Toon Gappe pe \"jawab kal\" abhi bhi chal sakta hai. Maine sirf ending rotate karne ko kaha hai, kyunki Muse ka \"jawab kal\" wala point Gyaan ke baare mein tha. Chaho to inpe bhi band kar dun.\n\nToon Gappe YouTube-first aur `@scalexdeep` ko maine nahi chhua.",
+   "steps": [
+    "Ran cd /home/runner/work/reels/reels; tail -n 25 geeta-reel-stud",
+    "Ran cd /home/runner/work/reels/reels; grep -n \"^## \" geeta-reel-",
+    "Ran cd /home/runner/work/reels/reels; sed -n 17,40p gyaan-ka-dha",
+    "bash",
+    "Ran cd /home/runner/work/reels/reels; python3 - <<'E'\ncommon_end"
+   ],
+   "changed": [
+    "geeta-reel-studio/STRATEGY.md",
+    "gyaan-ka-dhamaka-studio/STRATEGY.md",
+    "toongappe/STRATEGY.md"
+   ],
+   "done": true,
+   "error": null,
+   "claude": {
+    "rateLimit": {
+     "status": "allowed",
+     "resetsAt": 1797702600,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.14,
+       "resetsAt": 1797702600,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.24,
+       "resetsAt": 1798117200,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    },
+    "at": "2026-12-19T13:18:33.225Z",
+    "minutes": 0.4,
+    "turns": 6,
+    "tokens": 192884,
+    "outputTokens": 3376,
+    "costUsd": 0.1307414
+   },
+   "seconds": 25,
+   "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50492111737"
   }
  ]
 }
