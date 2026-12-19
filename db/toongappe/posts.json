@@ -127,6 +127,39 @@
           "h24At": 20.7
         }
       }
+    },
+    {
+      "id": "sonu-sher-day20",
+      "title": "sonu sher day20",
+      "caption": "Bhaalu Sonu ke liye kuch laaya! Kya? A) shahad B) phool C) patthar 🤔 Comment mein guess karo 👇 Jawab kal!\n\nKya Sonu pahaad par phanse bhaalu ke bachche ko bacha paayega? 🐻⛰️ Gajraj ki soond chhoti padi... tab bandaron ki team ne kamaal kar diya! 🐒\nSonu aur Sher ka Baccha, Day 20.\n\nApne bachche se poochho aur comment karo: A, B ya C?\nFollow @toongappe, kal ki kahani miss mat karna! ❤️\n\n#toongappe #hindikahaniya #kidsstories #bacchonkikahani #junglestory #animatedstories #kahani",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/toongappe--sonu-sher-day20.mp4",
+      "asset": "toongappe--sonu-sher-day20.mp4",
+      "madeAt": "2026-12-16T22:38:03.680Z",
+      "date": "2026-12-19",
+      "slot": "18:00",
+      "onTime": true,
+      "postedAt": "2026-12-19T12:32:53.733Z",
+      "results": [
+        {
+          "account": "instagram:toongappe",
+          "platform": "instagram",
+          "handle": "toongappe",
+          "tries": 1,
+          "at": "2026-12-19T12:32:54.336Z",
+          "permalink": "https://www.instagram.com/reel/DhIVjvmCzcw/",
+          "error": null
+        },
+        {
+          "account": "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
+          "platform": "youtube",
+          "handle": "toon_gappe",
+          "tries": 1,
+          "at": "2026-12-19T12:34:08.190Z",
+          "permalink": "https://www.youtube.com/shorts/mGPMZ1ECCos",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -147,6 +180,16 @@
       "date": "2026-12-18",
       "slot": "12:30",
       "reelId": "sonu-sher-day19",
+      "ok": true,
+      "error": null
+    },
+    {
+      "at": "2026-12-19T12:34:10.380Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50487563980",
+      "kind": "post",
+      "date": "2026-12-19",
+      "slot": "18:00",
+      "reelId": "sonu-sher-day20",
       "ok": true,
       "error": null
     }
@@ -184,5 +227,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-19T12:00:27.253Z"
+  "updatedAt": "2026-12-19T12:34:10.380Z"
 }

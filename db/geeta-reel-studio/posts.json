@@ -194,6 +194,39 @@
           "h24At": 20.7
         }
       }
+    },
+    {
+      "id": "q7-uttam-rahasya-4-3",
+      "title": "Gita Quiz #7",
+      "caption": "Arjun kal kis par sawaal uthayenge? 🤔 Comment mein guess karo 👇 Jawab kal!\n\nA) Krishna ka janm\nB) Rath ka rang\nC) Yuddh ki tithi\n\n.\n.\n.\n\nAaj ka quiz: Gita 4.3 mein Krishna is yog ko kya kehte hain? Sahi jawab: Uttam rahasya.\n\nKal ka jawab: Bhakt aur sakha! Jinhone sahi bataya, dil se shukriya 🙏\n\nGita ke sawaal pasand hain? Kisi dost ko bhejo. Roz ek shlok, roz ek reel. Follow @VasudevKiGita\n\n#bhagavadgita #gitaquiz #gita #mahabharat #krishna #quiz #hinduism #sanatan",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/geeta-reel-studio--q7-uttam-rahasya-4-3.mp4",
+      "asset": "geeta-reel-studio--q7-uttam-rahasya-4-3.mp4",
+      "madeAt": "2026-12-17T13:07:58.053Z",
+      "date": "2026-12-19",
+      "slot": "18:00",
+      "onTime": true,
+      "postedAt": "2026-12-19T12:30:28.400Z",
+      "results": [
+        {
+          "account": "instagram:vasudevkigita",
+          "platform": "instagram",
+          "handle": "vasudevkigita",
+          "tries": 1,
+          "at": "2026-12-19T12:30:29.002Z",
+          "permalink": "https://www.instagram.com/reel/DhIVR4bC4CO/",
+          "error": null
+        },
+        {
+          "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+          "platform": "youtube",
+          "handle": "vasudekigita",
+          "tries": 1,
+          "at": "2026-12-19T12:31:38.635Z",
+          "permalink": "https://www.youtube.com/shorts/DxJPFsKQ8VM",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -224,6 +257,16 @@
       "date": "2026-12-18",
       "slot": "12:30",
       "reelId": "q6-rajarshi-4-2",
+      "ok": true,
+      "error": null
+    },
+    {
+      "at": "2026-12-19T12:31:41.001Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50487563980",
+      "kind": "post",
+      "date": "2026-12-19",
+      "slot": "18:00",
+      "reelId": "q7-uttam-rahasya-4-3",
       "ok": true,
       "error": null
     }
@@ -261,5 +304,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-19T12:00:27.252Z"
+  "updatedAt": "2026-12-19T12:31:41.001Z"
 }
