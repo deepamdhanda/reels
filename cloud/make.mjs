@@ -26,7 +26,7 @@ const TOOLS = ["Read", "Write", "Edit", "MultiEdit", "Glob", "Grep", "WebSearch"
 const RULES = `- Follow CLAUDE.md, BRIEF.md/STRATEGY.md and this folder's skills for how a reel is researched, written, voiced, synced, rendered and checked. Read the "Analytics review" section of STRATEGY.md first if there is one.
 - The script approval gate is approved in advance for this run only: write the script, check it against the skill's rules yourself, then go straight on to voice, sync, scenes and the pre-render self-check (\`npm run check -- <id> --mp4 /nonexistent\`). Fix anything the check finds.
 - Do NOT render. The runner renders the video and runs the full check itself after you finish.
-- Use the voice set in .env (ELEVENLABS_VOICE_ID). Write the caption and hashtags in projects/<id>/post.md.
+- Use the voice set in .env (ELEVENLABS_VOICE_ID). Write the caption and hashtags in projects/<id>/post.md, under the headings \`## Caption\` and \`## Hashtags\` (the queue reads only those two).
 - Do not post, approve, schedule or queue anything, and don't touch .instagram/.
 - Never write any API key, token or the contents of .env into any file or output.
 - Keep every change inside this folder.

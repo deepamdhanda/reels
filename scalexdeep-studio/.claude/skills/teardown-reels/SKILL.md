@@ -25,7 +25,7 @@ From the pillars in `STRATEGY.md`: RTO, fake COD, COD remittance delay, courier 
 - 3–13 s the calculation, one line per ledger row
 - 13–20 s "3 fixes", each one concrete and doable this week
 - last 4 s: a real question + "Comment RTO, free RTO checklist DM karunga. Day N+1 kal."
-`captions.txt` = exactly the spoken words. `post.md`: first line = the hook in English keywords + Hinglish; 2–4 short lines of value; "Comment RTO for the free RTO checklist 👇"; "Follow @scalexdeep for Day N+1"; 3–5 specific hashtags (#d2cindia #rto #shopifyindia #codorders #ecommerceindia). No other accounts, no OrderZup pitch.
+`captions.txt` = exactly the spoken words. `post.md` has exactly two sections, `## Caption` and `## Hashtags` (the queue reads only these). Caption: first line = the hook in English keywords + Hinglish; 2–4 short lines of value; "Comment RTO for the free RTO checklist 👇"; "Follow @scalexdeep for Day N+1"; then under `## Hashtags` 3–5 specific hashtags (#d2cindia #rto #shopifyindia #codorders #ecommerceindia). No other accounts, no OrderZup pitch.
 
 ## 4. Voice and timings
 
