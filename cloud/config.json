@@ -12,6 +12,11 @@
     "toongappe": {
       "name": "Toon Gappe",
       "makeEveryDay": true
+    },
+    "scalexdeep-studio": {
+      "name": "Scale with Deep",
+      "makeEveryDay": true,
+      "filmScripts": true
     }
   },
   "timing": {

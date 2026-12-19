@@ -10,6 +10,9 @@ const repo = process.env.GITHUB_REPOSITORY;
 const LIFE_MS = (5 * 60 + 40) * 60000;
 const started = Date.now();
 const fired = new Set();
+import fs from "node:fs";
+const config = JSON.parse(fs.readFileSync(new URL("./config.json", import.meta.url), "utf8"));
+const FILM_PAGES = Object.entries(config.pages).filter(([, p]) => p.filmScripts).map(([k]) => k);
 
 const gh = (args) => spawnSync("gh", args, { encoding: "utf8" });
 const ist = () => {
@@ -34,6 +37,12 @@ while (Date.now() - started < LIFE_MS) {
   const key = (k) => `${t.date} ${k}`;
   if ((t.m === 0 || t.m === 30) && !fired.has(key(`post ${t.h}:${t.m}`))) { fired.add(key(`post ${t.h}:${t.m}`)); start("post.yml", {}, `Post check ${t.h}:${String(t.m).padStart(2, "0")}`); }
   if (t.m === 15 && t.h % 3 === 0 && !fired.has(key(`stats ${t.h}`))) { fired.add(key(`stats ${t.h}`)); start("stats.yml", {}, "Stats"); }
+  // Saturday 21:00: Claude writes next week's face-reel scripts for pages that film (see config "filmScripts").
+  const weekday = new Date(`${t.date}T12:00:00Z`).getUTCDay();
+  if (weekday === 6 && t.h === 21 && t.m < 20 && !fired.has(key("film"))) {
+    fired.add(key("film"));
+    for (const page of FILM_PAGES) start("chat.yml", { scope: page, turn: `film${t.date.replace(/-/g, "")}`, message: "Write next week's face-reel shooting scripts now: follow .claude/skills/film-scripts/SKILL.md (3–4 scripts for the Sunday shoot, file names dated tomorrow). Use the latest numbers in STRATEGY.md and avoid topics used in projects/DIARY.md in the last 14 days." }, `Film scripts for ${page}`);
+  }
   if (t.h === 1 && t.m < 20 && !fired.has(key("make"))) {
     fired.add(key("make"));
     if (!nightlyDone(t.date)) start("make.yml", { page: "all", nightly: "true" }, "Nightly make");

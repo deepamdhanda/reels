@@ -10,6 +10,7 @@
 !/geeta-reel-studio/
 !/gyaan-ka-dhamaka-studio/
 !/toongappe/
+!/scalexdeep-studio/
 
 # Never: keys, tokens, local data, build output, big caches
 .env

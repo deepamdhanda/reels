@@ -482,6 +482,8 @@
           <span class="cq-n">${i + 1}</span>${q.thumbUrl ? `<img src="${esc(q.thumbUrl)}" alt="" loading="lazy">` : ""}
           <span class="cq-txt"><b>${esc(q.title)}</b><span class="muted small">${esc(q.id)}${q.seconds ? ` · ${q.seconds}s` : ""} · made ${ago(q.madeAt)}</span><span class="cq-when">📅 ${when(i)}</span></span></button>`).join("")}</div>`
         : `<div class="muted small">Queue is empty. A reel is made every night at 01:00, or use ⚡ Make next / 🔁 Auto make.</div>`;
+      // 🎥 Film this: face-reel scripts Claude wrote for the owner to shoot (pages with filmScripts on).
+      const film = (c.film || []).length ? `<div class="cq-wrap film"><div class="cq-head">🎥 Film this <span class="muted">${c.film.length} script${c.film.length > 1 ? "s" : ""} · new ones every Saturday night</span></div>${c.film.map((x) => `<details class="film-card"><summary><b>${esc(x.title)}</b><span class="muted small">${esc(x.file.replace(/\.md$/, ""))}</span></summary><div class="film-text">${esc(x.text.replace(/^#.*\n/, "").trim())}</div></details>`).join("")}</div>` : "";
       const days = c.queue.length ? Math.ceil(Math.max(0, c.queue.length - left.length) / P.perDay) : 0;
       const auto = c.auto ? `<span class="auto-on">🔁 Auto make: ${c.auto.done} of ${c.auto.total} made<button class="btn sm" data-cloud-autostop="${esc(f.name)}">Stop</button></span>`
         : `<button class="btn sm" data-cloud-auto="${esc(f.name)}" title="Make several reels one after another">🔁 Auto make</button>`;
@@ -489,7 +491,7 @@
         <span class="muted small">${modeText}</span>
         <span class="slots">${rows}</span>
         <span class="ct-actions"><button class="btn sm" data-cloud-posting="${esc(f.name)}">⚙ Posting settings</button>${auto}</span>
-        <div class="cq-wrap"><div class="cq-head">📦 Queue <span class="muted">${c.queue.length}${c.queue.length ? ` · lasts until ${esc(dayName(days).toLowerCase() === "today" ? "tonight" : dayName(days))}` : ""}</span></div>${queue}</div></div>`;
+        <div class="cq-wrap"><div class="cq-head">📦 Queue <span class="muted">${c.queue.length}${c.queue.length ? ` · lasts until ${esc(dayName(days).toLowerCase() === "today" ? "tonight" : dayName(days))}` : ""}</span></div>${queue}</div>${film}</div>`;
     }).join("")}</div>`;
   };
 

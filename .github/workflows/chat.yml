@@ -8,7 +8,7 @@ on:
       scope:
         description: "Folder to chat about, or __project for the whole project"
         type: choice
-        options: [__project, geeta-reel-studio, gyaan-ka-dhamaka-studio, toongappe]
+        options: [__project, geeta-reel-studio, gyaan-ka-dhamaka-studio, toongappe, scalexdeep-studio]
         default: __project
       message:
         description: "Your message"

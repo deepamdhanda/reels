@@ -60,6 +60,15 @@ for (const folder of state.folders) {
   }
   folder.cloud = page ? {
     title: config.pages[folder.name]?.name || folder.name,
+    // 🎥 Film this: the face-reel scripts Claude wrote for the owner to shoot (newest first).
+    film: (() => {
+      const dir = path.join(ROOT, folder.name, "projects", "film");
+      if (!fs.existsSync(dir)) return [];
+      return fs.readdirSync(dir).filter((x) => /^\d{4}-\d{2}-\d{2}-.+\.md$/.test(x)).sort().reverse().slice(0, 8).map((x) => {
+        const text = fs.readFileSync(path.join(dir, x), "utf8");
+        return { file: x, title: (text.match(/^#\s+(.+)$/m)?.[1] || x).trim(), text: text.slice(0, 6000) };
+      });
+    })(),
     posting: postingOf(folder.name),
     slots: postingOf(folder.name).times,
     timing: { ...(() => { const t = timingSummary(db, postingOf(folder.name)); return { mode: t.mode, best: t.best, summary: Object.fromEntries(Object.entries(t.summary).map(([k, v]) => [k, { n: v.n, median: v.median }])) }; })(), today: db.timing?.plan?.[today] ? [].concat(db.timing.plan[today]) : slotsFor(JSON.parse(JSON.stringify(db)), today, postingOf(folder.name)), postedToday: db.posts.filter((p) => p.date === today).map((p) => p.slot) },

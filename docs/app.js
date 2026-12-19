@@ -1435,18 +1435,5 @@ document.addEventListener("click", async (e) => {
   }
 });
 
-// Deep analytics written report: opens the whole-project chat with a ready prompt (you press Send).
-window.askDeepAnalytics = () => {
-  openChat("__project");
-  const fill = setInterval(() => {
-    const ta = $("#chatIn");
-    if (!ta) return;
-    clearInterval(fill);
-    if (!ta.value.trim()) ta.value = "Deep analytics karo: har page ke reels ke views, likes, comments, shares, saves ka analysis, best/worst reels aur kyun, best posting time, aur agle reels ke liye 5 concrete suggestions. Kuch badalna nahi, sirf report.";
-    ta.focus();
-  }, 200);
-  setTimeout(() => clearInterval(fill), 8000);
-};
-
 // Reopen the chat after a reload, once the dashboard's data is in.
 if (store.get("chatOpen", false)) { const wait = setInterval(() => { if (data?.folders) { clearInterval(wait); openChat(data.folders.some((x) => x.name === ui.folder) ? ui.folder : null); } }, 300); }

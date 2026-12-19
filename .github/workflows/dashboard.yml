@@ -35,7 +35,7 @@ jobs:
           node-version: 20
       - name: Start the hub (data only)
         run: |
-          mkdir -p geeta-reel-studio/out gyaan-ka-dhamaka-studio/out toongappe/out
+          mkdir -p geeta-reel-studio/out gyaan-ka-dhamaka-studio/out toongappe/out scalexdeep-studio/out
           node --input-type=module -e 'import { loadAccounts } from "./cloud/lib.mjs"; loadAccounts();'
           nohup node reels-hub/server.mjs > "$RUNNER_TEMP/hub.log" 2>&1 &
           for i in $(seq 1 30); do curl -sf http://127.0.0.1:4545/api/state > /dev/null && break; sleep 1; done
@@ -52,6 +52,7 @@ jobs:
           ENV_GEETA: ${{ secrets.ENV_GEETA }}
           ENV_GYAAN: ${{ secrets.ENV_GYAAN }}
           ENV_TOONGAPPE: ${{ secrets.ENV_TOONGAPPE }}
+          ENV_SCALEX: ${{ secrets.ENV_SCALEX }}
       - name: Save to the repo
         if: always()
         run: |
@@ -62,3 +63,4 @@ jobs:
           ENV_GEETA: ${{ secrets.ENV_GEETA }}
           ENV_GYAAN: ${{ secrets.ENV_GYAAN }}
           ENV_TOONGAPPE: ${{ secrets.ENV_TOONGAPPE }}
+          ENV_SCALEX: ${{ secrets.ENV_SCALEX }}

@@ -96,7 +96,7 @@ const youtubeQuota = Object.values(projects).map((p) => ({ accounts: p.accounts,
 // ---------- ElevenLabs (voice characters per studio key) ----------
 const eleven = [];
 const seen = new Set();
-for (const [folder, secret] of [["geeta-reel-studio", "ENV_GEETA"], ["gyaan-ka-dhamaka-studio", "ENV_GYAAN"], ["toongappe", "ENV_TOONGAPPE"]]) {
+for (const [folder, secret] of [["geeta-reel-studio", "ENV_GEETA"], ["gyaan-ka-dhamaka-studio", "ENV_GYAAN"], ["toongappe", "ENV_TOONGAPPE"], ["scalexdeep-studio", "ENV_SCALEX"]]) {
   const key = (process.env[secret] || "").match(/^ELEVENLABS_API_KEY=(.*)$/m)?.[1]?.trim().replace(/^["']|["']$/g, "");
   if (!key) continue;
   const id = crypto.createHash("sha1").update(key).digest("hex");

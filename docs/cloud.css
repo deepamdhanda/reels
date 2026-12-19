@@ -163,3 +163,12 @@ body { -webkit-tap-highlight-color: transparent; }
 .an-hr div { height: 8px; border-radius: 99px; background: color-mix(in srgb, var(--text, #222) 10%, transparent); overflow: hidden; }
 .an-hr div i { display: block; height: 100%; background: var(--accent, #d6466a); }
 .an-hr em { font-style: normal; color: var(--muted); font-size: 11px; }
+
+/* 🎥 Film this cards */
+.cq-wrap.film { margin-top: 12px; }
+.film-card { border: 1px solid var(--line, #8883); border-radius: 12px; padding: 10px 12px; margin-top: 8px; background: var(--panel); }
+.film-card summary { cursor: pointer; display: flex; flex-direction: column; gap: 2px; list-style: none; }
+.film-card summary::-webkit-details-marker { display: none; }
+.film-card summary b::before { content: "▸ "; }
+.film-card[open] summary b::before { content: "▾ "; }
+.film-text { white-space: pre-wrap; font-size: 14px; line-height: 1.45; margin-top: 8px; overflow-wrap: anywhere; }

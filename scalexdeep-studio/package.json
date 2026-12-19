@@ -1,0 +1,38 @@
+{
+  "name": "scalexdeep-studio",
+  "version": "1.0.0",
+  "description": "Studio for @scalexdeep: Hinglish D2C money-leak teardowns (RTO, COD, Shopify profit) with voice, synced captions, render and self-check.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "new": "node tools/new-reel.mjs",
+    "voice": "node tools/voice/index.mjs",
+    "batch": "node tools/batch.mjs",
+    "sync": "node tools/sync.mjs",
+    "lipsync": "node tools/lipsync.mjs",
+    "check": "node tools/check.mjs",
+    "render": "node tools/render.mjs",
+    "setup:captions": "bash tools/setup-captions.sh",
+        "preview": "node tools/render.mjs Preview",
+        "flute": "node tools/make-flute.mjs",
+        "sfx": "node tools/make-sfx.mjs",
+        "instagram": "node tools/instagram/index.mjs",
+        "instagram:setup": "bash tools/instagram/setup.sh"
+
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.541",
+    "@remotion/cli": "4.0.541",
+    "@remotion/google-fonts": "4.0.541",
+    "@remotion/renderer": "4.0.541",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.541"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}
