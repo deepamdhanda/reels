@@ -65,8 +65,8 @@ export const Reel: React.FC<ReelProps> = ({ brand = myBrand, debugSafeZones, pro
       <div style={box(SAFE.top + 20)}>
         <FixList at={S.fixes[0]} fixes={[
           { text: "COD order pe WhatsApp confirmation", at: at(44) },
-          { text: "Repeat-RTO pincodes pe sirf prepaid", at: at(49) },
-          { text: "Prepaid pe chhota discount", at: at(56) },
+          { text: "Repeat-RTO pincodes pe sirf prepaid", at: at(50) },
+          { text: "Prepaid pe chhota discount", at: at(57) },
         ]} />
       </div>
     </SceneBlock>
