@@ -6,6 +6,7 @@ import { PRESETS } from "../presets";
 import * as preview from "./preview/Reel";
 import * as r_d1_rto_30 from "./d1-rto-30/Reel";
 import * as r_d2_cod_late from "./d2-cod-late/Reel";
+import * as r_d3_one_courier from "./d3-one-courier/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -20,6 +21,7 @@ export const REELS: ReelEntry[] = [
   { id: "Preview", Component: preview.Reel, durationInFrames: preview.durationInFrames, variants: [{ suffix: "Day", props: { brand: PRESETS.ledgerDay } }] },
   { id: "d1-rto-30", Component: r_d1_rto_30.Reel, durationInFrames: r_d1_rto_30.durationInFrames },
   { id: "d2-cod-late", Component: r_d2_cod_late.Reel, durationInFrames: r_d2_cod_late.durationInFrames },
+  { id: "d3-one-courier", Component: r_d3_one_courier.Reel, durationInFrames: r_d3_one_courier.durationInFrames },
   // <new-reel-entries>
 ];
 

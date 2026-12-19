@@ -1,0 +1,407 @@
+[
+  {
+    "word": "Ek",
+    "start": 0,
+    "end": 0.22
+  },
+  {
+    "word": "hi",
+    "start": 0.22,
+    "end": 0.32
+  },
+  {
+    "word": "courier",
+    "start": 0.32,
+    "end": 0.66
+  },
+  {
+    "word": "par",
+    "start": 0.66,
+    "end": 0.88
+  },
+  {
+    "word": "depend",
+    "start": 0.88,
+    "end": 1.3
+  },
+  {
+    "word": "ho?",
+    "start": 1.3,
+    "end": 1.38
+  },
+  {
+    "word": "3",
+    "start": 1.86,
+    "end": 2.07
+  },
+  {
+    "word": "din",
+    "start": 2.07,
+    "end": 2.16
+  },
+  {
+    "word": "mein",
+    "start": 2.16,
+    "end": 2.3
+  },
+  {
+    "word": "24,000",
+    "start": 2.3,
+    "end": 3
+  },
+  {
+    "word": "rupaye",
+    "start": 3,
+    "end": 3.36
+  },
+  {
+    "word": "ka",
+    "start": 3.36,
+    "end": 3.46
+  },
+  {
+    "word": "loss.",
+    "start": 3.46,
+    "end": 3.8
+  },
+  {
+    "word": "Example:",
+    "start": 4.13,
+    "end": 4.54
+  },
+  {
+    "word": "roz",
+    "start": 4.54,
+    "end": 5.28
+  },
+  {
+    "word": "40",
+    "start": 5.28,
+    "end": 5.78
+  },
+  {
+    "word": "orders,",
+    "start": 5.78,
+    "end": 6.18
+  },
+  {
+    "word": "courier",
+    "start": 6.18,
+    "end": 6.72
+  },
+  {
+    "word": "3",
+    "start": 7.04,
+    "end": 7.075
+  },
+  {
+    "word": "din",
+    "start": 7.075,
+    "end": 7.18
+  },
+  {
+    "word": "pickup",
+    "start": 7.18,
+    "end": 7.4
+  },
+  {
+    "word": "nahi",
+    "start": 7.4,
+    "end": 7.64
+  },
+  {
+    "word": "karta.",
+    "start": 7.64,
+    "end": 7.98
+  },
+  {
+    "word": "40",
+    "start": 8.47,
+    "end": 8.86
+  },
+  {
+    "word": "guna",
+    "start": 8.86,
+    "end": 9.007
+  },
+  {
+    "word": "3,",
+    "start": 9.007,
+    "end": 9.087
+  },
+  {
+    "word": "120",
+    "start": 9.087,
+    "end": 10.08
+  },
+  {
+    "word": "orders",
+    "start": 10.08,
+    "end": 10.46
+  },
+  {
+    "word": "atke.",
+    "start": 10.46,
+    "end": 10.68
+  },
+  {
+    "word": "Har",
+    "start": 10.68,
+    "end": 11.34
+  },
+  {
+    "word": "order",
+    "start": 11.34,
+    "end": 11.62
+  },
+  {
+    "word": "800",
+    "start": 11.62,
+    "end": 12
+  },
+  {
+    "word": "rupaye,",
+    "start": 12,
+    "end": 12.46
+  },
+  {
+    "word": "matlab",
+    "start": 12.46,
+    "end": 12.86
+  },
+  {
+    "word": "96,000",
+    "start": 12.86,
+    "end": 13.96
+  },
+  {
+    "word": "rupaye.",
+    "start": 13.96,
+    "end": 14.18
+  },
+  {
+    "word": "Maan",
+    "start": 14.18,
+    "end": 15.12
+  },
+  {
+    "word": "lo",
+    "start": 15.12,
+    "end": 15.28
+  },
+  {
+    "word": "25",
+    "start": 15.28,
+    "end": 15.66
+  },
+  {
+    "word": "percent",
+    "start": 15.66,
+    "end": 15.68
+  },
+  {
+    "word": "customers",
+    "start": 15.68,
+    "end": 16.66
+  },
+  {
+    "word": "cancel",
+    "start": 16.66,
+    "end": 17.02
+  },
+  {
+    "word": "kar",
+    "start": 17.02,
+    "end": 17.18
+  },
+  {
+    "word": "dete",
+    "start": 17.18,
+    "end": 17.48
+  },
+  {
+    "word": "hain,",
+    "start": 17.48,
+    "end": 17.82
+  },
+  {
+    "word": "24,000",
+    "start": 17.82,
+    "end": 18.54
+  },
+  {
+    "word": "rupaye",
+    "start": 18.54,
+    "end": 18.86
+  },
+  {
+    "word": "gaye.",
+    "start": 18.86,
+    "end": 19.24
+  },
+  {
+    "word": "Fix",
+    "start": 19.33,
+    "end": 19.52
+  },
+  {
+    "word": "ek:",
+    "start": 19.52,
+    "end": 19.9
+  },
+  {
+    "word": "backup",
+    "start": 20.31,
+    "end": 20.62
+  },
+  {
+    "word": "courier",
+    "start": 20.62,
+    "end": 20.9
+  },
+  {
+    "word": "ready",
+    "start": 20.9,
+    "end": 21.14
+  },
+  {
+    "word": "rakho.",
+    "start": 21.14,
+    "end": 21.5
+  },
+  {
+    "word": "Do:",
+    "start": 22.43,
+    "end": 22.65
+  },
+  {
+    "word": "pincode",
+    "start": 23.1,
+    "end": 23.25
+  },
+  {
+    "word": "ke",
+    "start": 23.52,
+    "end": 23.66
+  },
+  {
+    "word": "hisaab",
+    "start": 23.66,
+    "end": 24.06
+  },
+  {
+    "word": "se",
+    "start": 24.06,
+    "end": 24.32
+  },
+  {
+    "word": "courier",
+    "start": 24.32,
+    "end": 24.86
+  },
+  {
+    "word": "chuno.",
+    "start": 24.86,
+    "end": 24.95
+  },
+  {
+    "word": "Teen:",
+    "start": 24.95,
+    "end": 26.4
+  },
+  {
+    "word": "har",
+    "start": 26.78,
+    "end": 26.92
+  },
+  {
+    "word": "hafte",
+    "start": 26.92,
+    "end": 27.14
+  },
+  {
+    "word": "courier",
+    "start": 27.36,
+    "end": 27.66
+  },
+  {
+    "word": "performance",
+    "start": 27.66,
+    "end": 28.16
+  },
+  {
+    "word": "dekho.",
+    "start": 28.16,
+    "end": 28.23
+  },
+  {
+    "word": "Tumhara",
+    "start": 28.23,
+    "end": 29.52
+  },
+  {
+    "word": "backup",
+    "start": 29.52,
+    "end": 29.86
+  },
+  {
+    "word": "courier",
+    "start": 29.86,
+    "end": 30.18
+  },
+  {
+    "word": "hai?",
+    "start": 30.18,
+    "end": 30.32
+  },
+  {
+    "word": "Comment",
+    "start": 30.66,
+    "end": 30.96
+  },
+  {
+    "word": "RTO,",
+    "start": 30.96,
+    "end": 31.48
+  },
+  {
+    "word": "free",
+    "start": 31.48,
+    "end": 32.08
+  },
+  {
+    "word": "RTO",
+    "start": 32.08,
+    "end": 32.52
+  },
+  {
+    "word": "checklist",
+    "start": 32.52,
+    "end": 33.34
+  },
+  {
+    "word": "DM",
+    "start": 33.34,
+    "end": 33.444
+  },
+  {
+    "word": "karunga.",
+    "start": 33.444,
+    "end": 33.52
+  },
+  {
+    "word": "Day",
+    "start": 33.52,
+    "end": 34.38
+  },
+  {
+    "word": "4",
+    "start": 34.74,
+    "end": 34.784
+  },
+  {
+    "word": "kal.",
+    "start": 34.784,
+    "end": 34.96
+  }
+]
