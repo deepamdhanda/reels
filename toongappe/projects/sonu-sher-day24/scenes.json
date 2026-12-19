@@ -1,0 +1,311 @@
+{
+  "music": "playful",
+  "keywords": [
+    "Ullu",
+    "andhere",
+    "darr",
+    "moti",
+    "Chamak!",
+    "Hu-hu!",
+    "jawab:",
+    "ullu!",
+    "gufa",
+    "registaan?",
+    "likho."
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "Dark jungle bushes at night with two big round glowing eyes watching.",
+      "title": "Ullu ko DARR?",
+      "highlight": "DARR?",
+      "titleWord": 2,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0,
+          "volume": 0.6
+        },
+        {
+          "name": "pop",
+          "word": 4
+        }
+      ],
+      "hits": [
+        4
+      ],
+      "reuse": "sonu-sher-day1/watch"
+    },
+    {
+      "name": "ro",
+      "fromWord": 8,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "A tiny creature with teary eyes sits in Sonu's gentle palm.",
+      "title": "Chhota ullu RO raha!",
+      "highlight": "RO",
+      "titleWord": 13,
+      "sticker": {
+        "text": "BUHU!",
+        "word": 14,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 8,
+          "volume": 0.5
+        },
+        {
+          "name": "boing",
+          "word": 14
+        }
+      ],
+      "hits": [
+        14
+      ],
+      "reuse": "sonu-sher-day1/whistle"
+    },
+    {
+      "name": "pucha",
+      "fromWord": 17,
+      "motion": "pan-right",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu and the cub peek in carefully, eyes wide, a question mark above them.",
+      "title": "Kya hua?",
+      "highlight": "hua?",
+      "titleWord": 20,
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 17
+        },
+        {
+          "name": "pop",
+          "word": 21
+        }
+      ],
+      "reuse": "sonu-sher-day8/gola"
+    },
+    {
+      "name": "darr",
+      "fromWord": 22,
+      "motion": "zoom-out",
+      "cast": [
+        "golu",
+        "monkeys"
+      ],
+      "image": "Tiny worried baby animals with big shiny eyes huddled together.",
+      "title": "ANDHERE se darr!",
+      "highlight": "ANDHERE",
+      "titleWord": 25,
+      "sticker": {
+        "text": "UFF!",
+        "word": 26,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 25
+        }
+      ],
+      "hits": [
+        25
+      ],
+      "reuse": "sonu-sher-day16/jawab"
+    },
+    {
+      "name": "moti",
+      "fromWord": 29,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "In the dark, Sonu holds up a glowing pearl like a lantern.",
+      "title": "Sonu ka MOTI",
+      "highlight": "MOTI",
+      "titleWord": 31,
+      "sticker": {
+        "text": "CHAMAK!",
+        "word": 33,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 29,
+          "volume": 0.5
+        },
+        {
+          "name": "sparkle",
+          "word": 33
+        },
+        {
+          "name": "ding",
+          "word": 33,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        33
+      ],
+      "reuse": "sonu-sher-day10/roshni"
+    },
+    {
+      "name": "aankhein",
+      "fromWord": 34,
+      "motion": "pan-left",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Golden light shines on happy faces after a latch swings open.",
+      "title": "Aankhein CHAMKI!",
+      "highlight": "CHAMKI!",
+      "titleWord": 37,
+      "sfx": [
+        {
+          "name": "sparkle",
+          "word": 37
+        },
+        {
+          "name": "pop",
+          "word": 39
+        }
+      ],
+      "hits": [
+        37
+      ],
+      "reuse": "sonu-sher-day2/rakshak"
+    },
+    {
+      "name": "naach",
+      "fromWord": 40,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Everyone celebrates and dances happily in the jungle.",
+      "title": "Khushi ka NAACH!",
+      "highlight": "NAACH!",
+      "titleWord": 43,
+      "sticker": {
+        "text": "HU-HU!",
+        "word": 40,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 40
+        },
+        {
+          "name": "boing",
+          "word": 43
+        }
+      ],
+      "hits": [
+        44
+      ],
+      "reuse": "sonu-sher-day11/nikaali"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 45,
+      "motion": "zoom-in",
+      "cast": [
+        "monkeys"
+      ],
+      "image": "Green sparkles and golden light in the jungle (yesterday answer: ullu).",
+      "title": "Jawab: C, ULLU!",
+      "highlight": "ULLU!",
+      "titleWord": 49,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 50,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 48
+        },
+        {
+          "name": "sparkle",
+          "word": 50
+        }
+      ],
+      "hits": [
+        49
+      ],
+      "reuse": "sonu-sher-day9/chatak"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 51,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu pulls the glowing map out of the cloth bag, the cub watching.",
+      "title": "Agla nishaan KAHAAN?",
+      "highlight": "KAHAAN?",
+      "titleWord": 54,
+      "sticker": {
+        "text": "GUFA ya REGISTAAN?",
+        "word": 55,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 51,
+          "volume": 0.5
+        },
+        {
+          "name": "tick",
+          "word": 55
+        },
+        {
+          "name": "pop",
+          "word": 57
+        }
+      ],
+      "reuse": "sonu-sher-day12/kya-diya"
+    },
+    {
+      "name": "end",
+      "fromWord": 58,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu on a rock at sunset hugging the lion cub.",
+      "end": {
+        "keyword": "GUFA ya REGISTAAN?",
+        "lead": "Bas ek shabd likho!",
+        "sub": "Jawab KAL! Follow karo"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 61
+        }
+      ],
+      "reuse": "sonu-sher-day8/hook"
+    }
+  ]
+}
