@@ -22,7 +22,7 @@
         "instagram:gyaankadhamaka": {
           "latest": 138,
           "reach": 111,
-          "at": "2026-12-18T21:45:22.234Z",
+          "at": "2026-12-19T00:33:53.471Z",
           "h24": 138,
           "h24At": 21.6
         }
@@ -68,13 +68,13 @@
         "instagram:gyaankadhamaka": {
           "latest": 134,
           "reach": 107,
-          "at": "2026-12-18T21:45:22.820Z",
+          "at": "2026-12-19T00:33:53.916Z",
           "h24": 133,
           "h24At": 22.2
         },
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw": {
-          "latest": 242,
-          "at": "2026-12-18T21:45:23.000Z",
+          "latest": 243,
+          "at": "2026-12-19T00:33:54.083Z",
           "h24": 127,
           "h24At": 22.2
         }
@@ -114,13 +114,13 @@
       ],
       "views": {
         "instagram:gyaankadhamaka": {
-          "latest": 69,
-          "reach": 57,
-          "at": "2026-12-18T21:45:23.519Z"
+          "latest": 80,
+          "reach": 64,
+          "at": "2026-12-19T00:33:54.466Z"
         },
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw": {
           "latest": 2,
-          "at": "2026-12-18T21:45:23.616Z"
+          "at": "2026-12-19T00:33:54.584Z"
         }
       }
     }
@@ -180,5 +180,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-19T00:30:16.307Z"
+  "updatedAt": "2026-12-19T00:33:54.584Z"
 }
