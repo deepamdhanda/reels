@@ -25,6 +25,7 @@ const addJson = (text) => {
 for (const v of Object.keys(process.env).filter((k) => /^ENV_|^STUDIO_ENV$/.test(k)).map((k) => process.env[k])) addEnvText(v);
 if (process.env.ACCOUNTS_JSON) addJson(process.env.ACCOUNTS_JSON);
 if (process.env.CLAUDE_CODE_OAUTH_TOKEN) values.add(process.env.CLAUDE_CODE_OAUTH_TOKEN);
+for (const k of ["META_APP_SECRET", "ACCOUNTS_KEY", "CODE"]) if ((process.env[k] || "").length >= 12) values.add(process.env[k]);
 for (const f of process.argv.slice(2)) { const t = fs.readFileSync(f, "utf8"); f.endsWith(".json") ? addJson(t) : addEnvText(t); }
 
 const staged = execSync("git diff --cached --name-only", { encoding: "utf8", maxBuffer: 1 << 28 }).split("\n").filter(Boolean);

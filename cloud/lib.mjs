@@ -1,3 +1,4 @@
+import crypto from "node:crypto";
 // Shared helpers for the GitHub Actions runner: the per-page database (db/<folder>.json), accounts from
 // GitHub Secrets, the posting-time test, and small file helpers. Nothing here prints a secret.
 import fs from "node:fs";
@@ -58,10 +59,31 @@ export const localMinutes = (d) => { const p = parts(d); return (+p.hour % 24) *
 export const slotMinutes = (slot) => { const [h, m] = slot.split(":").map(Number); return h * 60 + m; };
 
 // ---------- accounts: one GitHub Secret (ACCOUNTS_JSON) holding the hub's accounts.json ----------
+// Accounts added by logging in from the GitHub dashboard live in db/accounts-extra.enc, encrypted with the
+// ACCOUNTS_KEY secret (AES-256-GCM), because a workflow can't rewrite a secret. They win over ACCOUNTS_JSON by key.
+const EXTRA = path.join(ROOT, "db", "accounts-extra.enc");
+const accountsKey = () => { const k = process.env.ACCOUNTS_KEY || ""; return /^[0-9a-f]{64}$/i.test(k) ? Buffer.from(k, "hex") : null; };
+export const loadExtraAccounts = () => {
+  const key = accountsKey();
+  if (!key || !fs.existsSync(EXTRA)) return [];
+  const buf = Buffer.from(fs.readFileSync(EXTRA, "utf8").trim(), "base64");
+  const d = crypto.createDecipheriv("aes-256-gcm", key, buf.subarray(0, 12));
+  d.setAuthTag(buf.subarray(12, 28));
+  return JSON.parse(Buffer.concat([d.update(buf.subarray(28)), d.final()]).toString("utf8"));
+};
+export const saveExtraAccounts = (list) => {
+  const key = accountsKey();
+  if (!key) throw new Error("ACCOUNTS_KEY secret is missing.");
+  const iv = crypto.randomBytes(12);
+  const c = crypto.createCipheriv("aes-256-gcm", key, iv);
+  const body = Buffer.concat([c.update(JSON.stringify(list), "utf8"), c.final()]);
+  fs.writeFileSync(EXTRA, Buffer.concat([iv, c.getAuthTag(), body]).toString("base64") + "\n");
+};
+export const mergeAccounts = (base, extra) => { const m = new Map(base.map((a) => [a.key, a])); for (const a of extra) m.set(a.key, { ...m.get(a.key), ...a }); return [...m.values()]; };
 export const loadAccounts = () => {
   const raw = process.env.ACCOUNTS_JSON;
   if (!raw) throw new Error("ACCOUNTS_JSON secret is missing.");
-  const list = JSON.parse(raw);
+  const list = mergeAccounts(JSON.parse(raw), loadExtraAccounts());
   // The hub's platform code reads and updates reels-hub/data/accounts.json (never committed).
   const dataDir = path.join(ROOT, "reels-hub", "data");
   fs.mkdirSync(dataDir, { recursive: true });

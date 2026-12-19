@@ -2,7 +2,7 @@ name: Dashboard
 # Rebuilds the dashboard's data (db/state.json) after every make/post/stats run, and re-reads analytics every 3 hours.
 on:
   workflow_run:
-    workflows: ["Make reels", "Post reels", "Stats", "Chat"]
+    workflows: ["Make reels", "Post reels", "Stats", "Chat", "Connect account"]
     types: [completed]
   push:
     branches: [main]
@@ -41,6 +41,7 @@ jobs:
           for i in $(seq 1 30); do curl -sf http://127.0.0.1:4545/api/state > /dev/null && break; sleep 1; done
         env:
           ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}
+          ACCOUNTS_KEY: ${{ secrets.ACCOUNTS_KEY }}
       - name: Build the dashboard data
         run: |
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.analytics }}" = "true" ]; then node cloud/snapshot.mjs --analytics; else node cloud/snapshot.mjs; fi
@@ -60,6 +61,7 @@ jobs:
           bash cloud/save.sh "Dashboard update" db/state.json reels-hub/data/analytics.json
         env:
           ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}
+          ACCOUNTS_KEY: ${{ secrets.ACCOUNTS_KEY }}
           ENV_GEETA: ${{ secrets.ENV_GEETA }}
           ENV_GYAAN: ${{ secrets.ENV_GYAAN }}
           ENV_TOONGAPPE: ${{ secrets.ENV_TOONGAPPE }}

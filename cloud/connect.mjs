@@ -1,0 +1,42 @@
+// Finishes a Facebook Login started from the GitHub dashboard ("➕ Add more via login"):
+//   CODE, STATE, REDIRECT (env)  ->  every Instagram account behind that Facebook profile's Pages,
+// stored encrypted in db/accounts-extra.enc. A page whose config names that handle ("instagram") and has
+// no posting account yet gets it as its account. The result (handles only, never tokens) goes to db/connect/<state>.json.
+import fs from "node:fs";
+import path from "node:path";
+import { config, loadExtraAccounts, mergeAccounts, ROOT, saveExtraAccounts } from "./lib.mjs";
+import { handleCallback } from "../reels-hub/platforms/instagram.mjs";
+
+const { CODE, STATE, REDIRECT, META_APP_ID, META_APP_SECRET } = process.env;
+const state = String(STATE || "").replace(/[^a-z0-9]/gi, "").slice(0, 40) || "unknown";
+const outDir = path.join(ROOT, "db", "connect");
+fs.mkdirSync(outDir, { recursive: true });
+const result = (o) => fs.writeFileSync(path.join(outDir, `${state}.json`), JSON.stringify({ at: new Date().toISOString(), ...o }, null, 2) + "\n");
+
+try {
+  if (!CODE) throw new Error("No login code came back from Facebook.");
+  if (!META_APP_ID || !META_APP_SECRET) throw new Error("META_APP_ID / META_APP_SECRET secrets are missing.");
+  const found = await handleCallback({ clientId: META_APP_ID, clientSecret: META_APP_SECRET }, { code: CODE }, REDIRECT);
+  const before = new Set(loadExtraAccounts().map((a) => a.key));
+  saveExtraAccounts(mergeAccounts(loadExtraAccounts(), found));
+
+  // Give a page its account when config names the handle and nothing posts there yet.
+  const settingsFile = path.join(ROOT, "reels-hub", "data", "settings.json");
+  const settings = JSON.parse(fs.readFileSync(settingsFile, "utf8"));
+  settings.defaults ||= {};
+  const assigned = [];
+  for (const [folder, page] of Object.entries(config.pages)) {
+    const a = page.instagram && found.find((x) => x.handle.toLowerCase() === page.instagram.toLowerCase());
+    if (a && !(settings.defaults[folder] || []).includes(a.key)) {
+      settings.defaults[folder] = [...(settings.defaults[folder] || []), a.key];
+      assigned.push({ folder, handle: a.handle });
+    }
+  }
+  if (assigned.length) fs.writeFileSync(settingsFile, JSON.stringify(settings, null, 2) + "\n");
+  const handles = found.map((a) => ({ handle: a.handle, page: a.page, isNew: !before.has(a.key) }));
+  console.log(`Connected: ${handles.map((h) => "@" + h.handle).join(", ")}${assigned.length ? ` · posting to ${assigned.map((x) => `${x.folder} as @${x.handle}`).join(", ")}` : ""}`);
+  result({ ok: true, handles, assigned });
+} catch (e) {
+  console.error(`::error::${e.message}`);
+  result({ ok: false, error: e.message });
+}

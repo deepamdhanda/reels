@@ -42,6 +42,7 @@ jobs:
           else node cloud/post.mjs --now "$PAGE"; fi
         env:
           ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}
+          ACCOUNTS_KEY: ${{ secrets.ACCOUNTS_KEY }}
           PAGE: ${{ inputs.page || 'scheduled' }}
           REEL: ${{ inputs.reel }}
           ACCTS: ${{ inputs.accounts }}
@@ -52,3 +53,4 @@ jobs:
           bash cloud/save.sh "Posting update" db reels-hub/data/posts.json
         env:
           ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}
+          ACCOUNTS_KEY: ${{ secrets.ACCOUNTS_KEY }}

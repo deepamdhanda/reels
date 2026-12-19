@@ -1,0 +1,41 @@
+name: Connect account
+run-name: Connect account ${{ inputs.state }}
+# Started by the dashboard after "➕ Add more via login": swaps Facebook's one-time login code for the
+# Instagram accounts behind it. The code is useless without the app secret and works only once.
+on:
+  workflow_dispatch:
+    inputs:
+      code: { description: "One-time login code from Facebook", required: true }
+      state: { description: "Login id from the dashboard", required: true }
+      redirect: { description: "The dashboard address Facebook returned to", required: true }
+permissions:
+  contents: write
+concurrency:
+  group: posts-db
+  cancel-in-progress: false
+jobs:
+  connect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Hide the login code
+        env: { CODE: "${{ inputs.code }}" }
+        run: echo "::add-mask::$CODE"
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Finish the login
+        env:
+          CODE: ${{ inputs.code }}
+          STATE: ${{ inputs.state }}
+          REDIRECT: ${{ inputs.redirect }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          ACCOUNTS_KEY: ${{ secrets.ACCOUNTS_KEY }}
+        run: node cloud/connect.mjs
+      - name: Save to the repo
+        env:
+          CODE: ${{ inputs.code }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          ACCOUNTS_KEY: ${{ secrets.ACCOUNTS_KEY }}
+        run: bash cloud/save.sh "Connected an account" db/accounts-extra.enc db/connect reels-hub/data/settings.json

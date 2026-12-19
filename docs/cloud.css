@@ -172,3 +172,8 @@ body { -webkit-tap-highlight-color: transparent; }
 .film-card summary b::before { content: "▸ "; }
 .film-card[open] summary b::before { content: "▾ "; }
 .film-text { white-space: pre-wrap; font-size: 14px; line-height: 1.45; margin-top: 8px; overflow-wrap: anywhere; }
+
+/* Settings: accounts */
+.cs-accts { display: grid; gap: 4px; }
+.cs-acct { font-size: 14px; padding: 6px 10px; border-radius: 10px; background: var(--panel-2, rgba(128,128,128,.1)); }
+.cs-acct b { font-size: 11px; opacity: .7; margin-right: 4px; }

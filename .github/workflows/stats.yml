@@ -25,6 +25,7 @@ jobs:
         run: node cloud/stats.mjs
         env:
           ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}
+          ACCOUNTS_KEY: ${{ secrets.ACCOUNTS_KEY }}
       - name: Save to the repo
         if: always()
         run: |
@@ -32,3 +33,4 @@ jobs:
           bash cloud/save.sh "Stats update" db
         env:
           ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}
+          ACCOUNTS_KEY: ${{ secrets.ACCOUNTS_KEY }}

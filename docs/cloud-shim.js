@@ -148,11 +148,16 @@
     if (!dlg) { dlg = document.createElement("dialog"); dlg.id = "cloudSettings"; dlg.className = "modal"; document.body.append(dlg); }
     dlg.innerHTML = `<form method="dialog"><div class="mbody"><h2>Settings</h2>
       <div class="muted small">Repo: <b>${esc(repo())}</b> · ${unlocked() ? "Unlocked on this device" : "Locked"}</div>
+      <h3 style="margin-top:16px">Accounts</h3>
+      <div class="cs-accts">${(cache.state?.accounts || []).map((a) => `<div class="cs-acct"><b>${esc(a.platform === "youtube" ? "YT" : "IG")}</b> @${esc(a.handle)}${a.homeFolder ? ` <span class="muted small">· ${esc(a.homeFolder)}</span>` : ""}</div>`).join("") || `<div class="muted small">No accounts yet.</div>`}</div>
+      <button class="btn primary" type="button" id="csConnect" style="margin-top:8px">➕ Add more via login</button>
+      <div class="muted small" style="margin-top:6px">Log in with the Facebook profile whose Pages have the Instagram accounts. Every Instagram account behind it is added; a page set up for that handle starts posting with it.</div>
       <h3 style="margin-top:16px">Change password</h3>
       <label class="field"><span>New password (10+ characters)</span><input id="csP1" type="password" autocomplete="new-password"></label>
       <label class="field"><span>New password again</span><input id="csP2" type="password" autocomplete="new-password"></label>
       <div class="gate-err" id="csErr"></div>
       </div><div class="mfoot"><button class="btn ghost danger" type="button" id="csLock">🔒 Lock this device</button><span style="flex:1"></span><button class="btn" value="cancel">Close</button><button class="btn primary" type="button" id="csSave">Save new password</button></div></form>`;
+    dlg.querySelector("#csConnect").onclick = () => startConnect();
     dlg.querySelector("#csLock").onclick = () => { remember("", false); sessionToken = ""; dlg.close(); gate(); };
     dlg.querySelector("#csSave").onclick = async () => {
       const p1 = dlg.querySelector("#csP1").value, p2 = dlg.querySelector("#csP2").value, err = dlg.querySelector("#csErr");
@@ -165,6 +170,50 @@
     dlg.showModal();
   };
   window.cloudSettings = openSettings;
+
+  // ---------- ➕ Add more via login (Facebook Login -> the "Connect account" workflow) ----------
+  // Facebook sends the browser back here with a one-time code; a GitHub run swaps it for the accounts using the
+  // app secret (a GitHub secret), so no secret or account token ever reaches this page.
+  const REDIRECT = location.origin + location.pathname.replace(/index\.html$/, "");
+  const startConnect = async () => {
+    if (needToken()) return;
+    try {
+      const cfg = await (await realFetch(`connect.json?t=${Date.now()}`, { cache: "no-store" })).json();
+      const state = Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, "0")).join("");
+      localStorage.setItem("cloud.connect.state", state);
+      location.href = `https://www.facebook.com/${cfg.version}/dialog/oauth?${new URLSearchParams({ client_id: cfg.appId, redirect_uri: REDIRECT, state, scope: cfg.scopes.join(","), response_type: "code" })}`;
+    } catch (e) { say(`Couldn't start the login: ${e.message}`); }
+  };
+  (() => {
+    const q = new URLSearchParams(location.search);
+    if (!q.has("state") || !(q.has("code") || q.has("error"))) return;
+    history.replaceState(null, "", REDIRECT);
+    if (q.get("state") !== localStorage.getItem("cloud.connect.state")) return say("That login didn't start from this device, so it was ignored.");
+    localStorage.removeItem("cloud.connect.state");
+    if (!q.has("code")) return say(`Facebook login was cancelled${q.get("error_description") ? `: ${q.get("error_description")}` : "."}`);
+    sessionStorage.setItem("cloud.connect.pending", JSON.stringify({ code: q.get("code"), state: q.get("state") }));
+  })();
+  const finishConnect = async () => {
+    const raw = sessionStorage.getItem("cloud.connect.pending");
+    if (!raw || !token()) return;
+    sessionStorage.removeItem("cloud.connect.pending");
+    const { code, state } = JSON.parse(raw);
+    try {
+      await dispatch("connect.yml", { code, state, redirect: REDIRECT });
+      say("Logged in. Adding the accounts on GitHub (about a minute)…");
+      for (let i = 0; i < 40; i++) {
+        await new Promise((r) => setTimeout(r, 6000));
+        const r = await realFetch(`https://raw.githubusercontent.com/${repo()}/${BRANCH}/db/connect/${state}.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!r.ok) continue;
+        const j = await r.json();
+        if (!j.ok) return say(`Couldn't add the account: ${j.error}`);
+        say(`Connected ${j.handles.map((h) => "@" + h.handle).join(", ")}${j.assigned?.length ? ` · ${j.assigned.map((a) => `@${a.handle} now posts for ${a.folder}`).join(", ")}` : ""}. The dashboard shows it after its next update.`);
+        return;
+      }
+      say("Still adding the account. Check Tasks in a minute.");
+    } catch (e) { say(`Couldn't add the account: ${e.message}`); }
+  };
+  setInterval(finishConnect, 2000);
   const needToken = () => { if (token()) return false; gate("Enter your password to use this button."); return true; };
 
   const dispatch = async (workflow, inputs) => {
