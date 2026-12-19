@@ -446,7 +446,7 @@
       else if (m?.state === "failed") { status = `❌ Last reel didn't finish. ${esc(String(m.step || "").replace(/ Open the run.*$/, ""))}`; tone = "bad"; }
       else if (!c.queue.length) { status = "⚠️ Nothing in the queue. A reel is made at 01:00, or tap Make one now."; tone = "warn"; }
       else status = c.auto ? `🔁 Auto make: ${c.auto.done} of ${c.auto.total} made` : "✅ All good";
-      const next = left.length ? (c.queue.length ? `Next post <b>today ${esc(left[0])}</b>` : `<b>Nothing to post at ${esc(left[0])}</b>`) : times.length ? "Done for today" : "No post today";
+      const next = c.postsTo === 0 ? "🔌 Not connected to Instagram yet · reels wait in the queue" : left.length ? (c.queue.length ? `Next post <b>today ${esc(left[0])}</b>` : `<b>Nothing to post at ${esc(left[0])}</b>`) : times.length ? "Done for today" : "No post today";
       return `<div class="tcard t-${tone}" data-folder="${esc(f.name)}" role="button">
         <div class="tc-top">${cloudPic(f) ? `<img src="${esc(cloudPic(f))}" alt="">` : `<span class="tc-av">▶</span>`}<b>${esc(f.cloud?.title || f.name.replace(/-studio$/, "").replace(/-/g, " "))}</b><span class="tc-arrow">›</span></div>
         <div class="tc-next">${next}</div>
