@@ -142,8 +142,47 @@
         "costUsd": 0.7486289999999997
       },
       "error": null
+    },
+    {
+      "at": "2026-12-19T19:35:22.409Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50530031027",
+      "kind": "make",
+      "ok": true,
+      "reelId": "c30-biscuit",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797726600,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.13,
+              "resetsAt": 1797726600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.31,
+              "resetsAt": 1798117200,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-19T19:33:58.609Z",
+        "minutes": 2.9,
+        "turns": 30,
+        "tokens": 1419352,
+        "outputTokens": 18282,
+        "costUsd": 0.557656
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-18T19:39:23.489Z",
+  "updatedAt": "2026-12-19T19:35:22.409Z",
   "auto": null
 }
