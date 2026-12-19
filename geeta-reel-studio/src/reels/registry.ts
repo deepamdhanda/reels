@@ -44,6 +44,7 @@ import * as r_q7_uttam_rahasya_4_3 from "./q7-uttam-rahasya-4-3/Reel";
 import * as r_q8_arjun_ka_sawaal_4_4 from "./q8-arjun-ka-sawaal-4-4/Reel";
 import * as r_q9_bahut_janm_4_5 from "./q9-bahut-janm-4-5/Reel";
 import * as r_q10_prakriti_4_6 from "./q10-prakriti-4-6/Reel";
+import * as r_q11_sabse_bade_pandav from "./q11-sabse-bade-pandav/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -104,6 +105,7 @@ export const REELS: ReelEntry[] = [
   { id: "q8-arjun-ka-sawaal-4-4", Component: r_q8_arjun_ka_sawaal_4_4.Reel, durationInFrames: r_q8_arjun_ka_sawaal_4_4.durationInFrames },
   { id: "q9-bahut-janm-4-5", Component: r_q9_bahut_janm_4_5.Reel, durationInFrames: r_q9_bahut_janm_4_5.durationInFrames },
   { id: "q10-prakriti-4-6", Component: r_q10_prakriti_4_6.Reel, durationInFrames: r_q10_prakriti_4_6.durationInFrames },
+  { id: "q11-sabse-bade-pandav", Component: r_q11_sabse_bade_pandav.Reel, durationInFrames: r_q11_sabse_bade_pandav.durationInFrames },
   // <new-reel-entries>
 ];
 

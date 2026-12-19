@@ -181,8 +181,47 @@
         "costUsd": 0.5164392000000001
       },
       "error": null
+    },
+    {
+      "at": "2026-12-19T19:36:09.751Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50530031027",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q11-sabse-bade-pandav",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797726600,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.14,
+              "resetsAt": 1797726600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.31,
+              "resetsAt": 1798117200,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-19T19:34:46.480Z",
+        "minutes": 3.7,
+        "turns": 38,
+        "tokens": 1827074,
+        "outputTokens": 14850,
+        "costUsd": 0.6083658999999998
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-18T19:36:11.365Z",
+  "updatedAt": "2026-12-19T19:36:09.752Z",
   "auto": null
 }
