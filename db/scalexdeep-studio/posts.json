@@ -19,10 +19,17 @@
           "tries": 1,
           "at": "2026-12-19T14:00:21.122Z",
           "permalink": "https://www.instagram.com/reel/DhIfpWRtnLX/",
-          "error": null
+          "error": null,
+          "mediaId": "18153475714567668"
         }
       ],
-      "views": {}
+      "views": {
+        "instagram:scalexdeep": {
+          "latest": 47,
+          "reach": 36,
+          "at": "2026-12-19T15:45:42.656Z"
+        }
+      }
     }
   ],
   "runs": [
@@ -70,5 +77,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-19T15:30:30.206Z"
+  "updatedAt": "2026-12-19T15:45:42.656Z"
 }
