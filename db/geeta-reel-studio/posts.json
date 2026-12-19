@@ -30,13 +30,13 @@
         "instagram:vasudevkigita": {
           "latest": 6,
           "reach": 2,
-          "at": "2026-12-19T06:45:16.292Z",
+          "at": "2026-12-19T09:18:45.976Z",
           "h24": 6,
           "h24At": 22.8
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 0,
-          "at": "2026-12-19T06:45:16.472Z",
+          "at": "2026-12-19T09:18:46.242Z",
           "h24": 0,
           "h24At": 22.8
         }
@@ -83,13 +83,13 @@
         "instagram:vasudevkigita": {
           "latest": 2,
           "reach": 2,
-          "at": "2026-12-19T06:45:16.800Z",
+          "at": "2026-12-19T09:18:46.618Z",
           "h24": 2,
           "h24At": 20.7
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 4,
-          "at": "2026-12-19T06:45:16.881Z",
+          "at": "2026-12-19T09:18:46.683Z",
           "h24": 3,
           "h24At": 20.7
         }
@@ -135,13 +135,13 @@
         "instagram:vasudevkigita": {
           "latest": 118,
           "reach": 98,
-          "at": "2026-12-19T06:45:17.220Z",
+          "at": "2026-12-19T09:18:47.057Z",
           "h24": 118,
           "h24At": 22.2
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 3,
-          "at": "2026-12-19T06:45:17.289Z",
+          "at": "2026-12-19T09:18:47.128Z",
           "h24": 3,
           "h24At": 22.2
         }
@@ -183,13 +183,13 @@
         "instagram:vasudevkigita": {
           "latest": 119,
           "reach": 108,
-          "at": "2026-12-19T06:45:17.670Z",
+          "at": "2026-12-19T09:18:47.489Z",
           "h24": 119,
           "h24At": 20.7
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 13,
-          "at": "2026-12-19T06:45:17.782Z",
+          "at": "2026-12-19T09:18:47.545Z",
           "h24": 13,
           "h24At": 20.7
         }
@@ -261,5 +261,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-19T09:00:34.455Z"
+  "updatedAt": "2026-12-19T09:18:47.545Z"
 }
