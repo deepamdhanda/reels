@@ -295,6 +295,49 @@
    },
    "seconds": 46,
    "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50301488032"
+  },
+  {
+   "id": "mxufvd0pb6g7",
+   "user": "I just asked Muse to do the analysis for me, this is what he have given\n\nChecked all three. Short version: **@gyaankadhamaka has a real chance, @toongappe is on the wrong platform/format for Instagram, and @vasudevkigeeta doesn’t appear to exist under that exact handle.**\n\n**@gyaankadhamaka — promising, but the payoff is broken**\n- **3 followers, 24 posts** since 14 November; 18 posts in the last 28 days\n- Median **130 plays** per reel, best **198 plays**; total 33 likes and 18 comments across 24 reels\n- Best topics are classic riddles: Monty Hall “car ya bakri” at [198 plays](https://www.instagram.com/reel/DgH--QFpnu0/), the race-overtake riddle at 192, and “teen fact, ek jhooth” at 171\n- Most-liked was the smallest-country quiz: [6 likes, 4 comments](https://www.instagram.com/reel/DghqybwTzbS/)\n\nInstagram is testing you to non-followers — 130 median plays with 3 followers proves that. But almost nobody follows because:\n- Your bio promises “ek shloka, ek seekh” while the grid is GK/riddle quizzes. That mismatch kills profile conversion\n- 17 of 24 captions say **“jawab kal”** and 21 say **“sirf 2% log.”** Withholding the answer every time trains people not to trust the payoff\n- Median length is **51 seconds** for a “5-second challenge.” Too long\n\nFix: answer in the same reel after a 5-second countdown, cut to 20–30 seconds, change the bio to match the quiz format, and keep the riddle/GK topics that already lead.\n\n**@toongappe — weakest on Instagram**\n- **0 followers, 21 posts** since 17 November; 18 posts in the last 28 days\n- Median **73 plays**, best **122 plays**; only **10 likes total and 0 comments** across all 21 reels\n- Bio promises funny standalone kids stories, but the content is a serialized “Sonu aur Sher ka Baccha, Day 1–20” jungle story. A new viewer landing on Day 14 is lost\n- Every caption asks parents to ask their child and comment A/B/C, with the answer tomorrow. That’s too much friction — 0 comments says it clearly\n\nKids don’t hold Instagram accounts; parents do. This format belongs **YouTube Shorts-first**, with Instagram as secondary distribution. On Instagram, make each reel a complete standalone 30-second story with the funny/emotional moment in the first 3 seconds, no “Day X” dependency and no A/B/C comment ask.\n\n**@vasudevkigeeta — not found**\nNo public profile, no posts and no search result under that exact handle, and Instagram’s analytics says it’s either not found or not an eligible Business/Creator account. It may be misspelt, private, personal, deleted or not created yet. Send me the exact profile link and I’ll analyse it properly — I don’t want to guess the handle.\n\n**Common problem across both active accounts:** same template, same “comment karo, jawab kal, follow karo” ending, ~51-second reels, and bursts of 3 posts in a day. It looks automated, and the audience has learned there’s no payoff today.\n\nMy priority order for you: **@scalexdeep for money, @gyaankadhamaka for broad reach, @toongappe moved to YouTube-first.** You’re spreading across too many accounts for all of them to win at once.",
+   "at": 1797686086173,
+   "text": "Maine Muse ki report padhi. Abhi kuch badla nahi hai, aap haan bolo to apply kar dunga.\n\n**Jo meri analysis se milta hai:**\n- Gyaan ke riddle topics (Monty Hall, race, chhota desh) sabse achhe chal rahe hain.\n- Toon Gappe pe 0 comments hain, aur \"Day X\" wali series naye viewer ko samajh nahi aati. Maine strategy mein standalone episode pehle hi likh diya hai.\n\n**Jo naya hai aur maine strategy mein nahi daala:**\n1. **Gyaan: \"jawab kal\" band.** Jawab usi reel mein 5 second ke countdown ke baad dena hai. Muse ke hisaab se 24 mein se 17 captions mein \"jawab kal\" tha, aur payoff na milne se log follow nahi karte.\n2. **Gyaan: length 20–30 s.** Muse ne median 51 s bataya, jo \"5-Second Challenge\" ke liye bahut lamba hai.\n3. **Toon Gappe: A/B/C comment ask hata do.** Caption mein \"bachche se poochho aur comment karo\" wala ask friction hai.\n4. **Teeno pages: \"comment karo, jawab kal, follow karo\" wala same ending hata kar alag-alag ending rakhna.**\n\n**Jahan main alag sochta hoon:**\n- **Toon Gappe YouTube-first:** mere data mein Toon Gappe ke YouTube views lagbhag 0 hain, aur Instagram pe median 73 hai. YouTube-first tabhi karo jab duplicate uploads saaf ho jaayein.\n- **@vasudevkigeeta \"not found\":** yeh handle galat hoga ya account private hoga. Instagram pe exact handle check kar lo. Mere paas bio ya handle ki jaankari nahi hai.\n- **@scalexdeep:** yeh is project mein nahi hai, to uspe kuch nahi kar sakta.\n- **\"3 posts ek din mein\":** yeh main verify nahi kar paaya. Nightly run har page ka ek hi reel banata hai. Agar Instagram pe burst dikh raha hai to uski wajah Mac ke manual posts ya queue ho sakti hai.\n- **Bio badalna:** bio Instagram pe aapko khud badalni hogi. Main sirf strategy mein likh sakta hoon ki bio kaisi honi chahiye.\n\nKya main points 1–4 ko teeno `STRATEGY.md` mein daal doon? Saath mein Gyaan ke liye ek suggested bio line bhi likh dunga.",
+   "steps": [],
+   "changed": [],
+   "done": true,
+   "error": null,
+   "claude": {
+    "rateLimit": {
+     "status": "allowed",
+     "resetsAt": 1797702600,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.08,
+       "resetsAt": 1797702600,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.23,
+       "resetsAt": 1798117200,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    },
+    "at": "2026-12-19T13:15:00.898Z",
+    "minutes": 0.2,
+    "turns": 1,
+    "tokens": 26951,
+    "outputTokens": 1401,
+    "costUsd": 0.0634468
+   },
+   "seconds": 15,
+   "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50491786825"
   }
  ]
 }
