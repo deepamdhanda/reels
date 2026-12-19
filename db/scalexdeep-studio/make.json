@@ -38,8 +38,17 @@
         "costUsd": 0.28400770000000003
       },
       "error": "Stopped while saving the video. It tries again with the next reel; tap Try again to retry now."
+    },
+    {
+      "at": "2026-12-19T13:39:00.576Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50494109397",
+      "kind": "make",
+      "ok": false,
+      "reelId": null,
+      "claude": null,
+      "error": "Cancelled"
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-19T13:37:09.649Z"
+  "updatedAt": "2026-12-19T13:39:00.576Z"
 }
