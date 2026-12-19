@@ -477,6 +477,13 @@ function openConnect(platformId, editCreds = false) {
       ${hidden ? "" : (() => { const st = LOGIN[a.login?.state] || LOGIN.checking; return `<span class="login ${st.cls}" title="${esc(a.login?.reason || "")}"><i></i>${st.label}</span>${a.login?.state === "expired" || a.login?.state === "error" ? `<button type="button" class="btn tiny${a.login.state === "expired" ? " primary" : ""}" data-reconnect="${esc(a.key)}">${a.login.state === "expired" ? "Reconnect" : "Retry"}</button>` : ""}`; })()}
       ${hidden ? `<button type="button" class="btn" data-restore="${esc(a.key)}">Reconnect</button>` : `<button type="button" class="btn ghost danger" data-disconnect="${esc(a.key)}">Disconnect</button>`}</div>`;
     const hidden = data.hiddenAccounts || [];
+    const setupHtml = `<div class="section"><h3>One-time setup</h3><ol class="steps">${c.steps.map((s) => `<li>${esc(s)}${/redirect uri/i.test(s) ? `<div class="copy-row"><code>${esc(p.redirect)}</code><button type="button" class="btn" data-copy="${esc(p.redirect)}">Copy</button></div>` : ""}</li>`).join("")}</ol>
+      <div class="note">${esc(c.note)}</div></div>`;
+    const tokHtml = pid === "instagram" ? `<div class="section tokbox"><h3>Or paste a new token</h3>
+        <div class="muted small">Paste a token (for example from Graph API Explorer). The hub finds every Instagram account behind it, and you tick which ones to store. Already-connected accounts get the new token.</div>
+        <textarea id="tokIn" rows="2" placeholder="EAA…" autocomplete="off" spellcheck="false"></textarea>
+        <div class="row"><button type="button" class="btn" id="tokCheck">Check token</button><span class="muted small" id="tokMsg"></span></div>
+        <div id="tokList"></div></div>` : "";
     dlg.innerHTML = `<form method="dialog"><div class="mbody">
       <h2>Accounts</h2>
       <div class="section"><h3>Your accounts (${data.accounts.length})</h3>
@@ -484,21 +491,16 @@ function openConnect(platformId, editCreds = false) {
       <h3 class="add-h">Add ${accts.length ? "another" : "an"} account</h3>
       <div class="tabs">${data.platforms.map((x) => `<button type="button" class="tab${x.id === pid ? " on" : ""}" data-pid="${x.id}"><span class="ph pf-${x.id}">${PF[x.id].short}</span>${esc(x.name)} <span class="muted small">${data.accounts.filter((a) => a.platform === x.id).length || ""}</span></button>`).join("")}</div>
       ${p.hasCredentials ? `<div class="note">${{ instagram: "Each login adds every Instagram account linked to that Facebook profile's Pages. To add accounts from a different Facebook profile, log out of facebook.com in this browser first.", youtube: "Google will ask which Google account to use, so you can add as many channels as you like. A brand-account channel: pick it on Google's channel chooser.", tiktok: "TikTok will ask you to log in each time, so you can add as many accounts as you like." }[pid]}</div>` : ""}
-      <div class="section"><h3>One-time setup</h3><ol class="steps">${c.steps.map((s) => `<li>${esc(s)}${/redirect uri/i.test(s) ? `<div class="copy-row"><code>${esc(p.redirect)}</code><button type="button" class="btn" data-copy="${esc(p.redirect)}">Copy</button></div>` : ""}</li>`).join("")}</ol>
-      <div class="note">${esc(c.note)}</div></div>
-      ${pid === "instagram" ? `<div class="section tokbox"><h3>Or paste a new token</h3>
-        <div class="muted small">Paste a token (for example from Graph API Explorer). The hub finds every Instagram account behind it, and you tick which ones to store. Already-connected accounts get the new token.</div>
-        <textarea id="tokIn" rows="2" placeholder="EAA…" autocomplete="off" spellcheck="false"></textarea>
-        <div class="row"><button type="button" class="btn" id="tokCheck">Check token</button><span class="muted small" id="tokMsg"></span></div>
-        <div id="tokList"></div></div>` : ""}
+      ${showForm ? setupHtml : ""}
       ${showForm ? `<div class="section"><h3>Your app's details</h3>
         <label class="field"><span>${esc(c.idLabel)}</span><input id="cid" autocomplete="off" spellcheck="false"></label>
         <label class="field"><span>${esc(c.secretLabel)}</span><input id="csecret" type="password" autocomplete="off"></label>
         ${pid === "tiktok" ? `<label class="check"><input type="checkbox" id="caudited"> My TikTok app has passed TikTok's audit (posts can be public)</label>` : ""}
         <div class="muted small">Stored only on this Mac (reels-hub/data/credentials.json, readable only by you). Never shown again.</div></div>`
-        : `<div class="muted small">App details saved. <button type="button" class="link" id="editCreds">Change them</button></div>`}
+        : ""}
+      ${showForm ? tokHtml : `<details class="adv"><summary class="muted small">Advanced: paste a token or change the app details</summary>${tokHtml}<div class="muted small">App details saved. <button type="button" class="link" id="editCreds">Change them</button></div></details>`}
       </div><div class="mfoot"><button class="btn" value="cancel">Close</button>
-      <button class="btn primary" type="button" id="goConnect">${showForm ? "Save and connect" : `Connect ${accts.length ? "another " : ""}${esc(p.name)} account`}</button></div></form>`;
+      <button class="btn primary" type="button" id="goConnect">${showForm ? "Save and connect" : accts.length ? "➕ Add more via login" : `Connect ${esc(p.name)} via login`}</button></div></form>`;
     dlg.querySelectorAll("[data-pid]").forEach((b) => b.addEventListener("click", () => { pid = b.dataset.pid; editing = false; draw(); }));
     dlg.querySelector("#editCreds")?.addEventListener("click", () => { editing = true; draw(); });
     dlg.querySelector("#tokCheck")?.addEventListener("click", checkToken);
