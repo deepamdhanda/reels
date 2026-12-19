@@ -256,6 +256,24 @@ The existing `geeta-reels` skill stays the master for anything with a shloka. Th
 
 hook aisi bnao ki logo ko rukna hi pade
 
+## Update 2026-12-19 (viral design, from Muse + our data): overrides the Question loop section below
+
+**Skeleton: Impossible → Proof → Payoff → Debate (about 30 s, never over 35 s).**
+- 0–2 s: one impossible-sounding claim in the first frame, with a small number. Viewer thinks "jhooth hai" and stays to disprove it.
+- 2–5 s: "Jhooth lag raha hai? Ruko, gin ke dikhata hoon."
+- 5–15 s: three proof steps, each bigger than the last, numbers on screen, a visual change every 2–3 s.
+- 15–25 s: the payoff is shown in THIS reel. Never "jawab kal".
+- 25–30 s: one real debate question, and an end frame that matches the first frame so it loops.
+- One claim per reel. Subtitles always. No logo intro. Different ending every day.
+- Owner does by hand: story poll 1 h before, pin the debate question, reply to every comment in the first 30 min.
+- Judge at 24–48 h on shares, saves and follows per 1,000 views (shares/saves read 0 right now, so use views and comments until they work). If a topic beats this page's median views by 2x, remake it within 48 h with a NEW example.
+- Posting time is NOT changed: the posting-time test (cloud/config.json) decides it.
+
+Gyaan specifics:
+- Gyaan is the lead page for this format. Length 20–30 s (our rule, not Muse's 32 s). Topics stay riddle, maths trap, GK trap.
+- **Next topic: "Ek kagaz, 42 fold, chaand tak".** Claim: "Is kagaz ko chaand tak bhej sakta hoon. Sirf 42 fold mein." Maths (0.1 mm × 2^n): 7 fold ≈ 1.3 cm (phone jitna mota), 10 fold ≈ 10 cm (NOT phone), 23 fold ≈ 838 m (Burj Khalifa 828 m se ooncha), 30 fold ≈ 107 km (space), 42 fold ≈ 4,39,805 km (chaand 3,84,400 km se aage). End: "43rd fold kahan jayega?" and loop to the single sheet. Caption must say it is theoretical: a real sheet can't be folded 42 times. Solve the maths twice before scripting.
+- After that, find fresh "impossible" examples, not the 42-fold cliché again.
+
 ## Question loop (every reel, from 2026-11-19)
 
 Every reel opens with a question, gives yesterday's answer in 2 s near the end, and ends with a new question that is answered only in the next day's reel ("Jawab kal! Follow karo, miss mat karna"). This makes people comment a guess today and follow to see the answer tomorrow. How to do it: `.claude/skills/question-loop/SKILL.md`. The questions and their secret answers are logged in `projects/QUESTIONS.md`.

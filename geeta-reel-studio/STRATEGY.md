@@ -274,6 +274,23 @@ Page 2 has its own studio folder, `../gyaan-ka-dhamaka-studio`, with its own bra
 
 The existing `geeta-reels` skill stays the master for anything with a shloka. The new Format A/B/C skills call it, or follow its rules, for Page 1.
 
+## Update 2026-12-19 (viral design): skeleton for quiz and decision reels, overrides the Question loop section below
+
+**Skeleton: Impossible → Proof → Payoff → Debate (about 30 s, never over 35 s).**
+- 0–2 s: one impossible-sounding claim in the first frame, with a small number. Viewer thinks "jhooth hai" and stays to disprove it.
+- 2–5 s: "Jhooth lag raha hai? Ruko, gin ke dikhata hoon."
+- 5–15 s: three proof steps, each bigger than the last, numbers on screen, a visual change every 2–3 s.
+- 15–25 s: the payoff is shown in THIS reel. Never "jawab kal".
+- 25–30 s: one real debate question, and an end frame that matches the first frame so it loops.
+- One claim per reel. Subtitles always. No logo intro. Different ending every day.
+- Owner does by hand: story poll 1 h before, pin the debate question, reply to every comment in the first 30 min.
+- Judge at 24–48 h on shares, saves and follows per 1,000 views (shares/saves read 0 right now, so use views and comments until they work). If a topic beats this page's median views by 2x, remake it within 48 h with a NEW example.
+- Posting time is NOT changed: the posting-time test (cloud/config.json) decides it.
+
+Geeta specifics:
+- Quiz / number-puzzle stays the default and uses this skeleton. The 1-in-4 verse reel uses it too: claim like "Arjun bhi wahi confuse tha jahan tum aaj ho", shloka as a decision tool, chapter/verse on screen. Shloka text only from the library, never from memory.
+- Length 20–35 s (page rule), answer in the same reel.
+
 ## Question loop (every reel, from 2026-11-19)
 
 Every reel opens with a question, gives yesterday's answer in 2 s near the end, and ends with a new question that is answered only in the next day's reel ("Jawab kal! Follow karo, miss mat karna"). This makes people comment a guess today and follow to see the answer tomorrow. How to do it: `.claude/skills/question-loop/SKILL.md`. The questions and their secret answers are logged in `projects/QUESTIONS.md`.

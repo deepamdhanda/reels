@@ -434,6 +434,66 @@
    },
    "seconds": 18,
    "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50496755714"
+  },
+  {
+   "id": "mxuhtw1gpn21",
+   "user": "do whatever makes the reels viral and update the strategies for every page",
+   "at": 1797689379119,
+   "text": "Teeno pages ki `STRATEGY.md` mein \"Update 2026-12-19 (viral design)\" block add kar diya hai. Maine kuch chalaya nahi. Aaj raat ka run inhe padhega.\n\nTeeno mein yeh common hai:\n- **Skeleton (~30 s):** pehle 2 s mein ek \"jhooth lag raha hai\" wala claim, phir 3 proof steps jo har baar bade hote hain, phir payoff usi reel mein. Ant mein ek sawaal aur pehle frame jaisa end frame, taaki reel loop ho.\n- **Band hua:** \"jawab kal\" aur \"sirf 2%\" wala ending band hai. Har din alag ending hogi.\n- **Aapke kaam:** story poll, pinned comment aur 30 min mein replies aapko khud karne honge.\n- **Judge karna:** 24–48 ghante mein dekho. Shares aur saves abhi 0 aate hain, isliye tab tak views aur comments dekho. Koi topic page ke median se 2× aaye to 48 ghante mein naye example ke saath remake hoga.\n- **Posting time:** nahi badla. Test hi tay karega.\n- **Purana section:** har file mein purana \"Question loop\" section waisa hi hai, par naya block likhta hai ki woh usse upar chalega.\n\nPage ke hisaab se alag baatein:\n- **Gyaan** (`gyaan-ka-dhamaka-studio/STRATEGY.md`):\n  - Length 20–30 s hai.\n  - Agla topic \"Ek kagaz, 42 fold, chaand tak\" hai.\n  - Maths sudhar ke saath likha hai: 10 fold ≈ 10 cm hota hai, phone jitna mota 7 fold pe hota hai.\n  - Caption mein \"theoretical\" likhna zaroori hai.\n  - Uske baad naye \"impossible\" examples dhundhne hain, 42-fold dobara nahi.\n- **Geeta** (`geeta-reel-studio/STRATEGY.md`):\n  - Quiz hi default rahega.\n  - 4 mein se 1 verse reel \"Arjun bhi wahi confuse tha…\" claim se banegi.\n  - Shloka sirf library se aayega.\n- **Toon Gappe** (`toongappe/STRATEGY.md`):\n  - Ek poori standalone story hogi, \"Day X\" nahi.\n  - Pehle 3 s mein visual rescue ya funny moment hoga.\n  - Ending ka sawaal simple hoga, A/B/C comment ask nahi.\n\n\"Viral\" ki guarantee koi nahi de sakta. Yeh hamare data aur Muse ke plan ka sabse mazboot version hai.\n\nPehla asar kal raat ke run mein dikhega. Pehle chalna chahte ho to ⚡ Make next dabao.",
+   "steps": [
+    "Ran cd /home/runner/work/reels/reels; for d in gyaan-ka-dhamaka-",
+    "Ran tail -25 gyaan-ka-dhamaka-studio/STRATEGY.md && echo =======",
+    "Ran SK='**Skeleton: Impossible → Proof → Payoff → Debate (about ",
+    "Ran cat > /tmp/skel.md <<'EOF'\n**Skeleton: Impossible → Proof → ",
+    "Ran f=gyaan-ka-dhamaka-studio/STRATEGY.md && printf '\\n## Update",
+    "Searched ^## Question loop",
+    "Read gyaan-ka-dhamaka-studio/STRATEGY.md",
+    "Read geeta-reel-studio/STRATEGY.md",
+    "Read toongappe/STRATEGY.md",
+    "Edited gyaan-ka-dhamaka-studio/STRATEGY.md",
+    "Edited geeta-reel-studio/STRATEGY.md",
+    "Edited toongappe/STRATEGY.md"
+   ],
+   "changed": [
+    "geeta-reel-studio/STRATEGY.md",
+    "gyaan-ka-dhamaka-studio/STRATEGY.md",
+    "toongappe/STRATEGY.md"
+   ],
+   "done": true,
+   "error": null,
+   "claude": {
+    "rateLimit": {
+     "status": "allowed",
+     "resetsAt": 1797702600,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.38,
+       "resetsAt": 1797702600,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.27,
+       "resetsAt": 1798117200,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    },
+    "at": "2026-12-19T14:10:37.203Z",
+    "minutes": 1,
+    "turns": 13,
+    "tokens": 317963,
+    "outputTokens": 9011,
+    "costUsd": 0.24292029999999998
+   },
+   "seconds": 58,
+   "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50497056583"
   }
  ]
 }
