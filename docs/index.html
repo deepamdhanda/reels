@@ -3,55 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Reels Hub</title>
   <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Reels Hub">
-  <link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
   <meta name="color-scheme" content="light dark">
-  <title>Reels Hub</title>
-  <link rel="stylesheet" href="styles.css?v=4d2e8105"><link rel="stylesheet" href="cloud.css?v=32278158"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1b1a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+  <link rel="stylesheet" href="hub.css?v=05ec623f">
+  <script src="hub.js?v=24a17b0a" defer></script>
 </head>
-<body>
-  <header class="top">
-    <div class="brand"><span class="logo">▶</span> Reels Hub</div>
-    <div class="accounts" id="accounts"></div>
-    <button class="btn" data-chat="__project" title="Chat with Claude about the whole project">💬 Chat</button>
-    <button class="btn" id="cloudLimitsBtn" title="What is used and left on GitHub, Claude, Instagram, YouTube and ElevenLabs">📊 Limits</button>
-    <button class="btn" id="cloudSettingsBtn" title="Password and lock">⚙ Settings</button>
-    <button class="btn" id="connectBtn">Accounts · + Add</button>
-    <button class="btn" id="tasksBtn" title="Everything running, paused, failed and done">📋 Tasks</button>
-    <div class="sync">
-      <button class="btn ghost" id="bell">🔔</button>
-      <span id="syncedAt" class="muted"></span>
-      <button class="btn ghost" id="refresh">↻ Refresh analytics</button>
-    </div>
-  </header>
-
-  <div class="layout">
-    <nav class="sidebar" id="sidebar"></nav>
-    <main class="main">
-      <section id="usageView" hidden></section>
-      <section class="folder-head" id="folderHead"></section>
-      <section class="kpis" id="kpis"></section>
-      <section class="toolbar">
-        <div class="chips" id="filters"></div>
-        <div class="controls">
-          <select id="acctFilter" aria-label="Filter by account"></select>
-          <select id="sort" aria-label="Sort reels"></select>
-          <input id="search" class="search" type="search" placeholder="Search reels…">
-        </div>
-      </section>
-      <section class="grid" id="grid"></section>
-    </main>
-    <aside class="taskpanel" id="taskPanel" hidden></aside>
-    <aside class="chatpanel" id="chatPanel" hidden></aside>
-  </div>
-
-  <aside class="drawer" id="drawer" aria-hidden="true"></aside>
-  <div class="scrim" id="scrim"></div>
-  <dialog class="modal" id="postModal"></dialog>
-  <div class="toasts" id="toasts"></div>
-
-  <script src="cloud-shim.js?v=aa22e4eb"></script>
-  <script src="app.js?v=8c91667f"></script>
-</body>
+<body><div id="app"></div></body>
 </html>

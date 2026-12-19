@@ -50,7 +50,7 @@
   };
   const readLock = async () => {
     // Straight from the repo (fresh), falling back to the published page.
-    for (const url of [`https://raw.githubusercontent.com/${repo()}/${BRANCH}/docs/lock.json?t=${Date.now()}`, `lock.json?t=${Date.now()}`]) {
+    for (const url of [`https://raw.githubusercontent.com/${repo()}/${BRANCH}/docs/lock.json?t=${Date.now()}`, `../lock.json?t=${Date.now()}`]) {
       try { const r = await realFetch(url, { cache: "no-store" }); if (r.ok) return await r.json(); } catch {}
     }
     return null;
@@ -178,7 +178,7 @@
   const startConnect = async () => {
     if (needToken()) return;
     try {
-      const cfg = await (await realFetch(`connect.json?t=${Date.now()}`, { cache: "no-store" })).json();
+      const cfg = await (await realFetch(`../connect.json?t=${Date.now()}`, { cache: "no-store" })).json();
       const state = Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, "0")).join("");
       localStorage.setItem("cloud.connect.state", state);
       location.href = `https://www.facebook.com/${cfg.version}/dialog/oauth?${new URLSearchParams({ client_id: cfg.appId, redirect_uri: REDIRECT, state, scope: cfg.scopes.join(","), response_type: "code" })}`;

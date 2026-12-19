@@ -6,7 +6,7 @@ import path from "node:path";
 import { ROOT } from "./lib.mjs";
 
 const SRC = path.join(ROOT, "reels-hub", "public");
-const OUT = path.join(ROOT, "docs");
+const OUT = path.join(ROOT, "docs", "classic"); // the old portal; the new app is docs/index.html
 const patch = (text, from, to, label) => {
   const n = typeof from === "string" ? text.split(from).length - 1 : (text.match(new RegExp(from.source, from.flags.includes("g") ? from.flags : from.flags + "g")) || []).length;
   if (!n) throw new Error(`Patch didn't match: ${label}`);
