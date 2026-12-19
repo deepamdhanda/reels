@@ -25,9 +25,9 @@
       ],
       "views": {
         "instagram:scalexdeep": {
-          "latest": 90,
-          "reach": 73,
-          "at": "2026-12-19T21:24:34.491Z"
+          "latest": 92,
+          "reach": 74,
+          "at": "2026-12-19T21:45:41.034Z"
         }
       }
     }
@@ -80,5 +80,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-19T21:30:29.960Z"
+  "updatedAt": "2026-12-19T21:45:41.034Z"
 }
