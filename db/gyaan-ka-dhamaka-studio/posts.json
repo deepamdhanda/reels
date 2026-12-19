@@ -22,7 +22,7 @@
         "instagram:gyaankadhamaka": {
           "latest": 138,
           "reach": 111,
-          "at": "2026-12-19T09:45:20.964Z",
+          "at": "2026-12-19T12:45:35.094Z",
           "h24": 138,
           "h24At": 21.6
         }
@@ -68,13 +68,13 @@
         "instagram:gyaankadhamaka": {
           "latest": 134,
           "reach": 107,
-          "at": "2026-12-19T09:45:21.336Z",
+          "at": "2026-12-19T12:45:35.927Z",
           "h24": 133,
           "h24At": 22.2
         },
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw": {
           "latest": 248,
-          "at": "2026-12-19T09:45:21.441Z",
+          "at": "2026-12-19T12:45:36.166Z",
           "h24": 127,
           "h24At": 22.2
         }
@@ -116,13 +116,13 @@
         "instagram:gyaankadhamaka": {
           "latest": 126,
           "reach": 99,
-          "at": "2026-12-19T09:45:21.788Z",
+          "at": "2026-12-19T12:45:36.559Z",
           "h24": 110,
           "h24At": 20.7
         },
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw": {
           "latest": 2,
-          "at": "2026-12-19T09:45:21.832Z",
+          "at": "2026-12-19T12:45:36.621Z",
           "h24": 2,
           "h24At": 20.7
         }
@@ -147,7 +147,8 @@
           "tries": 1,
           "at": "2026-12-19T12:31:41.295Z",
           "permalink": "https://www.instagram.com/reel/DhIVa7Ji2D5/",
-          "error": null
+          "error": null,
+          "mediaId": "18090775931702642"
         },
         {
           "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
@@ -159,7 +160,17 @@
           "error": null
         }
       ],
-      "views": {}
+      "views": {
+        "instagram:gyaankadhamaka": {
+          "latest": 0,
+          "reach": 0,
+          "at": "2026-12-19T12:45:37.414Z"
+        },
+        "youtube:UCJfY7c0BhUgD0_Odjtsu_iw": {
+          "latest": 1,
+          "at": "2026-12-19T12:45:37.483Z"
+        }
+      }
     }
   ],
   "runs": [
@@ -227,5 +238,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-19T12:32:53.728Z"
+  "updatedAt": "2026-12-19T12:45:37.483Z"
 }

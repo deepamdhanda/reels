@@ -22,7 +22,7 @@
         "instagram:toongappe": {
           "latest": 104,
           "reach": 96,
-          "at": "2026-12-19T09:45:22.390Z",
+          "at": "2026-12-19T12:45:38.267Z",
           "h24": 104,
           "h24At": 22.7
         }
@@ -68,13 +68,13 @@
         "instagram:toongappe": {
           "latest": 105,
           "reach": 100,
-          "at": "2026-12-19T09:45:22.764Z",
+          "at": "2026-12-19T12:45:38.585Z",
           "h24": 105,
           "h24At": 22.2
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-19T09:45:22.985Z",
+          "at": "2026-12-19T12:45:38.767Z",
           "h24": 0,
           "h24At": 22.2
         }
@@ -116,13 +116,13 @@
         "instagram:toongappe": {
           "latest": 22,
           "reach": 19,
-          "at": "2026-12-19T09:45:23.376Z",
+          "at": "2026-12-19T12:45:39.372Z",
           "h24": 21,
           "h24At": 20.7
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-19T09:45:23.429Z",
+          "at": "2026-12-19T12:45:39.458Z",
           "h24": 0,
           "h24At": 20.7
         }
@@ -147,7 +147,8 @@
           "tries": 1,
           "at": "2026-12-19T12:32:54.336Z",
           "permalink": "https://www.instagram.com/reel/DhIVjvmCzcw/",
-          "error": null
+          "error": null,
+          "mediaId": "18124769198066920"
         },
         {
           "account": "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
@@ -159,7 +160,17 @@
           "error": null
         }
       ],
-      "views": {}
+      "views": {
+        "instagram:toongappe": {
+          "latest": 0,
+          "reach": 0,
+          "at": "2026-12-19T12:45:40.143Z"
+        },
+        "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
+          "latest": 0,
+          "at": "2026-12-19T12:45:40.217Z"
+        }
+      }
     }
   ],
   "runs": [
@@ -227,5 +238,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-19T12:34:10.380Z"
+  "updatedAt": "2026-12-19T12:45:40.217Z"
 }
