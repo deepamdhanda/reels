@@ -1,5 +1,30 @@
 {
-  "posts": [],
+  "posts": [
+    {
+      "id": "d1-rto-30",
+      "title": "rto 30",
+      "caption": "30% RTO normal hai? RTO ka asli loss calculate karte hain 👇\n\nExample: 1,000 COD orders, 30% RTO = 300 returns.\nHar RTO ≈ ₹140 (aana + jaana + packing) = ₹42,000 har mahine.\n3 fixes: WhatsApp confirmation, repeat-RTO pincodes pe prepaid, prepaid discount.\n\nComment RTO for the free RTO checklist 👇\nFollow @scalexdeep for Day 2\n\n#d2cindia #rto #shopifyindia #codorders #ecommerceindia",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/scalexdeep-studio--d1-rto-30.mp4",
+      "asset": "scalexdeep-studio--d1-rto-30.mp4",
+      "madeAt": "2026-12-19T13:44:21.019Z",
+      "date": "2026-12-19",
+      "slot": "09:00",
+      "onTime": false,
+      "postedAt": "2026-12-19T14:00:20.679Z",
+      "results": [
+        {
+          "account": "instagram:scalexdeep",
+          "platform": "instagram",
+          "handle": "scalexdeep",
+          "tries": 1,
+          "at": "2026-12-19T14:00:21.122Z",
+          "permalink": "https://www.instagram.com/reel/DhIfpWRtnLX/",
+          "error": null
+        }
+      ],
+      "views": {}
+    }
+  ],
   "runs": [
     {
       "at": "2026-12-19T13:30:17.464Z",
@@ -10,6 +35,16 @@
       "ok": false,
       "empty": true,
       "error": "No reel was ready to post at 09:00."
+    },
+    {
+      "at": "2026-12-19T14:03:03.470Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50496112626",
+      "kind": "post",
+      "date": "2026-12-19",
+      "slot": "09:00",
+      "reelId": "d1-rto-30",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -35,5 +70,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-19T13:30:17.464Z"
+  "updatedAt": "2026-12-19T14:03:03.470Z"
 }
