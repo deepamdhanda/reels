@@ -30,13 +30,13 @@
         "instagram:vasudevkigita": {
           "latest": 6,
           "reach": 2,
-          "at": "2026-12-19T03:45:19.587Z",
+          "at": "2026-12-19T06:45:16.292Z",
           "h24": 6,
           "h24At": 22.8
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 0,
-          "at": "2026-12-19T03:45:19.886Z",
+          "at": "2026-12-19T06:45:16.472Z",
           "h24": 0,
           "h24At": 22.8
         }
@@ -83,13 +83,13 @@
         "instagram:vasudevkigita": {
           "latest": 2,
           "reach": 2,
-          "at": "2026-12-19T03:45:20.327Z",
+          "at": "2026-12-19T06:45:16.800Z",
           "h24": 2,
           "h24At": 20.7
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 4,
-          "at": "2026-12-19T03:45:20.438Z",
+          "at": "2026-12-19T06:45:16.881Z",
           "h24": 3,
           "h24At": 20.7
         }
@@ -135,13 +135,13 @@
         "instagram:vasudevkigita": {
           "latest": 118,
           "reach": 98,
-          "at": "2026-12-19T03:45:20.763Z",
+          "at": "2026-12-19T06:45:17.220Z",
           "h24": 118,
           "h24At": 22.2
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 3,
-          "at": "2026-12-19T03:45:20.868Z",
+          "at": "2026-12-19T06:45:17.289Z",
           "h24": 3,
           "h24At": 22.2
         }
@@ -183,13 +183,13 @@
         "instagram:vasudevkigita": {
           "latest": 119,
           "reach": 108,
-          "at": "2026-12-19T03:45:21.293Z",
+          "at": "2026-12-19T06:45:17.670Z",
           "h24": 119,
           "h24At": 20.7
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 13,
-          "at": "2026-12-19T03:45:21.370Z",
+          "at": "2026-12-19T06:45:17.782Z",
           "h24": 13,
           "h24At": 20.7
         }
@@ -261,5 +261,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-19T06:30:13.954Z"
+  "updatedAt": "2026-12-19T06:45:17.783Z"
 }
