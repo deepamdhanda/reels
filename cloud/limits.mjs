@@ -106,6 +106,19 @@ for (const [folder, secret] of [["geeta-reel-studio", "ENV_GEETA"], ["gyaan-ka-d
     const s = await getJson("https://api.elevenlabs.io/v1/user/subscription", { "xi-api-key": key });
     return { used: s.character_count, limit: s.character_limit, tier: s.tier, resetsAt: s.next_character_count_reset_unix ? new Date(s.next_character_count_reset_unix * 1000).toISOString() : null };
   })) });
+  // The voices on this account, for the app's voice picker (names and public preview clips only).
+  if (!state.voiceLibrary) await safe(async () => {
+    const v = await getJson("https://api.elevenlabs.io/v1/voices", { "xi-api-key": key });
+    state.voiceLibrary = (v.voices || []).filter((x) => x.category !== "premade" || /^(Adam|Brian|Daniel|George|Sarah|Alice)/.test(x.name))
+      .map((x) => ({ id: x.voice_id, name: x.name, preview: x.preview_url || null, language: x.labels?.language || null, gender: x.labels?.gender || null, useCase: x.labels?.use_case || null }));
+  });
+}
+// The voice each page uses: db/<folder>/voice.json if set (from the app), otherwise its ENV secret.
+state.pageVoices = {};
+for (const [folder, secret] of [["geeta-reel-studio", "ENV_GEETA"], ["gyaan-ka-dhamaka-studio", "ENV_GYAAN"], ["toongappe", "ENV_TOONGAPPE"], ["scalexdeep-studio", "ENV_SCALEX"]]) {
+  let id = (process.env[secret] || "").match(/^ELEVENLABS_VOICE_ID=(.*)$/m)?.[1]?.trim().replace(/^["']|["']$/g, "") || null;
+  try { id = JSON.parse(fs.readFileSync(path.join(ROOT, "db", folder, "voice.json"), "utf8")).voiceId || id; } catch {}
+  state.pageVoices[folder] = id;
 }
 for (const e of eleven) delete e.id;
 

@@ -96,6 +96,11 @@ export const writeStudioEnv = (folder) => {
   const raw = process.env.STUDIO_ENV || "";
   if (!raw.trim()) throw new Error(`The ENV secret for ${folder} is missing.`);
   const lines = raw.split(/\r?\n/).filter((l) => !/^\s*(BROWSER_EXECUTABLE|HF_HOME|HF_HUB_OFFLINE)\s*=/.test(l));
+  // A voice picked in the app (db/<folder>/voice.json) wins over the secret's ELEVENLABS_VOICE_ID.
+  try {
+    const v = JSON.parse(fs.readFileSync(path.join(ROOT, "db", folder, "voice.json"), "utf8")).voiceId;
+    if (/^[A-Za-z0-9]{16,32}$/.test(v || "")) { for (let i = lines.length - 1; i >= 0; i--) if (/^\s*ELEVENLABS_VOICE_ID\s*=/.test(lines[i])) lines.splice(i, 1); lines.push(`ELEVENLABS_VOICE_ID=${v}`); }
+  } catch {}
   fs.writeFileSync(path.join(studioDir(folder), ".env"), lines.join("\n") + "\n", { mode: 0o600 });
 };
 

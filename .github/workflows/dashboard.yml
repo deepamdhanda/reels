@@ -6,7 +6,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ["db/*/queue/**", "db/*/posting.json", "reels-hub/data/settings.json", "cloud/snapshot.mjs"]
+    paths: ["db/*/queue/**", "db/*/posting.json", "db/*/voice.json", "reels-hub/data/settings.json", "cloud/snapshot.mjs"]
   schedule:
     - cron: "45 */3 * * *"
   workflow_dispatch:
