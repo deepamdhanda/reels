@@ -95,8 +95,47 @@
       "reelId": null,
       "claude": null,
       "error": "Cancelled"
+    },
+    {
+      "at": "2026-12-19T14:28:23.814Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50498486843",
+      "kind": "make",
+      "ok": true,
+      "reelId": "d2-cod-late",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797702600,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.53,
+              "resetsAt": 1797702600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.29,
+              "resetsAt": 1798117200,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-19T14:26:51.042Z",
+        "minutes": 2.3,
+        "turns": 23,
+        "tokens": 581277,
+        "outputTokens": 10371,
+        "costUsd": 0.2926307
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-19T14:10:06.778Z"
+  "updatedAt": "2026-12-19T14:28:23.814Z"
 }
