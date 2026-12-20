@@ -25,9 +25,9 @@
       ],
       "views": {
         "instagram:scalexdeep": {
-          "latest": 131,
-          "reach": 111,
-          "at": "2026-12-20T19:22:05.272Z",
+          "latest": 132,
+          "reach": 112,
+          "at": "2026-12-20T21:45:37.367Z",
           "h24": 131,
           "h24At": 22.4
         }
@@ -58,9 +58,9 @@
       ],
       "views": {
         "instagram:scalexdeep": {
-          "latest": 166,
-          "reach": 125,
-          "at": "2026-12-20T19:22:05.629Z"
+          "latest": 171,
+          "reach": 160,
+          "at": "2026-12-20T21:45:37.742Z"
         }
       }
     }
@@ -126,5 +126,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-20T21:30:25.548Z"
+  "updatedAt": "2026-12-20T21:45:37.743Z"
 }
