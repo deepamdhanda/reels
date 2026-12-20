@@ -104,6 +104,59 @@
    },
    "seconds": 22,
    "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50635003325"
+  },
+  {
+   "id": "mxvx9z5t1624",
+   "user": "do whatever you want but i need perfection",
+   "at": 1797775788524,
+   "text": "Voice fix ho gaya, par maine awaaz sun kar test nahi kiya.\n\n**Kya badla:**\n- `SKILL.md` mein naya rule: `voice.txt` ab Devanagari Hindi mein likhna hai, aur numbers shabdon mein (\"तीस परसेंट\", \"बयालीस हज़ार रुपये\"). RTO, COD, Ads, Fix, DM jaise English shabd Latin mein rahenge. `captions.txt` Roman aur digits mein hi rahega. Sync 70% se kam match kare to voice dobara likhni hai.\n- d1, d2 aur d3 ke `voice.txt` is tarah dobara likhe. Words aur numbers pehle jaise hi hain.\n- Pehle `tools/voice/index.mjs` mein stability 0.55 aur similarity 0.85 wali settings bhi badli thi.\n\n**Aapko karna hai:**\n1. GitHub secret `ELEVENLABS_VOICE_ID` mein Hindi/Indian voice daalein. Ye sabse zaroori hai, kyunki default Sarah English wali hai.\n2. ⚡ Make next dabakar sunein. Awaaz ab bhi theek na lage to bataiye ki accent, speed ya koi shabd galat hai. Wahi ठीक karunga.",
+   "steps": [
+    "Ran cd /home/runner/work/reels/reels/scalexdeep-studio; ls proje",
+    "Ran cd /home/runner/work/reels/reels/scalexdeep-studio; sed -n 1",
+    "Ran cd /home/runner/work/reels/reels/scalexdeep-studio; ls tools",
+    "Ran cd /home/runner/work/reels/reels/scalexdeep-studio; \ncat > p"
+   ],
+   "changed": [
+    "scalexdeep-studio/.claude/skills/teardown-reels/SKILL.md",
+    "scalexdeep-studio/projects/d1-rto-30/voice.txt",
+    "scalexdeep-studio/projects/d2-cod-late/voice.txt",
+    "scalexdeep-studio/projects/d3-one-courier/voice.txt"
+   ],
+   "done": true,
+   "error": null,
+   "claude": {
+    "rateLimit": {
+     "status": "allowed",
+     "resetsAt": 1797793200,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.02,
+       "resetsAt": 1797793200,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.35,
+       "resetsAt": 1798117200,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    },
+    "at": "2026-12-20T14:10:12.851Z",
+    "minutes": 0.4,
+    "turns": 6,
+    "tokens": 161438,
+    "outputTokens": 3128,
+    "costUsd": 0.10408160000000002
+   },
+   "seconds": 25,
+   "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50635494042"
   }
  ]
 }

@@ -29,6 +29,7 @@ From the pillars in `STRATEGY.md`: RTO, fake COD, COD remittance delay, courier 
 
 ## 4. Voice and timings
 
+- **`voice.txt` is written in Devanagari Hindi, never Roman Hinglish** (ElevenLabs reads Roman Hinglish with an English accent). Numbers and units are spelled as Hindi words ("तीस परसेंट", "बयालीस हज़ार रुपये", "एक लाख चालीस हज़ार"). Keep only true English terms in Latin: RTO, COD, Ads, Example, Fix, WhatsApp, DM, Comment, Day. `captions.txt` stays Roman with digits (the aligner matches Devanagari to Roman). Never skip a bad-sounding voice: after the voice step, if sync matches under 70%, rewrite voice.txt and redo the voice.
 - `npm run voice -- <id> --provider elevenlabs` (the voice in `.env`). On GitHub this is approved in advance.
 - `npm run sync -- <id> --lang hi`, then `node tools/snap-times.mjs <id>`. Under ~70% matched → `captions.txt` doesn't match the speech: fix and re-sync.
 
