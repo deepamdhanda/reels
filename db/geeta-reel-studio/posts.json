@@ -282,6 +282,39 @@
           "at": "2026-12-20T00:45:30.230Z"
         }
       }
+    },
+    {
+      "id": "q9-bahut-janm-4-5",
+      "title": "Gita Quiz #9",
+      "caption": "Krishna kehte hain, main hoon...? 🤔 Comment mein guess karo 👇 Jawab kal!\n\nA) Ajanma\nB) Raja\nC) Yodha\n\n.\n.\n.\n\nAaj ka quiz: Gita 4.5 mein Krishna Arjun se kehte hain ki unke aur Arjun ke bahut janm beet chuke hain. Kise yaad hain? Sahi jawab: Krishna. \"Main un sab ko jaanta hoon, tum nahi.\"\n\nKal ka jawab: dono ke bahut janm! Jinhone sahi bataya, dil se shukriya 🙏\n\nGita ke sawaal pasand hain? Kisi dost ko bhejo. Roz ek shlok, roz ek reel. Follow @VasudevKiGita\n\n#bhagavadgita #gitaquiz #gita #mahabharat #krishna #quiz #hinduism #sanatan",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/geeta-reel-studio--q9-bahut-janm-4-5.mp4",
+      "asset": "geeta-reel-studio--q9-bahut-janm-4-5.mp4",
+      "madeAt": "2026-12-17T19:38:03.349Z",
+      "date": "2026-12-20",
+      "slot": "08:00",
+      "onTime": true,
+      "postedAt": "2026-12-20T02:30:19.991Z",
+      "results": [
+        {
+          "account": "instagram:vasudevkigita",
+          "platform": "instagram",
+          "handle": "vasudevkigita",
+          "tries": 1,
+          "at": "2026-12-20T02:30:20.851Z",
+          "permalink": "https://www.instagram.com/reel/DhJ1Y_sTFfk/",
+          "error": null
+        },
+        {
+          "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+          "platform": "youtube",
+          "handle": "vasudekigita",
+          "tries": 1,
+          "at": "2026-12-20T02:31:24.765Z",
+          "permalink": "https://www.youtube.com/shorts/DmzxsFMnvh8",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -334,6 +367,16 @@
       "reelId": "q8-arjun-ka-sawaal-4-4",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-20T02:31:26.858Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50570654303",
+      "kind": "post",
+      "date": "2026-12-20",
+      "slot": "08:00",
+      "reelId": "q9-bahut-janm-4-5",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -374,5 +417,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-20T02:00:14.216Z"
+  "updatedAt": "2026-12-20T02:31:26.858Z"
 }
