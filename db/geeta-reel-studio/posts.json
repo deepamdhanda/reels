@@ -326,6 +326,39 @@
           "at": "2026-12-20T06:45:24.476Z"
         }
       }
+    },
+    {
+      "id": "q10-prakriti-4-6",
+      "title": "Gita Quiz #10",
+      "caption": "Krishna ke janm aur karm kaise hain? 🤔 Comment mein guess karo 👇 Jawab kal!\n\nA) Divya\nB) Saadharan\nC) Gupt\n\n.\n.\n.\n\nAaj ka quiz: Gita 4.6 mein Krishna kehte hain ki woh ajanma aur avinashi hain, phir bhi apni prakriti ka sahara lekar prakat hote hain. Sahi jawab: apni prakriti. (Parampara mein \"prakriti\" aur \"maya\" ko alag tarah se samjhaya gaya hai.)\n\nKal ka jawab: ajanma! Jinhone sahi bataya, dil se shukriya 🙏\n\nGita ke sawaal pasand hain? Kisi dost ko bhejo. Roz ek shlok, roz ek reel. Follow @VasudevKiGita\n\n#bhagavadgita #gitaquiz #gita #mahabharat #krishna #quiz #hinduism #sanatan",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/geeta-reel-studio--q10-prakriti-4-6.mp4",
+      "asset": "geeta-reel-studio--q10-prakriti-4-6.mp4",
+      "madeAt": "2026-12-18T19:36:11.319Z",
+      "date": "2026-12-20",
+      "slot": "12:30",
+      "onTime": true,
+      "postedAt": "2026-12-20T07:00:28.578Z",
+      "results": [
+        {
+          "account": "instagram:vasudevkigita",
+          "platform": "instagram",
+          "handle": "vasudevkigita",
+          "tries": 1,
+          "at": "2026-12-20T07:00:29.003Z",
+          "permalink": "https://www.instagram.com/reel/DhKUTeZgJ4P/",
+          "error": null
+        },
+        {
+          "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+          "platform": "youtube",
+          "handle": "vasudekigita",
+          "tries": 1,
+          "at": "2026-12-20T07:02:04.015Z",
+          "permalink": "https://www.youtube.com/shorts/hcH12_dIAAM",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -388,6 +421,16 @@
       "reelId": "q9-bahut-janm-4-5",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-20T07:02:06.182Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50594014171",
+      "kind": "post",
+      "date": "2026-12-20",
+      "slot": "12:30",
+      "reelId": "q10-prakriti-4-6",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -428,5 +471,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-20T06:45:24.476Z"
+  "updatedAt": "2026-12-20T07:02:06.183Z"
 }
