@@ -50,6 +50,60 @@
    },
    "seconds": 19,
    "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50634794102"
+  },
+  {
+   "id": "mxvx3ugj0aqq",
+   "user": "voice sahi nahi baith rahi check kro",
+   "at": 1797775503612,
+   "text": "Maine voice pipeline check kar li. Voice ke liye ek change save hua, par skill wala change save nahi hua.\n\n**Dikkat kahan hai:**\n- `voice.txt` Roman Hinglish mein hai (\"Har RTO pe aana 60 rupaye…\"). ElevenLabs Roman Hinglish ko English accent mein padhta hai, isliye awaaz Hindi jaisi nahi baithti.\n- Numbers digits mein hain (30%, 1000, 42,000, ₹). Ye English tarike se bol diye jaate hain.\n- Default voice \"Sarah\" hai, jo English wali voice hai. Agar GitHub secret `ELEVENLABS_VOICE_ID` khaali hai, to wahi chal rahi hai. Ye mujhe yahan se dikh nahi sakta.\n\n**Maine kya badla:**\n- `tools/voice/index.mjs` mein voice settings badli: stability 0.55, similarity 0.85, style 0.15, speaker boost on. Isse awaaz thodi zyada steady rahegi. Ye sirf settings ki tuning hai, accent ka asli fix nahi. Maine ise sun kar test nahi kiya.\n\n**Jo nahi ho paya:** `SKILL.md` mein rule jodne ki permission nahi mili, to wo save nahi hua. Rule ye tha: `voice.txt` mein Hindi shabd Devanagari mein likhna aur numbers shabdon mein (\"तीस परसेंट\", \"बयालीस हज़ार रुपये\"). Isse asli fark padega.\n\n**Aapko ye karna hai:**\n1. GitHub secret `ELEVENLABS_VOICE_ID` mein koi Hindi/Indian voice daalein (ElevenLabs Voice Library mein \"Hindi\" filter lagayein).\n2. Mujhe bol dein ki skill mein wo Devanagari rule daal dun. Phir main d1–d3 ke `voice.txt` bhi usi tarah dobara likh dunga.\n\nAap ye bhi bata dein ki awaaz mein kya galat lag raha hai: accent, speed ya numbers. Phir fix usi par pakka karunga.",
+   "steps": [
+    "Searched stability|voice_id|VOICE_ID|model_id|eleven_",
+    "Searched projects/*/voice.txt",
+    "Read tools/voice/index.mjs",
+    "Read projects/d1-rto-30/voice.txt",
+    "Searched voice",
+    "Read .claude/skills/teardown-reels/SKILL.md",
+    "Edited .claude/skills/teardown-reels/SKILL.md",
+    "Edited tools/voice/index.mjs"
+   ],
+   "changed": [
+    "scalexdeep-studio/tools/voice/index.mjs"
+   ],
+   "done": true,
+   "error": null,
+   "claude": {
+    "rateLimit": {
+     "status": "allowed",
+     "resetsAt": 1797793200,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.01,
+       "resetsAt": 1797793200,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.35,
+       "resetsAt": 1798117200,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    },
+    "at": "2026-12-20T14:05:25.299Z",
+    "minutes": 0.4,
+    "turns": 9,
+    "tokens": 153593,
+    "outputTokens": 2487,
+    "costUsd": 0.085337
+   },
+   "seconds": 22,
+   "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50635003325"
   }
  ]
 }

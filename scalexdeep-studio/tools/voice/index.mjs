@@ -95,7 +95,7 @@ async function synthElevenlabs(text, out) {
   const res = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voice}?output_format=mp3_44100_128`, {
     method: "POST",
     headers: { "xi-api-key": key, "Content-Type": "application/json" },
-    body: JSON.stringify({ text, model_id: model, voice_settings: { stability: 0.45, similarity_boost: 0.8 } }),
+    body: JSON.stringify({ text, model_id: model, voice_settings: { stability: 0.55, similarity_boost: 0.85, style: 0.15, use_speaker_boost: true } }),
   });
   if (!res.ok) { console.error("ElevenLabs error", res.status, await res.text()); process.exit(1); }
   const tmp = out + "_raw.mp3";
