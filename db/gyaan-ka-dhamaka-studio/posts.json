@@ -175,6 +175,39 @@
           "h24At": 21.2
         }
       }
+    },
+    {
+      "id": "c27-kilo-kapas",
+      "title": "5-Second Challenge #27",
+      "caption": "Ek kilo lohe aur ek kilo kapas: kaun zyaada bhaari? Comment mein guess karo 👇 Jawab kal!\n\nA) Lohe\nB) Kapas\nC) Barabar\n\nSirf 2% log hi iska sahi jawab de paate hain! (challenge 😄)\nJaldi mat karna, dhyaan se padho 😉\n\nKal ke sawaal ka jawab: B, 9! 📅 \"9 ko chhodkar sab bhaag gayi\" ka matlab: 9 nahi bhaage, wahi bache. Sahi bataane waalon, shukriya 🙏\n\nApne sabse smart dost ko bhejo, dekhte hain woh kya bolta hai 😄\nRoz ek 5-Second Challenge. Follow @gyaankadhamaka, miss mat karna!\n\n#gyaankadhamaka #5secondchallenge #trickquestion",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--c27-kilo-kapas.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--c27-kilo-kapas.mp4",
+      "madeAt": "2026-12-17T13:08:30.734Z",
+      "date": "2026-12-20",
+      "slot": "21:00",
+      "onTime": true,
+      "postedAt": "2026-12-20T15:30:28.808Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-20T15:30:29.176Z",
+          "permalink": "https://www.instagram.com/reel/DhLOrMbK5NO/",
+          "error": null
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-20T15:32:11.251Z",
+          "permalink": "https://www.youtube.com/shorts/ULgW6WaQxO0",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -205,6 +238,16 @@
       "date": "2026-12-19",
       "slot": "18:00",
       "reelId": "c26-baap-bete",
+      "ok": true,
+      "error": null
+    },
+    {
+      "at": "2026-12-20T15:32:13.418Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50644121106",
+      "kind": "post",
+      "date": "2026-12-20",
+      "slot": "21:00",
+      "reelId": "c27-kilo-kapas",
       "ok": true,
       "error": null
     }
@@ -245,5 +288,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-20T15:00:31.527Z"
+  "updatedAt": "2026-12-20T15:32:13.419Z"
 }
