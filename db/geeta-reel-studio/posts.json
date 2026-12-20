@@ -30,13 +30,13 @@
         "instagram:vasudevkigita": {
           "latest": 9,
           "reach": 3,
-          "at": "2026-12-20T06:45:20.674Z",
+          "at": "2026-12-20T09:45:16.463Z",
           "h24": 6,
           "h24At": 22.8
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 0,
-          "at": "2026-12-20T06:45:20.850Z",
+          "at": "2026-12-20T09:45:16.717Z",
           "h24": 0,
           "h24At": 22.8
         }
@@ -83,13 +83,13 @@
         "instagram:vasudevkigita": {
           "latest": 4,
           "reach": 3,
-          "at": "2026-12-20T06:45:22.046Z",
+          "at": "2026-12-20T09:45:17.136Z",
           "h24": 2,
           "h24At": 20.7
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 4,
-          "at": "2026-12-20T06:45:22.151Z",
+          "at": "2026-12-20T09:45:17.219Z",
           "h24": 3,
           "h24At": 20.7
         }
@@ -133,15 +133,15 @@
       ],
       "views": {
         "instagram:vasudevkigita": {
-          "latest": 118,
-          "reach": 98,
-          "at": "2026-12-20T06:45:22.508Z",
+          "latest": 119,
+          "reach": 99,
+          "at": "2026-12-20T09:45:17.719Z",
           "h24": 118,
           "h24At": 22.2
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 3,
-          "at": "2026-12-20T06:45:22.600Z",
+          "at": "2026-12-20T09:45:17.798Z",
           "h24": 3,
           "h24At": 22.2
         }
@@ -181,15 +181,15 @@
       ],
       "views": {
         "instagram:vasudevkigita": {
-          "latest": 120,
-          "reach": 108,
-          "at": "2026-12-20T06:45:22.981Z",
+          "latest": 122,
+          "reach": 109,
+          "at": "2026-12-20T09:45:18.144Z",
           "h24": 119,
           "h24At": 20.7
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 13,
-          "at": "2026-12-20T06:45:23.068Z",
+          "at": "2026-12-20T09:45:18.227Z",
           "h24": 13,
           "h24At": 20.7
         }
@@ -229,13 +229,17 @@
       ],
       "views": {
         "instagram:vasudevkigita": {
-          "latest": 128,
-          "reach": 108,
-          "at": "2026-12-20T06:45:23.514Z"
+          "latest": 130,
+          "reach": 109,
+          "at": "2026-12-20T09:45:18.662Z",
+          "h24": 130,
+          "h24At": 21.2
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 0,
-          "at": "2026-12-20T06:45:23.579Z"
+          "at": "2026-12-20T09:45:18.746Z",
+          "h24": 0,
+          "h24At": 21.2
         }
       }
     },
@@ -273,13 +277,13 @@
       ],
       "views": {
         "instagram:vasudevkigita": {
-          "latest": 141,
-          "reach": 113,
-          "at": "2026-12-20T06:45:23.902Z"
+          "latest": 143,
+          "reach": 116,
+          "at": "2026-12-20T09:45:19.172Z"
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
           "latest": 5,
-          "at": "2026-12-20T06:45:23.984Z"
+          "at": "2026-12-20T09:45:19.257Z"
         }
       }
     },
@@ -319,11 +323,11 @@
         "instagram:vasudevkigita": {
           "latest": 148,
           "reach": 117,
-          "at": "2026-12-20T06:45:24.427Z"
+          "at": "2026-12-20T09:45:19.617Z"
         },
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
-          "latest": 5,
-          "at": "2026-12-20T06:45:24.476Z"
+          "latest": 10,
+          "at": "2026-12-20T09:45:19.693Z"
         }
       }
     },
@@ -346,7 +350,8 @@
           "tries": 1,
           "at": "2026-12-20T07:00:29.003Z",
           "permalink": "https://www.instagram.com/reel/DhKUTeZgJ4P/",
-          "error": null
+          "error": null,
+          "mediaId": "18654822982011051"
         },
         {
           "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
@@ -358,7 +363,17 @@
           "error": null
         }
       ],
-      "views": {}
+      "views": {
+        "instagram:vasudevkigita": {
+          "latest": 126,
+          "reach": 108,
+          "at": "2026-12-20T09:45:20.430Z"
+        },
+        "youtube:UC95U_mv1DdhhzgBW4JN5k2Q": {
+          "latest": 35,
+          "at": "2026-12-20T09:45:20.510Z"
+        }
+      }
     }
   ],
   "runs": [
@@ -460,8 +475,8 @@
         "median": 119
       },
       "18:00": {
-        "n": 0,
-        "median": null
+        "n": 1,
+        "median": 130
       },
       "21:00": {
         "n": 0,
@@ -471,5 +486,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-20T09:30:21.416Z"
+  "updatedAt": "2026-12-20T09:45:20.510Z"
 }
