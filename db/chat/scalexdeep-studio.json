@@ -1,0 +1,55 @@
+{
+ "turns": [
+  {
+   "id": "mxvx16w3t9qi",
+   "user": "have you checked the voice in reels why are you proceeding when the voice is not perfect are we using elenven labs?",
+   "at": 1797775377309,
+   "text": "Seedha jawab: **haan, ElevenLabs hi use ho raha hai**, lekin voice \"perfect\" hone ki koi guarantee nahi hai. Ye mujhe files se dikha:\n\n- Skill (`.claude/skills/teardown-reels/SKILL.md`) aur `tools/batch.mjs` dono `--provider elevenlabs` chalate hain.\n- Agar `.env` mein `ELEVENLABS_VOICE_ID` set nahi hai, to default voice **\"Sarah\"** (English-first voice) use hoti hai. Hinglish ke liye ye natural nahi lagti.\n- Model `eleven_multilingual_v2` hai, stability 0.45. Isse kabhi kabhi accent ya pronunciation off aa jata hai.\n- **Koi voice quality check pipeline mein hai hi nahi.** Self-check sirf captions, numbers aur layout dekhta hai. Audio sunta nahi, aur na hi koi step voice reject karta hai. Isliye reel aage badh jaati hai chahe awaaz theek ho ya nahi.\n- Yahan `vo.wav` aur reel ke saare voice files nahi hain. Render GitHub runner par hota hai, to maine abhi koi audio sun nahi sakta.\n\nMere paas ye nahi pata: aapke GitHub secrets mein kaunsi voice ID set hai, aur kaunsi reel ki awaaz kharab thi. Bataiye kaunsi reel (d1, d2 ya d3) mein dikkat thi aur kya dikkat thi (accent, speed, ya galat shabd).\n\nMere suggestions:\n1. Hinglish ke liye ek acchi Hindi/Indian voice ID chun kar GitHub secret `ELEVENLABS_VOICE_ID` mein daalein.\n2. Chahein to main skill mein ek rule jod doon: voice ke baad sirf tab aage badho jab aap ek baar sun lo (ya apni khud ki recording `--provider own` se do).\n\nKya main ye rule skill mein daal dun?",
+   "steps": [
+    "Searched elevenlabs|provider",
+    "Ran ls projects | tail -8; git log --oneline -8; grep -n -i \"voi",
+    "Ran ls /home/runner/work/reels/reels/scalexdeep-studio/projects",
+    "Read .claude/skills/teardown-reels/SKILL.md",
+    "Ran ls projects/d3-one-courier public 2>/dev/null | head -30; gr",
+    "Ran grep -n '\"voice\"\\|\"sync\"' package.json; ls public/audio publ",
+    "Ran ls tools/voice public/reels/d1-rto-30 public/reels/d3-one-co"
+   ],
+   "changed": [],
+   "done": true,
+   "error": null,
+   "claude": {
+    "rateLimit": {
+     "status": "allowed",
+     "resetsAt": 1797793200,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.01,
+       "resetsAt": 1797793200,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.35,
+       "resetsAt": 1798117200,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    },
+    "at": "2026-12-20T14:03:15.984Z",
+    "minutes": 0.3,
+    "turns": 8,
+    "tokens": 145920,
+    "outputTokens": 1781,
+    "costUsd": 0.0797292
+   },
+   "seconds": 19,
+   "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50634794102"
+  }
+ ]
+}
