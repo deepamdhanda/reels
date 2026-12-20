@@ -220,8 +220,47 @@
         "costUsd": 0.6083658999999998
       },
       "error": null
+    },
+    {
+      "at": "2026-12-20T19:34:57.641Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50669837071",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q12-yuddh-kitne-din",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797813000,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.1,
+              "resetsAt": 1797813000,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.39,
+              "resetsAt": 1798117200,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-20T19:33:38.846Z",
+        "minutes": 2.4,
+        "turns": 27,
+        "tokens": 1127902,
+        "outputTokens": 12313,
+        "costUsd": 0.4607288
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-19T19:36:09.752Z",
+  "updatedAt": "2026-12-20T19:34:57.641Z",
   "auto": null
 }
