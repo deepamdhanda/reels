@@ -181,8 +181,47 @@
         "costUsd": 0.557656
       },
       "error": null
+    },
+    {
+      "at": "2026-12-20T19:37:02.103Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50669837071",
+      "kind": "make",
+      "ok": true,
+      "reelId": "c31-sikka",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797813000,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.14,
+              "resetsAt": 1797813000,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.39,
+              "resetsAt": 1798117200,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-20T19:35:22.776Z",
+        "minutes": 4.2,
+        "turns": 25,
+        "tokens": 946552,
+        "outputTokens": 16126,
+        "costUsd": 0.4676621
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-19T19:35:22.409Z",
+  "updatedAt": "2026-12-20T19:37:02.103Z",
   "auto": null
 }

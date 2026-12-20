@@ -34,6 +34,7 @@ import * as r_c27_kilo_kapas from "./c27-kilo-kapas/Reel";
 import * as r_c28_ghadi_suiyan from "./c28-ghadi-suiyan/Reel";
 import * as r_c29_janamdin from "./c29-janamdin/Reel";
 import * as r_c30_biscuit from "./c30-biscuit/Reel";
+import * as r_c31_sikka from "./c31-sikka/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -76,6 +77,7 @@ export const REELS: ReelEntry[] = [
   { id: "c28-ghadi-suiyan", Component: r_c28_ghadi_suiyan.Reel, durationInFrames: r_c28_ghadi_suiyan.durationInFrames },
   { id: "c29-janamdin", Component: r_c29_janamdin.Reel, durationInFrames: r_c29_janamdin.durationInFrames },
   { id: "c30-biscuit", Component: r_c30_biscuit.Reel, durationInFrames: r_c30_biscuit.durationInFrames },
+  { id: "c31-sikka", Component: r_c31_sikka.Reel, durationInFrames: r_c31_sikka.durationInFrames },
   // <new-reel-entries>
 ];
 
