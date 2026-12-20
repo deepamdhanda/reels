@@ -32,6 +32,30 @@
           "h24At": 22.4
         }
       }
+    },
+    {
+      "id": "d2-cod-late",
+      "title": "cod late",
+      "caption": "COD ka paisa 7 din late = ads ka budget 7 din late 👇\n\nExample: roz 25 COD orders x ₹800 = ₹20,000 roz.\n7 din remittance delay = ₹1,40,000 atke hue, yaani ₹10,000/day ads ke 14 din.\n3 fixes: faster remittance cycle, prepaid discount, weekly pending-COD hisaab.\n\nComment RTO for the free RTO checklist 👇\nFollow @scalexdeep for Day 3\n\n#d2cindia #codorders #shopifyindia #ecommerceindia #rto",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/scalexdeep-studio--d2-cod-late.mp4",
+      "asset": "scalexdeep-studio--d2-cod-late.mp4",
+      "madeAt": "2026-12-19T14:28:23.771Z",
+      "date": "2026-12-20",
+      "slot": "18:30",
+      "onTime": true,
+      "postedAt": "2026-12-20T13:00:18.651Z",
+      "results": [
+        {
+          "account": "instagram:scalexdeep",
+          "platform": "instagram",
+          "handle": "scalexdeep",
+          "tries": 1,
+          "at": "2026-12-20T13:00:19.123Z",
+          "permalink": "https://www.instagram.com/reel/DhK9fEwzJao/",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -52,6 +76,16 @@
       "date": "2026-12-19",
       "slot": "09:00",
       "reelId": "d1-rto-30",
+      "ok": true,
+      "error": null
+    },
+    {
+      "at": "2026-12-20T13:02:00.592Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50628346578",
+      "kind": "post",
+      "date": "2026-12-20",
+      "slot": "18:30",
+      "reelId": "d2-cod-late",
       "ok": true,
       "error": null
     }
@@ -82,5 +116,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-20T12:45:27.881Z"
+  "updatedAt": "2026-12-20T13:02:00.593Z"
 }
