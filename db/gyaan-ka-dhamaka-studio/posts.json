@@ -219,6 +219,39 @@
           "at": "2026-12-20T15:45:42.971Z"
         }
       }
+    },
+    {
+      "id": "c28-ghadi-suiyan",
+      "title": "5-Second Challenge #28",
+      "caption": "Ghadi ki dono suiyan, 24 ghante mein kitni baar ek doosre ke upar aati hain? Comment mein guess karo 👇 Jawab kal!\n\nA) 24\nB) 22\nC) 12\n\nSirf 2% log hi iska sahi jawab de paate hain! (challenge 😄)\n\nKal ke sawaal ka jawab: C, barabar! ⚖️ Ek kilo lohe aur ek kilo kapas, dono ek kilo. Sahi bataane waalon, shukriya 🙏\n\nApne sabse smart dost ko bhejo, dekhte hain woh kya bolta hai 😄\nRoz ek 5-Second Challenge. Follow @gyaankadhamaka, miss mat karna!\n\n#gyaankadhamaka #5secondchallenge #trickquestion",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--c28-ghadi-suiyan.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--c28-ghadi-suiyan.mp4",
+      "madeAt": "2026-12-17T19:38:06.674Z",
+      "date": "2026-12-20",
+      "slot": "08:00",
+      "onTime": false,
+      "postedAt": "2026-12-20T16:00:31.985Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-20T16:00:32.568Z",
+          "permalink": "https://www.instagram.com/reel/DhLSHDMv-KW/",
+          "error": null
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-20T16:01:37.566Z",
+          "permalink": "https://www.youtube.com/shorts/IFtmCHHIpgI",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -261,6 +294,16 @@
       "reelId": "c27-kilo-kapas",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-20T16:01:39.911Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50647331080",
+      "kind": "post",
+      "date": "2026-12-20",
+      "slot": "08:00",
+      "reelId": "c28-ghadi-suiyan",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -275,6 +318,7 @@
         "18:00"
       ],
       "2026-12-20": [
+        "08:00",
         "21:00"
       ]
     },
@@ -299,5 +343,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-20T15:45:42.972Z"
+  "updatedAt": "2026-12-20T16:01:39.911Z"
 }

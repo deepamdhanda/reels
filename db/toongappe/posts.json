@@ -219,6 +219,39 @@
           "at": "2026-12-20T15:45:45.834Z"
         }
       }
+    },
+    {
+      "id": "sonu-sher-day22",
+      "title": "sonu sher day22",
+      "caption": "Ab kachhue ne Sonu ko kya diya? A) phool B) moti C) patthar 🤔 Comment mein guess karo 👇 Jawab kal!\n\nUlta pada kachhua, kaun seedha karega? 🐢 Sonu ne dhakka diya, par Gajraj ki soond ne kamaal kar diya! 🐘\nSonu aur Sher ka Baccha, Day 22.\n\nApne bachche se poochho aur comment karo: A, B ya C?\nFollow @toongappe, kal ki kahani miss mat karna! ❤️\n\n#toongappe #hindikahaniya #kidsstories #bacchonkikahani #junglestory #animatedstories #kahani",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/toongappe--sonu-sher-day22.mp4",
+      "asset": "toongappe--sonu-sher-day22.mp4",
+      "madeAt": "2026-12-17T19:37:06.668Z",
+      "date": "2026-12-20",
+      "slot": "08:00",
+      "onTime": false,
+      "postedAt": "2026-12-20T16:01:39.912Z",
+      "results": [
+        {
+          "account": "instagram:toongappe",
+          "platform": "instagram",
+          "handle": "toongappe",
+          "tries": 1,
+          "at": "2026-12-20T16:01:40.486Z",
+          "permalink": "https://www.instagram.com/reel/DhLSPRNBBN-/",
+          "error": null
+        },
+        {
+          "account": "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
+          "platform": "youtube",
+          "handle": "toon_gappe",
+          "tries": 1,
+          "at": "2026-12-20T16:03:15.747Z",
+          "permalink": "https://www.youtube.com/shorts/CA2WPFnwr5Q",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -261,6 +294,16 @@
       "reelId": "sonu-sher-day21",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-20T16:03:18.486Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50647331080",
+      "kind": "post",
+      "date": "2026-12-20",
+      "slot": "08:00",
+      "reelId": "sonu-sher-day22",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -275,6 +318,7 @@
         "18:00"
       ],
       "2026-12-20": [
+        "08:00",
         "21:00"
       ]
     },
@@ -299,5 +343,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-20T15:45:45.834Z"
+  "updatedAt": "2026-12-20T16:03:18.486Z"
 }
