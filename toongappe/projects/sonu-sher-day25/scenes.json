@@ -1,0 +1,313 @@
+{
+  "music": "playful",
+  "keywords": [
+    "Chamgadad",
+    "ulta",
+    "Gufa",
+    "bachao!",
+    "Chhap!",
+    "seedha",
+    "jawab:",
+    "gufa!",
+    "tota",
+    "khargosh?",
+    "likho."
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "A big dark cave mouth glowing faintly purple at night, small heroes standing in front.",
+      "title": "Chamgadad ULTA kyun?",
+      "highlight": "ULTA",
+      "titleWord": 1,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0,
+          "volume": 0.6
+        },
+        {
+          "name": "pop",
+          "word": 3
+        }
+      ],
+      "hits": [
+        3
+      ],
+      "reuse": "sonu-sher-day5/gufa"
+    },
+    {
+      "name": "phansa",
+      "fromWord": 5,
+      "motion": "pan-right",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu and the cub peek into the dark cave, eyes wide, a question mark above them.",
+      "title": "Chhota chamgadad PHANSA!",
+      "highlight": "PHANSA!",
+      "titleWord": 10,
+      "sticker": {
+        "text": "OH NO!",
+        "word": 10,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 5,
+          "volume": 0.5
+        },
+        {
+          "name": "boing",
+          "word": 10
+        }
+      ],
+      "hits": [
+        10
+      ],
+      "reuse": "sonu-sher-day8/gola"
+    },
+    {
+      "name": "pucha",
+      "fromWord": 13,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu holding the cub on a hill with a thinking face, asking what happened.",
+      "title": "Kya HUA?",
+      "highlight": "HUA?",
+      "titleWord": 16,
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 13
+        },
+        {
+          "name": "pop",
+          "word": 17
+        }
+      ],
+      "reuse": "sonu-sher-day2/rakshak"
+    },
+    {
+      "name": "bachao",
+      "fromWord": 18,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "A tiny frightened creature with teary eyes sits in Sonu's gentle open palm.",
+      "title": "Pankh ULAJH gaya!",
+      "highlight": "ULAJH",
+      "titleWord": 22,
+      "sticker": {
+        "text": "BACHAO!",
+        "word": 24,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 22
+        },
+        {
+          "name": "pop",
+          "word": 24
+        }
+      ],
+      "hits": [
+        24
+      ],
+      "reuse": "sonu-sher-day1/whistle"
+    },
+    {
+      "name": "bel",
+      "fromWord": 25,
+      "motion": "pan-left",
+      "cast": [
+        "sonu"
+      ],
+      "image": "A big latch is pulled and something swings open; Sonu cheers, golden light pours in.",
+      "title": "Sonu ne BEL kholi",
+      "highlight": "BEL",
+      "titleWord": 27,
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 27
+        },
+        {
+          "name": "pop",
+          "word": 29,
+          "volume": 0.9
+        }
+      ],
+      "hits": [
+        29
+      ],
+      "reuse": "sonu-sher-day10/roshni"
+    },
+    {
+      "name": "udd",
+      "fromWord": 30,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Something small floats and flies up happily into the air, Sonu and the cub looking up.",
+      "title": "Chamgadad UDD gaya!",
+      "highlight": "UDD",
+      "titleWord": 31,
+      "sticker": {
+        "text": "FURR!",
+        "word": 31,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 31
+        },
+        {
+          "name": "sparkle",
+          "word": 32
+        }
+      ],
+      "hits": [
+        31
+      ],
+      "reuse": "sonu-sher-day4/float"
+    },
+    {
+      "name": "seedha",
+      "fromWord": 33,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu and the cub laughing happily together.",
+      "title": "Ab sab SEEDHA!",
+      "highlight": "SEEDHA!",
+      "titleWord": 38,
+      "sticker": {
+        "text": "HA HA!",
+        "word": 36,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 35
+        },
+        {
+          "name": "pop",
+          "word": 38
+        }
+      ],
+      "hits": [
+        38
+      ],
+      "reuse": "sonu-sher-day11/nikaali"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 41,
+      "motion": "zoom-in",
+      "cast": [
+        "monkeys"
+      ],
+      "image": "Green sparkles and golden light in the jungle (yesterday answer: gufa).",
+      "title": "Jawab: GUFA!",
+      "highlight": "GUFA!",
+      "titleWord": 44,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 45,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 44
+        },
+        {
+          "name": "sparkle",
+          "word": 45
+        }
+      ],
+      "hits": [
+        44
+      ],
+      "reuse": "sonu-sher-day9/chatak"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 46,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu pulls the glowing map out of the cloth bag, the cub watching.",
+      "title": "Agla bachcha KAUN?",
+      "highlight": "KAUN?",
+      "titleWord": 49,
+      "sticker": {
+        "text": "TOTA ya KHARGOSH?",
+        "word": 50,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 46,
+          "volume": 0.5
+        },
+        {
+          "name": "tick",
+          "word": 50
+        },
+        {
+          "name": "pop",
+          "word": 53
+        }
+      ],
+      "reuse": "sonu-sher-day12/kya-diya"
+    },
+    {
+      "name": "end",
+      "fromWord": 56,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu on a rock at sunset hugging the lion cub.",
+      "end": {
+        "keyword": "TOTA ya KHARGOSH?",
+        "lead": "Bas ek shabd likho!",
+        "sub": "Jawab KAL! Follow karo"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 58
+        }
+      ],
+      "reuse": "sonu-sher-day8/hook"
+    }
+  ]
+}
