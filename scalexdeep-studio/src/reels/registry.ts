@@ -7,6 +7,7 @@ import * as preview from "./preview/Reel";
 import * as r_d1_rto_30 from "./d1-rto-30/Reel";
 import * as r_d2_cod_late from "./d2-cod-late/Reel";
 import * as r_d3_one_courier from "./d3-one-courier/Reel";
+import * as r_d4_prepaid_discount from "./d4-prepaid-discount/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -22,6 +23,7 @@ export const REELS: ReelEntry[] = [
   { id: "d1-rto-30", Component: r_d1_rto_30.Reel, durationInFrames: r_d1_rto_30.durationInFrames },
   { id: "d2-cod-late", Component: r_d2_cod_late.Reel, durationInFrames: r_d2_cod_late.durationInFrames },
   { id: "d3-one-courier", Component: r_d3_one_courier.Reel, durationInFrames: r_d3_one_courier.durationInFrames },
+  { id: "d4-prepaid-discount", Component: r_d4_prepaid_discount.Reel, durationInFrames: r_d4_prepaid_discount.durationInFrames },
   // <new-reel-entries>
 ];
 

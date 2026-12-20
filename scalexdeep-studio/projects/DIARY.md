@@ -4,3 +4,4 @@ Day · date · id · leak · hook
 Day 1 · 2026-12-19 · d1-rto-30 · RTO cost on 30% COD RTO (example) · 30% RTO 'normal' hai? Chalo profit calculate karte hain
 Day 2 · 2026-12-19 · d2-cod-late · COD remittance 7 din late (example) · COD ka paisa 7 din late matlab ads ka budget 7 din late
 Day 3 · 2026-12-19 · d3-one-courier · Single-courier dependence (example) · Ek hi courier par depend ho? 3 din mein 24,000 ka loss
+Day 4 · 2026-12-20 · d4-prepaid-discount · Prepaid discount vs COD RTO (example) · Prepaid par 20 rupaye discount do? Mahine ke 5,000 bachte hain

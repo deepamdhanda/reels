@@ -173,8 +173,47 @@
         "costUsd": 0.23345200000000002
       },
       "error": null
+    },
+    {
+      "at": "2026-12-20T19:37:34.931Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50669837071",
+      "kind": "make",
+      "ok": true,
+      "reelId": "d4-prepaid-discount",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797813000,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.14,
+              "resetsAt": 1797813000,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.39,
+              "resetsAt": 1798117200,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-20T19:35:31.918Z",
+        "minutes": 4.5,
+        "turns": 26,
+        "tokens": 747418,
+        "outputTokens": 12168,
+        "costUsd": 0.34825079999999997
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-19T19:36:18.592Z"
+  "updatedAt": "2026-12-20T19:37:34.931Z"
 }
