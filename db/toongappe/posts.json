@@ -307,6 +307,39 @@
           "at": "2026-12-21T10:42:35.901Z"
         }
       }
+    },
+    {
+      "id": "sonu-sher-day24",
+      "title": "sonu sher day24",
+      "caption": "Ullu ko andhere se darr kyun lagta hai? 🦉😂 Sonu ne uska darr kaise bhagaya, dekho!\n\nNaksha par agla nishaan: gufa ya registaan? Bas ek shabd likho 👇 Jawab kal!\nFollow @toongappe, chhote Sonu ki nayi kahani roz! ❤️\n\n#toongappe #hindikahaniya #kidsstories #bacchonkikahani #junglestory #animatedstories #kahani",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/toongappe--sonu-sher-day24.mp4",
+      "asset": "toongappe--sonu-sher-day24.mp4",
+      "madeAt": "2026-12-19T19:36:17.040Z",
+      "date": "2026-12-21",
+      "slot": "18:00",
+      "onTime": true,
+      "postedAt": "2026-12-21T12:33:52.911Z",
+      "results": [
+        {
+          "account": "instagram:toongappe",
+          "platform": "instagram",
+          "handle": "toongappe",
+          "tries": 1,
+          "at": "2026-12-21T12:33:55.700Z",
+          "permalink": "https://www.instagram.com/reel/DhNfQqbAvXY/",
+          "error": null
+        },
+        {
+          "account": "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
+          "platform": "youtube",
+          "handle": "toon_gappe",
+          "tries": 1,
+          "at": "2026-12-21T12:35:07.078Z",
+          "permalink": "https://www.youtube.com/shorts/EoPFLBm0mWk",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -369,6 +402,16 @@
       "reelId": "sonu-sher-day23",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-21T12:35:10.300Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50800996557",
+      "kind": "post",
+      "date": "2026-12-21",
+      "slot": "18:00",
+      "reelId": "sonu-sher-day24",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -412,5 +455,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-21T12:11:47.786Z"
+  "updatedAt": "2026-12-21T12:35:10.301Z"
 }

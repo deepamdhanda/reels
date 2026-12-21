@@ -386,6 +386,39 @@
           "h24At": 20.8
         }
       }
+    },
+    {
+      "id": "q11-sabse-bade-pandav",
+      "title": "Gita Quiz #11",
+      "caption": "Kauravon mein sabse bade kaun? 🤔 Comment mein guess karo 👇 Jawab kal!\n\nA) Duryodhan\nB) Dushasan\nC) Vikarn\n\n.\n\nAaj ka quiz: paanch Pandavon mein sabse bade kaun the? Arjun sabse mashhoor hain, isliye zyada log A bolte hain. Sahi jawab: Yudhishthir.\n\nKal ka jawab: divya! Jinhone sahi bataya, dil se shukriya 🙏\n\nApne bade bhai ya behen ko bhejo aur poochho, unhe jawab pata hai? Roz ek shlok, roz ek reel. Follow @VasudevKiGita\n\n#bhagavadgita #gitaquiz #mahabharat #pandav #yudhishthir #quiz #hinduism #sanatan",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/geeta-reel-studio--q11-sabse-bade-pandav.mp4",
+      "asset": "geeta-reel-studio--q11-sabse-bade-pandav.mp4",
+      "madeAt": "2026-12-19T19:36:09.708Z",
+      "date": "2026-12-21",
+      "slot": "18:00",
+      "onTime": true,
+      "postedAt": "2026-12-21T12:30:32.680Z",
+      "results": [
+        {
+          "account": "instagram:vasudevkigita",
+          "platform": "instagram",
+          "handle": "vasudevkigita",
+          "tries": 1,
+          "at": "2026-12-21T12:30:35.049Z",
+          "permalink": "https://www.instagram.com/reel/DhNe4DggLnA/",
+          "error": null
+        },
+        {
+          "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+          "platform": "youtube",
+          "handle": "vasudekigita",
+          "tries": 1,
+          "at": "2026-12-21T12:32:09.967Z",
+          "permalink": "https://www.youtube.com/shorts/7VB4ZOOgNMk",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -458,6 +491,16 @@
       "reelId": "q10-prakriti-4-6",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-21T12:32:12.723Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50800996557",
+      "kind": "post",
+      "date": "2026-12-21",
+      "slot": "18:00",
+      "reelId": "q11-sabse-bade-pandav",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -502,5 +545,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-21T12:11:47.783Z"
+  "updatedAt": "2026-12-21T12:32:12.723Z"
 }
