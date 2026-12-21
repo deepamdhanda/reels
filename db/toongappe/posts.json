@@ -22,7 +22,7 @@
         "instagram:toongappe": {
           "latest": 104,
           "reach": 96,
-          "at": "2026-12-21T00:45:38.034Z",
+          "at": "2026-12-21T03:45:39.626Z",
           "h24": 104,
           "h24At": 22.7
         }
@@ -68,13 +68,13 @@
         "instagram:toongappe": {
           "latest": 105,
           "reach": 100,
-          "at": "2026-12-21T00:45:38.474Z",
+          "at": "2026-12-21T03:45:39.926Z",
           "h24": 105,
           "h24At": 22.2
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-21T00:45:38.633Z",
+          "at": "2026-12-21T03:45:40.060Z",
           "h24": 0,
           "h24At": 22.2
         }
@@ -116,13 +116,13 @@
         "instagram:toongappe": {
           "latest": 22,
           "reach": 19,
-          "at": "2026-12-21T00:45:39.040Z",
+          "at": "2026-12-21T03:45:40.449Z",
           "h24": 21,
           "h24At": 20.7
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-21T00:45:39.124Z",
+          "at": "2026-12-21T03:45:40.548Z",
           "h24": 0,
           "h24At": 20.7
         }
@@ -164,13 +164,13 @@
         "instagram:toongappe": {
           "latest": 115,
           "reach": 96,
-          "at": "2026-12-21T00:45:39.527Z",
+          "at": "2026-12-21T03:45:40.844Z",
           "h24": 115,
           "h24At": 21.2
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-21T00:45:39.631Z",
+          "at": "2026-12-21T03:45:41.003Z",
           "h24": 0,
           "h24At": 21.2
         }
@@ -210,13 +210,13 @@
       ],
       "views": {
         "instagram:toongappe": {
-          "latest": 99,
-          "reach": 89,
-          "at": "2026-12-21T00:45:40.001Z"
+          "latest": 101,
+          "reach": 91,
+          "at": "2026-12-21T03:45:41.335Z"
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-21T00:45:40.092Z"
+          "at": "2026-12-21T03:45:41.409Z"
         }
       }
     },
@@ -254,13 +254,13 @@
       ],
       "views": {
         "instagram:toongappe": {
-          "latest": 52,
-          "reach": 45,
-          "at": "2026-12-21T00:45:40.488Z"
+          "latest": 93,
+          "reach": 82,
+          "at": "2026-12-21T03:45:41.799Z"
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-21T00:45:40.537Z"
+          "at": "2026-12-21T03:45:41.868Z"
         }
       }
     }
@@ -358,5 +358,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-21T03:30:29.205Z"
+  "updatedAt": "2026-12-21T03:45:41.868Z"
 }
