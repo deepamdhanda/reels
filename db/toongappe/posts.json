@@ -22,7 +22,7 @@
         "instagram:toongappe": {
           "latest": 104,
           "reach": 96,
-          "at": "2026-12-21T10:42:32.621Z",
+          "at": "2026-12-21T12:45:46.299Z",
           "h24": 104,
           "h24At": 22.7
         }
@@ -68,13 +68,13 @@
         "instagram:toongappe": {
           "latest": 105,
           "reach": 100,
-          "at": "2026-12-21T10:42:32.982Z",
+          "at": "2026-12-21T12:45:46.665Z",
           "h24": 105,
           "h24At": 22.2
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-21T10:42:33.157Z",
+          "at": "2026-12-21T12:45:46.859Z",
           "h24": 0,
           "h24At": 22.2
         }
@@ -116,13 +116,13 @@
         "instagram:toongappe": {
           "latest": 22,
           "reach": 19,
-          "at": "2026-12-21T10:42:33.545Z",
+          "at": "2026-12-21T12:45:47.854Z",
           "h24": 21,
           "h24At": 20.7
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-21T10:42:33.655Z",
+          "at": "2026-12-21T12:45:47.946Z",
           "h24": 0,
           "h24At": 20.7
         }
@@ -164,13 +164,13 @@
         "instagram:toongappe": {
           "latest": 115,
           "reach": 96,
-          "at": "2026-12-21T10:42:34.035Z",
+          "at": "2026-12-21T12:45:48.349Z",
           "h24": 115,
           "h24At": 21.2
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-21T10:42:34.134Z",
+          "at": "2026-12-21T12:45:48.432Z",
           "h24": 0,
           "h24At": 21.2
         }
@@ -210,13 +210,17 @@
       ],
       "views": {
         "instagram:toongappe": {
-          "latest": 112,
-          "reach": 98,
-          "at": "2026-12-21T10:42:34.476Z"
+          "latest": 113,
+          "reach": 100,
+          "at": "2026-12-21T12:45:48.827Z",
+          "h24": 113,
+          "h24At": 21.2
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-21T10:42:34.602Z"
+          "at": "2026-12-21T12:45:48.922Z",
+          "h24": 0,
+          "h24At": 21.2
         }
       }
     },
@@ -256,11 +260,15 @@
         "instagram:toongappe": {
           "latest": 109,
           "reach": 97,
-          "at": "2026-12-21T10:42:35.363Z"
+          "at": "2026-12-21T12:45:49.738Z",
+          "h24": 109,
+          "h24At": 20.7
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-21T10:42:35.468Z"
+          "at": "2026-12-21T12:45:49.926Z",
+          "h24": 0,
+          "h24At": 20.7
         }
       }
     },
@@ -298,13 +306,13 @@
       ],
       "views": {
         "instagram:toongappe": {
-          "latest": 166,
-          "reach": 138,
-          "at": "2026-12-21T10:42:35.810Z"
+          "latest": 168,
+          "reach": 141,
+          "at": "2026-12-21T12:45:50.256Z"
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-21T10:42:35.901Z"
+          "at": "2026-12-21T12:45:50.348Z"
         }
       }
     },
@@ -327,7 +335,8 @@
           "tries": 1,
           "at": "2026-12-21T12:33:55.700Z",
           "permalink": "https://www.instagram.com/reel/DhNfQqbAvXY/",
-          "error": null
+          "error": null,
+          "mediaId": "17880852807582415"
         },
         {
           "account": "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
@@ -339,7 +348,17 @@
           "error": null
         }
       ],
-      "views": {}
+      "views": {
+        "instagram:toongappe": {
+          "latest": 0,
+          "reach": 0,
+          "at": "2026-12-21T12:45:51.123Z"
+        },
+        "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
+          "latest": 0,
+          "at": "2026-12-21T12:45:51.229Z"
+        }
+      }
     }
   ],
   "runs": [
@@ -448,12 +467,12 @@
         "median": 115
       },
       "21:00": {
-        "n": 0,
-        "median": null
+        "n": 1,
+        "median": 113
       }
     },
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-21T12:35:10.301Z"
+  "updatedAt": "2026-12-21T12:45:51.229Z"
 }
