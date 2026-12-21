@@ -263,6 +263,39 @@
           "at": "2026-12-21T06:45:35.577Z"
         }
       }
+    },
+    {
+      "id": "c29-janamdin",
+      "title": "5-Second Challenge #29",
+      "caption": "Sirf 23 log ek kamre mein. Do logon ka birthday same hone ka chance 50 percent. Sach ya jhooth? Comment mein guess karo 👇 Jawab kal!\n\nA) Sach\nB) Jhooth\n\nSirf 2% log hi iska sahi jawab de paate hain! (challenge 😄)\n\nKal ke sawaal ka jawab: B, baaees! 🕛 Ghadi ki dono suiyan din mein 22 baar milti hain. Sahi bataane waalon, shukriya 🙏\n\nApne sabse smart dost ko bhejo, dekhte hain woh kya bolta hai 😄\nRoz ek 5-Second Challenge. Follow @gyaankadhamaka, miss mat karna!\n\n#gyaankadhamaka #5secondchallenge #trickquestion",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--c29-janamdin.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--c29-janamdin.mp4",
+      "madeAt": "2026-12-18T19:39:23.437Z",
+      "date": "2026-12-21",
+      "slot": "12:30",
+      "onTime": true,
+      "postedAt": "2026-12-21T07:00:38.207Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-21T07:00:40.478Z",
+          "permalink": "https://www.instagram.com/reel/DhM5IJdK-Q-/",
+          "error": null
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-21T07:01:50.809Z",
+          "permalink": "https://www.youtube.com/shorts/og4C7l4FJ_s",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -315,6 +348,16 @@
       "reelId": "c28-ghadi-suiyan",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-21T07:01:52.737Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50747518836",
+      "kind": "post",
+      "date": "2026-12-21",
+      "slot": "12:30",
+      "reelId": "c29-janamdin",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -358,5 +401,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-21T06:45:35.577Z"
+  "updatedAt": "2026-12-21T07:01:52.737Z"
 }
