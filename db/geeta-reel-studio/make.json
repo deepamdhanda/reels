@@ -259,8 +259,47 @@
         "costUsd": 0.4607288
       },
       "error": null
+    },
+    {
+      "at": "2026-12-21T19:36:30.849Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50881024989",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q13-pandav-senapati",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797899400,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.13,
+              "resetsAt": 1797899400,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.64,
+              "resetsAt": 1798117200,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-21T19:34:50.006Z",
+        "minutes": 3.3,
+        "turns": 24,
+        "tokens": 932723,
+        "outputTokens": 11944,
+        "costUsd": 0.42502179999999995
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-20T19:34:57.641Z",
+  "updatedAt": "2026-12-21T19:36:30.849Z",
   "auto": null
 }
