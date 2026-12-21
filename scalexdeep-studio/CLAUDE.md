@@ -19,7 +19,7 @@ Two kinds of reel come out of this folder:
 - **No invented numbers presented as real.** A number is either (a) Deep's own, written in `STRATEGY.md` "Real numbers" (only those), (b) from a public source cited in `script.md`, or (c) a worked example labelled **"Example:"** on screen. Never say "ek brand ka…" or "mere client ka…" unless it is in "Real numbers".
 - Every calculation is solved twice in `script.md` before scripting. Rupees in Indian format (₹42,000; ₹1.2 lakh).
 - **Lessons, not ads.** At most 1 in 10 reels may show OrderZup, and only as a result or demo. Never "DM for OrderZup". Never tell people to follow any account except **@scalexdeep**.
-- No #viral, #shiprocketscam or hashtag spam: 3–5 specific hashtags. No "comment YES if you agree" bait. The one allowed ask is a keyword that delivers something real: **"Comment RTO → free RTO checklist DM"**.
+- No #viral, #shiprocketscam or hashtag spam: 3–5 specific hashtags. No "comment YES if you agree" bait. The one allowed ask is a real question about the viewer's own number: **"Tumhara RTO kitna hai: 15%, 25% ya 35%+?"** ("Comment RTO" retired: 0 comments).
 - No naming and shaming couriers or aggregators. Compare by numbers, not by insults.
 - Never print or write API keys or tokens.
 

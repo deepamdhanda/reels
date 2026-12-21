@@ -5,7 +5,7 @@ description: Make a fully automatic @scalexdeep "RTO Loss Diary" money-leak tear
 
 # Teardown reels (@scalexdeep)
 
-One reel = **one money leak, the calculation, 3 fixes**, 20–35 seconds. Read `STRATEGY.md` and `CLAUDE.md` (ground rules) first, and `projects/DIARY.md` (create it if missing) for the next Day number and recent topics.
+One reel = **one money leak, the calculation, ONE fix explained properly**, **22–28 seconds** (Day 1–2 ran 38 s and viewers left at 5–7 s; keep it short). Read `STRATEGY.md` and `CLAUDE.md` (ground rules) first, and `projects/DIARY.md` (create it if missing) for the next Day number and recent topics.
 
 ## 1. Pick the leak
 
@@ -20,12 +20,12 @@ From the pillars in `STRATEGY.md`: RTO, fake COD, COD remittance delay, courier 
 
 ## 3. Script (projects/<id>/script.md, voice.txt, captions.txt, post.md)
 
-`npm run new -- <id>` (id like `d3-cod-late`). Spoken Hinglish, short lines, 70–95 words total:
-- 0–3 s hook: the loss or the number ("30% RTO 'normal' hai? Chalo calculate karte hain.")
-- 3–13 s the calculation, one line per ledger row
-- 13–20 s "3 fixes", each one concrete and doable this week
-- last 4 s: a real question + "Comment RTO, free RTO checklist DM karunga. Day N+1 kal."
-`captions.txt` = exactly the spoken words. `post.md` has exactly two sections, `## Caption` and `## Hashtags` (the queue reads only these). Caption: first line = the hook in English keywords + Hinglish; 2–4 short lines of value; "Comment RTO for the free RTO checklist 👇"; "Follow @scalexdeep for Day N+1"; then under `## Hashtags` 3–5 specific hashtags (#d2cindia #rto #shopifyindia #codorders #ecommerceindia). No other accounts, no OrderZup pitch.
+`npm run new -- <id>` (id like `d3-cod-late`). Spoken Hinglish, short lines, **55–70 words total**:
+- 0–3 s hook: the loss or the number, **qualified for the target** (e.g. "Shopify brand, 25+ COD orders/day?" / "1,000 COD orders/month wale brands…"), so 18–24 dropshipping aspirants don't dilute the audience
+- 3–10 s the calculation, one line per ledger row; **the result (total loss/saving) must be on screen by second 8–10**
+- 10–22 s **one fix**, explained properly with a concrete before/after (a message template, a setting, a number), doable this week. Not a rushed list of three.
+- last 4 s: the debate question "Tumhara RTO kitna hai: 15%, 25% ya 35%+?" (people answer numbers about themselves). No "Comment RTO" ask (0 comments on Day 1–2). Then "Day N+1 kal." Pin the same question as the first comment (put it in `post.md` under `## Caption` last line before the follow line).
+`captions.txt` = exactly the spoken words. `post.md` has exactly two sections, `## Caption` and `## Hashtags` (the queue reads only these). Caption: first line = the hook in English keywords + Hinglish; 2–4 short lines of value; "Tumhara RTO kitna hai: 15%, 25% ya 35%+? Neeche likho 👇"; "Follow @scalexdeep for Day N+1"; then under `## Hashtags` 3–5 specific hashtags (#d2cindia #rto #shopifyindia #codorders #ecommerceindia). No other accounts, no OrderZup pitch.
 
 ## 4. Voice and timings
 

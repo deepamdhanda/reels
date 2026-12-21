@@ -26,8 +26,8 @@ Agreed on 2026-12-19. Based on Muse's review and our own API check of the accoun
 ## Every reel
 
 - A loss or a number in the first 3 seconds, on screen from frame 0.
-- One problem, three fixes, 20–35 seconds.
-- End with a real question people can answer ("Tumhara RTO kitna hai?") plus **"Comment RTO → free RTO checklist DM"**.
+- One problem, **one fix done properly**, 22–28 seconds. Result on screen by second 8–10. Hook names the target ("Shopify brands doing 25+ COD orders/day").
+- End with a real question people can answer ("Tumhara RTO kitna hai?") ("Tumhara RTO kitna hai: 15%, 25% ya 35%+?"), pinned as a comment. "Comment RTO" got 0 comments, retired.
 - Caption last line: "Follow @scalexdeep for Day N+1". Never another account.
 - One post a day, never several on the same day. Trial reels for alternate hooks (change the opening, don't re-upload the same reel).
 
@@ -45,6 +45,13 @@ Agreed on 2026-12-19. Based on Muse's review and our own API check of the accoun
 
 - ₹47,000 RTO loss (Deep's own, from the bio). Now "saving 1 lakh+ monthly" (bio).
 - Add more here only when Deep gives them.
+
+## Learnings from Day 1–2 (Muse, 2026-12-21)
+
+- Day 1: 132 views, skip 58%, avg watch 5 s of 38 s. Day 2: 174 views, skip 38%, avg watch 7 s. 0 follows. Discovery works, retention and conversion don't.
+- 56–63% of viewers were 18–24 (likely dropshipping aspirants), followers are 25–34. Qualify the hook for real D2C founders.
+- Next topic: **WhatsApp COD-confirmation message**: show the actual message template on screen in the first 3 s, one before/after example, end with the RTO % question.
+- Success = skip rate under 35%, avg watch above 10 s, saves/comments moving, not just views.
 
 ## How we judge it
 

@@ -157,6 +157,59 @@
    },
    "seconds": 25,
    "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50635494042"
+  },
+  {
+   "id": "mxx6sodjunaf",
+   "user": "this is what muse is saying about this page\n\n\n\nChecked @scalexdeep just now, Deepam. I can see **2 new reels** since you restarted — Day 1 and Day 2. If you posted more, they may still be scheduled or not visible yet.\n\n**The numbers**\n\n- [Day 1: “30% RTO normal hai?”](https://www.instagram.com/reel/DhIfpWRtnLX/) — **132 Views, 6 Likes, 2 Saves, 0 Comments, 0 Follows**\n  - Reels skip rate: **58.1%**\n  - Average watch time: **5 seconds** of a 38-second reel\n- [Day 2: “COD ka paisa 7 din late”](https://www.instagram.com/reel/DhK9fEwzJao/) — **174 Views, 1 Like, 0 Saves, 0 Comments, 0 Follows**\n  - Reels skip rate: **37.7%**\n  - Average watch time: **7 seconds** of a 38-second reel\n\n**What this tells us**\n\n1. **Day 2 had the better hook.** Skip rate dropped by about 20 points and average watch time rose from 5 to 7 seconds. Instagram also pushed it more to non-followers: **96% of Day 2 Views** came from non-followers, versus 88.4% on Day 1.\n\n2. **Day 1 had the stronger content.** Fewer people stayed, but those who did actually liked and saved it. Day 2 got watched more, yet almost nobody felt it was worth liking, saving or commenting on.\n\n3. **Both reels are too long for the retention you’re getting.** At 5–7 seconds average watch time, most viewers never reach your “3 fixes” or your CTA. That is the main leak right now. Cut the next reel to **22–28 seconds**, show the money calculation result by second 8–10, and give **one fix properly** instead of listing three quickly.\n\n4. **Discovery is working, conversion is not.** Account Views for the last 30 days are **367**, up from 176 in the previous period, and Viewers are **295**. But both reels produced **0 Follows** and **0 Profile activity**. People are sampling you and leaving.\n\n5. **You’re reaching a younger audience than your followers.** Your followers are mostly 25–34, but roughly **56–63% of these reels’ viewers were 18–24**. That likely means dropshipping aspirants, not established D2C founders. Qualify the hook in the first frame, for example: **“Shopify brands doing 25+ COD orders/day…”** That may reduce raw views slightly, but should improve saves, comments and lead quality.\n\n6. **“Comment RTO” is not working.** Zero comments across both reels. Replace it with an easy debate question and pin it: **“Tumhara RTO kitna hai — 15%, 25%, ya 35%+?”** People answer numbers about themselves much more readily than they ask for a checklist from a page they just discovered.\n\n**Day 3 direction**\n\nMake it the WhatsApp COD-confirmation fix you already promised. Open with the actual message template on screen in the first 3 seconds, show one before/after example, end with the RTO-percentage question. Judge it on skip rate under 35%, average watch time above 10 seconds, and whether saves/comments finally move — not views alone.",
+   "at": 1797852243215,
+   "text": "Muse ki baatein skill aur strategy mein daal di hain. Ab har nayi reel in rules par banegi.\n\n**`SKILL.md` aur `STRATEGY.md` mein badla:**\n- Reel ab **22–28 sec** ki hogi (pehle 38 sec thi). Script 55–70 words ki hogi.\n- Result (total loss ya saving) **sec 8–10 tak** screen par aa jayega.\n- 3 fixes ki jagah **1 fix**, properly aur before/after ke saath.\n- Hook mein target saaf likha jayega, jaise \"Shopify brand, 25+ COD orders/day?\". Isse 18–24 wale dropshipping log kam aayenge.\n- \"Comment RTO\" hata diya, kyunki us par 0 comments aaye. Ab end mein sawal hoga: \"Tumhara RTO kitna hai: 15%, 25% ya 35%+?\". Wahi sawal caption mein bhi aayega, pin karne ke liye.\n- Strategy mein Day 1–2 ke numbers aur jeetne ka paimana (skip rate 35% se kam, avg watch 10 sec se zyada) likh diya hai.\n\n**`CLAUDE.md` mein:** allowed ask ab wahi RTO % wala sawal hai.\n\n**Dhyan dein:**\n- Day 3 (one-courier) aur Day 4 (prepaid-discount) pehle hi ban chuki hain. Isliye WhatsApp COD-confirmation wali reel ab **Day 5** hogi. Template pehle 3 sec mein screen par aayega.\n- Day 3 aur Day 4 abhi purane format mein hain (3 fixes, lambi). Chaho to inhe naye format mein dobara bana dun.\n- Sawal pin karna aapko khud karna hoga. Main post nahi kar sakta.\n- ⚡ Make next dabane par naye rules lagenge.",
+   "steps": [
+    "Ran wc -l .claude/skills/teardown-reels/SKILL.md STRATEGY.md pro",
+    "Read .claude/skills/teardown-reels/SKILL.md",
+    "Read STRATEGY.md",
+    "Read projects/DIARY.md",
+    "Ran python3 - <<'E'\nimport re\np='.claude/skills/teardown-reels/S"
+   ],
+   "changed": [
+    "scalexdeep-studio/.claude/skills/teardown-reels/SKILL.md",
+    "scalexdeep-studio/CLAUDE.md",
+    "scalexdeep-studio/STRATEGY.md"
+   ],
+   "done": true,
+   "error": null,
+   "claude": {
+    "rateLimit": {
+     "status": "allowed",
+     "resetsAt": 1797859800,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.06,
+       "resetsAt": 1797859800,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.45,
+       "resetsAt": 1798117200,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    },
+    "at": "2026-12-21T11:24:27.361Z",
+    "minutes": 0.4,
+    "turns": 6,
+    "tokens": 117119,
+    "outputTokens": 3052,
+    "costUsd": 0.1126879
+   },
+   "seconds": 24,
+   "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50789851748"
   }
  ]
 }
