@@ -1,0 +1,344 @@
+{
+  "music": "playful",
+  "keywords": [
+    "Tota",
+    "dohrata",
+    "phansa",
+    "kood",
+    "niche",
+    "aao!",
+    "phurr!",
+    "sunta",
+    "jawab:",
+    "machhli",
+    "billi?",
+    "bhejo,",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu and the lion cub in a bright sunny jungle looking up at a tall mango tree full of golden mangoes, surprised faces.",
+      "title": "Tota DOHRATA kyun?",
+      "highlight": "DOHRATA",
+      "titleWord": 3,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0,
+          "volume": 0.6
+        },
+        {
+          "name": "pop",
+          "word": 3
+        }
+      ],
+      "hits": [
+        3
+      ],
+      "reuse": "sonu-sher-day2/rakshak"
+    },
+    {
+      "name": "phansa",
+      "fromWord": 6,
+      "motion": "pan-up",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "High up in a mango tree a tiny green baby parrot with a red beak clings scared to a thin branch, Sonu and the cub looking up from below.",
+      "title": "Chhota tota PHANSA!",
+      "highlight": "PHANSA!",
+      "titleWord": 12,
+      "sticker": {
+        "text": "OH NO!",
+        "word": 12,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 6,
+          "volume": 0.5
+        },
+        {
+          "name": "boing",
+          "word": 12
+        }
+      ],
+      "hits": [
+        12
+      ],
+      "reuse": "sonu-sher-day12/thaila"
+    },
+    {
+      "name": "kood",
+      "fromWord": 14,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu cups his hands around his mouth and shouts up at the tree, calling to the tiny parrot.",
+      "title": "Niche KOOD jao!",
+      "highlight": "KOOD",
+      "titleWord": 17,
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 14
+        },
+        {
+          "name": "pop",
+          "word": 17
+        }
+      ],
+      "reuse": "sonu-sher-day1/whistle"
+    },
+    {
+      "name": "dohraya",
+      "fromWord": 19,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "The tiny parrot on the branch copies Sonu with cupped wing at his beak, Sonu and the cub looking puzzled.",
+      "title": "Tota ne DOHRAYA!",
+      "highlight": "DOHRAYA!",
+      "titleWord": 21,
+      "sticker": {
+        "text": "ECHO!",
+        "word": 21,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 21
+        },
+        {
+          "name": "pop",
+          "word": 23
+        }
+      ],
+      "hits": [
+        21
+      ],
+      "reuse": "sonu-sher-day11/nikaali"
+    },
+    {
+      "name": "hansa",
+      "fromWord": 24,
+      "motion": "pan-right",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu laughing happily and pointing down at the ground, the cub laughing beside him.",
+      "title": "Tum niche AAO!",
+      "highlight": "AAO!",
+      "titleWord": 28,
+      "sticker": {
+        "text": "HA HA!",
+        "word": 25,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 25
+        },
+        {
+          "name": "tick",
+          "word": 26
+        }
+      ],
+      "reuse": "sonu-sher-day11/nikaali"
+    },
+    {
+      "name": "phir",
+      "fromWord": 29,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "The parrot still on its branch grinning, Sonu scratching his head, the cub giggling.",
+      "title": "Phir DOHRAYA!",
+      "highlight": "DOHRAYA!",
+      "titleWord": 33,
+      "sticker": {
+        "text": "COPY!",
+        "word": 31,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 31
+        },
+        {
+          "name": "boing",
+          "word": 33
+        }
+      ],
+      "hits": [
+        33
+      ],
+      "reuse": "sonu-sher-day2/rakshak"
+    },
+    {
+      "name": "haath",
+      "fromWord": 34,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu stands under the mango tree with both arms stretched wide open, looking up with a big encouraging smile.",
+      "title": "Tota PHURR!",
+      "highlight": "PHURR!",
+      "titleWord": 39,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 34,
+          "volume": 0.5
+        },
+        {
+          "name": "whoosh",
+          "word": 38
+        },
+        {
+          "name": "sparkle",
+          "word": 39
+        }
+      ],
+      "reuse": "sonu-sher-day10/roshni",
+      "sticker": {
+        "text": "PHURR!",
+        "word": 39,
+        "side": "right"
+      },
+      "hits": [
+        39
+      ]
+    },
+    {
+      "name": "sunta",
+      "fromWord": 40,
+      "motion": "pan-left",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu holding the happy tiny parrot on his shoulder, the cub cheering, sunny jungle.",
+      "title": "Main SUNTA hoon!",
+      "highlight": "SUNTA",
+      "titleWord": 42,
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 42
+        },
+        {
+          "name": "sparkle",
+          "word": 44
+        }
+      ],
+      "reuse": "sonu-sher-day11/nikaali"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 47,
+      "motion": "zoom-in",
+      "cast": [
+        "monkeys"
+      ],
+      "image": "Green sparkles and golden light in the jungle with colourful birds (yesterday's answer: tota).",
+      "title": "Jawab: TOTA!",
+      "highlight": "TOTA!",
+      "titleWord": 50,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 50,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 50
+        },
+        {
+          "name": "sparkle",
+          "word": 50
+        }
+      ],
+      "hits": [
+        50
+      ],
+      "reuse": "sonu-sher-day16/jawab"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 51,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu pulls the glowing map out of the cloth bag, the cub watching.",
+      "title": "Agla bachcha KAUN?",
+      "highlight": "KAUN?",
+      "titleWord": 54,
+      "sticker": {
+        "text": "MACHHLI ya BILLI?",
+        "word": 55,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 51,
+          "volume": 0.5
+        },
+        {
+          "name": "tick",
+          "word": 55
+        },
+        {
+          "name": "pop",
+          "word": 57
+        }
+      ],
+      "reuse": "sonu-sher-day12/kya-diya"
+    },
+    {
+      "name": "end",
+      "fromWord": 58,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu on a rock at sunset hugging the lion cub.",
+      "end": {
+        "keyword": "MACHHLI ya BILLI?",
+        "lead": "Dost ko bhejo, jo nakal karta hai!",
+        "sub": "Jawab KAL!"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 60
+        }
+      ],
+      "reuse": "sonu-sher-day12/kooda"
+    }
+  ]
+}
