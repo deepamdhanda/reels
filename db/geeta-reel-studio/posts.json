@@ -430,6 +430,39 @@
           "at": "2026-12-21T12:45:41.018Z"
         }
       }
+    },
+    {
+      "id": "q12-yuddh-kitne-din",
+      "title": "Gita Quiz #12",
+      "caption": "Kauravon ke pehle senapati kaun? 🤔 Comment mein guess karo 👇 Jawab kal!\n\nA) Bhishma\nB) Drona\nC) Karna\n\n.\n\nAaj ka quiz: Kurukshetra ka yuddh kitne din chala? 10, 18 ya 21? Sahi jawab: 18 din.\n\nKal ka jawab: Duryodhan, Kauravon mein sabse bade. Jinhone sahi bataya, dil se shukriya 🙏\n\nEk dost ko bhejo aur poochho, usse jawab pata hai? Roz ek shlok, roz ek reel. Follow @VasudevKiGita\n\n#bhagavadgita #gitaquiz #mahabharat #kurukshetra #quiz #hinduism #sanatan #krishna",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/geeta-reel-studio--q12-yuddh-kitne-din.mp4",
+      "asset": "geeta-reel-studio--q12-yuddh-kitne-din.mp4",
+      "madeAt": "2026-12-20T19:34:57.582Z",
+      "date": "2026-12-21",
+      "slot": "21:00",
+      "onTime": true,
+      "postedAt": "2026-12-21T15:30:26.891Z",
+      "results": [
+        {
+          "account": "instagram:vasudevkigita",
+          "platform": "instagram",
+          "handle": "vasudevkigita",
+          "tries": 1,
+          "at": "2026-12-21T15:30:27.285Z",
+          "permalink": "https://www.instagram.com/reel/DhNzddUTy-n/",
+          "error": null
+        },
+        {
+          "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+          "platform": "youtube",
+          "handle": "vasudekigita",
+          "tries": 1,
+          "at": "2026-12-21T15:31:32.202Z",
+          "permalink": "https://www.youtube.com/shorts/55CP6WZ_CPU",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -512,6 +545,16 @@
       "reelId": "q11-sabse-bade-pandav",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-21T15:31:34.697Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50834585629",
+      "kind": "post",
+      "date": "2026-12-21",
+      "slot": "21:00",
+      "reelId": "q12-yuddh-kitne-din",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -556,5 +599,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-21T15:00:29.567Z"
+  "updatedAt": "2026-12-21T15:31:34.698Z"
 }
