@@ -220,8 +220,47 @@
         "costUsd": 0.4676621
       },
       "error": null
+    },
+    {
+      "at": "2026-12-21T19:35:53.336Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50881024989",
+      "kind": "make",
+      "ok": true,
+      "reelId": "c32-haath-milana",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797899400,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.12,
+              "resetsAt": 1797899400,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.64,
+              "resetsAt": 1798117200,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-21T19:34:20.757Z",
+        "minutes": 3.2,
+        "turns": 38,
+        "tokens": 1427327,
+        "outputTokens": 17754,
+        "costUsd": 0.5523251
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-20T19:37:02.103Z",
+  "updatedAt": "2026-12-21T19:35:53.336Z",
   "auto": null
 }
