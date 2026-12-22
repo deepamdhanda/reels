@@ -7,7 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import "./env.mjs";
-import { browserFlag, fallbackBrowser } from "./browser.mjs";
+import { browserFlag, fallbackBrowser, glFlag } from "./browser.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const [id, outArg] = process.argv.slice(2);
@@ -16,7 +16,7 @@ const out = outArg || `out/${id}.mp4`;
 fs.mkdirSync(path.dirname(path.join(root, out)), { recursive: true });
 
 const run = (browser) =>
-  spawnSync("npx", ["remotion", "render", id, out, "--crf=18", ...(browser ? [`--browser-executable=${browser}`] : [])], { cwd: root, stdio: "inherit" });
+  spawnSync("npx", ["remotion", "render", id, out, `--crf=${glFlag(id) ? 23 : 18}`, ...(glFlag(id) ? [`--gl=${glFlag(id)}`, "--concurrency=2"] : []), ...(browser ? [`--browser-executable=${browser}`] : [])], { cwd: root, stdio: "inherit" });
 
 let r = run(browserFlag());
 if (r.status !== 0 && !browserFlag() && fallbackBrowser()) {

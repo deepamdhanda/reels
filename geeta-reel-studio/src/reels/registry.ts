@@ -47,6 +47,9 @@ import * as r_q10_prakriti_4_6 from "./q10-prakriti-4-6/Reel";
 import * as r_q11_sabse_bade_pandav from "./q11-sabse-bade-pandav/Reel";
 import * as r_q12_yuddh_kitne_din from "./q12-yuddh-kitne-din/Reel";
 import * as r_q13_pandav_senapati from "./q13-pandav-senapati/Reel";
+import * as r_3d1_chakravyuh from "./3d1-chakravyuh/Reel";
+import * as r_3d2_lakshagriha from "./3d2-lakshagriha/Reel";
+import * as r_3d3_akshauhini from "./3d3-akshauhini/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -110,6 +113,9 @@ export const REELS: ReelEntry[] = [
   { id: "q11-sabse-bade-pandav", Component: r_q11_sabse_bade_pandav.Reel, durationInFrames: r_q11_sabse_bade_pandav.durationInFrames },
   { id: "q12-yuddh-kitne-din", Component: r_q12_yuddh_kitne_din.Reel, durationInFrames: r_q12_yuddh_kitne_din.durationInFrames },
   { id: "q13-pandav-senapati", Component: r_q13_pandav_senapati.Reel, durationInFrames: r_q13_pandav_senapati.durationInFrames },
+  { id: "3d1-chakravyuh", Component: r_3d1_chakravyuh.Reel, durationInFrames: r_3d1_chakravyuh.durationInFrames },
+  { id: "3d2-lakshagriha", Component: r_3d2_lakshagriha.Reel, durationInFrames: r_3d2_lakshagriha.durationInFrames },
+  { id: "3d3-akshauhini", Component: r_3d3_akshauhini.Reel, durationInFrames: r_3d3_akshauhini.durationInFrames },
   // <new-reel-entries>
 ];
 

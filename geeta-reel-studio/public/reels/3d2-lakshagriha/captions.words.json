@@ -1,0 +1,447 @@
+[
+{
+"word": "Jis",
+"start": 0.0,
+"end": 0.15
+},
+{
+"word": "mahal",
+"start": 0.15,
+"end": 0.374
+},
+{
+"word": "mein",
+"start": 0.374,
+"end": 0.486
+},
+{
+"word": "Pandav",
+"start": 0.486,
+"end": 0.766
+},
+{
+"word": "rehte",
+"start": 0.766,
+"end": 0.991
+},
+{
+"word": "the,",
+"start": 0.991,
+"end": 1.159
+},
+{
+"word": "woh",
+"start": 1.346,
+"end": 1.383
+},
+{
+"word": "jalaane",
+"start": 1.383,
+"end": 1.664
+},
+{
+"word": "ke",
+"start": 1.664,
+"end": 1.794
+},
+{
+"word": "liye",
+"start": 1.794,
+"end": 1.888
+},
+{
+"word": "hi",
+"start": 1.888,
+"end": 1.925
+},
+{
+"word": "bana",
+"start": 1.925,
+"end": 2.075
+},
+{
+"word": "tha!",
+"start": 2.075,
+"end": 2.243
+},
+{
+"word": "Laakh,",
+"start": 2.673,
+"end": 2.991
+},
+{
+"word": "ghee,",
+"start": 3.252,
+"end": 3.364
+},
+{
+"word": "sookhi",
+"start": 3.533,
+"end": 3.776
+},
+{
+"word": "ghaas",
+"start": 3.776,
+"end": 4.075
+},
+{
+"word": "aur",
+"start": 4.168,
+"end": 4.224
+},
+{
+"word": "baans.",
+"start": 4.224,
+"end": 4.561
+},
+{
+"word": "Ek",
+"start": 5.327,
+"end": 5.458
+},
+{
+"word": "chingaari,",
+"start": 5.458,
+"end": 6.0
+},
+{
+"word": "aur",
+"start": 6.486,
+"end": 6.579
+},
+{
+"word": "sab",
+"start": 6.579,
+"end": 6.841
+},
+{
+"word": "raakh.",
+"start": 6.841,
+"end": 7.103
+},
+{
+"word": "Vidur",
+"start": 8.252,
+"end": 8.467
+},
+{
+"word": "ne",
+"start": 8.467,
+"end": 8.579
+},
+{
+"word": "pehle",
+"start": 8.579,
+"end": 8.841
+},
+{
+"word": "hi",
+"start": 8.841,
+"end": 8.935
+},
+{
+"word": "ishaare",
+"start": 8.935,
+"end": 9.271
+},
+{
+"word": "mein",
+"start": 9.271,
+"end": 9.346
+},
+{
+"word": "bata",
+"start": 9.346,
+"end": 9.57
+},
+{
+"word": "diya.",
+"start": 9.57,
+"end": 9.794
+},
+{
+"word": "Phir",
+"start": 10.561,
+"end": 10.654
+},
+{
+"word": "unhone",
+"start": 10.654,
+"end": 10.953
+},
+{
+"word": "ek",
+"start": 10.953,
+"end": 11.065
+},
+{
+"word": "khanik",
+"start": 11.065,
+"end": 11.327
+},
+{
+"word": "bheja.",
+"start": 11.327,
+"end": 11.374
+},
+{
+"word": "Mahal",
+"start": 11.374,
+"end": 12.449
+},
+{
+"word": "ke",
+"start": 12.449,
+"end": 12.617
+},
+{
+"word": "theek",
+"start": 12.617,
+"end": 12.86
+},
+{
+"word": "neeche,",
+"start": 12.86,
+"end": 13.159
+},
+{
+"word": "usne",
+"start": 13.159,
+"end": 13.85
+},
+{
+"word": "chupchaap",
+"start": 13.85,
+"end": 14.299
+},
+{
+"word": "surang",
+"start": 14.299,
+"end": 14.477
+},
+{
+"word": "khodi,",
+"start": 14.477,
+"end": 14.654
+},
+{
+"word": "seedhe",
+"start": 14.785,
+"end": 15.626
+},
+{
+"word": "Ganga",
+"start": 15.626,
+"end": 15.981
+},
+{
+"word": "kinaare",
+"start": 15.981,
+"end": 16.318
+},
+{
+"word": "tak.",
+"start": 16.318,
+"end": 16.523
+},
+{
+"word": "Poore",
+"start": 17.234,
+"end": 17.813
+},
+{
+"word": "ek",
+"start": 17.813,
+"end": 17.981
+},
+{
+"word": "saal,",
+"start": 17.981,
+"end": 18.318
+},
+{
+"word": "Pandav",
+"start": 18.318,
+"end": 18.636
+},
+{
+"word": "anjaan",
+"start": 18.636,
+"end": 19.047
+},
+{
+"word": "bane",
+"start": 19.047,
+"end": 19.234
+},
+{
+"word": "rahe.",
+"start": 19.234,
+"end": 20.355
+},
+{
+"word": "Phir",
+"start": 20.486,
+"end": 20.692
+},
+{
+"word": "ek",
+"start": 20.692,
+"end": 20.785
+},
+{
+"word": "raat,",
+"start": 20.785,
+"end": 21.178
+},
+{
+"word": "Bheem",
+"start": 21.178,
+"end": 22.262
+},
+{
+"word": "ne",
+"start": 22.262,
+"end": 22.374
+},
+{
+"word": "khud",
+"start": 22.374,
+"end": 22.598
+},
+{
+"word": "aag",
+"start": 22.598,
+"end": 22.766
+},
+{
+"word": "laga",
+"start": 22.766,
+"end": 22.991
+},
+{
+"word": "di!",
+"start": 22.991,
+"end": 23.159
+},
+{
+"word": "Upar",
+"start": 23.963,
+"end": 24.542
+},
+{
+"word": "mahal",
+"start": 24.542,
+"end": 24.822
+},
+{
+"word": "jal",
+"start": 24.822,
+"end": 24.972
+},
+{
+"word": "raha",
+"start": 24.972,
+"end": 25.215
+},
+{
+"word": "tha,",
+"start": 25.215,
+"end": 25.383
+},
+{
+"word": "neeche",
+"start": 25.383,
+"end": 25.72
+},
+{
+"word": "Kunti",
+"start": 25.72,
+"end": 26.056
+},
+{
+"word": "aur",
+"start": 26.056,
+"end": 26.224
+},
+{
+"word": "Pandav",
+"start": 26.224,
+"end": 26.542
+},
+{
+"word": "nikal",
+"start": 26.542,
+"end": 26.804
+},
+{
+"word": "rahe",
+"start": 26.804,
+"end": 27.047
+},
+{
+"word": "the.",
+"start": 27.047,
+"end": 27.252
+},
+{
+"word": "Duryodhan",
+"start": 28.206,
+"end": 28.617
+},
+{
+"word": "samjha,",
+"start": 28.617,
+"end": 29.065
+},
+{
+"word": "sab",
+"start": 30.15,
+"end": 30.636
+},
+{
+"word": "khatam.",
+"start": 30.636,
+"end": 30.972
+},
+{
+"word": "Tum",
+"start": 32.411,
+"end": 32.598
+},
+{
+"word": "ek",
+"start": 32.598,
+"end": 32.71
+},
+{
+"word": "saal",
+"start": 32.71,
+"end": 32.953
+},
+{
+"word": "us",
+"start": 32.953,
+"end": 33.084
+},
+{
+"word": "ghar",
+"start": 33.084,
+"end": 33.252
+},
+{
+"word": "mein",
+"start": 33.252,
+"end": 33.383
+},
+{
+"word": "reh",
+"start": 33.383,
+"end": 33.533
+},
+{
+"word": "paate?",
+"start": 33.533,
+"end": 33.822
+}
+]

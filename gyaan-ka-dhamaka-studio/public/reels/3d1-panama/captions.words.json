@@ -1,0 +1,357 @@
+[
+  {
+    "word": "Samudra",
+    "start": 0,
+    "end": 0.38
+  },
+  {
+    "word": "ka",
+    "start": 0.38,
+    "end": 0.52
+  },
+  {
+    "word": "jahaaz",
+    "start": 0.52,
+    "end": 0.76
+  },
+  {
+    "word": "seedhi",
+    "start": 0.76,
+    "end": 1.1
+  },
+  {
+    "word": "chadh",
+    "start": 1.1,
+    "end": 1.26
+  },
+  {
+    "word": "sakta",
+    "start": 1.26,
+    "end": 1.54
+  },
+  {
+    "word": "hai?",
+    "start": 1.54,
+    "end": 1.66
+  },
+  {
+    "word": "Panama",
+    "start": 2.24,
+    "end": 2.52
+  },
+  {
+    "word": "mein",
+    "start": 2.52,
+    "end": 2.66
+  },
+  {
+    "word": "roz",
+    "start": 2.66,
+    "end": 2.9
+  },
+  {
+    "word": "chadhta",
+    "start": 2.9,
+    "end": 3.26
+  },
+  {
+    "word": "hai!",
+    "start": 3.26,
+    "end": 3.4
+  },
+  {
+    "word": "Raaste",
+    "start": 3.96,
+    "end": 4.38
+  },
+  {
+    "word": "mein",
+    "start": 4.38,
+    "end": 4.5
+  },
+  {
+    "word": "ek",
+    "start": 4.5,
+    "end": 4.64
+  },
+  {
+    "word": "jheel",
+    "start": 4.64,
+    "end": 5.04
+  },
+  {
+    "word": "hai,",
+    "start": 5.04,
+    "end": 5.28
+  },
+  {
+    "word": "samudra",
+    "start": 5.58,
+    "end": 6
+  },
+  {
+    "word": "se",
+    "start": 6,
+    "end": 6.14
+  },
+  {
+    "word": "chhabbees",
+    "start": 6.14,
+    "end": 6.48
+  },
+  {
+    "word": "meter",
+    "start": 6.48,
+    "end": 6.86
+  },
+  {
+    "word": "upar.",
+    "start": 6.86,
+    "end": 7.22
+  },
+  {
+    "word": "Toh",
+    "start": 7.75,
+    "end": 7.82
+  },
+  {
+    "word": "jahaaz",
+    "start": 7.82,
+    "end": 8.24
+  },
+  {
+    "word": "ek",
+    "start": 8.24,
+    "end": 8.38
+  },
+  {
+    "word": "bade",
+    "start": 8.38,
+    "end": 8.64
+  },
+  {
+    "word": "dibbe",
+    "start": 8.64,
+    "end": 8.9
+  },
+  {
+    "word": "mein",
+    "start": 8.9,
+    "end": 9
+  },
+  {
+    "word": "ghusta",
+    "start": 9,
+    "end": 9.34
+  },
+  {
+    "word": "hai.",
+    "start": 9.34,
+    "end": 9.94
+  },
+  {
+    "word": "Peeche",
+    "start": 10.03,
+    "end": 10.3
+  },
+  {
+    "word": "gate",
+    "start": 10.3,
+    "end": 10.66
+  },
+  {
+    "word": "band!",
+    "start": 10.66,
+    "end": 11.1
+  },
+  {
+    "word": "Ab",
+    "start": 11.6,
+    "end": 11.8
+  },
+  {
+    "word": "upar",
+    "start": 11.8,
+    "end": 12.18
+  },
+  {
+    "word": "se",
+    "start": 12.18,
+    "end": 12.32
+  },
+  {
+    "word": "paani",
+    "start": 12.32,
+    "end": 12.56
+  },
+  {
+    "word": "aata",
+    "start": 12.56,
+    "end": 12.8
+  },
+  {
+    "word": "hai.",
+    "start": 12.8,
+    "end": 13.12
+  },
+  {
+    "word": "Koi",
+    "start": 13.42,
+    "end": 13.64
+  },
+  {
+    "word": "pump",
+    "start": 13.64,
+    "end": 13.98
+  },
+  {
+    "word": "nahi,",
+    "start": 13.98,
+    "end": 14.46
+  },
+  {
+    "word": "sirf",
+    "start": 14.46,
+    "end": 14.76
+  },
+  {
+    "word": "gurutvakarshan.",
+    "start": 14.76,
+    "end": 15.64
+  },
+  {
+    "word": "Paani",
+    "start": 16.34,
+    "end": 16.62
+  },
+  {
+    "word": "chadha,",
+    "start": 16.62,
+    "end": 16.92
+  },
+  {
+    "word": "toh",
+    "start": 16.92,
+    "end": 17.38
+  },
+  {
+    "word": "jahaaz",
+    "start": 17.38,
+    "end": 17.82
+  },
+  {
+    "word": "bhi",
+    "start": 17.82,
+    "end": 17.96
+  },
+  {
+    "word": "chadha!",
+    "start": 17.96,
+    "end": 18.3
+  },
+  {
+    "word": "Phir",
+    "start": 19.01,
+    "end": 19.18
+  },
+  {
+    "word": "doosra",
+    "start": 19.18,
+    "end": 19.56
+  },
+  {
+    "word": "dibba.",
+    "start": 19.56,
+    "end": 20.42
+  },
+  {
+    "word": "Phir",
+    "start": 20.59,
+    "end": 20.76
+  },
+  {
+    "word": "teesra.",
+    "start": 20.76,
+    "end": 20.86
+  },
+  {
+    "word": "Aur",
+    "start": 21.75,
+    "end": 22.04
+  },
+  {
+    "word": "jahaaz",
+    "start": 22.04,
+    "end": 22.58
+  },
+  {
+    "word": "jheel",
+    "start": 22.58,
+    "end": 23.04
+  },
+  {
+    "word": "mein!",
+    "start": 23.04,
+    "end": 23.94
+  },
+  {
+    "word": "Doosri",
+    "start": 24.02,
+    "end": 24.48
+  },
+  {
+    "word": "taraf,",
+    "start": 24.48,
+    "end": 24.76
+  },
+  {
+    "word": "yahi",
+    "start": 24.76,
+    "end": 25.58
+  },
+  {
+    "word": "seedhi",
+    "start": 25.58,
+    "end": 25.9
+  },
+  {
+    "word": "ulti.",
+    "start": 25.9,
+    "end": 26.24
+  },
+  {
+    "word": "Bharat",
+    "start": 26.73,
+    "end": 27.02
+  },
+  {
+    "word": "mein",
+    "start": 27.02,
+    "end": 27.22
+  },
+  {
+    "word": "aisi",
+    "start": 27.22,
+    "end": 27.38
+  },
+  {
+    "word": "seedhi",
+    "start": 27.38,
+    "end": 27.62
+  },
+  {
+    "word": "kahan",
+    "start": 27.62,
+    "end": 27.96
+  },
+  {
+    "word": "banni",
+    "start": 27.96,
+    "end": 28.22
+  },
+  {
+    "word": "chahiye?",
+    "start": 28.22,
+    "end": 28.48
+  }
+]

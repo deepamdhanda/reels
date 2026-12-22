@@ -12,3 +12,11 @@ export const browserFlag = () => {
 };
 
 export const fallbackBrowser = () => (fs.existsSync(MAC_CHROME) ? MAC_CHROME : null);
+
+// 3D reels (they import src/world3d) need WebGL: the graphics chip on a Mac, software drawing on GitHub's machines.
+// Other reels return undefined and render exactly as before.
+export const glFlag = (id) => {
+  const f = new URL(`../src/reels/${id}/Reel.tsx`, import.meta.url);
+  if (!fs.existsSync(f) || !fs.readFileSync(f, "utf8").includes("world3d")) return undefined;
+  return process.platform === "darwin" ? "angle" : "swangle";
+};

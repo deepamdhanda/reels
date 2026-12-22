@@ -1,0 +1,392 @@
+[
+  {
+    "word": "Sadak",
+    "start": 0,
+    "end": 0.32
+  },
+  {
+    "word": "ka",
+    "start": 0.32,
+    "end": 0.46
+  },
+  {
+    "word": "dhakkan",
+    "start": 0.46,
+    "end": 0.74
+  },
+  {
+    "word": "gol",
+    "start": 0.74,
+    "end": 1.06
+  },
+  {
+    "word": "kyun",
+    "start": 1.06,
+    "end": 1.28
+  },
+  {
+    "word": "hota",
+    "start": 1.28,
+    "end": 1.46
+  },
+  {
+    "word": "hai?",
+    "start": 1.46,
+    "end": 1.54
+  },
+  {
+    "word": "Chaukor",
+    "start": 1.98,
+    "end": 2.32
+  },
+  {
+    "word": "kyun",
+    "start": 2.32,
+    "end": 2.56
+  },
+  {
+    "word": "nahi?",
+    "start": 2.56,
+    "end": 2.78
+  },
+  {
+    "word": "Sab",
+    "start": 3.28,
+    "end": 3.56
+  },
+  {
+    "word": "bolte",
+    "start": 3.56,
+    "end": 3.749
+  },
+  {
+    "word": "hain,",
+    "start": 3.749,
+    "end": 3.9
+  },
+  {
+    "word": "ludhkaana",
+    "start": 3.9,
+    "end": 4.4
+  },
+  {
+    "word": "aasaan",
+    "start": 4.4,
+    "end": 4.74
+  },
+  {
+    "word": "hai.",
+    "start": 4.74,
+    "end": 4.88
+  },
+  {
+    "word": "Par",
+    "start": 5.41,
+    "end": 5.48
+  },
+  {
+    "word": "ek",
+    "start": 5.48,
+    "end": 5.62
+  },
+  {
+    "word": "badi",
+    "start": 5.62,
+    "end": 5.86
+  },
+  {
+    "word": "wajah",
+    "start": 5.86,
+    "end": 6.28
+  },
+  {
+    "word": "aur",
+    "start": 6.28,
+    "end": 6.3
+  },
+  {
+    "word": "hai.",
+    "start": 6.3,
+    "end": 6.4
+  },
+  {
+    "word": "Chaukor",
+    "start": 6.85,
+    "end": 7.22
+  },
+  {
+    "word": "dhakkan",
+    "start": 7.22,
+    "end": 7.54
+  },
+  {
+    "word": "ko",
+    "start": 7.54,
+    "end": 7.66
+  },
+  {
+    "word": "tirchha",
+    "start": 7.66,
+    "end": 8
+  },
+  {
+    "word": "karo.",
+    "start": 8,
+    "end": 8.24
+  },
+  {
+    "word": "Kone",
+    "start": 8.71,
+    "end": 8.92
+  },
+  {
+    "word": "se",
+    "start": 8.92,
+    "end": 9.06
+  },
+  {
+    "word": "kona,",
+    "start": 9.06,
+    "end": 9.38
+  },
+  {
+    "word": "side",
+    "start": 9.38,
+    "end": 9.8
+  },
+  {
+    "word": "se",
+    "start": 9.8,
+    "end": 9.92
+  },
+  {
+    "word": "lamba",
+    "start": 9.92,
+    "end": 10.22
+  },
+  {
+    "word": "hota",
+    "start": 10.22,
+    "end": 10.48
+  },
+  {
+    "word": "hai.",
+    "start": 10.48,
+    "end": 10.72
+  },
+  {
+    "word": "Toh",
+    "start": 11.74,
+    "end": 11.82
+  },
+  {
+    "word": "dhakkan",
+    "start": 11.82,
+    "end": 12.36
+  },
+  {
+    "word": "seedha",
+    "start": 12.36,
+    "end": 12.88
+  },
+  {
+    "word": "chhed",
+    "start": 12.88,
+    "end": 13.24
+  },
+  {
+    "word": "ke",
+    "start": 13.24,
+    "end": 13.4
+  },
+  {
+    "word": "andar!",
+    "start": 13.4,
+    "end": 13.8
+  },
+  {
+    "word": "Ab",
+    "start": 14.14,
+    "end": 14.28
+  },
+  {
+    "word": "gol",
+    "start": 14.28,
+    "end": 14.56
+  },
+  {
+    "word": "dhakkan.",
+    "start": 14.56,
+    "end": 14.77
+  },
+  {
+    "word": "Seedha",
+    "start": 15.35,
+    "end": 15.72
+  },
+  {
+    "word": "karo,",
+    "start": 15.72,
+    "end": 16
+  },
+  {
+    "word": "tirchha",
+    "start": 16.16,
+    "end": 16.5
+  },
+  {
+    "word": "karo,",
+    "start": 16.5,
+    "end": 16.78
+  },
+  {
+    "word": "kaise",
+    "start": 16.78,
+    "end": 17.14
+  },
+  {
+    "word": "bhi",
+    "start": 17.14,
+    "end": 17.26
+  },
+  {
+    "word": "ghumao.",
+    "start": 17.26,
+    "end": 17.56
+  },
+  {
+    "word": "Chaudaai",
+    "start": 17.94,
+    "end": 18.24
+  },
+  {
+    "word": "har",
+    "start": 18.24,
+    "end": 18.46
+  },
+  {
+    "word": "taraf",
+    "start": 18.46,
+    "end": 18.64
+  },
+  {
+    "word": "barabar.",
+    "start": 18.64,
+    "end": 19.02
+  },
+  {
+    "word": "Toh",
+    "start": 20.37,
+    "end": 20.44
+  },
+  {
+    "word": "yeh",
+    "start": 20.44,
+    "end": 20.58
+  },
+  {
+    "word": "apne",
+    "start": 20.58,
+    "end": 20.82
+  },
+  {
+    "word": "chhed",
+    "start": 20.82,
+    "end": 21.02
+  },
+  {
+    "word": "mein",
+    "start": 21.02,
+    "end": 21.18
+  },
+  {
+    "word": "gir",
+    "start": 21.18,
+    "end": 21.312
+  },
+  {
+    "word": "hi",
+    "start": 21.312,
+    "end": 21.4
+  },
+  {
+    "word": "nahi",
+    "start": 21.4,
+    "end": 21.54
+  },
+  {
+    "word": "sakta!",
+    "start": 21.54,
+    "end": 21.84
+  },
+  {
+    "word": "Ek",
+    "start": 22.48,
+    "end": 22.72
+  },
+  {
+    "word": "aur",
+    "start": 22.72,
+    "end": 22.84
+  },
+  {
+    "word": "aakaar",
+    "start": 22.84,
+    "end": 23.22
+  },
+  {
+    "word": "hai,",
+    "start": 23.22,
+    "end": 23.46
+  },
+  {
+    "word": "jo",
+    "start": 23.78,
+    "end": 23.88
+  },
+  {
+    "word": "gol",
+    "start": 23.88,
+    "end": 24.22
+  },
+  {
+    "word": "nahi,",
+    "start": 24.22,
+    "end": 24.6
+  },
+  {
+    "word": "phir",
+    "start": 24.68,
+    "end": 24.8
+  },
+  {
+    "word": "bhi",
+    "start": 24.8,
+    "end": 24.92
+  },
+  {
+    "word": "nahi",
+    "start": 24.92,
+    "end": 25.04
+  },
+  {
+    "word": "girta.",
+    "start": 25.04,
+    "end": 25.38
+  },
+  {
+    "word": "Kaunsa?",
+    "start": 26.06,
+    "end": 26.34
+  },
+  {
+    "word": "Comment",
+    "start": 26.72,
+    "end": 26.94
+  },
+  {
+    "word": "karo.",
+    "start": 26.94,
+    "end": 27.16
+  }
+]

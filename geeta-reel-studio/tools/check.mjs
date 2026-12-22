@@ -15,7 +15,7 @@ import { fileURLToPath } from "node:url";
 import { bundle } from "@remotion/bundler";
 import { ensureBrowser, openBrowser, renderStill, selectComposition } from "@remotion/renderer";
 import "./env.mjs";
-import { browserFlag, fallbackBrowser } from "./browser.mjs";
+import { browserFlag, fallbackBrowser, glFlag } from "./browser.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
@@ -32,7 +32,7 @@ fs.mkdirSync(dir, { recursive: true });
 let browserExecutable = browserFlag() || undefined;
 const open = async () => {
   await ensureBrowser({ browserExecutable });
-  return openBrowser("chrome", { browserExecutable });
+  return openBrowser("chrome", { browserExecutable, chromiumOptions: { gl: glFlag(id) } });
 };
 let browser;
 try { browser = await open(); } catch (e) {
@@ -78,6 +78,14 @@ for (const p of probed) for (const i of p.issues) {
   groups.get(key).frames.push(p.frame);
 }
 for (const g of groups.values()) add("fix", g.type, `${g.el} in scene "${g.scene}": ${g.detail}`, g.frames);
+
+// 3D reels draw their scene in a canvas, which the probe cannot see into: judge those frames by their pixels.
+// A blank or single-colour frame has almost no spread between its dark and bright parts, and still counts as empty.
+if (glFlag(id)) for (const p of probed) if (p.content === 0) {
+  const r = spawnSync("ffmpeg", ["-hide_banner", "-i", path.join(dir, `f_${String(p.frame).padStart(5, "0")}.jpg`), "-vf", "crop=iw*0.7:ih*0.42:iw*0.15:ih*0.2,signalstats,metadata=print:file=-", "-f", "null", "-"], { encoding: "utf8" });
+  const v = (k) => Number(r.stdout?.match(new RegExp(`signalstats\\.${k}=([\\d.]+)`))?.[1] ?? 0);
+  if (v("YHIGH") - v("YLOW") >= 20) p.content = 1;
+}
 
 // empty scene: two samples in a row with no content element
 for (let i = 1; i < probed.length; i++) {

@@ -36,6 +36,9 @@ import * as r_c29_janamdin from "./c29-janamdin/Reel";
 import * as r_c30_biscuit from "./c30-biscuit/Reel";
 import * as r_c31_sikka from "./c31-sikka/Reel";
 import * as r_c32_haath_milana from "./c32-haath-milana/Reel";
+import * as r_3d1_panama from "./3d1-panama/Reel";
+import * as r_3d2_gol_dhakkan from "./3d2-gol-dhakkan/Reel";
+import * as r_3d3_train_mod from "./3d3-train-mod/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -80,6 +83,9 @@ export const REELS: ReelEntry[] = [
   { id: "c30-biscuit", Component: r_c30_biscuit.Reel, durationInFrames: r_c30_biscuit.durationInFrames },
   { id: "c31-sikka", Component: r_c31_sikka.Reel, durationInFrames: r_c31_sikka.durationInFrames },
   { id: "c32-haath-milana", Component: r_c32_haath_milana.Reel, durationInFrames: r_c32_haath_milana.durationInFrames },
+  { id: "3d1-panama", Component: r_3d1_panama.Reel, durationInFrames: r_3d1_panama.durationInFrames },
+  { id: "3d2-gol-dhakkan", Component: r_3d2_gol_dhakkan.Reel, durationInFrames: r_3d2_gol_dhakkan.durationInFrames },
+  { id: "3d3-train-mod", Component: r_3d3_train_mod.Reel, durationInFrames: r_3d3_train_mod.durationInFrames },
   // <new-reel-entries>
 ];
 

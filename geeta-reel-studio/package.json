@@ -15,12 +15,11 @@
     "check": "node tools/check.mjs",
     "render": "node tools/render.mjs",
     "setup:captions": "bash tools/setup-captions.sh",
-        "preview": "node tools/render.mjs Preview",
-        "flute": "node tools/make-flute.mjs",
-        "sfx": "node tools/make-sfx.mjs",
-        "instagram": "node tools/instagram/index.mjs",
-        "instagram:setup": "bash tools/instagram/setup.sh"
-
+    "preview": "node tools/render.mjs Preview",
+    "flute": "node tools/make-flute.mjs",
+    "sfx": "node tools/make-sfx.mjs",
+    "instagram": "node tools/instagram/index.mjs",
+    "instagram:setup": "bash tools/instagram/setup.sh"
   },
   "dependencies": {
     "@remotion/bundler": "4.0.541",
@@ -29,10 +28,12 @@
     "@remotion/renderer": "4.0.541",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "remotion": "4.0.541"
+    "remotion": "4.0.541",
+    "three": "^0.180.0"
   },
   "devDependencies": {
     "@types/react": "^19.0.0",
+    "@types/three": "^0.180.0",
     "typescript": "^5.6.0"
   }
 }
