@@ -6,3 +6,4 @@ Day 2 · 2026-12-19 · d2-cod-late · COD remittance 7 din late (example) · COD
 Day 3 · 2026-12-19 · d3-one-courier · Single-courier dependence (example) · Ek hi courier par depend ho? 3 din mein 24,000 ka loss
 Day 4 · 2026-12-20 · d4-prepaid-discount · Prepaid discount vs COD RTO (example) · Prepaid par 20 rupaye discount do? Mahine ke 5,000 bachte hain
 Day 5 · 2026-12-21 · d5-cod-confirm · WhatsApp COD confirmation (example) · 1,000 COD order wale brands: ek WhatsApp message se 9,600 bachte hain
+Day 6 · 2026-12-22 · d6-ndr-message · Failed delivery (NDR) follow-up (example) · Delivery fail? 1 message = ₹5,600

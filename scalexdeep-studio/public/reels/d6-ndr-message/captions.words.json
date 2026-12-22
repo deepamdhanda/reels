@@ -1,0 +1,242 @@
+[
+  {
+    "word": "1,000",
+    "start": 0,
+    "end": 0.5
+  },
+  {
+    "word": "COD",
+    "start": 0.5,
+    "end": 1.08
+  },
+  {
+    "word": "order",
+    "start": 1.08,
+    "end": 1.48
+  },
+  {
+    "word": "wale",
+    "start": 1.48,
+    "end": 1.86
+  },
+  {
+    "word": "brands,",
+    "start": 1.86,
+    "end": 2.38
+  },
+  {
+    "word": "delivery",
+    "start": 2.38,
+    "end": 3.16
+  },
+  {
+    "word": "fail?",
+    "start": 3.16,
+    "end": 3.48
+  },
+  {
+    "word": "Example:",
+    "start": 4.07,
+    "end": 4.68
+  },
+  {
+    "word": "200",
+    "start": 5.32,
+    "end": 5.48
+  },
+  {
+    "word": "fail,",
+    "start": 5.48,
+    "end": 6.06
+  },
+  {
+    "word": "120",
+    "start": 6.06,
+    "end": 6.92
+  },
+  {
+    "word": "RTO.",
+    "start": 6.92,
+    "end": 7.76
+  },
+  {
+    "word": "WhatsApp",
+    "start": 8.44,
+    "end": 8.9
+  },
+  {
+    "word": "ke",
+    "start": 8.9,
+    "end": 9.1
+  },
+  {
+    "word": "baad",
+    "start": 9.1,
+    "end": 9.34
+  },
+  {
+    "word": "80.",
+    "start": 9.34,
+    "end": 9.39
+  },
+  {
+    "word": "40",
+    "start": 9.39,
+    "end": 10.7
+  },
+  {
+    "word": "RTO",
+    "start": 10.7,
+    "end": 11.48
+  },
+  {
+    "word": "kam,",
+    "start": 11.48,
+    "end": 11.8
+  },
+  {
+    "word": "yaani",
+    "start": 11.8,
+    "end": 12.76
+  },
+  {
+    "word": "5,600",
+    "start": 12.76,
+    "end": 13.88
+  },
+  {
+    "word": "rupaye",
+    "start": 13.88,
+    "end": 14.6
+  },
+  {
+    "word": "bache.",
+    "start": 14.6,
+    "end": 14.88
+  },
+  {
+    "word": "Fix:",
+    "start": 15.53,
+    "end": 15.98
+  },
+  {
+    "word": "usi",
+    "start": 16.59,
+    "end": 16.84
+  },
+  {
+    "word": "din",
+    "start": 16.84,
+    "end": 17.02
+  },
+  {
+    "word": "poochho,",
+    "start": 17.02,
+    "end": 17.46
+  },
+  {
+    "word": "aaj",
+    "start": 17.46,
+    "end": 18.08
+  },
+  {
+    "word": "shaam",
+    "start": 18.08,
+    "end": 18.48
+  },
+  {
+    "word": "ya",
+    "start": 18.48,
+    "end": 18.78
+  },
+  {
+    "word": "kal?",
+    "start": 18.78,
+    "end": 19.14
+  },
+  {
+    "word": "Jawab",
+    "start": 19.77,
+    "end": 20.12
+  },
+  {
+    "word": "aate",
+    "start": 20.12,
+    "end": 20.38
+  },
+  {
+    "word": "hi",
+    "start": 20.38,
+    "end": 20.54
+  },
+  {
+    "word": "re-attempt",
+    "start": 20.54,
+    "end": 21.1
+  },
+  {
+    "word": "daalo.",
+    "start": 21.1,
+    "end": 21.44
+  },
+  {
+    "word": "Tumhara",
+    "start": 21.92,
+    "end": 22.34
+  },
+  {
+    "word": "RTO",
+    "start": 22.34,
+    "end": 22.78
+  },
+  {
+    "word": "kitna",
+    "start": 22.78,
+    "end": 23.18
+  },
+  {
+    "word": "hai:",
+    "start": 23.18,
+    "end": 23.38
+  },
+  {
+    "word": "15,",
+    "start": 23.86,
+    "end": 24.08
+  },
+  {
+    "word": "25",
+    "start": 24.42,
+    "end": 24.88
+  },
+  {
+    "word": "ya",
+    "start": 24.88,
+    "end": 25.2
+  },
+  {
+    "word": "35",
+    "start": 25.2,
+    "end": 25.56
+  },
+  {
+    "word": "plus?",
+    "start": 25.56,
+    "end": 26
+  },
+  {
+    "word": "Day",
+    "start": 26.49,
+    "end": 26.82
+  },
+  {
+    "word": "7",
+    "start": 26.82,
+    "end": 26.84
+  },
+  {
+    "word": "kal.",
+    "start": 26.84,
+    "end": 27.48
+  }
+]

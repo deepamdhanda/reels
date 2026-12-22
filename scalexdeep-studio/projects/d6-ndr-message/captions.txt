@@ -1,0 +1,1 @@
+1,000 COD order wale brands, delivery fail? Example: 200 fail, 120 RTO. WhatsApp ke baad 80. 40 RTO kam, yaani 5,600 rupaye bache. Fix: usi din poochho, aaj shaam ya kal? Jawab aate hi re-attempt daalo. Tumhara RTO kitna hai: 15, 25 ya 35 plus? Day 7 kal.
