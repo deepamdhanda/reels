@@ -298,8 +298,47 @@
         "costUsd": 0.42502179999999995
       },
       "error": null
+    },
+    {
+      "at": "2026-12-22T19:43:24.581Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51149569236",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q14-chidiya-ka-nishana",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797968400,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.13,
+              "resetsAt": 1797968400,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.71,
+              "resetsAt": 1798117200,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-22T19:38:30.176Z",
+        "minutes": 6.9,
+        "turns": 63,
+        "tokens": 4320497,
+        "outputTokens": 34306,
+        "costUsd": 1.3533438
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-21T19:36:30.849Z",
+  "updatedAt": "2026-12-22T19:43:24.581Z",
   "auto": null
 }

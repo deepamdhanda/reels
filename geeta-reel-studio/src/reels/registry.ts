@@ -50,6 +50,7 @@ import * as r_q13_pandav_senapati from "./q13-pandav-senapati/Reel";
 import * as r_3d1_chakravyuh from "./3d1-chakravyuh/Reel";
 import * as r_3d2_lakshagriha from "./3d2-lakshagriha/Reel";
 import * as r_3d3_akshauhini from "./3d3-akshauhini/Reel";
+import * as r_q14_chidiya_ka_nishana from "./q14-chidiya-ka-nishana/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -116,6 +117,7 @@ export const REELS: ReelEntry[] = [
   { id: "3d1-chakravyuh", Component: r_3d1_chakravyuh.Reel, durationInFrames: r_3d1_chakravyuh.durationInFrames },
   { id: "3d2-lakshagriha", Component: r_3d2_lakshagriha.Reel, durationInFrames: r_3d2_lakshagriha.durationInFrames },
   { id: "3d3-akshauhini", Component: r_3d3_akshauhini.Reel, durationInFrames: r_3d3_akshauhini.durationInFrames },
+  { id: "q14-chidiya-ka-nishana", Component: r_q14_chidiya_ka_nishana.Reel, durationInFrames: r_q14_chidiya_ka_nishana.durationInFrames },
   // <new-reel-entries>
 ];
 
