@@ -298,8 +298,47 @@
         "costUsd": 1.3985954
       },
       "error": null
+    },
+    {
+      "at": "2026-12-22T20:06:11.666Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51149569236",
+      "kind": "make",
+      "ok": true,
+      "reelId": "c34-badi-pizza",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797987000,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.03,
+              "resetsAt": 1797987000,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.71,
+              "resetsAt": 1798117200,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-22T19:58:40.593Z",
+        "minutes": 6.4,
+        "turns": 51,
+        "tokens": 1766717,
+        "outputTokens": 29081,
+        "costUsd": 0.9262163000000001
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-22T11:25:37.280Z",
+  "updatedAt": "2026-12-22T20:06:11.667Z",
   "auto": null
 }

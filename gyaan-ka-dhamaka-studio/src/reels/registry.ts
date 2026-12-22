@@ -40,6 +40,7 @@ import * as r_3d1_panama from "./3d1-panama/Reel";
 import * as r_3d2_gol_dhakkan from "./3d2-gol-dhakkan/Reel";
 import * as r_3d3_train_mod from "./3d3-train-mod/Reel";
 import * as r_c33_dharti_rassi from "./c33-dharti-rassi/Reel";
+import * as r_c34_badi_pizza from "./c34-badi-pizza/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -88,6 +89,7 @@ export const REELS: ReelEntry[] = [
   { id: "3d2-gol-dhakkan", Component: r_3d2_gol_dhakkan.Reel, durationInFrames: r_3d2_gol_dhakkan.durationInFrames },
   { id: "3d3-train-mod", Component: r_3d3_train_mod.Reel, durationInFrames: r_3d3_train_mod.durationInFrames },
   { id: "c33-dharti-rassi", Component: r_c33_dharti_rassi.Reel, durationInFrames: r_c33_dharti_rassi.durationInFrames },
+  { id: "c34-badi-pizza", Component: r_c34_badi_pizza.Reel, durationInFrames: r_c34_badi_pizza.durationInFrames },
   // <new-reel-entries>
 ];
 
