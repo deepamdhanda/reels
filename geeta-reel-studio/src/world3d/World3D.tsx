@@ -93,7 +93,7 @@ const Captions: React.FC<{ words: Word[]; keywords: string[] }> = ({ words, keyw
   }, [words]);
   const c = chunks.filter((x) => x[0].start <= s + 0.03).pop();
   if (!c || (s > c[c.length - 1].end + 0.6)) return null;
-  const clean = (x: string) => x.toLowerCase().replace(/[^a-z0-9]/g, ""), keys = new Set(keywords.map(clean));
+  const clean = (x: string) => x.toLowerCase().replace(/[^\p{L}\p{M}\p{N}]/gu, ""), keys = new Set(keywords.map(clean).filter(Boolean));
   const p = Math.min(1, Math.max(0, (s - c[0].start + 0.07) / 0.12));
   return (
     <div data-el="captions" data-kind="caption" style={{ position: "absolute", left: SAFE_BOX.x, width: SAFE_BOX.width, bottom: CAPTION_BOTTOM, display: "flex", justifyContent: "center" }}>

@@ -17,6 +17,8 @@ For a puzzle, quiz or "comment your answer" reel, **load and follow `.claude/ski
 - **Promise:** a daily 5-Second Challenge, plus story and fact reels (STRATEGY.md section 5).
 - **Style the user wants:** a punchy hook in frame 0, cartoon characters, constant motion, the answer acted out as a story, and a comment question in every reel.
 
+**3D is the daily style (from 2026-12-22, at the user's request):** every new reel's scenes are a low-poly 3D world with a moving camera, like `3d1`, `3d2` and `3d3`. Follow `.claude/skills/world3d-reels/SKILL.md` for the scenes, captions and look check. The flat style is only the fallback. Script, facts, question loop and all rules below are unchanged.
+
 ## Pipeline
 
 ```
@@ -32,7 +34,9 @@ projects/<id>/            (stop here!)     vo.wav   captions.words.json   src/re
 | Typecheck | `npm run typecheck` |
 | Preview in browser | `npm run studio` |
 | Look preview (no keys) | `npm run preview` or `npm run check -- Preview` |
-| New reel scaffold | `npm run new -- <id>` |
+| New reel scaffold (3D, the default) | `npm run new -- <id> --3d` |
+| Quick look at a 3D reel | `node tools/look.mjs <id>` -> `out/<id>.look.jpg` |
+| Caption sync for a 3D reel | `npm run sync -- <id> --lang hi --roman` |
 | Voice | `npm run voice -- <id> --provider elevenlabs`. Put `[[PAUSE 5]]` in `voice.txt` for the countdown. |
 | Caption sync | `npm run sync -- <id> --lang hi`, then `node tools/snap-times.mjs <id>` |
 | Self-check | `npm run check -- <id>` |
@@ -48,6 +52,7 @@ projects/<id>/            (stop here!)     vo.wav   captions.words.json   src/re
 - `src/characters/`: cartoon `Person`, `Palace`, `Battlefield`, `Beam`, `WordStream`, `NameTag` and `SpeechBubble`. Add this page's own cast here.
 - `src/symbols/Burst.tsx`: the turning burst behind every reel (it replaces the Gita page's mandala).
 - `src/music.ts`: **no music is set**. Add only an original or properly licensed track, recorded in `public/audio/LICENCE.md`.
+- `src/world3d/`: the 3D kit (`kit.ts`, `city.ts`, `World3D.tsx`). `templates/reel3d/` is the starter.
 - `src/reels/<id>/Reel.tsx`: one reel. `src/reels/preview/Reel.tsx` is the house example, and `src/reels/registry.ts` lists them.
 - `projects/<id>/`: `script.md`, `voice.txt`, `captions.txt` and `post.md`.
 - `src/shlokas/`, `ShlokaCard`, `Diya`, `Mandala` and `IntroScene` came with the engine. They belong to the Gita page and are not used here.

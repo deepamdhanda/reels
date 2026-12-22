@@ -47,7 +47,7 @@ jobs:
     needs: pages
     name: ${{ matrix.page }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 150
+    timeout-minutes: 200
     concurrency: make-${{ matrix.page }}
     strategy:
       fail-fast: false
@@ -118,7 +118,7 @@ jobs:
           IDEA: ${{ inputs.idea }}
 
       - name: Render and check the video
-        timeout-minutes: 45
+        timeout-minutes: 80 # 3D reels are drawn without a graphics chip here: 5 to 25 min
         run: node cloud/make.mjs render ${{ matrix.page }}
 
       - name: Store the video and queue it

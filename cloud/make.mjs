@@ -23,7 +23,11 @@ const TOOLS = ["Read", "Write", "Edit", "MultiEdit", "Glob", "Grep", "WebSearch"
   "Bash(npm run:*)", "Bash(npm install:*)", "Bash(node:*)", "Bash(npx remotion:*)", "Bash(ffmpeg:*)", "Bash(ffprobe:*)",
   "Bash(ls:*)", "Bash(mkdir:*)", "Bash(cp:*)", "Bash(mv:*)", "Bash(cat:*)", "Bash(head:*)", "Bash(tail:*)", "Bash(wc:*)", "Bash(python3:*)", "Bash(sleep:*)"];
 
-const RULES = `- Follow CLAUDE.md, BRIEF.md/STRATEGY.md and this folder's skills for how a reel is researched, written, voiced, synced, rendered and checked. Read the "Analytics review" section of STRATEGY.md first if there is one.
+// Pages with this skill make their scenes in 3D.
+const STYLE = fs.existsSync(path.join(dir, ".claude/skills/world3d-reels/SKILL.md"))
+  ? "- Make this reel's scenes in the 3D style: load and follow the world3d-reels skill (it overrides the other skills' scene and caption-sync steps). Look at the look.mjs sheet with Read, at least two rounds, before you finish. Use the flat style only if 3D cannot be made to work.\n" : "";
+
+const RULES = `${STYLE}- Follow CLAUDE.md, BRIEF.md/STRATEGY.md and this folder's skills for how a reel is researched, written, voiced, synced, rendered and checked. Read the "Analytics review" section of STRATEGY.md first if there is one.
 - The script approval gate is approved in advance for this run only: write the script, check it against the skill's rules yourself, then go straight on to voice, sync, scenes and the pre-render self-check (\`npm run check -- <id> --mp4 /nonexistent\`). Fix anything the check finds.
 - Do NOT render. The runner renders the video and runs the full check itself after you finish.
 - Use the voice set in .env (ELEVENLABS_VOICE_ID). Write the caption and hashtags in projects/<id>/post.md, under the headings \`## Caption\` and \`## Hashtags\` (the queue reads only those two).

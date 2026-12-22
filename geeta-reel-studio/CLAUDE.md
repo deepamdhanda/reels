@@ -13,6 +13,8 @@ The page is **@VasudevKiGita** on Instagram. Its promise is one reel per day.
 
 **Question loop (every reel):** every reel opens with a question and ends with a new question whose answer comes only in the next day's reel. Follow `.claude/skills/question-loop/SKILL.md` and keep `projects/QUESTIONS.md` up to date.
 
+**3D is the daily style (from 2026-12-22, at the user's request):** every new reel's scenes are a low-poly 3D world with a moving camera, like `3d1`, `3d2` and `3d3`. Follow `.claude/skills/world3d-reels/SKILL.md` for the scenes, captions and look check. The flat style is only the fallback. Script, facts, question loop and all rules below are unchanged.
+
 ## Pipeline
 
 ```
@@ -27,7 +29,9 @@ projects/<id>/           (stop here!)     vo.wav   captions.words.json   src/ree
 | Install | `npm install` |
 | Typecheck | `npm run typecheck` |
 | Preview in browser | `npm run studio` |
-| New reel scaffold | `npm run new -- <id>` |
+| New reel scaffold (3D, the default) | `npm run new -- <id> --3d` |
+| Quick look at a 3D reel | `node tools/look.mjs <id>` -> `out/<id>.look.jpg` |
+| Caption sync for a 3D reel | `npm run sync -- <id> --lang hi --roman` |
 | Voice | `npm run voice -- <id> --provider elevenlabs` (or `openai`, or `own --file <path>`) |
 | Caption sync | `npm run sync -- <id> --lang hi` |
 | Self-check | `npm run check -- <id>` |
@@ -48,6 +52,7 @@ One-time for caption sync: `npm run setup:captions` (Python 3.11+ and ffmpeg nee
 - `src/fonts.ts` loads Mukta, Hind and Noto Serif Devanagari from `public/fonts/` (local copies of the Google files, so a slow network can't stall renders). Refresh them with `node tools/fetch-fonts.mjs`.
 - `src/brand.ts`: colours, font and handle. `src/presets.ts`: Diya Night, Parchment Dawn, Yamuna Blue.
 - `src/music.ts`: background flute. `public/audio/LICENCE.md`: record of its licence.
+- `src/world3d/`: the 3D kit (`kit.ts`, `city.ts`, `World3D.tsx`). `templates/reel3d/` is the starter.
 - `src/reels/<id>/Reel.tsx`: one reel. `src/reels/preview/Reel.tsx` is the example, and `src/reels/registry.ts` lists them.
 - `projects/<id>/`: `script.md`, `voice.txt`, `captions.txt`.
 - `public/reels/<id>/`: `vo.wav`, `captions.words.json`, `mouth.json` (generated; the diya reads voice levels from `mouth.json`).

@@ -1,4 +1,4 @@
-// Caption sync step. Usage:  npm run sync -- <reel-id> [--lang hi|en|auto] [--model small]
+// Caption sync step. Usage:  npm run sync -- <reel-id> [--lang hi|en|auto] [--roman] [--model small]
 //   1. words.py  : local Whisper hears vo.wav and gives word times (free, offline after first model download)
 //   2. align.py  : keeps YOUR words from projects/<id>/captions.txt and borrows Whisper's times
 //   3. lipsync   : mouth.json (voice level per frame) for the diya flame
@@ -17,7 +17,18 @@ const lang = opt("lang", "auto");
 const model = opt("model", "small");
 const dir = path.join(root, "public/reels", id);
 const vo = path.join(dir, "vo.wav");
-const captions = path.join(root, "projects", id, "captions.txt");
+const shown = path.join(root, "projects", id, "captions.txt");
+// --roman: the voice reads Hindi (voice.txt) but the screen shows Hinglish (captions.txt), word for word.
+// Times are found on the Hindi words, then each word is swapped for its Hinglish twin.
+const roman = args.includes("--roman");
+let captions = shown;
+if (roman) {
+  const list = (f) => fs.readFileSync(f, "utf8").replace(/\[\[PAUSE[^\]]*\]\]/g, " ").split(/\s+/).filter(Boolean);
+  const hi = list(path.join(root, "projects", id, "voice.txt")), en = list(shown);
+  if (hi.length !== en.length) { console.error(`voice.txt has ${hi.length} words but captions.txt has ${en.length}. They must match one to one:\n${hi.map((w, i) => `${i} ${w} = ${en[i] ?? "?"}`).join("\n")}`); process.exit(1); }
+  captions = path.join(dir, "_words_spoken.txt");
+  fs.writeFileSync(captions, hi.join(" "));
+}
 const py = path.join(root, "tools/.venv/bin/python");
 for (const [f, hint] of [[vo, "Run the voice step first."], [captions, "Write projects/<id>/captions.txt (the words shown on screen)."], [py, "Run: npm run setup:captions"]])
   if (!fs.existsSync(f)) { console.error(`Missing ${f}. ${hint}`); process.exit(1); }
@@ -40,6 +51,11 @@ for (const withPrompt of attempts) {
   if (!best || matched > best.matched) best = { matched, of, report };
 }
 fs.copyFileSync(best.of, path.join(dir, "captions.words.json"));
+if (roman) {
+  const f = path.join(dir, "captions.words.json"), w = JSON.parse(fs.readFileSync(f, "utf8")), en = fs.readFileSync(shown, "utf8").split(/\s+/).filter(Boolean);
+  if (w.length !== en.length) { console.error(`Sync gave ${w.length} words but captions.txt has ${en.length}.`); process.exit(1); }
+  fs.writeFileSync(f, JSON.stringify(w.map((q, i) => ({ ...q, word: en[i] })), null, 0).replace(/},/g, "},\n") + "\n");
+}
 for (const f of fs.readdirSync(dir)) if (/^_(words|aligned)/.test(f)) fs.rmSync(path.join(dir, f));
 console.log(best.report.replace(/\nWrote .*\n?/, "\n"));
 
