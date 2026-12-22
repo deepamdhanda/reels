@@ -22,7 +22,7 @@
         "instagram:toongappe": {
           "latest": 104,
           "reach": 96,
-          "at": "2026-12-22T03:45:34.799Z",
+          "at": "2026-12-22T06:45:44.504Z",
           "h24": 104,
           "h24At": 22.7
         }
@@ -68,13 +68,13 @@
         "instagram:toongappe": {
           "latest": 105,
           "reach": 100,
-          "at": "2026-12-22T03:45:35.094Z",
+          "at": "2026-12-22T06:45:44.909Z",
           "h24": 105,
           "h24At": 22.2
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-22T03:45:35.256Z",
+          "at": "2026-12-22T06:45:45.210Z",
           "h24": 0,
           "h24At": 22.2
         }
@@ -116,13 +116,13 @@
         "instagram:toongappe": {
           "latest": 22,
           "reach": 19,
-          "at": "2026-12-22T03:45:35.622Z",
+          "at": "2026-12-22T06:45:45.726Z",
           "h24": 21,
           "h24At": 20.7
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-22T03:45:35.721Z",
+          "at": "2026-12-22T06:45:45.819Z",
           "h24": 0,
           "h24At": 20.7
         }
@@ -164,13 +164,13 @@
         "instagram:toongappe": {
           "latest": 115,
           "reach": 96,
-          "at": "2026-12-22T03:45:36.020Z",
+          "at": "2026-12-22T06:45:46.250Z",
           "h24": 115,
           "h24At": 21.2
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-22T03:45:36.100Z",
+          "at": "2026-12-22T06:45:46.342Z",
           "h24": 0,
           "h24At": 21.2
         }
@@ -212,13 +212,13 @@
         "instagram:toongappe": {
           "latest": 117,
           "reach": 103,
-          "at": "2026-12-22T03:45:36.419Z",
+          "at": "2026-12-22T06:45:46.798Z",
           "h24": 113,
           "h24At": 21.2
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-22T03:45:36.498Z",
+          "at": "2026-12-22T06:45:46.891Z",
           "h24": 0,
           "h24At": 21.2
         }
@@ -260,13 +260,13 @@
         "instagram:toongappe": {
           "latest": 109,
           "reach": 97,
-          "at": "2026-12-22T03:45:37.125Z",
+          "at": "2026-12-22T06:45:47.355Z",
           "h24": 109,
           "h24At": 20.7
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-22T03:45:37.206Z",
+          "at": "2026-12-22T06:45:47.528Z",
           "h24": 0,
           "h24At": 20.7
         }
@@ -308,13 +308,13 @@
         "instagram:toongappe": {
           "latest": 168,
           "reach": 141,
-          "at": "2026-12-22T03:45:37.525Z",
+          "at": "2026-12-22T06:45:48.003Z",
           "h24": 168,
           "h24At": 20.7
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-22T03:45:37.619Z",
+          "at": "2026-12-22T06:45:48.100Z",
           "h24": 0,
           "h24At": 20.7
         }
@@ -356,11 +356,11 @@
         "instagram:toongappe": {
           "latest": 139,
           "reach": 117,
-          "at": "2026-12-22T03:45:37.986Z"
+          "at": "2026-12-22T06:45:48.571Z"
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-22T03:45:38.066Z"
+          "at": "2026-12-22T06:45:48.660Z"
         }
       }
     },
@@ -398,13 +398,13 @@
       ],
       "views": {
         "instagram:toongappe": {
-          "latest": 27,
-          "reach": 12,
-          "at": "2026-12-22T03:45:38.359Z"
+          "latest": 93,
+          "reach": 79,
+          "at": "2026-12-22T06:45:49.075Z"
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
-          "at": "2026-12-22T03:45:38.447Z"
+          "at": "2026-12-22T06:45:49.208Z"
         }
       }
     }
@@ -536,5 +536,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-22T06:30:26.261Z"
+  "updatedAt": "2026-12-22T06:45:49.208Z"
 }
