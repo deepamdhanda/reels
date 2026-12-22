@@ -1,0 +1,332 @@
+[
+  {
+    "word": "Kya",
+    "start": 0.0,
+    "end": 0.28
+  },
+  {
+    "word": "haathi",
+    "start": 0.28,
+    "end": 0.74
+  },
+  {
+    "word": "machhli",
+    "start": 0.74,
+    "end": 1.72
+  },
+  {
+    "word": "ko",
+    "start": 1.72,
+    "end": 1.86
+  },
+  {
+    "word": "bacha",
+    "start": 1.86,
+    "end": 2.08
+  },
+  {
+    "word": "sakta",
+    "start": 2.08,
+    "end": 2.42
+  },
+  {
+    "word": "hai?",
+    "start": 2.42,
+    "end": 2.6
+  },
+  {
+    "word": "Nadi",
+    "start": 3.66,
+    "end": 4.34
+  },
+  {
+    "word": "kinare",
+    "start": 4.34,
+    "end": 4.7
+  },
+  {
+    "word": "ek",
+    "start": 4.7,
+    "end": 4.9
+  },
+  {
+    "word": "chhoti",
+    "start": 4.9,
+    "end": 5.18
+  },
+  {
+    "word": "machhli",
+    "start": 5.18,
+    "end": 5.62
+  },
+  {
+    "word": "sookhe",
+    "start": 5.62,
+    "end": 6.2
+  },
+  {
+    "word": "gaddhe",
+    "start": 6.2,
+    "end": 6.54
+  },
+  {
+    "word": "mein",
+    "start": 6.54,
+    "end": 6.66
+  },
+  {
+    "word": "phansi",
+    "start": 6.66,
+    "end": 7.02
+  },
+  {
+    "word": "thi!",
+    "start": 7.02,
+    "end": 7.22
+  },
+  {
+    "word": "Sonu",
+    "start": 8.16,
+    "end": 8.5
+  },
+  {
+    "word": "haathon",
+    "start": 8.5,
+    "end": 8.8
+  },
+  {
+    "word": "mein",
+    "start": 8.8,
+    "end": 8.98
+  },
+  {
+    "word": "paani",
+    "start": 8.98,
+    "end": 9.26
+  },
+  {
+    "word": "laaya...",
+    "start": 9.26,
+    "end": 9.86
+  },
+  {
+    "word": "par",
+    "start": 9.86,
+    "end": 9.96
+  },
+  {
+    "word": "saara",
+    "start": 9.96,
+    "end": 10.34
+  },
+  {
+    "word": "tapak",
+    "start": 10.34,
+    "end": 10.68
+  },
+  {
+    "word": "gaya!",
+    "start": 10.68,
+    "end": 10.88
+  },
+  {
+    "word": "Tabhi",
+    "start": 12.0,
+    "end": 12.3
+  },
+  {
+    "word": "Gajraj",
+    "start": 12.3,
+    "end": 12.78
+  },
+  {
+    "word": "ne",
+    "start": 12.78,
+    "end": 12.96
+  },
+  {
+    "word": "soond",
+    "start": 12.96,
+    "end": 13.32
+  },
+  {
+    "word": "bhari,",
+    "start": 13.32,
+    "end": 13.56
+  },
+  {
+    "word": "aur",
+    "start": 14.04,
+    "end": 14.14
+  },
+  {
+    "word": "phurrr!",
+    "start": 14.14,
+    "end": 14.92
+  },
+  {
+    "word": "Gaddha",
+    "start": 15.2,
+    "end": 15.66
+  },
+  {
+    "word": "itna",
+    "start": 15.66,
+    "end": 16.08
+  },
+  {
+    "word": "bhara",
+    "start": 16.08,
+    "end": 16.32
+  },
+  {
+    "word": "ki",
+    "start": 16.32,
+    "end": 16.82
+  },
+  {
+    "word": "machhli",
+    "start": 16.82,
+    "end": 17.22
+  },
+  {
+    "word": "tairkar",
+    "start": 17.22,
+    "end": 17.7
+  },
+  {
+    "word": "seedhi",
+    "start": 17.7,
+    "end": 18.16
+  },
+  {
+    "word": "nadi",
+    "start": 18.16,
+    "end": 18.42
+  },
+  {
+    "word": "mein!",
+    "start": 18.42,
+    "end": 18.62
+  },
+  {
+    "word": "Woh",
+    "start": 19.42,
+    "end": 19.74
+  },
+  {
+    "word": "boli,",
+    "start": 19.74,
+    "end": 20.02
+  },
+  {
+    "word": "thank",
+    "start": 20.4,
+    "end": 20.54
+  },
+  {
+    "word": "you,",
+    "start": 20.54,
+    "end": 20.86
+  },
+  {
+    "word": "lambi",
+    "start": 21.04,
+    "end": 21.2
+  },
+  {
+    "word": "naak",
+    "start": 21.2,
+    "end": 21.46
+  },
+  {
+    "word": "wale",
+    "start": 21.46,
+    "end": 21.62
+  },
+  {
+    "word": "uncle!",
+    "start": 21.62,
+    "end": 21.84
+  },
+  {
+    "word": "Kal",
+    "start": 23.26,
+    "end": 23.5
+  },
+  {
+    "word": "ka",
+    "start": 23.5,
+    "end": 23.68
+  },
+  {
+    "word": "jawab:",
+    "start": 23.68,
+    "end": 24.04
+  },
+  {
+    "word": "machhli!",
+    "start": 24.4,
+    "end": 24.86
+  },
+  {
+    "word": "Naksha",
+    "start": 26.16,
+    "end": 26.6
+  },
+  {
+    "word": "par",
+    "start": 26.6,
+    "end": 26.84
+  },
+  {
+    "word": "agla",
+    "start": 26.84,
+    "end": 27.16
+  },
+  {
+    "word": "bachcha:",
+    "start": 27.16,
+    "end": 27.56
+  },
+  {
+    "word": "khargosh",
+    "start": 28.2,
+    "end": 28.72
+  },
+  {
+    "word": "ya",
+    "start": 28.72,
+    "end": 29.06
+  },
+  {
+    "word": "gilahri?",
+    "start": 29.06,
+    "end": 29.5
+  },
+  {
+    "word": "Bina",
+    "start": 29.5,
+    "end": 30.28
+  },
+  {
+    "word": "soche",
+    "start": 30.28,
+    "end": 30.6
+  },
+  {
+    "word": "batao!",
+    "start": 30.6,
+    "end": 30.94
+  },
+  {
+    "word": "Jawab",
+    "start": 31.46,
+    "end": 31.88
+  },
+  {
+    "word": "kal!",
+    "start": 31.88,
+    "end": 32.3
+  }
+]

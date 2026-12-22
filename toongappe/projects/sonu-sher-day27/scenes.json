@@ -1,0 +1,316 @@
+{
+  "music": "playful",
+  "keywords": [
+    "haathi",
+    "machhli",
+    "phansi",
+    "tapak",
+    "soond",
+    "phurrr!",
+    "tairkar",
+    "uncle!",
+    "jawab:",
+    "khargosh",
+    "gilahri?",
+    "batao!",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "Gajraj standing in the river, spraying a big jet of water from his trunk.",
+      "title": "Haathi BACHAYEGA machhli?",
+      "highlight": "BACHAYEGA",
+      "titleWord": 1,
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 1,
+          "volume": 0.6
+        },
+        {
+          "name": "pop",
+          "word": 4
+        }
+      ],
+      "hits": [
+        1
+      ],
+      "reuse": "sonu-sher-day7/paani"
+    },
+    {
+      "name": "phansa",
+      "fromWord": 7,
+      "motion": "pan-up",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Sonu and friends at the sunny riverside, looking down at something in a small pool of water.",
+      "title": "Machhli PHANSI!",
+      "highlight": "PHANSI!",
+      "titleWord": 15,
+      "sticker": {
+        "text": "OH NO!",
+        "word": 13,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 7,
+          "volume": 0.5
+        },
+        {
+          "name": "boing",
+          "word": 15
+        }
+      ],
+      "hits": [
+        15
+      ],
+      "reuse": "sonu-sher-day1/whistle"
+    },
+    {
+      "name": "laaya",
+      "fromWord": 17,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu standing knee-deep in the sparkling pool, water splashing from his raised hands.",
+      "title": "Haathon mein PAANI",
+      "highlight": "PAANI",
+      "titleWord": 20,
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 17
+        },
+        {
+          "name": "pop",
+          "word": 21
+        }
+      ],
+      "reuse": "sonu-sher-day11/nikaali"
+    },
+    {
+      "name": "tapak",
+      "fromWord": 23,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Close view of Sonu thinking with a hand at his mouth in the jungle.",
+      "title": "Saara TAPAK gaya!",
+      "highlight": "TAPAK",
+      "titleWord": 24,
+      "sticker": {
+        "text": "TAP TAP!",
+        "word": 24,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 24
+        },
+        {
+          "name": "tick",
+          "word": 25
+        }
+      ],
+      "reuse": "sonu-sher-day3/mirror"
+    },
+    {
+      "name": "soond",
+      "fromWord": 26,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj",
+        "sonu"
+      ],
+      "image": "Gajraj with his trunk raised high, Sonu cheering beside him, bright jungle.",
+      "title": "Gajraj ki SOOND!",
+      "highlight": "SOOND!",
+      "titleWord": 29,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 26,
+          "volume": 0.5
+        },
+        {
+          "name": "trumpet",
+          "word": 29,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day14/naagraj"
+    },
+    {
+      "name": "phurr",
+      "fromWord": 31,
+      "motion": "zoom-out",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "Gajraj spraying a huge jet of sparkling water into the river.",
+      "title": "PHURRRR!",
+      "highlight": "PHURRRR!",
+      "titleWord": 32,
+      "sticker": {
+        "text": "SPLASH!",
+        "word": 32,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 32
+        },
+        {
+          "name": "boom",
+          "word": 32,
+          "volume": 0.5
+        },
+        {
+          "name": "sparkle",
+          "word": 38
+        },
+        {
+          "name": "pop",
+          "word": 40
+        }
+      ],
+      "hits": [
+        32
+      ],
+      "reuse": "sonu-sher-day7/paani"
+    },
+    {
+      "name": "uncle",
+      "fromWord": 42,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "Gajraj smiling with Sonu at the waterfall, happy and proud.",
+      "title": "Lambi NAAK uncle!",
+      "highlight": "NAAK",
+      "titleWord": 47,
+      "sticker": {
+        "text": "HA HA!",
+        "word": 49,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 47
+        },
+        {
+          "name": "pop",
+          "word": 49
+        }
+      ],
+      "hits": [
+        47
+      ],
+      "reuse": "sonu-sher-day4/end"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 50,
+      "motion": "zoom-out",
+      "cast": [
+        "gajraj",
+        "sonu",
+        "cub",
+        "monkeys"
+      ],
+      "image": "A happy jungle parade with Sonu riding Gajraj and many animals cheering.",
+      "title": "Jawab: MACHHLI!",
+      "highlight": "MACHHLI!",
+      "titleWord": 53,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 53,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 53
+        }
+      ],
+      "hits": [
+        53
+      ],
+      "reuse": "sonu-sher-day2/rakshak"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 54,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu and the cub looking at the glowing map in the cloth bag.",
+      "title": "Agla bachcha KAUN?",
+      "highlight": "KAUN?",
+      "titleWord": 57,
+      "sticker": {
+        "text": "KHARGOSH ya GILAHRI?",
+        "word": 58,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 54,
+          "volume": 0.5
+        },
+        {
+          "name": "tick",
+          "word": 58
+        },
+        {
+          "name": "pop",
+          "word": 60
+        }
+      ],
+      "reuse": "sonu-sher-day12/kya-diya"
+    },
+    {
+      "name": "end",
+      "fromWord": 61,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu on a rock at sunset hugging the lion cub.",
+      "end": {
+        "keyword": "KHARGOSH ya GILAHRI?",
+        "lead": "Bina soche batao!",
+        "sub": "Jawab KAL!"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 64
+        }
+      ],
+      "reuse": "sonu-sher-day7/paani"
+    }
+  ]
+}

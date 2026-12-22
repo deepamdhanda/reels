@@ -30,6 +30,7 @@ import * as r_sonu_sher_day23 from "./sonu-sher-day23/Reel";
 import * as r_sonu_sher_day24 from "./sonu-sher-day24/Reel";
 import * as r_sonu_sher_day25 from "./sonu-sher-day25/Reel";
 import * as r_sonu_sher_day26 from "./sonu-sher-day26/Reel";
+import * as r_sonu_sher_day27 from "./sonu-sher-day27/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -80,6 +81,7 @@ export const REELS: ReelEntry[] = [
   { id: "sonu-sher-day24", Component: r_sonu_sher_day24.Reel, durationInFrames: r_sonu_sher_day24.durationInFrames },
   { id: "sonu-sher-day25", Component: r_sonu_sher_day25.Reel, durationInFrames: r_sonu_sher_day25.durationInFrames },
   { id: "sonu-sher-day26", Component: r_sonu_sher_day26.Reel, durationInFrames: r_sonu_sher_day26.durationInFrames },
+  { id: "sonu-sher-day27", Component: r_sonu_sher_day27.Reel, durationInFrames: r_sonu_sher_day27.durationInFrames },
   // <new-reel-entries>
 ];
 
