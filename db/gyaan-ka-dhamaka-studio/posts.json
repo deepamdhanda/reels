@@ -411,6 +411,39 @@
           "at": "2026-12-22T12:45:34.528Z"
         }
       }
+    },
+    {
+      "id": "c32-haath-milana",
+      "title": "5-Second Challenge #32",
+      "caption": "Paanch dost, sab ek doosre se haath milaate hain. Kul kitne handshake? Comment mein guess karo 👇 Jawab kal!\n\nA) 10\nB) 20\nC) 25\n\nSirf 2% log hi iska sahi jawab de paate hain! (challenge 😄)\n\nKal ke sawaal ka jawab: C, dono barabar! 🪙 Sahi sikke ko pichhle toss yaad nahi rehte: har toss 50-50. Sahi bataane waalon, shukriya 🙏\n\nApne sabse smart dost ko bhejo, dekhte hain woh kya bolta hai 😄\nRoz ek 5-Second Challenge. Follow @gyaankadhamaka, miss mat karna!\n\n#gyaankadhamaka #5secondchallenge #trickquestion #paheli #brainteaser #gyaan",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--c32-haath-milana.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--c32-haath-milana.mp4",
+      "madeAt": "2026-12-21T19:35:53.279Z",
+      "date": "2026-12-22",
+      "slot": "21:00",
+      "onTime": true,
+      "postedAt": "2026-12-22T15:30:22.488Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-22T15:30:22.973Z",
+          "permalink": "https://www.instagram.com/reel/DhQYP_JRMrE/",
+          "error": null
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-22T15:31:29.176Z",
+          "permalink": "https://www.youtube.com/shorts/Hq2ILJeMFys",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -493,6 +526,16 @@
       "reelId": "c31-sikka",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-22T15:31:32.204Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51096397443",
+      "kind": "post",
+      "date": "2026-12-22",
+      "slot": "21:00",
+      "reelId": "c32-haath-milana",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -540,5 +583,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-22T15:00:26.179Z"
+  "updatedAt": "2026-12-22T15:31:32.205Z"
 }
