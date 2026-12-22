@@ -518,6 +518,39 @@
           "at": "2026-12-22T06:45:38.600Z"
         }
       }
+    },
+    {
+      "id": "3d1-chakravyuh",
+      "title": "Chakravyuh: Abhimanyu andar kaise phansa",
+      "caption": "Abhimanyu ko chakravyuh mein ghusna aata tha. Nikalna nahi. Phir bhi woh gaya. 💔\n\nMahabharat ka 13va din (Drona Parva). Raasta khula, Abhimanyu andar gaya, aur Jayadrath ne peeche aa rahe Pandavon ko rok diya. Andar, kai maharathi ek saath, ek akele yoddha par.\n\nTum hote toh andar jaate? Haan ya Nahi, comment mein likho 👇\n\nUs dost ko bhejo jo mushkil dekh kar peeche nahi hat-ta.\nMahabharat aur Gita, roz. Follow @VasudevKiGita\n\n#mahabharat #abhimanyu #chakravyuh",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/geeta-reel-studio--3d1-chakravyuh.mp4",
+      "asset": "geeta-reel-studio--3d1-chakravyuh.mp4",
+      "madeAt": "2026-12-22T00:39:23.282Z",
+      "date": "2026-12-22",
+      "slot": "12:30",
+      "onTime": true,
+      "postedAt": "2026-12-22T07:00:35.375Z",
+      "results": [
+        {
+          "account": "instagram:vasudevkigita",
+          "platform": "instagram",
+          "handle": "vasudevkigita",
+          "tries": 1,
+          "at": "2026-12-22T07:00:36.993Z",
+          "permalink": "https://www.instagram.com/reel/DhPd60qsJkO/",
+          "error": null
+        },
+        {
+          "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+          "platform": "youtube",
+          "handle": "vasudekigita",
+          "tries": 1,
+          "at": "2026-12-22T07:01:45.967Z",
+          "permalink": "https://www.youtube.com/shorts/OVrANKBvVXY",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -620,6 +653,16 @@
       "reelId": "q13-pandav-senapati",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-22T07:01:48.807Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50995696665",
+      "kind": "post",
+      "date": "2026-12-22",
+      "slot": "12:30",
+      "reelId": "3d1-chakravyuh",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -669,5 +712,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-22T06:45:38.601Z"
+  "updatedAt": "2026-12-22T07:01:48.808Z"
 }
