@@ -259,8 +259,47 @@
         "costUsd": 0.5523251
       },
       "error": null
+    },
+    {
+      "at": "2026-12-22T11:25:37.280Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51042456745",
+      "kind": "make",
+      "ok": true,
+      "reelId": "c33-dharti-rassi",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1797946200,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.11,
+              "resetsAt": 1797946200,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.7,
+              "resetsAt": 1798117200,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-22T11:21:06.277Z",
+        "minutes": 9.1,
+        "turns": 85,
+        "tokens": 3573116,
+        "outputTokens": 39736,
+        "costUsd": 1.3985954
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-21T19:35:53.336Z",
+  "updatedAt": "2026-12-22T11:25:37.280Z",
   "auto": null
 }
