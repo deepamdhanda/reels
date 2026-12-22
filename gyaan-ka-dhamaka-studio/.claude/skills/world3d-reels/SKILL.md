@@ -16,7 +16,7 @@ The user saw six 3D reels, said "yeah these are the best", and asked for the dai
 3. Write `script.md`, then `voice.txt` (Hindi, Devanagari, which the voice reads) and `captions.txt` (**the same words in Hinglish**, one for one, shown on screen). Same number of words in both. No separate dash or symbol standing alone.
 4. `npm run voice -- <id> --provider elevenlabs`, then `npm run sync -- <id> --lang hi --roman`. It stops and prints the word pairs if the two files do not match.
 5. Write the word numbers down (`node -e 'require("./public/reels/<id>/captions.words.json").forEach((w,i)=>console.log(i,w.word,w.start))'`) and use them for every cut, headline and sound: `a(n)`.
-6. Read **one** full example before building: `src/reels/3d2-gol-dhakkan/Reel.tsx` (one object explained), `3d1-panama` (water, locks, a ship) or `3d3-train-mod` (vehicles, how a mechanism works).
+6. Read **one** full example before building: `src/reels/3d2-gol-dhakkan/Reel.tsx` (one object explained), `3d1-panama` (water, locks, a ship), `3d3-train-mod` (vehicles, how a mechanism works) or `c33-dharti-rassi` (a full daily quiz reel in 3D: countdown, yesterday's answer, closing question).
 7. Build worlds and shots. `npm run typecheck`.
 8. **LOOK:** `node tools/look.mjs <id>` makes `out/<id>.look.jpg`, 24 small pictures in a grid. Open it with Read and go through the list below. Fix, look again. Do at least two rounds. Look closer at one part with `--from 8 --to 12 --n 8 --scale 0.5`.
 9. `npm run check -- <id> --mp4 /nonexistent` and fix everything marked FIX.
@@ -48,7 +48,8 @@ If the 3D picture still looks wrong after four rounds, or WebGL will not start, 
 - Is the subject cut off, hidden behind something, too small, or standing inside another object? Are feet on the ground?
 - Is the camera inside an object, or is half the frame one plain colour?
 - Does each picture match the words spoken at that time?
-- Do the headline, tags and captions stay clear of each other and of faces?
+- Do the headline, tags and captions stay clear of each other and of faces? Look hardest at the first frame: a head or ears touching a two-line headline means the camera must tilt up or move back.
+- Are A/B/C options easy to read on a phone? Give option tags `size: 60` or more, stacked one above the other if they do not fit side by side.
 - Is the 3D true? The picture is a claim too: directions, order, counts and proportions must match the sources in `script.md`. Say in `script.md` what is only an artist's drawing.
 
 ## Rules

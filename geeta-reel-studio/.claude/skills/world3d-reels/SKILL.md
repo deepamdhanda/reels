@@ -50,7 +50,8 @@ If the 3D picture still looks wrong after four rounds, or WebGL will not start, 
 - Is the subject cut off, hidden behind something, too small, or standing inside another object? Are feet on the ground?
 - Is the camera inside an object, or is half the frame one plain colour?
 - Does each picture match the words spoken at that time?
-- Do the headline, tags and captions stay clear of each other and of faces?
+- Do the headline, tags and captions stay clear of each other and of faces? Look hardest at the first frame: a head or ears touching a two-line headline means the camera must tilt up or move back.
+- Are A/B/C options easy to read on a phone? Give option tags `size: 60` or more, stacked one above the other if they do not fit side by side.
 - Is the 3D true? The picture is a claim too: directions, order, counts and proportions must match the sources in `script.md`. Say in `script.md` what is only an artist's drawing.
 
 ## Rules
