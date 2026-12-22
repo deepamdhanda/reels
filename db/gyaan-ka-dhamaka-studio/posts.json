@@ -359,6 +359,39 @@
           "at": "2026-12-22T00:45:32.457Z"
         }
       }
+    },
+    {
+      "id": "c31-sikka",
+      "title": "5-Second Challenge #31",
+      "caption": "Ek sahi sikka, 5 baar lagataar heads aaya. Chhathe toss mein kya aayega? Comment mein guess karo 👇 Jawab kal!\n\nA) Heads\nB) Tails\nC) Dono barabar\n\nSirf 2% log hi iska sahi jawab de paate hain! (challenge 😄)\n\nKal ke sawaal ka jawab: B, 60 minute! 🍪 Pehla biscuit minute 0 pe, doosra 30 pe, teesra 60 pe. Sahi bataane waalon, shukriya 🙏\n\nApne sabse smart dost ko bhejo, dekhte hain woh kya bolta hai 😄\nRoz ek 5-Second Challenge. Follow @gyaankadhamaka, miss mat karna!\n\n#gyaankadhamaka #5secondchallenge #trickquestion #paheli #brainteaser #gyaan",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--c31-sikka.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--c31-sikka.mp4",
+      "madeAt": "2026-12-20T19:37:02.048Z",
+      "date": "2026-12-22",
+      "slot": "08:00",
+      "onTime": true,
+      "postedAt": "2026-12-22T02:31:31.493Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-22T02:31:31.912Z",
+          "permalink": "https://www.instagram.com/reel/DhO_HU2t293/",
+          "error": null
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-22T02:32:32.941Z",
+          "permalink": "https://www.youtube.com/shorts/F6eX8SIREAM",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -431,6 +464,16 @@
       "reelId": "c30-biscuit",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-22T02:32:34.678Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/50954506694",
+      "kind": "post",
+      "date": "2026-12-22",
+      "slot": "08:00",
+      "reelId": "c31-sikka",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -478,5 +521,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-22T02:00:18.552Z"
+  "updatedAt": "2026-12-22T02:32:34.678Z"
 }
