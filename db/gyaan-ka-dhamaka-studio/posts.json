@@ -22,7 +22,7 @@
         "instagram:gyaankadhamaka": {
           "latest": 138,
           "reach": 111,
-          "at": "2026-12-22T02:42:41.261Z",
+          "at": "2026-12-22T03:45:31.057Z",
           "h24": 138,
           "h24At": 21.6
         }
@@ -68,13 +68,13 @@
         "instagram:gyaankadhamaka": {
           "latest": 135,
           "reach": 108,
-          "at": "2026-12-22T02:42:41.697Z",
+          "at": "2026-12-22T03:45:31.356Z",
           "h24": 133,
           "h24At": 22.2
         },
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw": {
           "latest": 249,
-          "at": "2026-12-22T02:42:41.829Z",
+          "at": "2026-12-22T03:45:31.546Z",
           "h24": 127,
           "h24At": 22.2
         }
@@ -116,13 +116,13 @@
         "instagram:gyaankadhamaka": {
           "latest": 131,
           "reach": 102,
-          "at": "2026-12-22T02:42:42.178Z",
+          "at": "2026-12-22T03:45:31.836Z",
           "h24": 110,
           "h24At": 20.7
         },
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw": {
           "latest": 5,
-          "at": "2026-12-22T02:42:42.224Z",
+          "at": "2026-12-22T03:45:31.922Z",
           "h24": 2,
           "h24At": 20.7
         }
@@ -164,13 +164,13 @@
         "instagram:gyaankadhamaka": {
           "latest": 131,
           "reach": 99,
-          "at": "2026-12-22T02:42:42.619Z",
+          "at": "2026-12-22T03:45:32.205Z",
           "h24": 128,
           "h24At": 21.2
         },
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw": {
           "latest": 575,
-          "at": "2026-12-22T02:42:42.662Z",
+          "at": "2026-12-22T03:45:32.301Z",
           "h24": 560,
           "h24At": 21.2
         }
@@ -212,13 +212,13 @@
         "instagram:gyaankadhamaka": {
           "latest": 156,
           "reach": 124,
-          "at": "2026-12-22T02:42:43.060Z",
+          "at": "2026-12-22T03:45:32.602Z",
           "h24": 156,
           "h24At": 21.3
         },
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw": {
           "latest": 99,
-          "at": "2026-12-22T02:42:43.113Z",
+          "at": "2026-12-22T03:45:32.679Z",
           "h24": 92,
           "h24At": 21.3
         }
@@ -260,13 +260,13 @@
         "instagram:gyaankadhamaka": {
           "latest": 134,
           "reach": 107,
-          "at": "2026-12-22T02:42:43.653Z",
+          "at": "2026-12-22T03:45:33.023Z",
           "h24": 134,
           "h24At": 20.8
         },
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw": {
           "latest": 147,
-          "at": "2026-12-22T02:42:43.695Z",
+          "at": "2026-12-22T03:45:33.100Z",
           "h24": 144,
           "h24At": 20.8
         }
@@ -308,11 +308,15 @@
         "instagram:gyaankadhamaka": {
           "latest": 129,
           "reach": 112,
-          "at": "2026-12-22T02:42:44.133Z"
+          "at": "2026-12-22T03:45:33.446Z",
+          "h24": 129,
+          "h24At": 20.7
         },
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw": {
           "latest": 315,
-          "at": "2026-12-22T02:42:44.176Z"
+          "at": "2026-12-22T03:45:33.526Z",
+          "h24": 315,
+          "h24At": 20.7
         }
       }
     },
@@ -352,11 +356,11 @@
         "instagram:gyaankadhamaka": {
           "latest": 3,
           "reach": 1,
-          "at": "2026-12-22T02:42:44.570Z"
+          "at": "2026-12-22T03:45:33.829Z"
         },
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw": {
           "latest": 126,
-          "at": "2026-12-22T02:42:44.619Z"
+          "at": "2026-12-22T03:45:33.925Z"
         }
       }
     },
@@ -394,13 +398,13 @@
       ],
       "views": {
         "instagram:gyaankadhamaka": {
-          "latest": 0,
+          "latest": 1,
           "reach": 0,
-          "at": "2026-12-22T02:42:45.301Z"
+          "at": "2026-12-22T03:45:34.361Z"
         },
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw": {
-          "latest": 0,
-          "at": "2026-12-22T02:42:45.348Z"
+          "latest": 1,
+          "at": "2026-12-22T03:45:34.442Z"
         }
       }
     }
@@ -517,8 +521,8 @@
         "median": 133
       },
       "12:30": {
-        "n": 1,
-        "median": 110
+        "n": 2,
+        "median": 119.5
       },
       "18:00": {
         "n": 1,
@@ -532,5 +536,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-22T03:30:30.286Z"
+  "updatedAt": "2026-12-22T03:45:34.443Z"
 }
