@@ -337,8 +337,51 @@
         "costUsd": 0.9262163000000001
       },
       "error": null
+    },
+    {
+      "at": "2026-12-23T10:07:53.492Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51303291357",
+      "kind": "make",
+      "ok": true,
+      "reelId": "c35-average-speed",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798032600,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.14,
+              "resetsAt": 1798032600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.75,
+              "resetsAt": 1798117200,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-23T10:03:26.492Z",
+        "minutes": 6.1,
+        "turns": 57,
+        "tokens": 2815604,
+        "outputTokens": 28309,
+        "costUsd": 1.06245
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-22T20:06:11.667Z",
-  "auto": null
+  "updatedAt": "2026-12-23T10:07:53.492Z",
+  "auto": {
+    "total": 5,
+    "done": 1,
+    "at": "2026-12-23T10:07:53.492Z"
+  }
 }
