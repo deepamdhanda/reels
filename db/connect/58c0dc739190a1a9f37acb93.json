@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-23T22:35:48.579Z",
+  "ok": true,
+  "handles": [
+    {
+      "key": "instagram:vasudevkigita",
+      "handle": "vasudevkigita",
+      "platform": "instagram",
+      "page": "Vasudev Ki Geeta",
+      "isNew": false
+    },
+    {
+      "key": "facebook:169279089593392",
+      "handle": "Vasudev Ki Geeta",
+      "platform": "facebook",
+      "isNew": true
+    },
+    {
+      "key": "instagram:toongappe",
+      "handle": "toongappe",
+      "platform": "instagram",
+      "page": "DRD Dogs",
+      "isNew": false
+    },
+    {
+      "key": "facebook:109646645373508",
+      "handle": "DRD Dogs",
+      "platform": "facebook",
+      "isNew": true
+    },
+    {
+      "key": "instagram:scalexdeep",
+      "handle": "scalexdeep",
+      "platform": "instagram",
+      "page": "Deepam Dhanda",
+      "isNew": false
+    },
+    {
+      "key": "facebook:101579575385620",
+      "handle": "Deepam Dhanda",
+      "platform": "facebook",
+      "isNew": true
+    },
+    {
+      "key": "instagram:gyaankadhamaka",
+      "handle": "gyaankadhamaka",
+      "platform": "instagram",
+      "page": "MercedoMart",
+      "isNew": false
+    },
+    {
+      "key": "facebook:111970723791879",
+      "handle": "MercedoMart",
+      "platform": "facebook",
+      "isNew": true
+    }
+  ],
+  "assigned": [
+    {
+      "folder": "geeta-reel-studio",
+      "handle": "Vasudev Ki Geeta",
+      "platform": "facebook"
+    },
+    {
+      "folder": "toongappe",
+      "handle": "DRD Dogs",
+      "platform": "facebook"
+    },
+    {
+      "folder": "scalexdeep-studio",
+      "handle": "Deepam Dhanda",
+      "platform": "facebook"
+    },
+    {
+      "folder": "gyaan-ka-dhamaka-studio",
+      "handle": "MercedoMart",
+      "platform": "facebook"
+    }
+  ],
+  "facebook": true
+}

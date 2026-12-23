@@ -2,18 +2,22 @@
   "defaults": {
     "toongappe": [
       "instagram:toongappe",
-      "youtube:UC_dY0BvSmt7chk1UNJbIpBQ"
+      "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
+      "facebook:109646645373508"
     ],
     "geeta-reel-studio": [
       "instagram:vasudevkigita",
-      "youtube:UC95U_mv1DdhhzgBW4JN5k2Q"
+      "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+      "facebook:169279089593392"
     ],
     "gyaan-ka-dhamaka-studio": [
       "instagram:gyaankadhamaka",
-      "youtube:UCJfY7c0BhUgD0_Odjtsu_iw"
+      "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+      "facebook:111970723791879"
     ],
     "scalexdeep-studio": [
-      "instagram:scalexdeep"
+      "instagram:scalexdeep",
+      "facebook:101579575385620"
     ]
   },
   "hiddenAccounts": [],
