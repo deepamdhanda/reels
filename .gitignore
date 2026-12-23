@@ -11,6 +11,7 @@
 !/gyaan-ka-dhamaka-studio/
 !/toongappe/
 !/scalexdeep-studio/
+!/antariksh3d-studio/
 
 # Never: keys, tokens, local data, build output, big caches
 .env
