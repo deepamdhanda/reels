@@ -1,0 +1,52 @@
+name: New page
+run-name: "New page · ${{ inputs.name }}"
+# "➕ New page" on the dashboard: a new studio folder with its own plan, look and voice, ready to make reels.
+on:
+  workflow_dispatch:
+    inputs:
+      name: { description: "Page name", type: string, required: true }
+      handle: { description: "Instagram handle (without @)", type: string, required: false }
+      about: { description: "What the page is about", type: string, required: true }
+      style: { description: "3d, quiz or flat", type: string, default: "3d" }
+      voice: { description: "ElevenLabs voice id (empty: the default)", type: string, required: false }
+      voiceName: { description: "Voice name", type: string, required: false }
+      first: { description: "Make the first reel straight after", type: boolean, default: false }
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: new-page
+  cancel-in-progress: false
+jobs:
+  create:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code >/dev/null
+      - name: Create the page
+        id: create
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          NAME: ${{ inputs.name }}
+          HANDLE: ${{ inputs.handle }}
+          ABOUT: ${{ inputs.about }}
+          STYLE: ${{ inputs.style }}
+          VOICE_ID: ${{ inputs.voice }}
+          VOICE_NAME: ${{ inputs.voiceName }}
+        run: node cloud/new-page.mjs
+      - name: Save the page
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          FOLDER: ${{ steps.create.outputs.folder }}
+        run: bash cloud/save.sh "New page $FOLDER" .gitignore cloud/config.json "$FOLDER" "db/$FOLDER"
+      - name: Make the first reel
+        if: inputs.first
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FOLDER: ${{ steps.create.outputs.folder }}
+          REF: ${{ github.ref_name }}
+        run: gh workflow run make.yml -R "$GITHUB_REPOSITORY" --ref "$REF" -f page="$FOLDER"

@@ -7,8 +7,7 @@ on:
     inputs:
       page:
         description: "Post a page's next reel right now (counts as today's post)"
-        type: choice
-        options: [scheduled, geeta-reel-studio, gyaan-ka-dhamaka-studio, toongappe, scalexdeep-studio]
+        type: string
         default: scheduled
       reel:
         description: "Optional: a specific reel id to post (with page)"

@@ -2,7 +2,7 @@ name: Dashboard
 # Rebuilds the dashboard's data (db/state.json) after every make/post/stats run, and re-reads analytics every 3 hours.
 on:
   workflow_run:
-    workflows: ["Make reels", "Post reels", "Stats", "Chat", "Connect account"]
+    workflows: ["Make reels", "Post reels", "Stats", "Chat", "Connect account", "New page"]
     types: [completed]
   push:
     branches: [main]
@@ -35,7 +35,7 @@ jobs:
           node-version: 20
       - name: Start the hub (data only)
         run: |
-          mkdir -p geeta-reel-studio/out gyaan-ka-dhamaka-studio/out toongappe/out scalexdeep-studio/out
+          jq -r '.pages | keys[]' cloud/config.json | while read -r p; do mkdir -p "$p/projects" "$p/out"; done
           node --input-type=module -e 'import { loadAccounts } from "./cloud/lib.mjs"; loadAccounts();'
           nohup node reels-hub/server.mjs > "$RUNNER_TEMP/hub.log" 2>&1 &
           for i in $(seq 1 30); do curl -sf http://127.0.0.1:4545/api/state > /dev/null && break; sleep 1; done

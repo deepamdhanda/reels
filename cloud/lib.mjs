@@ -11,6 +11,8 @@ export const config = JSON.parse(fs.readFileSync(path.join(ROOT, "cloud", "confi
 const hubSettings = () => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "reels-hub", "data", "settings.json"), "utf8")); } catch { return {}; } };
 export const pageAccounts = (folder) => hubSettings().defaults?.[folder] || [];
 export const isMadeForKids = (key) => !!hubSettings().madeForKids?.[key];
+// The GitHub Secret with a page's voice key. Pages made with "➕ New page" share one, so they need no new secret.
+export const secretOf = (folder) => ({ "geeta-reel-studio": "ENV_GEETA", "gyaan-ka-dhamaka-studio": "ENV_GYAAN", toongappe: "ENV_TOONGAPPE", "scalexdeep-studio": "ENV_SCALEX" })[folder] || config.pages[folder]?.secret || "ENV_GYAAN";
 export const studioDir = (folder) => {
   if (!config.pages[folder]) throw new Error(`Unknown page folder: ${folder}`);
   return path.join(ROOT, folder);
@@ -95,7 +97,9 @@ export const loadAccounts = () => {
 export const writeStudioEnv = (folder) => {
   const raw = process.env.STUDIO_ENV || "";
   if (!raw.trim()) throw new Error(`The ENV secret for ${folder} is missing.`);
-  const lines = raw.split(/\r?\n/).filter((l) => !/^\s*(BROWSER_EXECUTABLE|HF_HOME|HF_HUB_OFFLINE)\s*=/.test(l));
+  const lines = raw.split(/\r?\n/).filter((l) => !/^\s*(BROWSER_EXECUTABLE|HF_HOME|HF_HUB_OFFLINE)\s*=/.test(l))
+    // A page that shares another page's secret gets its voice key only, never that page's Instagram login.
+    .filter((l) => !config.pages[folder].secret || !/^\s*INSTAGRAM_/.test(l));
   // A voice picked in the app (db/<folder>/voice.json) wins over the secret's ELEVENLABS_VOICE_ID.
   try {
     const v = JSON.parse(fs.readFileSync(path.join(ROOT, "db", folder, "voice.json"), "utf8")).voiceId;

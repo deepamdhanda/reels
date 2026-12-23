@@ -5,8 +5,7 @@ on:
     inputs:
       page:
         description: "Which page"
-        type: choice
-        options: [all, geeta-reel-studio, gyaan-ka-dhamaka-studio, toongappe, scalexdeep-studio]
+        type: string
         default: all
       idea:
         description: "Optional idea for the reel (leave empty to let Claude pick)"
@@ -37,14 +36,17 @@ jobs:
     outputs:
       list: ${{ steps.pick.outputs.list }}
     steps:
+      - uses: actions/checkout@v4
       - id: pick
+        env:
+          WANT: ${{ inputs.page || 'all' }}
         run: |
-          all='[{"page":"geeta-reel-studio","secret":"ENV_GEETA"},{"page":"gyaan-ka-dhamaka-studio","secret":"ENV_GYAAN"},{"page":"toongappe","secret":"ENV_TOONGAPPE"},{"page":"scalexdeep-studio","secret":"ENV_SCALEX"}]'
-          want="${{ inputs.page || 'all' }}"
-          echo "list=$(echo "$all" | jq -c --arg w "$want" 'map(select($w == "all" or .page == $w))')" >> "$GITHUB_OUTPUT"
+          list=$(node cloud/pages.mjs "$WANT")
+          echo "list=$list" >> "$GITHUB_OUTPUT"
 
   make:
     needs: pages
+    if: needs.pages.outputs.list != '[]'
     name: ${{ matrix.page }}
     runs-on: ubuntu-24.04
     timeout-minutes: 200

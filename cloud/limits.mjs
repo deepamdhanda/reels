@@ -4,7 +4,7 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
-import { config, loadDb, loadMake, ROOT } from "./lib.mjs";
+import { config, loadDb, loadMake, ROOT, secretOf } from "./lib.mjs";
 
 const STATE = path.join(ROOT, "db", "state.json");
 const state = JSON.parse(fs.readFileSync(STATE, "utf8"));
@@ -96,7 +96,7 @@ const youtubeQuota = Object.values(projects).map((p) => ({ accounts: p.accounts,
 // ---------- ElevenLabs (voice characters per studio key) ----------
 const eleven = [];
 const seen = new Set();
-for (const [folder, secret] of [["geeta-reel-studio", "ENV_GEETA"], ["gyaan-ka-dhamaka-studio", "ENV_GYAAN"], ["toongappe", "ENV_TOONGAPPE"], ["scalexdeep-studio", "ENV_SCALEX"]]) {
+for (const [folder, secret] of Object.keys(config.pages).map((p) => [p, secretOf(p)])) {
   const key = (process.env[secret] || "").match(/^ELEVENLABS_API_KEY=(.*)$/m)?.[1]?.trim().replace(/^["']|["']$/g, "");
   if (!key) continue;
   const id = crypto.createHash("sha1").update(key).digest("hex");
@@ -115,7 +115,7 @@ for (const [folder, secret] of [["geeta-reel-studio", "ENV_GEETA"], ["gyaan-ka-d
 }
 // The voice each page uses: db/<folder>/voice.json if set (from the app), otherwise its ENV secret.
 state.pageVoices = {};
-for (const [folder, secret] of [["geeta-reel-studio", "ENV_GEETA"], ["gyaan-ka-dhamaka-studio", "ENV_GYAAN"], ["toongappe", "ENV_TOONGAPPE"], ["scalexdeep-studio", "ENV_SCALEX"]]) {
+for (const [folder, secret] of Object.keys(config.pages).map((p) => [p, secretOf(p)])) {
   let id = (process.env[secret] || "").match(/^ELEVENLABS_VOICE_ID=(.*)$/m)?.[1]?.trim().replace(/^["']|["']$/g, "") || null;
   try { id = JSON.parse(fs.readFileSync(path.join(ROOT, "db", folder, "voice.json"), "utf8")).voiceId || id; } catch {}
   state.pageVoices[folder] = id;
