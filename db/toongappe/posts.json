@@ -532,8 +532,8 @@
           "account": "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
           "platform": "youtube",
           "handle": "toon_gappe",
-          "tries": 1,
-          "at": "2026-12-23T12:33:16.611Z",
+          "tries": 2,
+          "at": "2026-12-23T13:00:32.249Z",
           "error": "Google said: Token has been expired or revoked."
         }
       ],
@@ -656,6 +656,16 @@
       "reelId": "sonu-sher-day28",
       "ok": false,
       "error": "toon_gappe: Google said: Token has been expired or revoked."
+    },
+    {
+      "at": "2026-12-23T13:00:32.418Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51338335417",
+      "kind": "post",
+      "date": "2026-12-23",
+      "slot": "18:00",
+      "reelId": "sonu-sher-day28",
+      "ok": false,
+      "error": "toon_gappe: Google said: Token has been expired or revoked."
     }
   ],
   "timing": {
@@ -707,5 +717,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-23T12:45:48.569Z"
+  "updatedAt": "2026-12-23T13:00:32.418Z"
 }
