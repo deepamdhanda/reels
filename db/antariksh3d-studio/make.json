@@ -1,0 +1,48 @@
+{
+  "runs": [
+    {
+      "at": "2026-12-23T23:17:03.205Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51459568214",
+      "kind": "make",
+      "ok": true,
+      "reelId": "a1-chaand-gap",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed_warning",
+          "resetsAt": 1798117200,
+          "rateLimitType": "seven_day",
+          "utilization": 0.86,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "surpassedThreshold": 0.75,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.61,
+              "resetsAt": 1798072200,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.86,
+              "resetsAt": 1798117200,
+              "status": "allowed_warning",
+              "surpassedThreshold": 0.75
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-23T23:12:54.503Z",
+        "minutes": 7.4,
+        "turns": 38,
+        "tokens": 1640215,
+        "outputTokens": 25528,
+        "costUsd": 0.8239253999999999
+      },
+      "error": null
+    }
+  ],
+  "auto": null,
+  "updatedAt": "2026-12-23T23:17:03.206Z"
+}
