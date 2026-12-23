@@ -1,0 +1,326 @@
+{
+  "music": "playful",
+  "keywords": [
+    "soond",
+    "saanp!",
+    "Chhotu",
+    "nahi.",
+    "mitti",
+    "phurrr",
+    "keechad!",
+    "Gajraj",
+    "baarish?"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj",
+        "cub"
+      ],
+      "image": "An elephant head stuck low in the jungle ground with the lion on top.",
+      "title": "Kiski SOOND?",
+      "highlight": "SOOND?",
+      "titleWord": 0,
+      "sticker": {
+        "text": "👀 🟤",
+        "word": 3,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0,
+          "volume": 0.5
+        },
+        {
+          "name": "tick",
+          "word": 5
+        }
+      ],
+      "reuse": "sonu-sher-day16/hook"
+    },
+    {
+      "name": "saanp",
+      "fromWord": 7,
+      "motion": "zoom-in",
+      "cast": [
+        "naagraj"
+      ],
+      "image": "A big snake staring close up in the night jungle.",
+      "title": "Golu: SAANP?!",
+      "highlight": "SAANP?!",
+      "titleWord": 9,
+      "sticker": {
+        "text": "🐍 ??",
+        "word": 9,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 9,
+          "volume": 0.5
+        }
+      ],
+      "hits": [
+        9
+      ],
+      "reuse": "sonu-sher-day7/jawab"
+    },
+    {
+      "name": "chhotu",
+      "fromWord": 10,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "gajraj"
+      ],
+      "image": "Sonu riding the elephant under the moon.",
+      "title": "Ye toh CHHOTU!",
+      "highlight": "CHHOTU!",
+      "titleWord": 13,
+      "sticker": {
+        "text": "🐘 ARRE!",
+        "word": 14,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 13,
+          "volume": 0.5
+        }
+      ],
+      "hits": [
+        13
+      ],
+      "reuse": "sonu-sher-day3/end"
+    },
+    {
+      "name": "kheencho",
+      "fromWord": 16,
+      "motion": "pan-left",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu leaping into action.",
+      "title": "ZOR lagao!",
+      "highlight": "ZOR",
+      "titleWord": 16,
+      "sticker": {
+        "text": "💪 HEAVE!",
+        "word": 22,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 16,
+          "volume": 0.5
+        },
+        {
+          "name": "boing",
+          "word": 22
+        }
+      ],
+      "hits": [
+        19
+      ],
+      "reuse": "sonu-sher-day1/sonu"
+    },
+    {
+      "name": "hila",
+      "fromWord": 23,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Sonu, the lions and the elephant standing still in the tunnel.",
+      "title": "Hila tak NAHI!",
+      "highlight": "NAHI!",
+      "titleWord": 23,
+      "sticker": {
+        "text": "😮‍💨",
+        "word": 26,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "clang",
+          "word": 26,
+          "volume": 0.4
+        }
+      ],
+      "reuse": "sonu-sher-day10/roshni"
+    },
+    {
+      "name": "dhyaan",
+      "fromWord": 27,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu smiling with a magnifying glass.",
+      "title": "Phansa hi NAHI!",
+      "highlight": "NAHI!",
+      "titleWord": 28,
+      "sticker": {
+        "text": "🔍 AHA!",
+        "word": 30,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 30
+        }
+      ],
+      "hits": [
+        30
+      ],
+      "reuse": "sonu-sher-day3/mirror"
+    },
+    {
+      "name": "snaan",
+      "fromWord": 31,
+      "motion": "pan-down",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "The elephant lying down relaxing with Sonu and the cub on top.",
+      "title": "Mitti SNAAN!",
+      "highlight": "SNAAN!",
+      "titleWord": 33,
+      "sticker": {
+        "text": "🛁 AAHA!",
+        "word": 35,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "word": 35
+        }
+      ],
+      "reuse": "sonu-sher-day4/end"
+    },
+    {
+      "name": "phurr",
+      "fromWord": 38,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "The elephant stomping with its trunk raised.",
+      "title": "PHURRR!",
+      "highlight": "PHURRR!",
+      "titleWord": 40,
+      "sticker": {
+        "text": "💦 🟤🟤",
+        "word": 40,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 40,
+          "volume": 0.6
+        },
+        {
+          "name": "boom",
+          "word": 43,
+          "volume": 0.5
+        }
+      ],
+      "hits": [
+        40,
+        43
+      ],
+      "reuse": "sonu-sher-day3/gajraj-stone"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 45,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni"
+      ],
+      "image": "Sonu cheering while the lioness hugs the cub.",
+      "title": "Jawab: CHHOTU!",
+      "highlight": "CHHOTU!",
+      "titleWord": 48,
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 48
+        }
+      ],
+      "hits": [
+        48
+      ],
+      "reuse": "sonu-sher-day16/milaaya"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 49,
+      "motion": "pan-up",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "The whole team muddy beside the waterfall.",
+      "title": "Kaun NAHLAYEGA?",
+      "highlight": "NAHLAYEGA?",
+      "titleWord": 50,
+      "sticker": {
+        "text": "🐘 ya 🌧️",
+        "word": 54,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 49,
+          "volume": 0.4
+        },
+        {
+          "name": "tick",
+          "word": 55
+        }
+      ],
+      "reuse": "sonu-sher-day10/end"
+    },
+    {
+      "name": "end",
+      "fromWord": 56,
+      "motion": "zoom-out",
+      "cast": [
+        "gajraj",
+        "cub"
+      ],
+      "image": "An elephant head stuck low in the jungle ground with the lion on top.",
+      "end": {
+        "keyword": "GAJRAJ ya BAARISH?",
+        "lead": "Sabko kaun nahlayega?",
+        "sub": "Nahane se bhaagne wale dost ko bhejo!"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 59
+        }
+      ],
+      "reuse": "sonu-sher-day16/hook"
+    }
+  ]
+}
