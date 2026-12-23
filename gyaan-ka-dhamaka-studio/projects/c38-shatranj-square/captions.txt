@@ -1,0 +1,10 @@
+Shatranj ke board par kitne square hain?
+64? Sirf 2 percent sahi batate hain!
+Jawab hai do sau chaar!
+Chhote khaane 64 hain.
+Par 2 by 2 waale bhi square hain, 49.
+3 by 3 waale, 36.
+Phir 25, 16, 9, 4, aur ek poora board.
+Sabko jodo, do sau chaar!
+Pichhla jawab: 20 baar.
+Ab tum: 4 by 4 board mein kitne?

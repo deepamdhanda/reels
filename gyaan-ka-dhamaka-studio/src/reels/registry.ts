@@ -44,6 +44,7 @@ import * as r_c34_badi_pizza from "./c34-badi-pizza/Reel";
 import * as r_c35_average_speed from "./c35-average-speed/Reel";
 import * as r_c36_teen_cut_cake from "./c36-teen-cut-cake/Reel";
 import * as r_c37_ghoomta_sikka from "./c37-ghoomta-sikka/Reel";
+import * as r_c38_shatranj_square from "./c38-shatranj-square/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -96,6 +97,7 @@ export const REELS: ReelEntry[] = [
   { id: "c35-average-speed", Component: r_c35_average_speed.Reel, durationInFrames: r_c35_average_speed.durationInFrames },
   { id: "c36-teen-cut-cake", Component: r_c36_teen_cut_cake.Reel, durationInFrames: r_c36_teen_cut_cake.durationInFrames },
   { id: "c37-ghoomta-sikka", Component: r_c37_ghoomta_sikka.Reel, durationInFrames: r_c37_ghoomta_sikka.durationInFrames },
+  { id: "c38-shatranj-square", Component: r_c38_shatranj_square.Reel, durationInFrames: r_c38_shatranj_square.durationInFrames },
   // <new-reel-entries>
 ];
 
