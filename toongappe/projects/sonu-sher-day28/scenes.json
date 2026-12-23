@@ -1,0 +1,307 @@
+{
+  "music": "adventure",
+  "keywords": [
+    "laal",
+    "aankhen",
+    "hili!",
+    "raakshas!",
+    "khargosh,",
+    "phansa!",
+    "soond",
+    "phudak!",
+    "baahar!",
+    "sher",
+    "jawab:",
+    "khargosh!",
+    "gilahri",
+    "magarmachh?",
+    "kal!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu looking at two glowing red eyes in a dark jungle bush.",
+      "title": "Ye LAAL aankhen kiski?",
+      "highlight": "LAAL",
+      "titleWord": 0,
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 0,
+          "volume": 0.5
+        },
+        {
+          "name": "pop",
+          "word": 3
+        }
+      ],
+      "hits": [
+        3
+      ],
+      "reuse": "sonu-sher-day13/pinjra"
+    },
+    {
+      "name": "saamne",
+      "fromWord": 7,
+      "motion": "pan-right",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu leaping through the jungle at sunset.",
+      "title": "Jhaadi HILI!",
+      "highlight": "HILI!",
+      "titleWord": 10,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 7,
+          "volume": 0.5
+        },
+        {
+          "name": "boing",
+          "word": 11
+        }
+      ],
+      "hits": [
+        11
+      ],
+      "reuse": "sonu-sher-day1/sonu"
+    },
+    {
+      "name": "raakshas",
+      "fromWord": 12,
+      "motion": "zoom-in",
+      "cast": [
+        "cub"
+      ],
+      "image": "The tiny cub startled by a swirl of smoke with two eyes.",
+      "title": "Sher bola: RAAKSHAS!",
+      "highlight": "RAAKSHAS!",
+      "titleWord": 14,
+      "sticker": {
+        "text": "BACHAO!",
+        "word": 15,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 12,
+          "volume": 0.5
+        },
+        {
+          "name": "roar",
+          "word": 15,
+          "volume": 0.4
+        }
+      ],
+      "hits": [
+        15
+      ],
+      "reuse": "sonu-sher-day5/aandhi"
+    },
+    {
+      "name": "khargosh",
+      "fromWord": 16,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu surprised with a hand at his mouth in the jungle.",
+      "title": "Nanha KHARGOSH!",
+      "highlight": "KHARGOSH!",
+      "titleWord": 22,
+      "sticker": {
+        "text": "🐰 PHANSA!",
+        "word": 23,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 18,
+          "volume": 0.5
+        },
+        {
+          "name": "sparkle",
+          "word": 23
+        },
+        {
+          "name": "tick",
+          "word": 26
+        }
+      ],
+      "hits": [
+        26
+      ],
+      "reuse": "sonu-sher-day14/abc"
+    },
+    {
+      "name": "soond",
+      "fromWord": 27,
+      "motion": "pan-up",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "Gajraj raising his trunk high with a burst of leaves.",
+      "title": "Gajraj ki SOOND!",
+      "highlight": "SOOND!",
+      "titleWord": 29,
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 27,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day3/gajraj-stone"
+    },
+    {
+      "name": "baahar",
+      "fromWord": 34,
+      "motion": "zoom-out",
+      "cast": [
+        "gajraj",
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu and friends riding Gajraj happily.",
+      "title": "Khargosh BAAHAR!",
+      "highlight": "BAAHAR!",
+      "titleWord": 36,
+      "sticker": {
+        "text": "PHUDAK!",
+        "word": 34,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 34
+        },
+        {
+          "name": "ding",
+          "word": 36
+        }
+      ],
+      "hits": [
+        34
+      ],
+      "reuse": "sonu-sher-day14/end"
+    },
+    {
+      "name": "darr",
+      "fromWord": 37,
+      "motion": "zoom-in",
+      "cast": [
+        "cub",
+        "gajraj"
+      ],
+      "image": "The lion cub roaring proudly on top of Gajraj's head.",
+      "title": "Darr SHER se tha!",
+      "highlight": "SHER",
+      "titleWord": 45,
+      "sticker": {
+        "text": "HAHA!",
+        "word": 46,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 37
+        },
+        {
+          "name": "roar",
+          "word": 46,
+          "volume": 0.4
+        }
+      ],
+      "hits": [
+        46
+      ],
+      "reuse": "sonu-sher-day16/hook"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 48,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni"
+      ],
+      "image": "Sonu cheering while the lioness cuddles the happy cub.",
+      "title": "Jawab: KHARGOSH!",
+      "highlight": "KHARGOSH!",
+      "titleWord": 50,
+      "sticker": {
+        "text": "SHABAASH!",
+        "word": 51,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 51
+        }
+      ],
+      "hits": [
+        51
+      ],
+      "reuse": "sonu-sher-day16/milaaya"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 52,
+      "motion": "pan-right",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Sonu and the cub riding Gajraj along a jungle path, pointing ahead.",
+      "title": "Agla bachcha KAUN?",
+      "highlight": "KAUN?",
+      "titleWord": 54,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 52,
+          "volume": 0.5
+        },
+        {
+          "name": "tick",
+          "word": 56
+        }
+      ],
+      "reuse": "sonu-sher-day5/pahaad"
+    },
+    {
+      "name": "end",
+      "fromWord": 58,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu looking at two glowing red eyes in a dark jungle bush.",
+      "end": {
+        "keyword": "GILAHRI ya MAGARMACHH?",
+        "lead": "Agla bachcha kaun?",
+        "sub": "Jawab KAL!"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 59
+        }
+      ],
+      "reuse": "sonu-sher-day13/pinjra"
+    }
+  ]
+}
