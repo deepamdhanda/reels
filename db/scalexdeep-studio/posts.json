@@ -27,7 +27,7 @@
         "instagram:scalexdeep": {
           "latest": 133,
           "reach": 112,
-          "at": "2026-12-23T12:45:49.209Z",
+          "at": "2026-12-23T15:45:55.749Z",
           "h24": 131,
           "h24At": 22.4
         }
@@ -60,7 +60,7 @@
         "instagram:scalexdeep": {
           "latest": 175,
           "reach": 165,
-          "at": "2026-12-23T12:45:49.588Z",
+          "at": "2026-12-23T15:45:56.146Z",
           "h24": 174,
           "h24At": 20.8
         }
@@ -93,7 +93,7 @@
         "instagram:scalexdeep": {
           "latest": 24,
           "reach": 13,
-          "at": "2026-12-23T12:45:50.017Z",
+          "at": "2026-12-23T15:45:56.601Z",
           "h24": 24,
           "h24At": 20.3
         }
@@ -126,7 +126,7 @@
         "instagram:scalexdeep": {
           "latest": 59,
           "reach": 51,
-          "at": "2026-12-23T12:45:50.391Z",
+          "at": "2026-12-23T15:45:57.041Z",
           "h24": 56,
           "h24At": 21.3
         }
@@ -151,10 +151,17 @@
           "tries": 1,
           "at": "2026-12-23T13:00:32.707Z",
           "permalink": "https://www.instagram.com/reel/DhSr5RmBU5o/",
-          "error": null
+          "error": null,
+          "mediaId": "17988933704898211"
         }
       ],
-      "views": {}
+      "views": {
+        "instagram:scalexdeep": {
+          "latest": 9,
+          "reach": 7,
+          "at": "2026-12-23T15:45:58.224Z"
+        }
+      }
     }
   ],
   "runs": [
@@ -254,5 +261,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-23T15:31:38.838Z"
+  "updatedAt": "2026-12-23T15:45:58.224Z"
 }
