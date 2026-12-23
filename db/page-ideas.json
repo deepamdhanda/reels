@@ -1,0 +1,133 @@
+{
+ "at": "2026-12-23T22:19:50.507Z",
+ "reelsRead": 97,
+ "ideas": [
+  {
+   "id": "kile-ka-raaz",
+   "name": "Kile Ka Raaz",
+   "topic": "How India's old forts, stepwells and temples were built and defended, shown in 3D",
+   "why": "Your 3D Chakravyuh and army-size reels led the Geeta page, and Panama did well for its page. This brings that style to real history fans. These are new reels and a small sample.",
+   "because": [
+    {
+     "folder": "geeta-reel-studio",
+     "reelId": "3d1-chakravyuh"
+    },
+    {
+     "folder": "geeta-reel-studio",
+     "reelId": "3d3-akshauhini"
+    },
+    {
+     "folder": "gyaan-ka-dhamaka-studio",
+     "reelId": "3d1-panama"
+    }
+   ],
+   "demand": "Odd Compass, an animated Indian history channel, has a large YouTube following. It makes long videos, so it shows interest in the topic, not proof for short ones.",
+   "source": "https://homegrown.co.in/amp/story/homegrown-creators/odd-compass-captivating-animated-shorts-bring-indian-history-to-life-in-vivid-detail",
+   "format": "3D cutaway of one structure, one puzzle as the hook, Hindi voice, big labels",
+   "firstReels": [
+    "Kile ke darwaze par nukeele keel kyun lagte the?",
+    "Rani ki Vav: zameen ke andar ulta mandir",
+    "Golconda: neeche taali bajao, upar sunai de. Kaise?"
+   ],
+   "risk": "Each fact needs checking, as legends often pass as history. Good 3D for a new building every day takes work, so reuse parts.",
+   "confidence": "medium"
+  },
+  {
+   "id": "scam-se-bacho",
+   "name": "Scam Se Bacho",
+   "topic": "Made-up phone and UPI scam scenes that teach people to spot the trick",
+   "why": "A new audience: every phone user and their family. The quiz style that worked on your Geeta page fits well: show a message, ask 'asli ya nakli?', then reveal the clue.",
+   "because": [
+    {
+     "folder": "geeta-reel-studio",
+     "reelId": "q14-chidiya-ka-nishana"
+    },
+    {
+     "folder": "geeta-reel-studio",
+     "reelId": "q13-pandav-senapati"
+    }
+   ],
+   "demand": "Inc42 reports, from a Lok Sabha reply this week, that UPI fraud cases and money lost rose over the same period last year.",
+   "source": "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27/",
+   "format": "Fake phone screen, chat bubbles, 5-second guess timer, then red flags circled",
+   "firstReels": [
+    "'Aapka parcel pakda gaya hai' call: asli ya nakli?",
+    "Paise paane ke liye PIN daalna padta hai?",
+    "Galti se paise bheje, wapas karo: jaal kahan hai?"
+   ],
+   "risk": "People may watch but not follow a safety page. Never copy real bank or app logos, and check every safety tip against official advice.",
+   "confidence": "medium"
+  },
+  {
+   "id": "antariksh-3d",
+   "name": "Antariksh 3D",
+   "topic": "Space sizes, distances and 'what if' questions in Hindi, shown in 3D",
+   "why": "Your best reel on Gyaan Ka Dhamaka was a 3D 'why' explainer. Space suits code-made 3D very well and can have its own fans. That result is one reel, so test before going all in.",
+   "because": [
+    {
+     "folder": "gyaan-ka-dhamaka-studio",
+     "reelId": "3d2-gol-dhakkan"
+    }
+   ],
+   "demand": "Hindi space channels already have big audiences. Antariksh TV is one example on vidIQ, though that data is from 2025.",
+   "source": "https://vidiq.com/youtube-stats/channel/UCZ1OsbnPa1RX6rl9NWlRTOg",
+   "format": "3D planets to scale, a 'what if' hook, one surprise at the end",
+   "firstReels": [
+    "Agar Chand aadhi doori par hota toh?",
+    "Suraj ke andar kitni Prithvi aa sakti hain?",
+    "Jupiter par khade ho sakte ho? Neeche kya hai?"
+   ],
+   "risk": "Crowded topic with strong channels. It may also pull the same viewers as Gyaan Ka Dhamaka.",
+   "confidence": "medium"
+  },
+  {
+   "id": "roz-english-bolo",
+   "name": "Roz English Bolo",
+   "topic": "Daily spoken English for Hindi speakers, taught as quick quizzes",
+   "why": "Learners have a clear reason to follow and return daily. Your guess-the-answer format fits it. Your weekly filming can add a real face, which may build trust.",
+   "because": [
+    {
+     "folder": "gyaan-ka-dhamaka-studio",
+     "reelId": "c23-behen-umar"
+    },
+    {
+     "folder": "geeta-reel-studio",
+     "reelId": "q11-sabse-bade-pandav"
+    }
+   ],
+   "demand": "English With Kritika, who teaches Hindi-speaking learners, has over a million Instagram followers. CreatorDB shows recent growth as flat.",
+   "source": "https://creatordb.app/creatorstats/englishwithkritika/",
+   "format": "Hindi line on screen, timer, correct English, then a common mistake",
+   "firstReels": [
+    "'Mera dimaag mat khao' English mein kaise bolein?",
+    "'Myself Rahul' galat kyun hai?",
+    "Office mein chhutti maangne ki 3 lines"
+   ],
+   "risk": "Very crowded, with well-known teachers. An AI voice must say English clearly, or learners will leave.",
+   "confidence": "low"
+  },
+  {
+   "id": "excel-ka-jugaad",
+   "name": "Excel Ka Jugaad",
+   "topic": "One Excel or computer trick a day in Hinglish, for students and office workers",
+   "why": "It reaches job seekers and office staff, a group your pages don't target. Screen animations are easy to make in Remotion. Your Scale with Deep tips are still early, so they don't prove this either way.",
+   "because": [
+    {
+     "folder": "scalexdeep-studio",
+     "reelId": "d1-rto-30"
+    }
+   ],
+   "demand": "vidIQ lists an India-based Hindi Excel tips channel with a very large following. The data is from late 2024.",
+   "source": "https://vidiq.com/youtube-stats/channel/UCrHDY6lrJ8NXCKxFppomr3A",
+   "format": "Animated spreadsheet, slow way vs fast way, keys shown big",
+   "firstReels": [
+    "1000 naam alag karo, bina formula ke",
+    "Ctrl+E: Excel khud samajh jaata hai",
+    "VLOOKUP chhodo, XLOOKUP seekho"
+   ],
+   "risk": "Many Hindi teachers already do this. Made-up screens must match real Excel exactly.",
+   "confidence": "low"
+  }
+ ],
+ "past": []
+}
