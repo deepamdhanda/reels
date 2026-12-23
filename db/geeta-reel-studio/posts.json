@@ -714,6 +714,42 @@
           "at": "2026-12-23T12:45:35.455Z"
         }
       }
+    },
+    {
+      "id": "q15-bhishma-58-raatein",
+      "title": "Gita Quiz #15",
+      "caption": "Bhishma ko ichha mrityu ka vardaan kisne diya? 🤔 Comment mein guess karo 👇 Jawab kal!\n\nA) Shantanu\nB) Shri Krishna\nC) Parshuram\n\n.\n\n58 raatein teeron par? Mahabharat ke Anushasan Parv mein Bheeshm khud kehte hain ki unhe is shayya par 58 raatein ho chuki hain. Woh Uttarayan ka intezaar kar rahe the 🏹\n\nKal ka jawab: Magarmachh, jisne nadi mein Drona ko pakda tha. Jinhone sahi bataya, dil se shukriya 🙏\n\nRoz ek shlok, roz ek reel. Follow @VasudevKiGita\n\n#mahabharat #bhishma #bhishmapitamah #gitaquiz #bhagavadgita",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/geeta-reel-studio--q15-bhishma-58-raatein.mp4",
+      "asset": "geeta-reel-studio--q15-bhishma-58-raatein.mp4",
+      "madeAt": "2026-12-23T10:11:56.148Z",
+      "date": "2026-12-23",
+      "slot": "21:00",
+      "onTime": true,
+      "postedAt": "2026-12-23T15:30:33.550Z",
+      "results": [
+        {
+          "account": "instagram:vasudevkigita",
+          "platform": "instagram",
+          "handle": "vasudevkigita",
+          "tries": 1,
+          "at": "2026-12-23T15:30:34.076Z",
+          "permalink": "https://www.instagram.com/reel/DhS9EFQRYnQ/",
+          "error": null
+        },
+        {
+          "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+          "platform": "youtube",
+          "handle": "vasudekigita",
+          "tries": 1,
+          "at": "2026-12-23T15:31:38.700Z",
+          "error": "Google said: Token has been expired or revoked."
+        }
+      ],
+      "views": {},
+      "accounts": [
+        "instagram:vasudevkigita",
+        "youtube:UC95U_mv1DdhhzgBW4JN5k2Q"
+      ]
     }
   ],
   "runs": [
@@ -856,6 +892,16 @@
       "reelId": "q14-chidiya-ka-nishana",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-23T15:31:38.835Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51369385150",
+      "kind": "post",
+      "date": "2026-12-23",
+      "slot": "21:00",
+      "reelId": "q15-bhishma-58-raatein",
+      "ok": false,
+      "error": "vasudekigita: Google said: Token has been expired or revoked."
     }
   ],
   "timing": {
@@ -910,5 +956,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-23T15:00:29.037Z"
+  "updatedAt": "2026-12-23T15:31:38.835Z"
 }
