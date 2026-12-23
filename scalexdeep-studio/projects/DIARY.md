@@ -7,3 +7,4 @@ Day 3 · 2026-12-19 · d3-one-courier · Single-courier dependence (example) · 
 Day 4 · 2026-12-20 · d4-prepaid-discount · Prepaid discount vs COD RTO (example) · Prepaid par 20 rupaye discount do? Mahine ke 5,000 bachte hain
 Day 5 · 2026-12-21 · d5-cod-confirm · WhatsApp COD confirmation (example) · 1,000 COD order wale brands: ek WhatsApp message se 9,600 bachte hain
 Day 6 · 2026-12-22 · d6-ndr-message · Failed delivery (NDR) follow-up (example) · Delivery fail? 1 message = ₹5,600
+Day 7 · 2026-12-23 · d7-delivered-roas · Ads Manager ROAS vs delivered ROAS (example) · ROAS 3x? Asli 2.1x
