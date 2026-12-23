@@ -3,6 +3,7 @@
 //   Post reels   every :00 and :30
 //   Stats        every 3 hours at :15
 //   Make reels   once a night at 01:00 (all pages)
+//   Page ideas   Sundays at 10:00
 // After ~5 h 40 min it starts a fresh Clock run and exits (a GitHub job may last at most 6 h).
 import { spawnSync } from "node:child_process";
 
@@ -43,6 +44,7 @@ while (Date.now() - started < LIFE_MS) {
     fired.add(key("film"));
     for (const page of FILM_PAGES) start("chat.yml", { scope: page, turn: `film${t.date.replace(/-/g, "")}`, message: "Write next week's face-reel shooting scripts now: follow .claude/skills/film-scripts/SKILL.md (3–4 scripts for the Sunday shoot, file names dated tomorrow). Use the latest numbers in STRATEGY.md and avoid topics used in projects/DIARY.md in the last 14 days." }, `Film scripts for ${page}`);
   }
+  if (weekday === 0 && t.h === 10 && t.m < 20 && !fired.has(key("ideas"))) { fired.add(key("ideas")); start("ideas.yml", { scheduled: "true" }, "Page ideas"); }
   if (t.h === 1 && t.m < 20 && !fired.has(key("make"))) {
     fired.add(key("make"));
     if (!nightlyDone(t.date)) start("make.yml", { page: "all", nightly: "true" }, "Nightly make");

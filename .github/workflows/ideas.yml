@@ -1,0 +1,30 @@
+name: Page ideas
+# New pages the owner could start, from how their reels did plus current demand on the web. Shown on Home.
+# The Clock starts it every Sunday at 10:00 India time; "New ideas" on Home starts it at once.
+on:
+  workflow_dispatch:
+    inputs:
+      scheduled: { description: "Skip if the ideas are under 3 days old", type: boolean, default: false }
+permissions:
+  contents: write
+concurrency:
+  group: page-ideas
+  cancel-in-progress: false
+jobs:
+  ideas:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code >/dev/null
+      - name: Claude studies the reels and suggests pages
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: node cloud/ideas.mjs ${{ inputs.scheduled && '--scheduled' || '' }}
+      - name: Save the ideas
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: bash cloud/save.sh "New page ideas" db/page-ideas.json
