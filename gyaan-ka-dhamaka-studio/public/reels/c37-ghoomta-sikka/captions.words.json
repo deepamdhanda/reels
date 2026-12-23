@@ -1,0 +1,337 @@
+[
+ {
+  "word": "Do",
+  "start": 0.24,
+  "end": 0.36
+ },
+ {
+  "word": "barabar",
+  "start": 0.36,
+  "end": 0.66
+ },
+ {
+  "word": "sikke.",
+  "start": 0.66,
+  "end": 1.06
+ },
+ {
+  "word": "Ek",
+  "start": 1.74,
+  "end": 2.04
+ },
+ {
+  "word": "ko",
+  "start": 2.04,
+  "end": 2.16
+ },
+ {
+  "word": "doosre",
+  "start": 2.16,
+  "end": 2.54
+ },
+ {
+  "word": "ke",
+  "start": 2.54,
+  "end": 2.64
+ },
+ {
+  "word": "chaaron",
+  "start": 2.64,
+  "end": 2.96
+ },
+ {
+  "word": "taraf",
+  "start": 2.96,
+  "end": 3.16
+ },
+ {
+  "word": "ludhkao.",
+  "start": 3.16,
+  "end": 3.6
+ },
+ {
+  "word": "Wo",
+  "start": 3.7,
+  "end": 3.78
+ },
+ {
+  "word": "kitni",
+  "start": 3.78,
+  "end": 4.02
+ },
+ {
+  "word": "baar",
+  "start": 4.02,
+  "end": 4.14
+ },
+ {
+  "word": "ghoomega?",
+  "start": 4.14,
+  "end": 4.5
+ },
+ {
+  "word": "Ek",
+  "start": 5.42,
+  "end": 5.64
+ },
+ {
+  "word": "baar?",
+  "start": 5.64,
+  "end": 5.9
+ },
+ {
+  "word": "Sirf",
+  "start": 6.52,
+  "end": 6.82
+ },
+ {
+  "word": "2",
+  "start": 6.82,
+  "end": 7.02
+ },
+ {
+  "word": "percent",
+  "start": 7.02,
+  "end": 7.4
+ },
+ {
+  "word": "sahi",
+  "start": 7.4,
+  "end": 7.5
+ },
+ {
+  "word": "batate",
+  "start": 7.5,
+  "end": 7.78
+ },
+ {
+  "word": "hain!",
+  "start": 7.78,
+  "end": 7.86
+ },
+ {
+  "word": "Jawab",
+  "start": 13.08,
+  "end": 13.54
+ },
+ {
+  "word": "hai",
+  "start": 13.54,
+  "end": 13.6
+ },
+ {
+  "word": "2",
+  "start": 13.6,
+  "end": 13.84
+ },
+ {
+  "word": "baar!",
+  "start": 13.84,
+  "end": 14.1
+ },
+ {
+  "word": "Teer",
+  "start": 14.48,
+  "end": 14.7
+ },
+ {
+  "word": "dekho.",
+  "start": 14.7,
+  "end": 14.92
+ },
+ {
+  "word": "Aadhe",
+  "start": 15.46,
+  "end": 15.72
+ },
+ {
+  "word": "raaste",
+  "start": 15.72,
+  "end": 16.06
+ },
+ {
+  "word": "mein",
+  "start": 16.06,
+  "end": 16.168
+ },
+ {
+  "word": "hi",
+  "start": 16.168,
+  "end": 16.24
+ },
+ {
+  "word": "ek",
+  "start": 16.24,
+  "end": 16.36
+ },
+ {
+  "word": "chakkar",
+  "start": 16.36,
+  "end": 16.64
+ },
+ {
+  "word": "poora!",
+  "start": 16.64,
+  "end": 16.88
+ },
+ {
+  "word": "Baaki",
+  "start": 17.38,
+  "end": 17.66
+ },
+ {
+  "word": "aadhe",
+  "start": 17.66,
+  "end": 17.84
+ },
+ {
+  "word": "mein",
+  "start": 17.84,
+  "end": 17.98
+ },
+ {
+  "word": "doosra.",
+  "start": 17.98,
+  "end": 18.28
+ },
+ {
+  "word": "Kyun?",
+  "start": 19.26,
+  "end": 19.66
+ },
+ {
+  "word": "Sikke",
+  "start": 19.8,
+  "end": 20.2
+ },
+ {
+  "word": "ka",
+  "start": 20.2,
+  "end": 20.36
+ },
+ {
+  "word": "beech,",
+  "start": 20.36,
+  "end": 20.7
+ },
+ {
+  "word": "apne",
+  "start": 20.7,
+  "end": 21.14
+ },
+ {
+  "word": "ghere",
+  "start": 21.14,
+  "end": 21.48
+ },
+ {
+  "word": "se",
+  "start": 21.48,
+  "end": 21.64
+ },
+ {
+  "word": "dugna",
+  "start": 21.64,
+  "end": 22
+ },
+ {
+  "word": "raasta",
+  "start": 22,
+  "end": 22.28
+ },
+ {
+  "word": "chalta",
+  "start": 22.28,
+  "end": 22.56
+ },
+ {
+  "word": "hai.",
+  "start": 22.56,
+  "end": 22.66
+ },
+ {
+  "word": "Kal",
+  "start": 23.14,
+  "end": 23.34
+ },
+ {
+  "word": "ka",
+  "start": 23.34,
+  "end": 23.46
+ },
+ {
+  "word": "jawab:",
+  "start": 23.46,
+  "end": 23.78
+ },
+ {
+  "word": "3",
+  "start": 24.28,
+  "end": 24.54
+ },
+ {
+  "word": "moze.",
+  "start": 24.54,
+  "end": 24.84
+ },
+ {
+  "word": "Ab",
+  "start": 25.54,
+  "end": 25.68
+ },
+ {
+  "word": "ye:",
+  "start": 25.68,
+  "end": 25.84
+ },
+ {
+  "word": "1",
+  "start": 25.84,
+  "end": 26.18
+ },
+ {
+  "word": "se",
+  "start": 26.18,
+  "end": 26.3
+ },
+ {
+  "word": "100",
+  "start": 26.3,
+  "end": 26.44
+ },
+ {
+  "word": "tak",
+  "start": 26.44,
+  "end": 26.6
+ },
+ {
+  "word": "likho,",
+  "start": 26.6,
+  "end": 26.86
+ },
+ {
+  "word": "to",
+  "start": 27.06,
+  "end": 27.2
+ },
+ {
+  "word": "9",
+  "start": 27.2,
+  "end": 27.38
+ },
+ {
+  "word": "kitni",
+  "start": 27.38,
+  "end": 27.66
+ },
+ {
+  "word": "baar",
+  "start": 27.66,
+  "end": 27.82
+ },
+ {
+  "word": "likhoge?",
+  "start": 27.82,
+  "end": 28.16
+ }
+]
