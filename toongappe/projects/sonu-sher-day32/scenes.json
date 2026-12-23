@@ -1,0 +1,344 @@
+{
+  "music": "playful",
+  "keywords": [
+    "soond",
+    "keechad",
+    "saanp!",
+    "aankhein!",
+    "chhoo!",
+    "mendhak!",
+    "fawwara,",
+    "Golu",
+    "patte"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "Gajraj the elephant rearing with his trunk raised high.",
+      "title": "SOOND mein KAUN?",
+      "highlight": "KAUN?",
+      "titleWord": 0,
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 0,
+          "volume": 0.4
+        },
+        {
+          "name": "tick",
+          "word": 5
+        }
+      ],
+      "reuse": "sonu-sher-day3/gajraj-stone",
+      "sticker": {
+        "text": "🐘 ❓",
+        "word": 3,
+        "side": "right"
+      },
+      "hits": [
+        5
+      ]
+    },
+    {
+      "name": "keechad",
+      "fromWord": 8,
+      "motion": "pan-left",
+      "cast": [
+        "gajraj",
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "naagraj"
+      ],
+      "image": "The whole team standing beside the waterfall pool.",
+      "title": "Sab KEECHAD!",
+      "highlight": "KEECHAD!",
+      "titleWord": 9,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 8,
+          "volume": 0.5
+        },
+        {
+          "name": "boing",
+          "word": 9
+        }
+      ],
+      "reuse": "sonu-sher-day10/end",
+      "sticker": {
+        "text": "🟤🟤🟤",
+        "word": 9,
+        "side": "left"
+      }
+    },
+    {
+      "name": "paani",
+      "fromWord": 15,
+      "motion": "pan-up",
+      "cast": [
+        "gajraj",
+        "naagraj",
+        "sonu"
+      ],
+      "image": "Gajraj standing in the river, Naagraj carrying Sonu.",
+      "title": "Aa... aa...",
+      "highlight": "aa...",
+      "titleWord": 20,
+      "sfx": [
+        {
+          "name": "sparkle",
+          "word": 17
+        },
+        {
+          "name": "riser",
+          "word": 19,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day14/phan",
+      "sticker": {
+        "text": "💧 🤧",
+        "word": 19,
+        "side": "right"
+      }
+    },
+    {
+      "name": "saanp",
+      "fromWord": 22,
+      "motion": "zoom-in",
+      "cast": [
+        "naagraj",
+        "sonu"
+      ],
+      "image": "A giant snake rising over Sonu at night.",
+      "title": "Golu: SAANP?!",
+      "highlight": "SAANP?!",
+      "titleWord": 24,
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 24,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day7/hook",
+      "sticker": {
+        "text": "🐍 ??",
+        "word": 24,
+        "side": "left"
+      },
+      "hits": [
+        24
+      ]
+    },
+    {
+      "name": "aankhein",
+      "fromWord": 25,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu peering at two glowing eyes in the dark bushes.",
+      "title": "Do AANKHEIN!",
+      "highlight": "AANKHEIN!",
+      "titleWord": 29,
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 27
+        },
+        {
+          "name": "tick",
+          "word": 29
+        }
+      ],
+      "reuse": "sonu-sher-day13/pinjra",
+      "sticker": {
+        "text": "👀",
+        "word": 31,
+        "side": "right"
+      }
+    },
+    {
+      "name": "chhoo",
+      "fromWord": 32,
+      "motion": "zoom-out",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "A burst at the tip of Gajraj's trunk.",
+      "title": "AA-CHHOO!",
+      "highlight": "AA-CHHOO!",
+      "titleWord": 32,
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 33,
+          "volume": 0.7
+        },
+        {
+          "name": "whoosh",
+          "word": 33,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day9/gajraj",
+      "sticker": {
+        "text": "🤧 💥",
+        "word": 33,
+        "side": "left"
+      },
+      "hits": [
+        33
+      ]
+    },
+    {
+      "name": "mendhak",
+      "fromWord": 35,
+      "motion": "zoom-in",
+      "cast": [
+        "jaadugar-frog"
+      ],
+      "image": "The tiny purple frog on a lily pad.",
+      "title": "Nanha MENDHAK!",
+      "highlight": "MENDHAK!",
+      "titleWord": 37,
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 35
+        },
+        {
+          "name": "pop",
+          "word": 37
+        }
+      ],
+      "reuse": "sonu-sher-day12/tarr",
+      "sticker": {
+        "text": "🐸 TARR!",
+        "word": 37,
+        "side": "right"
+      },
+      "hits": [
+        37
+      ]
+    },
+    {
+      "name": "fawwara",
+      "fromWord": 39,
+      "motion": "pan-down",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "gajraj"
+      ],
+      "image": "A big magic splash cloud over the team at the waterfall.",
+      "title": "Sab DHUL gaye!",
+      "highlight": "DHUL",
+      "titleWord": 43,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 38,
+          "volume": 0.5
+        },
+        {
+          "name": "sparkle",
+          "word": 44
+        }
+      ],
+      "reuse": "sonu-sher-day11/dhuaan",
+      "sticker": {
+        "text": "💦 ✨",
+        "word": 41,
+        "side": "left"
+      },
+      "hits": [
+        41
+      ]
+    },
+    {
+      "name": "jawab",
+      "fromWord": 46,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Sonu and the cub sitting happily on Gajraj.",
+      "title": "Jawab: GAJRAJ!",
+      "highlight": "GAJRAJ!",
+      "titleWord": 46,
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 49
+        }
+      ],
+      "reuse": "sonu-sher-day4/end",
+      "hits": [
+        49
+      ]
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 50,
+      "motion": "pan-up",
+      "cast": [
+        "jaadugar-frog",
+        "sonu",
+        "cub"
+      ],
+      "image": "The purple frog with Sonu and the cub in the jungle.",
+      "title": "Kahaan GIRA?",
+      "highlight": "GIRA?",
+      "titleWord": 52,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 50,
+          "volume": 0.4
+        },
+        {
+          "name": "tick",
+          "word": 59
+        }
+      ],
+      "reuse": "sonu-sher-day12/kya-diya",
+      "sticker": {
+        "text": "🐵 ya 🍃",
+        "word": 58,
+        "side": "right"
+      }
+    },
+    {
+      "name": "end",
+      "fromWord": 61,
+      "motion": "zoom-out",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "Gajraj the elephant rearing with his trunk raised high.",
+      "end": {
+        "keyword": "GOLU ya PATTA?",
+        "lead": "Mendhak kahaan gira?",
+        "sub": "Ek shabd mein likho!"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 66
+        }
+      ],
+      "reuse": "sonu-sher-day3/gajraj-stone"
+    }
+  ]
+}
