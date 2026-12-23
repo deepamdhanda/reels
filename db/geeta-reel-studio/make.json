@@ -460,8 +460,50 @@
         "costUsd": 1.1065482000000002
       },
       "error": null
+    },
+    {
+      "at": "2026-12-23T19:51:52.675Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51419425096",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q18-shalya-ki-daawat",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed_warning",
+          "resetsAt": 1798117200,
+          "rateLimitType": "seven_day",
+          "utilization": 0.81,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "surpassedThreshold": 0.75,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.14,
+              "resetsAt": 1798072200,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.81,
+              "resetsAt": 1798117200,
+              "status": "allowed_warning",
+              "surpassedThreshold": 0.75
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-23T19:43:21.526Z",
+        "minutes": 11.6,
+        "turns": 70,
+        "tokens": 4178220,
+        "outputTokens": 37419,
+        "costUsd": 1.3561881000000002
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-23T10:52:56.809Z",
+  "updatedAt": "2026-12-23T19:51:52.675Z",
   "auto": null
 }
