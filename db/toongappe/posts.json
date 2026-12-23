@@ -22,7 +22,7 @@
         "instagram:toongappe": {
           "latest": 104,
           "reach": 96,
-          "at": "2026-12-23T10:12:19.692Z",
+          "at": "2026-12-23T12:45:42.753Z",
           "h24": 104,
           "h24At": 22.7
         }
@@ -68,7 +68,7 @@
         "instagram:toongappe": {
           "latest": 105,
           "reach": 100,
-          "at": "2026-12-23T10:12:20.024Z",
+          "at": "2026-12-23T12:45:43.182Z",
           "h24": 105,
           "h24At": 22.2
         },
@@ -116,7 +116,7 @@
         "instagram:toongappe": {
           "latest": 22,
           "reach": 19,
-          "at": "2026-12-23T10:12:20.573Z",
+          "at": "2026-12-23T12:45:43.687Z",
           "h24": 21,
           "h24At": 20.7
         },
@@ -164,7 +164,7 @@
         "instagram:toongappe": {
           "latest": 115,
           "reach": 96,
-          "at": "2026-12-23T10:12:21.060Z",
+          "at": "2026-12-23T12:45:44.224Z",
           "h24": 115,
           "h24At": 21.2
         },
@@ -212,7 +212,7 @@
         "instagram:toongappe": {
           "latest": 117,
           "reach": 104,
-          "at": "2026-12-23T10:12:21.621Z",
+          "at": "2026-12-23T12:45:44.659Z",
           "h24": 113,
           "h24At": 21.2
         },
@@ -260,7 +260,7 @@
         "instagram:toongappe": {
           "latest": 109,
           "reach": 97,
-          "at": "2026-12-23T10:12:22.200Z",
+          "at": "2026-12-23T12:45:45.084Z",
           "h24": 109,
           "h24At": 20.7
         },
@@ -308,7 +308,7 @@
         "instagram:toongappe": {
           "latest": 168,
           "reach": 141,
-          "at": "2026-12-23T10:12:22.734Z",
+          "at": "2026-12-23T12:45:45.506Z",
           "h24": 168,
           "h24At": 20.7
         },
@@ -356,7 +356,7 @@
         "instagram:toongappe": {
           "latest": 139,
           "reach": 117,
-          "at": "2026-12-23T10:12:23.170Z",
+          "at": "2026-12-23T12:45:45.924Z",
           "h24": 139,
           "h24At": 21.2
         },
@@ -404,7 +404,7 @@
         "instagram:toongappe": {
           "latest": 127,
           "reach": 112,
-          "at": "2026-12-23T10:12:23.544Z",
+          "at": "2026-12-23T12:45:46.467Z",
           "h24": 126,
           "h24At": 22.2
         },
@@ -450,9 +450,11 @@
       ],
       "views": {
         "instagram:toongappe": {
-          "latest": 52,
-          "reach": 45,
-          "at": "2026-12-23T10:12:23.982Z"
+          "latest": 55,
+          "reach": 48,
+          "at": "2026-12-23T12:45:47.003Z",
+          "h24": 55,
+          "h24At": 21.2
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
@@ -494,9 +496,9 @@
       ],
       "views": {
         "instagram:toongappe": {
-          "latest": 134,
-          "reach": 117,
-          "at": "2026-12-23T10:12:24.413Z"
+          "latest": 135,
+          "reach": 118,
+          "at": "2026-12-23T12:45:47.673Z"
         },
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ": {
           "latest": 0,
@@ -523,7 +525,8 @@
           "tries": 1,
           "at": "2026-12-23T12:32:06.915Z",
           "permalink": "https://www.instagram.com/reel/DhSopNsh1zU/",
-          "error": null
+          "error": null,
+          "mediaId": "18114116069262193"
         },
         {
           "account": "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
@@ -534,7 +537,13 @@
           "error": "Google said: Token has been expired or revoked."
         }
       ],
-      "views": {}
+      "views": {
+        "instagram:toongappe": {
+          "latest": 0,
+          "reach": 0,
+          "at": "2026-12-23T12:45:48.569Z"
+        }
+      }
     }
   ],
   "runs": [
@@ -691,12 +700,12 @@
         "median": 127
       },
       "21:00": {
-        "n": 1,
-        "median": 113
+        "n": 2,
+        "median": 84
       }
     },
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-23T12:33:16.734Z"
+  "updatedAt": "2026-12-23T12:45:48.569Z"
 }
