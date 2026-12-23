@@ -503,6 +503,39 @@
           "at": "2026-12-23T10:12:19.225Z"
         }
       }
+    },
+    {
+      "id": "3d2-gol-dhakkan",
+      "title": "Dhakkan gol kyun hota hai",
+      "caption": "Sadak ka dhakkan gol hi kyun? 🕳️\n\nChaukor dhakkan ka kona side se lamba hota hai (1 ke saamne 1.41). Tirchha karo, toh apne hi chhed mein gir jaata hai! Gol ki chaudaai har taraf barabar, isliye woh gir nahi sakta.\n\nEk aur aakaar hai jo gol nahi, phir bhi nahi girta. Uska naam kya hai? 👇\n\nPehle guess karo, jawab neeche hai!\n.\n.\n.\nJawab: Reuleaux triangle. Teen kone, phir bhi chaudaai har taraf barabar.\n\nApne sabse smart dost ko bhejo 😄\nFollow @gyaankadhamaka\n\n#gyaankadhamaka #engineering #didyouknow",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--3d2-gol-dhakkan.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--3d2-gol-dhakkan.mp4",
+      "madeAt": "2026-12-22T00:39:30.209Z",
+      "date": "2026-12-23",
+      "slot": "18:00",
+      "onTime": true,
+      "postedAt": "2026-12-23T12:30:24.670Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-23T12:30:25.093Z",
+          "permalink": "https://www.instagram.com/reel/DhSocu8PPaf/",
+          "error": null
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-23T12:32:04.072Z",
+          "permalink": "https://www.youtube.com/shorts/Ygb4uQBCHfQ",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -605,6 +638,16 @@
       "reelId": "3d1-panama",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-23T12:32:06.375Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51332590147",
+      "kind": "post",
+      "date": "2026-12-23",
+      "slot": "18:00",
+      "reelId": "3d2-gol-dhakkan",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -656,5 +699,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-23T12:00:22.892Z"
+  "updatedAt": "2026-12-23T12:32:06.375Z"
 }
