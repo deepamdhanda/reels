@@ -666,6 +666,39 @@
           "at": "2026-12-23T06:45:32.593Z"
         }
       }
+    },
+    {
+      "id": "q14-chidiya-ka-nishana",
+      "title": "Gita Quiz #14",
+      "caption": "Nadi mein Drona ko kisne pakda? 🤔 Comment mein guess karo 👇 Jawab kal!\n\nA) Magarmachh\nB) Saanp\nC) Kachhua\n\n.\n\nArjun ko chidiya ki aankh dikhi thi? Mahabharat (Adi Parv) mein Arjun kehte hain ki unhe sirf pakshi ka sir dikh raha hai, shareer nahin 🎯\n\nKal ka jawab: Drona, Bhishma ke baad Kauravon ke senapati. Jinhone sahi bataya, dil se shukriya 🙏\n\nRoz ek shlok, roz ek reel. Follow @VasudevKiGita\n\n#mahabharat #arjun #dronacharya #gitaquiz #bhagavadgita",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/geeta-reel-studio--q14-chidiya-ka-nishana.mp4",
+      "asset": "geeta-reel-studio--q14-chidiya-ka-nishana.mp4",
+      "madeAt": "2026-12-22T19:43:24.534Z",
+      "date": "2026-12-23",
+      "slot": "12:30",
+      "onTime": true,
+      "postedAt": "2026-12-23T07:00:28.126Z",
+      "results": [
+        {
+          "account": "instagram:vasudevkigita",
+          "platform": "instagram",
+          "handle": "vasudevkigita",
+          "tries": 1,
+          "at": "2026-12-23T07:00:28.478Z",
+          "permalink": "https://www.instagram.com/reel/DhSCsBHzgMD/",
+          "error": null
+        },
+        {
+          "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+          "platform": "youtube",
+          "handle": "vasudekigita",
+          "tries": 1,
+          "at": "2026-12-23T07:01:33.575Z",
+          "permalink": "https://www.youtube.com/shorts/ThkpdOlsy8c",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -798,6 +831,16 @@
       "reelId": "3d3-akshauhini",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-23T07:01:35.275Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51271393720",
+      "kind": "post",
+      "date": "2026-12-23",
+      "slot": "12:30",
+      "reelId": "q14-chidiya-ka-nishana",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -852,5 +895,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-23T06:45:32.594Z"
+  "updatedAt": "2026-12-23T07:01:35.275Z"
 }

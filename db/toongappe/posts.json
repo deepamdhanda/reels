@@ -459,6 +459,39 @@
           "at": "2026-12-23T06:45:41.000Z"
         }
       }
+    },
+    {
+      "id": "sonu-sher-day27",
+      "title": "sonu sher day27",
+      "caption": "Kya haathi machhli ko bacha sakta hai? 🐘🐟 Gajraj ki lambi soond ka kamaal dekho!\n\nNaksha par agla bachcha: khargosh ya gilahri? Bina soche batao 👇 Jawab kal!\nChhote Sonu ki nayi kahani roz, follow @toongappe ❤️\n\n#toongappe #hindikahaniya #kidsstories #bacchonkikahani #junglestory #animatedstories #kahani",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/toongappe--sonu-sher-day27.mp4",
+      "asset": "toongappe--sonu-sher-day27.mp4",
+      "madeAt": "2026-12-22T19:39:30.387Z",
+      "date": "2026-12-23",
+      "slot": "12:30",
+      "onTime": true,
+      "postedAt": "2026-12-23T07:02:36.096Z",
+      "results": [
+        {
+          "account": "instagram:toongappe",
+          "platform": "instagram",
+          "handle": "toongappe",
+          "tries": 1,
+          "at": "2026-12-23T07:02:36.597Z",
+          "permalink": "https://www.instagram.com/reel/DhSC7zRvKQl/",
+          "error": null
+        },
+        {
+          "account": "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
+          "platform": "youtube",
+          "handle": "toon_gappe",
+          "tries": 1,
+          "at": "2026-12-23T07:03:39.336Z",
+          "permalink": "https://www.youtube.com/shorts/tRqbUIA5Onw",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -551,6 +584,16 @@
       "reelId": "sonu-sher-day26",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-23T07:03:41.227Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51271393720",
+      "kind": "post",
+      "date": "2026-12-23",
+      "slot": "12:30",
+      "reelId": "sonu-sher-day27",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -602,5 +645,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-23T06:45:41.000Z"
+  "updatedAt": "2026-12-23T07:03:41.227Z"
 }

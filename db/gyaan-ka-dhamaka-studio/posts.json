@@ -459,6 +459,39 @@
           "at": "2026-12-23T06:45:36.751Z"
         }
       }
+    },
+    {
+      "id": "3d1-panama",
+      "title": "Panama Canal: jahaaz seedhi chadhta hai",
+      "caption": "Samudra ka jahaaz seedhi chadhta hai. Roz! 🚢\n\nPanama nehar ke raaste mein ek jheel hai, samudra se 26 meter upar. Jahaaz ek bade dibbe (lock) mein aata hai, gate band, upar ka paani neeche aata hai, aur jahaaz paani ke saath upar uth jaata hai. Paani chadhane ke liye pump nahi, sirf gurutvakarshan. 3 seedhi upar, 3 seedhi neeche.\n\nBharat mein aisi paani ki seedhi kahan banni chahiye? 👇\n\nUs dost ko bhejo jise machine pasand hai ⚙️\nFollow @gyaankadhamaka\n\n#gyaankadhamaka #panamacanal #engineering",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--3d1-panama.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--3d1-panama.mp4",
+      "madeAt": "2026-12-22T00:39:28.868Z",
+      "date": "2026-12-23",
+      "slot": "12:30",
+      "onTime": true,
+      "postedAt": "2026-12-23T07:01:35.278Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-23T07:01:35.887Z",
+          "permalink": "https://www.instagram.com/reel/DhSC0VCvnvx/",
+          "error": null
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-23T07:02:34.034Z",
+          "permalink": "https://www.youtube.com/shorts/O7CtFATNMy0",
+          "error": null
+        }
+      ],
+      "views": {}
     }
   ],
   "runs": [
@@ -551,6 +584,16 @@
       "reelId": "c32-haath-milana",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-23T07:02:36.094Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51271393720",
+      "kind": "post",
+      "date": "2026-12-23",
+      "slot": "12:30",
+      "reelId": "3d1-panama",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -602,5 +645,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-23T06:45:36.751Z"
+  "updatedAt": "2026-12-23T07:02:36.095Z"
 }
