@@ -17,6 +17,7 @@ if (nowFolder && !config.pages[nowFolder]) { console.error(`::error::Unknown pag
 const accounts = loadAccounts();
 const platforms = {
   instagram: await import("../reels-hub/platforms/instagram.mjs"),
+  facebook: await import("../reels-hub/platforms/facebook.mjs"),
   youtube: await import("../reels-hub/platforms/youtube.mjs"),
 };
 const tmp = process.env.RUNNER_TEMP || "/tmp";
@@ -31,6 +32,10 @@ const download = async (url, name) => {
   return file;
 };
 
+// Which accounts an entry goes to is fixed when it is first posted. An account added to the page later the same day
+// (such as a new Facebook Page) starts with the next reel, instead of getting all of today's reels at once.
+const wanted = (folder, entry) => entry.accounts || (entry.results?.length ? entry.results.map((r) => r.account) : pageAccounts(folder));
+
 /** Posts to every account of the page that hasn't succeeded yet. Returns true if anything was attempted. */
 // The hub's posting ledger (reels-hub/data/posts.json) gets every success too, so the dashboard shows it like before.
 const LEDGER = path.join(ROOT, "reels-hub", "data", "posts.json");
@@ -44,7 +49,7 @@ const ledger = (folder, reelId, r) => {
 const postTo = async (folder, entry) => {
   const file = await download(entry.url, entry.asset);
   entry.results = entry.results || [];
-  for (const key of entry.accounts || pageAccounts(folder)) {
+  for (const key of wanted(folder, entry)) {
     const prev = entry.results.find((r) => r.account === key);
     if (prev?.permalink || (prev?.tries || 0) >= MAX_TRIES) continue;
     const account = accounts.find((a) => a.key === key);
@@ -70,7 +75,7 @@ const postTo = async (folder, entry) => {
   return true;
 };
 
-const finished = (folder, entry) => (entry.accounts || pageAccounts(folder)).every((k) => {
+const finished = (folder, entry) => wanted(folder, entry).every((k) => {
   const r = (entry.results || []).find((x) => x.account === k);
   return r && (r.permalink || r.tries >= MAX_TRIES);
 });
@@ -115,7 +120,7 @@ for (const folder of Object.keys(config.pages)) {
         console.log(`::warning::${folder}: nothing in the queue to post at ${slot}.`);
       } else {
         const late = now - slotMinutes(slot);
-        const entry = { id: next.id, title: next.title, caption: next.caption, url: next.url, asset: next.asset, madeAt: next.madeAt, date, slot, onTime: late <= 75, postedAt: new Date().toISOString(), results: [], views: {} };
+        const entry = { id: next.id, title: next.title, caption: next.caption, url: next.url, asset: next.asset, madeAt: next.madeAt, date, slot, onTime: late <= 75, postedAt: new Date().toISOString(), results: [], views: {}, accounts: pageAccounts(folder) };
         db.posts.push(entry);
         removeFromQueue(folder, next.id);
         console.log(`${folder}: posting ${next.id} (time ${slot})`);

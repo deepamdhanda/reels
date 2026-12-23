@@ -58,10 +58,15 @@ export const handleCallback = async (creds, query, redirect) => {
   while (next) { const page = await read(await fetch(next)); pages.push(...(page.data || [])); next = page.paging?.next; }
   const found = pages.filter((p) => p.instagram_business_account?.username);
   if (!found.length) throw new Error(`None of your Facebook Pages (${pages.map((p) => p.name).join(", ") || "none found"}) has an Instagram Professional account linked.`);
-  return found.map((p) => ({
-    key: `instagram:${clean(p.instagram_business_account.username)}`, platform: "instagram",
-    handle: p.instagram_business_account.username, accountId: p.instagram_business_account.id, token: p.access_token, page: p.name, connectedAt: new Date().toISOString(),
-  }));
+  // The same login can post on the Facebook Pages too, when it allowed pages_manage_posts.
+  let granted = [];
+  try { granted = ((await read(await fetch(`${GRAPH}/me/permissions?${q({ access_token: long.access_token })}`))).data || []).filter((x) => x.status === "granted").map((x) => x.permission); } catch {}
+  const connectedAt = new Date().toISOString();
+  return found.flatMap((p) => {
+    const ig = { key: `instagram:${clean(p.instagram_business_account.username)}`, platform: "instagram",
+      handle: p.instagram_business_account.username, accountId: p.instagram_business_account.id, token: p.access_token, page: p.name, connectedAt };
+    return granted.includes("pages_manage_posts") ? [ig, { key: `facebook:${p.id}`, platform: "facebook", handle: p.name, accountId: p.id, token: p.access_token, instagram: ig.handle, connectedAt }] : [ig];
+  });
 };
 
 /**

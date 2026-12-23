@@ -64,7 +64,7 @@ function render() {
   if (ui.open) renderDrawer();
 }
 
-const PF = { instagram: { short: "IG", unit: "followers" }, youtube: { short: "YT", unit: "subscribers" }, tiktok: { short: "TT", unit: "followers" } };
+const PF = { instagram: { short: "IG", unit: "followers" }, facebook: { short: "FB", unit: "followers" }, youtube: { short: "YT", unit: "subscribers" }, tiktok: { short: "TT", unit: "followers" } };
 const platformName = (id) => data.platforms.find((p) => p.id === id)?.name || id;
 const tagHtml = (platform, handle) => `<span class="tag pf-${esc(platform)}"><i class="dot"></i>@${esc(handle)}</span>`;
 

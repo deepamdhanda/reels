@@ -162,6 +162,11 @@
     const postedToday = done.filter((x) => x !== "manual").length;
     return { P, t, today, done, left, when, postedToday, connected: c.postsTo !== 0 };
   };
+  // Platforms: name, icon and how an account is written (a Facebook Page has a name, not an @handle).
+  const PF = { instagram: ["Instagram", "📸"], youtube: ["YouTube", "▶️"], facebook: ["Facebook Page", "📘"] };
+  const pfOf = (a) => a.platform || String(a.account || a.key || "").split(":")[0];
+  const pfName = (a) => PF[pfOf(a)]?.[0] || "Instagram", pfIcon = (a) => PF[pfOf(a)]?.[1] || "📸";
+  const at = (a, name = a.handle) => (pfOf(a) === "facebook" ? name : `@${name}`);
   const pagePic = (f) => {
     const all = cache.state?.accounts || [];
     const mine = all.filter((x) => x.homeFolder === f.name || (f.defaultAccounts || []).includes(x.key));
@@ -282,7 +287,7 @@
   const openAccountsFor = (name) => {
     const f = folder(name), all = cache.state.accounts || [], on = new Set(f.defaultAccounts || []);
     const s = sheet("📣 Posts to", `<div class="muted small">${esc(pageName(f))}: tick the accounts its reels post to.</div>
-      ${all.map((a) => `<label class="check"><input type="checkbox" value="${esc(a.key)}"${on.has(a.key) ? " checked" : ""}> <span><b>@${esc(a.handle)}</b> <span class="muted small">${a.platform === "youtube" ? "YouTube" : "Instagram"}${a.profile?.followers != null ? ` · ${fmt(a.profile.followers)} followers` : ""}</span></span></label>`).join("")}
+      ${all.map((a) => `<label class="check"><input type="checkbox" value="${esc(a.key)}"${on.has(a.key) ? " checked" : ""}> <span><b>${esc(at(a))}</b> <span class="muted small">${pfName(a)}${a.profile?.followers != null ? ` · ${fmt(a.profile.followers)} followers` : ""}</span></span></label>`).join("")}
       <button class="btn sm" id="aadd" type="button">➕ Add more via login</button><div class="err" id="ae"></div>`, `<button class="btn" data-close>Cancel</button><button class="btn primary" id="asave">Save</button>`);
     $("#aadd", s.el).onclick = () => startConnect();
     $("#asave", s.el).onclick = (e) => run(e.target, async () => {
@@ -320,7 +325,7 @@
     const f = folder(fname), r = f?.reels.find((x) => x.id === id) || (() => { const q = f?.cloud?.queue?.find((x) => x.id === id); return q ? { ...q, status: "ready", queued: true, posts: [], videoUrl: `https://github.com/${repo()}/releases/download/videos/${fname}--${id}.mp4` } : null; })();
     if (!r) return toast("That reel isn't in the data yet. Refresh in a minute.");
     const m = metricsOf(r), qi = (f.cloud?.queue || []).findIndex((x) => x.id === id);
-    const posts = (r.posts || []).map((p) => `<a class="row" href="${esc(p.permalink || "#")}" target="_blank" rel="noopener"><span class="ico">${p.platform === "youtube" ? "▶️" : "📸"}</span><span class="grow"><span class="title">@${esc(p.handle || p.account?.split(":")[1] || "account")}</span><span class="meta">${p.at ? new Date(p.at).toLocaleString(undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : ""}${p.metrics ? ` · ${fmt(p.metrics.views)} views · ${fmt(p.metrics.likes)} likes · ${fmt(p.metrics.comments)} comments` : ""}</span></span><span class="chev"></span></a>`).join("");
+    const posts = (r.posts || []).map((p) => `<a class="row" href="${esc(p.permalink || "#")}" target="_blank" rel="noopener"><span class="ico">${pfIcon(p)}</span><span class="grow"><span class="title">${esc(at(p, p.handle || p.account?.split(":")[1] || "account"))}</span><span class="meta">${p.at ? new Date(p.at).toLocaleString(undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : ""}${p.metrics ? ` · ${fmt(p.metrics.views)} views · ${fmt(p.metrics.likes)} likes · ${fmt(p.metrics.comments)} comments` : ""}</span></span><span class="chev"></span></a>`).join("");
     const s = sheet(esc(r.title || r.id), `<div class="player">${embedOf(r)}</div>
       <div class="muted small">${esc(pageName(f))} · ${esc(r.id)}${r.seconds ? ` · ${r.seconds}s` : ""}${r.madeAt ? ` · made ${ago(r.madeAt)}` : ""}</div>
       <div class="pill ${r.status === "posted" ? "ok" : r.queued ? "busy" : "warn"}"><span class="dot"></span>${r.status === "posted" ? `Posted on ${(r.posts || []).length} account${(r.posts || []).length === 1 ? "" : "s"}` : r.queued ? `In the queue: #${qi + 1} · posts ${esc(plan(f).when(qi))}` : r.status === "no-video" ? "No video rendered" : esc(r.status)}</div>
@@ -331,7 +336,7 @@
     $("#rcopy", s.el)?.addEventListener("click", async () => { try { await navigator.clipboard.writeText(r.caption); toast("Caption copied."); } catch { toast("Couldn't copy."); } });
     $("#rpost", s.el)?.addEventListener("click", () => {
       const all = cache.state.accounts || [], on = new Set(f.defaultAccounts || []);
-      const p = sheet("📤 Post this reel now", `<div class="muted small">${esc(r.title)}: pick the accounts.</div>${all.map((a) => `<label class="check"><input type="checkbox" value="${esc(a.key)}"${on.has(a.key) ? " checked" : ""}> <b>@${esc(a.handle)}</b> <span class="muted small">${a.platform === "youtube" ? "YouTube" : "Instagram"}</span></label>`).join("")}<div class="note">This posts right away, outside the schedule.${r.status === "posted" ? " It was posted before, so the account gets it again." : ""}</div>`, `<button class="btn" data-close>Cancel</button><button class="btn primary" id="pgo">Post</button>`);
+      const p = sheet("📤 Post this reel now", `<div class="muted small">${esc(r.title)}: pick the accounts.</div>${all.map((a) => `<label class="check"><input type="checkbox" value="${esc(a.key)}"${on.has(a.key) ? " checked" : ""}> <b>${esc(at(a))}</b> <span class="muted small">${pfName(a)}</span></label>`).join("")}<div class="note">This posts right away, outside the schedule.${r.status === "posted" ? " It was posted before, so the account gets it again." : ""}</div>`, `<button class="btn" data-close>Cancel</button><button class="btn primary" id="pgo">Post</button>`);
       $("#pgo", p.el).onclick = (e) => { const keys = $$("input:checked", p.el).map((i) => i.value); if (!keys.length) return toast("Tick at least one account."); run(e.target, async () => { await dispatch("post.yml", { page: fname, reel: id, accounts: keys.join(",") }); p.close(); s.close(); toast("Posting started. Follow it in Activity."); }); };
     });
   };
@@ -487,7 +492,7 @@
       out.push({ at: Date.parse(job.completed_at || job.started_at || run.run_started_at), state, ico: "🎬", title: `${f ? pageName(f) : job.name}: ${rec?.reelId || (state === "running" ? "making a reel" : "reel")}`, meta: state === "running" ? (STEP[st]?.[1] || "Setting up the machine") : state === "failed" ? rec?.error || "Didn't finish" : state === "done" ? `Made ${rec?.reelId || "a reel"}` : "Cancelled", runId: run.id, url: run.html_url });
     }
     for (const r of cache.runs.filter((x) => !x.name.startsWith("Make reels") && x.status !== "completed")) out.push({ at: Date.parse(r.run_started_at), state: "running", ico: r.name.startsWith("Post") ? "📤" : r.name.startsWith("Chat") ? "💬" : r.name === "Clock" ? "⏱" : "🔄", title: r.display_title || r.name, meta: r.name === "Clock" ? "Keeps the schedule running (always on)" : "Running", runId: r.name === "Clock" ? null : r.id, url: r.html_url, hide: r.name === "Clock" || r.name.startsWith("pages") });
-    for (const f of s.folders) for (const p of f.cloud?.posts || []) for (const r of p.results || []) out.push({ at: Date.parse(r.at || p.postedAt), state: r.permalink ? "done" : "failed", ico: r.platform === "youtube" ? "▶️" : "📸", title: `${pageName(f)}: ${p.title}`, meta: r.permalink ? `Posted to @${r.handle}${p.slot === "manual" ? " (by hand)" : p.slot ? ` at ${p.slot}` : ""}` : `@${r.handle}: ${r.error}`, link: r.permalink, reel: `${f.name}|${p.id}` });
+    for (const f of s.folders) for (const p of f.cloud?.posts || []) for (const r of p.results || []) out.push({ at: Date.parse(r.at || p.postedAt), state: r.permalink ? "done" : "failed", ico: pfIcon(r), title: `${pageName(f)}: ${p.title}`, meta: r.permalink ? `Posted to ${at(r)}${p.slot === "manual" ? " (by hand)" : p.slot ? ` at ${p.slot}` : ""}` : `${at(r)}: ${r.error}`, link: r.permalink, reel: `${f.name}|${p.id}` });
     const list = out.filter((x) => !x.hide).sort((a, b) => (b.state === "running") - (a.state === "running") || b.at - a.at).slice(0, 80);
     const color = { running: "busy-t", done: "ok-t", failed: "bad-t", cancelled: "muted" };
     const label = { running: "Running", done: "Done", failed: "Failed", cancelled: "Cancelled" };
@@ -516,7 +521,7 @@
     const s = cache.state; let html = "";
     for (const f of s.folders.filter((x) => !only || x.name === only)) {
       const rows = [];
-      for (const r of f.reels) for (const p of r.posts || []) if (p.metrics?.views != null) rows.push({ t: r.title || r.id, pf: p.platform === "youtube" ? "YT" : "IG", at: p.at, v: p.metrics.views || 0, l: p.metrics.likes || 0, c: p.metrics.comments || 0, sh: p.metrics.shares || 0, sv: p.metrics.saved || 0, id: r.id });
+      for (const r of f.reels) for (const p of r.posts || []) if (p.metrics?.views != null) rows.push({ t: r.title || r.id, pf: { youtube: "YT", facebook: "FB" }[p.platform] || "IG", at: p.at, v: p.metrics.views || 0, l: p.metrics.likes || 0, c: p.metrics.comments || 0, sh: p.metrics.shares || 0, sv: p.metrics.saved || 0, id: r.id });
       if (!rows.length) { html += `<div class="card"><h3>${esc(pageName(f))}</h3><div class="muted small">No view numbers yet.</div></div>`; continue; }
       rows.sort((a, b) => Date.parse(a.at) - Date.parse(b.at));
       const tot = (k) => rows.reduce((t, x) => t + x[k], 0), max = Math.max(...rows.map((x) => x.v), 1);
@@ -554,8 +559,10 @@
   const screenAccounts = () => {
     const s = cache.state, pagesOf = (k) => s.folders.filter((f) => (f.defaultAccounts || []).includes(k)).map(pageName);
     return `${top("Accounts", "more")}<main><h1 class="big">Accounts</h1><p class="sub">Where reels get posted.</p>
-      <div class="list">${(s.accounts || []).map((a) => `<div class="row">${a.profile?.picture ? `<img class="av" src="${esc(a.profile.picture)}" alt="" style="width:40px;height:40px">` : `<span class="ico">${a.platform === "youtube" ? "▶️" : "📸"}</span>`}<span class="grow"><span class="title">@${esc(a.handle)}</span><span class="meta">${a.platform === "youtube" ? "YouTube" : "Instagram"}${a.profile?.followers != null ? ` · ${fmt(a.profile.followers)} ${a.platform === "youtube" ? "subscribers" : "followers"}` : ""} · ${pagesOf(a.key).map(esc).join(", ") || "not used by a page"}</span></span><span class="small ${a.login?.state === "ok" ? "ok-t" : a.login?.state ? "bad-t" : "muted"}">${a.login?.state === "ok" ? "● OK" : a.login?.state ? `● ${esc(a.login.state)}` : ""}</span></div>`).join("")}</div>
-      <button class="btn primary full" id="connect">➕ Add more via login</button>
+      <div class="list">${(s.accounts || []).map((a) => `<div class="row">${a.profile?.picture ? `<img class="av" src="${esc(a.profile.picture)}" alt="" style="width:40px;height:40px">` : `<span class="ico">${pfIcon(a)}</span>`}<span class="grow"><span class="title">${esc(at(a))}</span><span class="meta">${pfName(a)}${a.profile?.followers != null ? ` · ${fmt(a.profile.followers)} ${a.platform === "youtube" ? "subscribers" : "followers"}` : ""} · ${pagesOf(a.key).map(esc).join(", ") || "not used by a page"}</span></span><span class="small ${a.login?.state === "ok" ? "ok-t" : a.login?.state ? "bad-t" : "muted"}">${a.login?.state === "ok" ? "● OK" : a.login?.state ? `● ${esc(a.login.state)}` : ""}</span></div>`).join("")}</div>
+      ${(s.accounts || []).some((a) => a.platform === "facebook") ? "" : `<button class="btn primary full" id="connectFb">📘 Turn on Facebook posting</button>
+      <div class="muted small" style="margin:8px 0 14px">Reels then also go to the Facebook Page linked to each Instagram account. In the login, allow everything it asks for.</div>`}
+      <button class="btn full" id="connect">➕ Add more via login</button>
       <div class="muted small" style="margin-top:8px">Log in with the Facebook profile whose Pages have the Instagram accounts. Every Instagram account behind it is added. Choose which page posts to which account in that page's 📣 Posts to.</div></main>`;
   };
   const screenSettings = () => `${top("Settings", "more")}<main><h1 class="big">Settings</h1><p class="sub">Repo ${esc(repo())} · unlocked on this device</p>
@@ -564,12 +571,12 @@
 
   // ---------- ➕ add accounts with Facebook Login (finished by the "Connect account" workflow) ----------
   const REDIRECT = location.origin + location.pathname.replace(/index\.html$/, "");
-  const startConnect = async () => {
+  const startConnect = async (facebook = (cache.state?.accounts || []).some((a) => a.platform === "facebook")) => {
     try {
       const cfg = await (await fetch(`connect.json?t=${Date.now()}`, { cache: "no-store" })).json();
       const state = Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, "0")).join("");
-      localStorage.setItem("cloud.connect.state", state);
-      location.href = `https://www.facebook.com/${cfg.version}/dialog/oauth?${new URLSearchParams({ client_id: cfg.appId, redirect_uri: REDIRECT, state, scope: cfg.scopes.join(","), response_type: "code" })}`;
+      localStorage.setItem("cloud.connect.state", state); localStorage.setItem("cloud.connect.fb", facebook === true ? "1" : "");
+      location.href = `https://www.facebook.com/${cfg.version}/dialog/oauth?${new URLSearchParams({ client_id: cfg.appId, redirect_uri: REDIRECT, state, scope: (facebook === true ? cfg.facebookScopes : cfg.scopes).join(","), auth_type: "rerequest", response_type: "code" })}`;
     } catch (e) { toast(`Couldn't start the login: ${e.message}`); }
   };
   (() => {
@@ -595,7 +602,8 @@
         if (!r.ok) continue;
         const j = await r.json();
         if (!j.ok) return toast(`Couldn't add the account: ${j.error}`, 9000);
-        return toast(`Connected ${j.handles.map((h) => "@" + h.handle).join(", ")}${j.assigned?.length ? ` · ${j.assigned.map((a) => `@${a.handle} posts for ${a.folder}`).join(", ")}` : ""}.`, 9000);
+        if (localStorage.getItem("cloud.connect.fb") && !j.facebook) return toast("Logged in, but Facebook didn't allow posting on your Pages. Try again and allow every permission.", 12000);
+        return toast(`Connected ${j.handles.map((h) => at(h)).join(", ")}${j.assigned?.length ? ` · ${j.assigned.map((a) => `${at(a)} posts for ${a.folder}`).join(", ")}` : ""}.`, 9000);
       }
       toast("Still adding the account. Check Activity in a minute.");
     } catch (e) { toast(`Couldn't add the account: ${e.message}`); }

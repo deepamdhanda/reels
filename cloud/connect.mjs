@@ -26,16 +26,23 @@ try {
   settings.defaults ||= {};
   const assigned = [];
   for (const [folder, page] of Object.entries(config.pages)) {
-    const a = page.instagram && found.find((x) => x.handle.toLowerCase() === page.instagram.toLowerCase());
+    const a = page.instagram && found.find((x) => x.platform === "instagram" && x.handle.toLowerCase() === page.instagram.toLowerCase());
     if (a && !(settings.defaults[folder] || []).includes(a.key)) {
       settings.defaults[folder] = [...(settings.defaults[folder] || []), a.key];
       assigned.push({ folder, handle: a.handle });
     }
   }
+  // A Facebook Page seen for the first time posts for every page folder that uses its Instagram account.
+  // Only the first time: a Page unticked later in "Posts to" stays off after another login.
+  const facebook = found.filter((x) => x.platform === "facebook");
+  for (const fb of facebook.filter((x) => !before.has(x.key))) for (const folder of Object.keys(config.pages)) {
+    const keys = settings.defaults[folder] || [];
+    if (keys.includes(`instagram:${fb.instagram.toLowerCase()}`) && !keys.includes(fb.key)) { settings.defaults[folder] = [...keys, fb.key]; assigned.push({ folder, handle: fb.handle, platform: "facebook" }); }
+  }
   if (assigned.length) fs.writeFileSync(settingsFile, JSON.stringify(settings, null, 2) + "\n");
-  const handles = found.map((a) => ({ handle: a.handle, page: a.page, isNew: !before.has(a.key) }));
-  console.log(`Connected: ${handles.map((h) => "@" + h.handle).join(", ")}${assigned.length ? ` · posting to ${assigned.map((x) => `${x.folder} as @${x.handle}`).join(", ")}` : ""}`);
-  result({ ok: true, handles, assigned });
+  const handles = found.map((a) => ({ handle: a.handle, platform: a.platform, page: a.page, isNew: !before.has(a.key) }));
+  console.log(`Connected: ${handles.map((h) => (h.platform === "facebook" ? h.handle : "@" + h.handle)).join(", ")}${assigned.length ? ` · posting to ${assigned.map((x) => `${x.folder} as ${x.handle}`).join(", ")}` : ""}`);
+  result({ ok: true, handles, assigned, facebook: facebook.length > 0 });
 } catch (e) {
   console.error(`::error::${e.message}`);
   result({ ok: false, error: e.message });

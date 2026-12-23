@@ -152,6 +152,7 @@ select { font: inherit; color: var(--text); background: var(--panel); border: 1p
 /* platforms */
 .ph.pf-instagram, .tag.pf-instagram .dot { background: var(--ig); }
 .ph.pf-youtube, .tag.pf-youtube .dot { background: var(--yt); }
+.ph.pf-facebook, .tag.pf-facebook .dot { background: #1877f2; }
 .ph.pf-tiktok, .tag.pf-tiktok .dot { background: linear-gradient(135deg, #25f4ee, #000 50%, #fe2c55); }
 .ph { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: 10px; font-weight: 700; color: #fff; flex: none; }
 .acct .x { border: 0; background: none; color: var(--muted); padding: 0 2px; font-size: 11px; }

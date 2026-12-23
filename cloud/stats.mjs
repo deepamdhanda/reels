@@ -1,5 +1,6 @@
 // Reads views for the last week's posts (every 3 hours on GitHub Actions) and updates each page's
 // posting-time test. The test uses the Instagram view count closest to 24 hours after posting.
+import { reelViews } from "../reels-hub/platforms/facebook.mjs";
 import { config, loadAccounts, loadDb, refreshTiming, saveDb } from "./lib.mjs";
 
 const GRAPH = `https://graph.facebook.com/${process.env.INSTAGRAM_API_VERSION || "v27.0"}`;
@@ -60,6 +61,7 @@ for (const folder of Object.keys(config.pages)) {
           if (!r.mediaId) continue;
           v = await igViews(a, r.mediaId);
         } else if (r.platform === "youtube") v = await ytViews(a, r.permalink);
+        else if (r.platform === "facebook") v = await reelViews(a, r.permalink);
         else continue;
         const cur = p.views[r.account] || {};
         cur.latest = v.views; cur.reach = v.reach ?? cur.reach; cur.at = new Date().toISOString();

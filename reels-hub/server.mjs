@@ -14,6 +14,7 @@ import * as chat from "./lib/chat.mjs";
 import * as voices from "./lib/voices.mjs";
 import * as maker from "./lib/maker.mjs";
 import * as profile from "./lib/profile.mjs";
+import * as facebook from "./platforms/facebook.mjs";
 import * as instagram from "./platforms/instagram.mjs";
 import * as tiktok from "./platforms/tiktok.mjs";
 import * as youtube from "./platforms/youtube.mjs";
@@ -22,7 +23,7 @@ const HERE = path.dirname(new URL(import.meta.url).pathname);
 const DATA = store.DATA;
 const PORT = +process.env.PORT || 4545;
 const ORIGIN = `http://localhost:${PORT}`;
-const PLATFORMS = { instagram, youtube, tiktok };
+const PLATFORMS = { instagram, facebook, youtube, tiktok };
 const ANALYTICS_MAX_AGE = 30 * 60 * 1000;
 const today = () => new Date().toLocaleDateString("en-CA");
 const postKeyOf = (platform, permalink) => PLATFORMS[platform]?.postKey(permalink) || permalink;
@@ -141,7 +142,7 @@ const refreshAnalytics = async () => {
 
 // A Google Client ID pasted into the Instagram slot (or the other way round) can't log anyone in. Catch the obvious mix-ups.
 const credsLookRight = (platformId, id) => !id ? false
-  : platformId === "instagram" ? /^\d{6,20}$/.test(id)
+  : platformId === "instagram" || platformId === "facebook" ? /^\d{6,20}$/.test(id)
   : platformId === "youtube" ? /\.apps\.googleusercontent\.com$/.test(id)
   : true;
 
@@ -583,7 +584,7 @@ http.createServer(async (req, res) => {
       refreshAnalytics().catch(() => {}); checkLogins().catch(() => {});
       return json(res, 200, { ok: true, saved: pick.map((a) => a.handle), envUpdated });
     }
-    const oauth = p.match(/^\/oauth\/(instagram|youtube|tiktok)\/(start|callback)$/);
+    const oauth = p.match(/^\/oauth\/(instagram|facebook|youtube|tiktok)\/(start|callback)$/);
     if (oauth) {
       const [, platformId, step] = oauth;
       if (step === "start") {
