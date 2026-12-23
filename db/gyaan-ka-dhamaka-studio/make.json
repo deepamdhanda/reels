@@ -376,12 +376,54 @@
         "costUsd": 1.06245
       },
       "error": null
+    },
+    {
+      "at": "2026-12-23T10:22:51.623Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51305627393",
+      "kind": "make",
+      "ok": true,
+      "reelId": "c36-teen-cut-cake",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed_warning",
+          "resetsAt": 1798117200,
+          "rateLimitType": "seven_day",
+          "utilization": 0.76,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "surpassedThreshold": 0.75,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.25,
+              "resetsAt": 1798032600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.76,
+              "resetsAt": 1798117200,
+              "status": "allowed_warning",
+              "surpassedThreshold": 0.75
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-23T10:16:55.319Z",
+        "minutes": 7.3,
+        "turns": 53,
+        "tokens": 2855000,
+        "outputTokens": 31931,
+        "costUsd": 1.0685668000000001
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-23T10:07:53.492Z",
+  "updatedAt": "2026-12-23T10:22:51.623Z",
   "auto": {
     "total": 5,
-    "done": 1,
-    "at": "2026-12-23T10:07:53.492Z"
+    "done": 2,
+    "at": "2026-12-23T10:22:51.622Z"
   }
 }

@@ -1,0 +1,332 @@
+[
+  {
+    "word": "Teen",
+    "start": 0,
+    "end": 0.36
+  },
+  {
+    "word": "cut,",
+    "start": 0.36,
+    "end": 0.46
+  },
+  {
+    "word": "cake",
+    "start": 0.46,
+    "end": 0.56
+  },
+  {
+    "word": "ke",
+    "start": 0.56,
+    "end": 0.76
+  },
+  {
+    "word": "zyaada",
+    "start": 0.76,
+    "end": 1.2
+  },
+  {
+    "word": "se",
+    "start": 1.2,
+    "end": 1.28
+  },
+  {
+    "word": "zyaada",
+    "start": 1.28,
+    "end": 1.52
+  },
+  {
+    "word": "kitne",
+    "start": 1.52,
+    "end": 1.74
+  },
+  {
+    "word": "tukde?",
+    "start": 1.74,
+    "end": 1.98
+  },
+  {
+    "word": "Chhe?",
+    "start": 2.58,
+    "end": 2.86
+  },
+  {
+    "word": "Sirf",
+    "start": 3.24,
+    "end": 3.46
+  },
+  {
+    "word": "2",
+    "start": 3.46,
+    "end": 3.6
+  },
+  {
+    "word": "percent",
+    "start": 3.6,
+    "end": 3.86
+  },
+  {
+    "word": "sahi",
+    "start": 3.86,
+    "end": 4.02
+  },
+  {
+    "word": "batate",
+    "start": 4.02,
+    "end": 4.3
+  },
+  {
+    "word": "hain!",
+    "start": 4.3,
+    "end": 4.58
+  },
+  {
+    "word": "Jawab",
+    "start": 9.67,
+    "end": 10.05
+  },
+  {
+    "word": "hai",
+    "start": 10.05,
+    "end": 10.17
+  },
+  {
+    "word": "8!",
+    "start": 10.2,
+    "end": 10.61
+  },
+  {
+    "word": "Pehla",
+    "start": 11.42,
+    "end": 11.65
+  },
+  {
+    "word": "cut,",
+    "start": 11.65,
+    "end": 11.87
+  },
+  {
+    "word": "2",
+    "start": 11.87,
+    "end": 12
+  },
+  {
+    "word": "tukde.",
+    "start": 12,
+    "end": 12.29
+  },
+  {
+    "word": "Doosra",
+    "start": 12.89,
+    "end": 13.33
+  },
+  {
+    "word": "cut,",
+    "start": 13.33,
+    "end": 13.53
+  },
+  {
+    "word": "4",
+    "start": 13.53,
+    "end": 13.87
+  },
+  {
+    "word": "tukde.",
+    "start": 13.87,
+    "end": 14.17
+  },
+  {
+    "word": "Teesra",
+    "start": 14.31,
+    "end": 14.69
+  },
+  {
+    "word": "cut",
+    "start": 14.69,
+    "end": 14.89
+  },
+  {
+    "word": "upar",
+    "start": 14.89,
+    "end": 15.17
+  },
+  {
+    "word": "se",
+    "start": 15.17,
+    "end": 15.29
+  },
+  {
+    "word": "nahi,",
+    "start": 15.29,
+    "end": 15.53
+  },
+  {
+    "word": "beech",
+    "start": 15.53,
+    "end": 15.81
+  },
+  {
+    "word": "se,",
+    "start": 15.81,
+    "end": 16.01
+  },
+  {
+    "word": "leta",
+    "start": 16.01,
+    "end": 16.43
+  },
+  {
+    "word": "hua!",
+    "start": 16.93,
+    "end": 17.159
+  },
+  {
+    "word": "Chaar",
+    "start": 17.159,
+    "end": 17.33
+  },
+  {
+    "word": "ke",
+    "start": 17.33,
+    "end": 17.47
+  },
+  {
+    "word": "ho",
+    "start": 17.47,
+    "end": 17.59
+  },
+  {
+    "word": "gaye",
+    "start": 17.59,
+    "end": 17.71
+  },
+  {
+    "word": "8.",
+    "start": 17.97,
+    "end": 18.534
+  },
+  {
+    "word": "Kal",
+    "start": 18.534,
+    "end": 18.91
+  },
+  {
+    "word": "ka",
+    "start": 18.91,
+    "end": 19.07
+  },
+  {
+    "word": "jawab:",
+    "start": 19.07,
+    "end": 19.65
+  },
+  {
+    "word": "2",
+    "start": 19.65,
+    "end": 19.741
+  },
+  {
+    "word": "kilo.",
+    "start": 19.741,
+    "end": 19.97
+  },
+  {
+    "word": "Ab",
+    "start": 19.97,
+    "end": 20.81
+  },
+  {
+    "word": "ye:",
+    "start": 20.81,
+    "end": 21.01
+  },
+  {
+    "word": "10",
+    "start": 21.01,
+    "end": 21.37
+  },
+  {
+    "word": "kaale,",
+    "start": 21.37,
+    "end": 21.77
+  },
+  {
+    "word": "10",
+    "start": 21.77,
+    "end": 22.05
+  },
+  {
+    "word": "safed",
+    "start": 22.05,
+    "end": 22.33
+  },
+  {
+    "word": "moze,",
+    "start": 22.33,
+    "end": 22.69
+  },
+  {
+    "word": "andhere",
+    "start": 22.69,
+    "end": 23.07
+  },
+  {
+    "word": "mein.",
+    "start": 23.07,
+    "end": 24.15
+  },
+  {
+    "word": "Ek",
+    "start": 24.15,
+    "end": 24.47
+  },
+  {
+    "word": "rang",
+    "start": 24.47,
+    "end": 24.638
+  },
+  {
+    "word": "ki",
+    "start": 24.638,
+    "end": 24.75
+  },
+  {
+    "word": "jodi",
+    "start": 24.75,
+    "end": 25.01
+  },
+  {
+    "word": "ke",
+    "start": 25.01,
+    "end": 25.13
+  },
+  {
+    "word": "liye",
+    "start": 25.13,
+    "end": 25.27
+  },
+  {
+    "word": "kam",
+    "start": 25.27,
+    "end": 25.42
+  },
+  {
+    "word": "se",
+    "start": 25.42,
+    "end": 25.57
+  },
+  {
+    "word": "kam",
+    "start": 25.57,
+    "end": 25.67
+  },
+  {
+    "word": "kitne",
+    "start": 25.67,
+    "end": 25.99
+  },
+  {
+    "word": "nikaaloge?",
+    "start": 25.99,
+    "end": 26.41
+  }
+]
