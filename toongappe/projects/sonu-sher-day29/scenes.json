@@ -1,0 +1,313 @@
+{
+  "music": "playful",
+  "keywords": [
+    "khat",
+    "bhoot!",
+    "chup!",
+    "gilahri",
+    "phansi!",
+    "akhrot",
+    "gol",
+    "soond",
+    "phurr!",
+    "baahar!",
+    "gilahri!",
+    "aankhen!",
+    "Magarmachh",
+    "battakh?",
+    "likho!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu listening carefully in the jungle, finger at his lips.",
+      "title": "Khat KHAT kaun?",
+      "highlight": "KHAT",
+      "titleWord": 0,
+      "sticker": {
+        "text": "🪵 KHAT KHAT!",
+        "word": 3,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 3
+        },
+        {
+          "name": "tick",
+          "word": 4
+        }
+      ],
+      "hits": [
+        3,
+        4
+      ],
+      "reuse": "sonu-sher-day1/whistle"
+    },
+    {
+      "name": "bhoot",
+      "fromWord": 9,
+      "motion": "zoom-in",
+      "cast": [
+        "cub",
+        "gajraj"
+      ],
+      "image": "The lion cub shouting on top of Gajraj's head.",
+      "title": "Sher bola: BHOOT!",
+      "highlight": "BHOOT!",
+      "titleWord": 10,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 9,
+          "volume": 0.5
+        },
+        {
+          "name": "boing",
+          "word": 12
+        }
+      ],
+      "hits": [
+        12
+      ],
+      "reuse": "sonu-sher-day16/hook"
+    },
+    {
+      "name": "chup",
+      "fromWord": 13,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "monkeys"
+      ],
+      "image": "Sonu surprised with a hand at his mouth while monkeys swing above.",
+      "title": "Andar se: CHUP!",
+      "highlight": "CHUP!",
+      "titleWord": 15,
+      "sticker": {
+        "text": "MAIN KHA RAHI HOON!",
+        "word": 18,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 17,
+          "volume": 0.45
+        },
+        {
+          "name": "pop",
+          "word": 18
+        }
+      ],
+      "hits": [
+        17
+      ],
+      "reuse": "sonu-sher-day14/abc"
+    },
+    {
+      "name": "jhaanka",
+      "fromWord": 22,
+      "motion": "pan-down",
+      "cast": [
+        "cub",
+        "maa-sherni",
+        "gajraj"
+      ],
+      "image": "The lioness, cub and Gajraj peering closely.",
+      "title": "Nanhi GILAHRI!",
+      "highlight": "GILAHRI!",
+      "titleWord": 25,
+      "sticker": {
+        "text": "🐿️ PHANSI!",
+        "word": 27,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 22,
+          "volume": 0.5
+        },
+        {
+          "name": "sparkle",
+          "word": 26
+        }
+      ],
+      "hits": [
+        27
+      ],
+      "reuse": "sonu-sher-day10/sniff"
+    },
+    {
+      "name": "akhrot",
+      "fromWord": 28,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "A big round shell cracking open with golden light.",
+      "title": "Pet GOL ho gaya!",
+      "highlight": "GOL",
+      "titleWord": 32,
+      "sticker": {
+        "text": "🌰🌰🌰",
+        "word": 29,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 29
+        },
+        {
+          "name": "pop",
+          "word": 30
+        },
+        {
+          "name": "boing",
+          "word": 33
+        }
+      ],
+      "hits": [
+        33
+      ],
+      "reuse": "sonu-sher-day9/chatak"
+    },
+    {
+      "name": "soond",
+      "fromWord": 36,
+      "motion": "pan-up",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "Gajraj raising his trunk high.",
+      "title": "Gajraj ki PHOONK!",
+      "highlight": "PHOONK!",
+      "titleWord": 36,
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 36,
+          "volume": 0.6
+        },
+        {
+          "name": "riser",
+          "word": 40,
+          "volume": 0.4
+        }
+      ],
+      "reuse": "sonu-sher-day3/gajraj-stone"
+    },
+    {
+      "name": "baahar",
+      "fromWord": 42,
+      "motion": "zoom-out",
+      "cast": [
+        "gajraj",
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu, the cub and Gajraj cheering in a sparkling pool.",
+      "title": "Gilahri BAAHAR!",
+      "highlight": "BAAHAR!",
+      "titleWord": 43,
+      "sticker": {
+        "text": "PHURR! 🐿️",
+        "word": 42,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 42,
+          "volume": 0.6
+        },
+        {
+          "name": "ding",
+          "word": 44
+        }
+      ],
+      "hits": [
+        42
+      ],
+      "reuse": "sonu-sher-day11/nikaali"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 45,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Sonu and the cub riding Gajraj on a moonlit cliff.",
+      "title": "Jawab: GILAHRI!",
+      "highlight": "GILAHRI!",
+      "titleWord": 47,
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 48
+        }
+      ],
+      "hits": [
+        48
+      ],
+      "reuse": "sonu-sher-day5/end"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 49,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "Two glowing eyes watching from the dark jungle.",
+      "title": "Do AANKHEN!",
+      "highlight": "AANKHEN!",
+      "titleWord": 49,
+      "sticker": {
+        "text": "🐊 ya 🦆?",
+        "word": 53,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 49,
+          "volume": 0.5
+        },
+        {
+          "name": "tick",
+          "word": 54
+        }
+      ],
+      "reuse": "sonu-sher-day1/watch"
+    },
+    {
+      "name": "end",
+      "fromWord": 55,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu listening carefully in the jungle, finger at his lips.",
+      "end": {
+        "keyword": "MAGARMACHH ya BATTAKH?",
+        "lead": "Nadi mein kaun?",
+        "sub": "Ek shabd likho!"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 56
+        }
+      ],
+      "reuse": "sonu-sher-day1/whistle"
+    }
+  ]
+}
