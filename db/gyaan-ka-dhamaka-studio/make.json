@@ -544,8 +544,50 @@
         "costUsd": 1.0068363
       },
       "error": null
+    },
+    {
+      "at": "2026-12-23T19:44:01.145Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51419425096",
+      "kind": "make",
+      "ok": true,
+      "reelId": "c40-everest-se-ooncha",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed_warning",
+          "resetsAt": 1798117200,
+          "rateLimitType": "seven_day",
+          "utilization": 0.81,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "surpassedThreshold": 0.75,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.12,
+              "resetsAt": 1798072200,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.81,
+              "resetsAt": 1798117200,
+              "status": "allowed_warning",
+              "surpassedThreshold": 0.75
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-23T19:38:06.743Z",
+        "minutes": 6.6,
+        "turns": 49,
+        "tokens": 1946838,
+        "outputTokens": 25216,
+        "costUsd": 0.9419207000000002
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-23T11:10:42.267Z",
+  "updatedAt": "2026-12-23T19:44:01.145Z",
   "auto": null
 }
