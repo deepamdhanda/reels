@@ -1,0 +1,298 @@
+{
+  "music": "playful",
+  "keywords": [
+    "aankhen",
+    "magarmachh!",
+    "battakh!",
+    "quack!",
+    "dhadaam!",
+    "keechad",
+    "Chhotu",
+    "Golu",
+    "jaasoos!"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "Two glowing eyes watching from the dark jungle.",
+      "title": "Kiski AANKHEN?",
+      "highlight": "AANKHEN?",
+      "titleWord": 0,
+      "sticker": {
+        "text": "👀",
+        "word": 4,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 0,
+          "volume": 0.5
+        },
+        {
+          "name": "tick",
+          "word": 7
+        }
+      ],
+      "reuse": "sonu-sher-day1/watch"
+    },
+    {
+      "name": "cheekh",
+      "fromWord": 8,
+      "motion": "zoom-in",
+      "cast": [
+        "monkeys",
+        "gajraj"
+      ],
+      "image": "Monkeys and Gajraj together in the jungle.",
+      "title": "Golu: MAGARMACHH!",
+      "highlight": "MAGARMACHH!",
+      "titleWord": 8,
+      "sticker": {
+        "text": "🐊 ??",
+        "word": 10,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 10,
+          "volume": 0.5
+        }
+      ],
+      "hits": [
+        10
+      ],
+      "reuse": "sonu-sher-day14/golu"
+    },
+    {
+      "name": "chadha",
+      "fromWord": 11,
+      "motion": "pan-up",
+      "cast": [
+        "cub",
+        "gajraj"
+      ],
+      "image": "The lion cub shouting on top of Gajraj's head.",
+      "title": "Sher UPAR!",
+      "highlight": "UPAR!",
+      "titleWord": 11,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 11,
+          "volume": 0.5
+        },
+        {
+          "name": "boing",
+          "word": 15
+        }
+      ],
+      "hits": [
+        15
+      ],
+      "reuse": "sonu-sher-day16/hook"
+    },
+    {
+      "name": "ghaas",
+      "fromWord": 17,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu leaping bravely out of the green plants.",
+      "title": "Nanhi BATTAKH!",
+      "highlight": "BATTAKH!",
+      "titleWord": 23,
+      "sticker": {
+        "text": "🦆 ARRE!",
+        "word": 22,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 17,
+          "volume": 0.5
+        },
+        {
+          "name": "sparkle",
+          "word": 23
+        }
+      ],
+      "hits": [
+        24
+      ],
+      "reuse": "sonu-sher-day1/sonu"
+    },
+    {
+      "name": "phansi",
+      "fromWord": 25,
+      "motion": "pan-down",
+      "cast": [
+        "maa-sherni",
+        "cub",
+        "gajraj"
+      ],
+      "image": "The lioness, cub and Gajraj peering closely at the ground.",
+      "title": "Ghaas mein PHANSI!",
+      "highlight": "PHANSI!",
+      "titleWord": 25,
+      "sticker": {
+        "text": "🌾🦆🌾",
+        "word": 28,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 28
+        }
+      ],
+      "reuse": "sonu-sher-day10/sniff"
+    },
+    {
+      "name": "quack",
+      "fromWord": 30,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Sonu, the cub and Gajraj cheering in a sparkling pool.",
+      "title": "Battakh AZAAD!",
+      "highlight": "AZAAD!",
+      "titleWord": 33,
+      "sticker": {
+        "text": "QUACK! 🦆",
+        "word": 36,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 33
+        },
+        {
+          "name": "boing",
+          "word": 36
+        }
+      ],
+      "hits": [
+        36
+      ],
+      "reuse": "sonu-sher-day11/nikaali"
+    },
+    {
+      "name": "dhadaam",
+      "fromWord": 37,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Everyone laughing together in the jungle.",
+      "title": "Golu DHADAAM!",
+      "highlight": "DHADAAM!",
+      "titleWord": 40,
+      "sticker": {
+        "text": "💦 CHHAPAAK!",
+        "word": 43,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 40,
+          "volume": 0.5
+        },
+        {
+          "name": "boom",
+          "word": 43,
+          "volume": 0.5
+        }
+      ],
+      "hits": [
+        43
+      ],
+      "reuse": "sonu-sher-day12/bulbula"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 44,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Sonu and the cub riding Gajraj on a moonlit cliff.",
+      "title": "Jawab: BATTAKH!",
+      "highlight": "BATTAKH!",
+      "titleWord": 46,
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 47
+        }
+      ],
+      "hits": [
+        47
+      ],
+      "reuse": "sonu-sher-day5/end"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 48,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "Gajraj the elephant walking in the moonlit jungle.",
+      "title": "KEECHAD mein kaun?",
+      "highlight": "KEECHAD",
+      "titleWord": 49,
+      "sticker": {
+        "text": "HAATHI ya BANDAR?",
+        "word": 53,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 48,
+          "volume": 0.4
+        },
+        {
+          "name": "tick",
+          "word": 57
+        }
+      ],
+      "reuse": "sonu-sher-day13/chhotu"
+    },
+    {
+      "name": "end",
+      "fromWord": 58,
+      "motion": "zoom-out",
+      "cast": [],
+      "image": "Two glowing eyes watching from the dark jungle.",
+      "end": {
+        "keyword": "CHHOTU ya GOLU?",
+        "lead": "Keechad mein kaun?",
+        "sub": "Pakke jaasoos, batao!"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 59
+        }
+      ],
+      "reuse": "sonu-sher-day1/watch"
+    }
+  ]
+}
