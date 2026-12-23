@@ -21,7 +21,8 @@
     ],
     "antariksh3d-studio": [
       "instagram:antariksh3d",
-      "facebook:419893637877852"
+      "facebook:419893637877852",
+      "youtube:UC9Gs48WJdtLgjPiBANXwpuA"
     ]
   },
   "hiddenAccounts": [],
@@ -59,6 +60,7 @@
     "geeta-reel-studio": true,
     "gyaan-ka-dhamaka-studio": true,
     "toongappe": true,
-    "scalexdeep-studio": true
+    "scalexdeep-studio": true,
+    "antariksh3d-studio": false
   }
 }
