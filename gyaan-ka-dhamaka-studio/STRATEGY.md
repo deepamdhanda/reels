@@ -12,6 +12,8 @@ This strategy covers two pages. Every reel skill in this folder is built from th
 
 The pages feed each other. A Page 2 history or puzzle reel can point to a Page 1 story ("the full story is on @VasudevKiGita"), and Page 1 can point to Page 2 quizzes.
 
+**Space topics (planets, Moon, Sun, distances in space) now belong to @antariksh3d. Do not make them here (2026-12-24).**
+
 ---
 
 ## Analytics review 2026-12-15 (read first)

@@ -18,6 +18,12 @@
       "makeEveryDay": true,
       "filmScripts": true,
       "instagram": "scalexdeep"
+    },
+    "antariksh3d-studio": {
+      "name": "Antariksh 3D",
+      "makeEveryDay": true,
+      "instagram": "antariksh3d",
+      "secret": "ENV_GYAAN"
     }
   },
   "timing": {

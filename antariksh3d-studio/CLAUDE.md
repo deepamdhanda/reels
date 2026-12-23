@@ -4,7 +4,9 @@ This folder makes vertical (9:16) reels for **@antariksh3d**: space sizes, dista
 
 **Read `STRATEGY.md` before writing any reel.** `SCRIPTS.md` holds 10 ready, fact-checked scripts: use the lowest-numbered one not yet in `projects/`. After those, find new ideas that fit the strategy.
 
-For every reel's scenes, follow `3D-STYLE.md`.
+For every reel's scenes, follow `3D-STYLE.md`. The parts of the 3D kit are explained in `../gyaan-ka-dhamaka-studio/.claude/skills/world3d-reels/SKILL.md`, and `../gyaan-ka-dhamaka-studio/src/reels/3d2-gol-dhakkan/Reel.tsx` is a full example (read only; never edit that folder).
+
+Add a line to `projects/TOPICS.md` for every reel.
 
 ## Commands (all from this folder)
 

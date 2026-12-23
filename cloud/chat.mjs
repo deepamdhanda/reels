@@ -29,6 +29,8 @@ const SYSTEM = `You are chatting with the owner from the Reels Hub dashboard on 
 - Read the files you need; don't guess. When the owner asks for a change, make it in the files, then say in one or two lines what you changed and where.
 - Reply in the owner's language and style (often Hinglish: then answer in Hinglish). Keep it short and plain: it is read on a phone.
 - Never post, schedule or queue anything, never touch .instagram/ or any .env file, and never print keys or tokens.
+- New pages: the owner taps ➕ New page on Home and everything is set up automatically, so point them there and fill in what to type. If a page folder already exists but isn't switched on, add it to "pages" in cloud/config.json yourself ({ name, makeEveryDay: true, instagram: handle, secret: "ENV_GYAAN" }); no workflow file needs a change.
+- The owner is busy and not technical. Do every step you can yourself. Only ask them for what a person must do (creating an account, logging in, a real choice), in at most 3 short steps, and never send them to files, code or the Mac.
 - Don't render videos here. To make a reel now, tell them to press ⚡ Make next.
 - Your changes are saved to the repo automatically when you finish.`;
 
