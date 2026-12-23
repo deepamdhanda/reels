@@ -53,6 +53,7 @@ import * as r_3d3_akshauhini from "./3d3-akshauhini/Reel";
 import * as r_q14_chidiya_ka_nishana from "./q14-chidiya-ka-nishana/Reel";
 import * as r_q15_bhishma_58_raatein from "./q15-bhishma-58-raatein/Reel";
 import * as r_q16_paanch_gaon from "./q16-paanch-gaon/Reel";
+import * as r_q17_kitne_bache from "./q17-kitne-bache/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -122,6 +123,7 @@ export const REELS: ReelEntry[] = [
   { id: "q14-chidiya-ka-nishana", Component: r_q14_chidiya_ka_nishana.Reel, durationInFrames: r_q14_chidiya_ka_nishana.durationInFrames },
   { id: "q15-bhishma-58-raatein", Component: r_q15_bhishma_58_raatein.Reel, durationInFrames: r_q15_bhishma_58_raatein.durationInFrames },
   { id: "q16-paanch-gaon", Component: r_q16_paanch_gaon.Reel, durationInFrames: r_q16_paanch_gaon.durationInFrames },
+  { id: "q17-kitne-bache", Component: r_q17_kitne_bache.Reel, durationInFrames: r_q17_kitne_bache.durationInFrames },
   // <new-reel-entries>
 ];
 
