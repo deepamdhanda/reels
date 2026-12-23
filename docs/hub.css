@@ -194,3 +194,6 @@ details.film .txt { white-space: pre-wrap; font-size: 14px; margin-top: 8px; ove
 .gate ol { padding-left: 20px; font-size: 14px; }
 .row .title, .row .meta { display: block; }
 a.row { color: inherit; }
+
+/* page ideas on Home */
+.ideas-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }

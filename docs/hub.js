@@ -107,13 +107,20 @@
   };
 
   // ---------- data ----------
-  const cache = { state: null, stateAt: 0, runs: [], runsAt: 0, jobs: new Map() };
+  const cache = { ideas: null, hidden: [], ideasAt: 0, state: null, stateAt: 0, runs: [], runsAt: 0, jobs: new Map() };
   const loadState = async (force) => {
     if (!force && cache.state && Date.now() - cache.stateAt < 20000) return cache.state;
     let s;
     if (LOCAL) s = await (await fetch(`../db/state.json?t=${Date.now()}`)).json();
     else s = await gh(`/contents/db/state.json?ref=${BRANCH}`, { headers: { Accept: "application/vnd.github.raw+json" } });
     for (const f of s.folders) f.reels = f.reels.filter((r) => !/^preview$/i.test(r.id));
+    if (!cache.ideasAt || Date.now() - cache.ideasAt > 60000) {
+      cache.ideasAt = Date.now();
+      const get = (f) => (LOCAL ? fetch(`../${f}?t=${Date.now()}`).then((r) => (r.ok ? r.json() : null)) : gh(`/contents/${f}?ref=${BRANCH}`, { headers: { Accept: "application/vnd.github.raw+json" } })).catch(() => null);
+      const [a, b] = await Promise.all([get("db/page-ideas.json"), get("db/page-ideas-hidden.json")]);
+      if (a) cache.ideas = a;
+      if (b) cache.hidden = b.hidden || [];
+    }
     cache.state = s; cache.stateAt = Date.now();
     return s;
   };
@@ -347,6 +354,39 @@
   const top = (title, back) => `<header class="top">${back ? `<button class="back" data-go="${esc(back)}">Back</button>` : ""}<div class="t ${back ? "" : "left"}">${back ? esc(title) : ""}</div>${refreshBtn()}</header>`;
   const refreshBtn = () => `<button class="icon-btn" id="refresh" aria-label="Refresh (hold for a hard refresh)" title="Tap: refresh · Hold: hard refresh"><span>↻</span></button>`;
 
+  // ---------- 💡 pages you could start (cloud/ideas.mjs; view counts come from the reels themselves) ----------
+  const ideasLeft = () => (cache.ideas?.ideas || []).filter((i) => !cache.hidden.some((h) => h.id === i.id));
+  const ideaProof = (i) => i.because.map((b) => { const r = folder(b.folder)?.reels.find((x) => x.id === b.reelId); return r && { title: r.title, page: pageName(folder(b.folder)), views: (r.posts || []).reduce((n, p) => n + (p.metrics?.views || 0), 0) }; }).filter(Boolean);
+  const LIKELY = { high: ["Strong signs", "ok"], medium: ["Some signs", "warn"], low: ["A gamble", "bad"] };
+  const homeIdeas = () => {
+    const list = ideasLeft(), busy = cache.runs.some((r) => r.name === "Page ideas" && r.status !== "completed");
+    return `<div class="ideas-head"><h2 class="sec">💡 Pages you could start</h2><button class="btn sm" id="newideas"${busy ? " disabled" : ""}>${busy ? "Finding…" : "New ideas"}</button></div>
+      <p class="sub">${busy ? "Claude is studying your reels and the web. Takes a few minutes." : cache.ideas ? `From ${cache.ideas.reelsRead} of your reels · ${ago(cache.ideas.at)} · new ones every Sunday` : "Based on how your reels do. Tap New ideas to get the first ones."}</p>
+      ${list.slice(0, 3).map((i) => { const p = ideaProof(i)[0]; return `<div class="card tap" data-pageidea="${esc(i.id)}"><div class="pc-head"><div class="grow"><b>${esc(i.name)}</b><span class="muted small">${esc(i.topic)}</span></div><span class="chev muted" style="font-size:24px">›</span></div>
+        ${p ? `<div class="pc-next">📈 Based on “${esc(p.title)}” · <b>${fmt(p.views)}</b> views</div>` : ""}
+        <div class="qa"><button class="btn sm" data-pageidea="${esc(i.id)}">See why</button><button class="btn sm" data-hideidea="${esc(i.id)}">Not for me</button></div></div>`; }).join("")}
+      ${cache.ideas && !list.length && !busy ? `<div class="card muted">No ideas left. Tap New ideas for more.</div>` : ""}`;
+  };
+  const hideIdea = (id) => {
+    const i = cache.ideas?.ideas.find((x) => x.id === id);
+    if (!i || cache.hidden.some((h) => h.id === id)) return;
+    cache.hidden = [...cache.hidden, { id, name: i.name, at: new Date().toISOString() }].slice(-200); cache.ideasAt = Date.now(); render();
+    putJson("db/page-ideas-hidden.json", { hidden: cache.hidden }, "Turned down a page idea").then(() => toast("Okay, that one won't come back."), (e) => toast(`Couldn't save that: ${e.message}`));
+  };
+  const openPageIdea = (id) => {
+    const i = cache.ideas?.ideas.find((x) => x.id === id); if (!i) return;
+    const [likely, cls] = LIKELY[i.confidence] || LIKELY.low, src = i.source.match(/^https:\/\/(?:www\.)?([^/]+)/)?.[1];
+    const s = sheet(`💡 ${esc(i.name)}`, `<p>${esc(i.topic)}</p><span class="pill ${cls}"><span class="dot"></span>${likely}</span>
+      <h3>Why it could grow</h3><p>${esc(i.why)}</p>
+      <h3>Your reels behind this</h3><div class="list">${ideaProof(i).map((p) => `<div class="row"><span class="grow"><span class="title">${esc(p.title)}</span><span class="meta">${esc(p.page)}</span></span><b>${fmt(p.views)} views</b></div>`).join("")}</div>
+      <h3>Demand right now</h3><p>${esc(i.demand)}${src ? ` <a href="${esc(i.source)}" target="_blank" rel="noopener">${esc(src)}</a>` : ""}</p>
+      <h3>How the reels look</h3><p>${esc(i.format)}</p>
+      <h3>First 3 reels</h3><ol>${i.firstReels.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>
+      <h3>What could go wrong</h3><p>${esc(i.risk)}</p>`, `<button class="btn" id="inot">Not for me</button><button class="btn primary" id="iplan">💬 Plan this page</button>`);
+    $("#inot", s.el).onclick = () => { s.close(); hideIdea(id); };
+    $("#iplan", s.el).onclick = () => { s.close(); ui.chat = "__project"; chatState.view = null; go("chat/__project"); setTimeout(() => { if ($("#cmsg")) $("#cmsg").value = `I want to start a new page: "${i.name}" (${i.topic}). Make me a simple plan: 3 name and @handle options, how the reels should look, the first 10 reel ideas, and exactly what I need to do to set it up. Don't create anything yet.`; }, 600); };
+  };
+
   const screenHome = () => {
     const s = cache.state, fs = s.folders;
     const running = fs.filter((f) => making(f)?.state === "running").length + cache.runs.filter((r) => r.name.startsWith("Post reels") && r.status !== "completed").length;
@@ -364,6 +404,7 @@
         <div class="pc-stats"><span>📦 ${q} in queue${q && p.connected ? ` · lasts ~${Math.max(1, Math.ceil(q / (p.P.perDay || 1)))} day${Math.ceil(q / (p.P.perDay || 1)) > 1 ? "s" : ""}` : ""}</span><span>✅ ${p.postedToday}/${p.today.length || p.P.perDay} today</span></div>
         ${statusPill(f)}
         <div class="qa"><button class="btn sm" data-make="${esc(f.name)}">⚡ Make</button><button class="btn sm" data-postnext="${esc(f.name)}"${q ? "" : " disabled"}>📤 Post</button><button class="btn sm" data-chatto="${esc(f.name)}">💬 Chat</button></div></div>`; }).join("")}
+      ${homeIdeas()}
     </main>`;
   };
 
@@ -668,7 +709,7 @@
     b.oncontextmenu = (e) => e.preventDefault();
   };
   document.addEventListener("click", (e) => {
-    const el = e.target.closest("[data-tab],[data-go],[data-page],[data-reel],[data-make],[data-postnext],[data-idea],[data-auto],[data-posting],[data-voice],[data-accounts],[data-chatto],[data-analytics],[data-cancel],[data-rf],[data-rs],[data-ptab],[data-cs],[data-sugg],[data-reconnect],#connectFb,#connectYt,#csend,#cstop,#cnew,#connect,#npsave,#lock,#refreshAll,#anrefresh,#anask");
+    const el = e.target.closest("[data-tab],[data-go],[data-page],[data-reel],[data-make],[data-postnext],[data-idea],[data-auto],[data-posting],[data-voice],[data-accounts],[data-chatto],[data-analytics],[data-cancel],[data-rf],[data-rs],[data-ptab],[data-cs],[data-sugg],[data-hideidea],[data-pageidea],[data-reconnect],#newideas,#connectFb,#connectYt,#csend,#cstop,#cnew,#connect,#npsave,#lock,#refreshAll,#anrefresh,#anask");
     if (!el || el.closest(".sheet") && !el.closest("[data-reel]")) return;
     const d = el.dataset;
     if (d.tab) return go(d.tab);
@@ -690,9 +731,12 @@
     if (d.ptab) { ui.pageTab = d.ptab; return render(); }
     if (d.cs) { ui.chat = d.cs; chatState.view = null; history.replaceState(null, "", `#/chat/${encodeURIComponent(d.cs)}`); render(); return loadChat(); }
     if (d.sugg) { $("#cmsg").value = d.sugg; return $("#cmsg").focus(); }
+    if (d.hideidea) return hideIdea(d.hideidea);
+    if (d.pageidea) return openPageIdea(d.pageidea);
     if (d.reconnect) return d.reconnect === "youtube" ? startYouTube() : startConnect();
     switch (el.id) {
       case "connectFb": return startConnect(true);
+      case "newideas": return run(el, async () => { await dispatch("ideas.yml", {}); toast("Looking for new page ideas. They show up here in a few minutes."); });
       case "connectYt": return startYouTube();
       case "csend": return run(el, () => sendChat($("#cmsg").value));
       case "cstop": return run(el, async () => { const runs = await chatRuns(); for (const p of chatPending(ui.chat)) { const r = runs.find((x) => x.display_title?.endsWith(` ${p.id}`)); if (r && r.status !== "completed") await gh(`/actions/runs/${r.id}/cancel`, { method: "POST" }).catch(() => {}); } setChatPending(ui.chat, []); await loadChat(); });
