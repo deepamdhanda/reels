@@ -34,4 +34,5 @@ One row per reel. The newest row with an empty "Answered in" is the open questio
 | 2026-12-23 | c35-average-speed | Ek eent = 1 kilo + aadhi eent. Poori eent kitne kilo? | 2 kg. w = 1 + w/2, so w = 2 (1.5 is the trap) | Algebra, worked two ways in c35 script.md | c36-teen-cut-cake |
 | 2026-12-23 | c36-teen-cut-cake | 10 kaale, 10 safed moze andhere mein: ek rang ki jodi ke liye kam se kam kitne? | 3. With 2 colours, the third sock must match one of the first two (11 is the trap) | Wikipedia "Pigeonhole principle"; worked two ways in c36 script.md | c37-ghoomta-sikka |
 | 2026-12-23 | c37-ghoomta-sikka | 1 se 100 tak likho, to 9 kitni baar likhoge? | 20. Ten in the ones place (9 to 99) and ten in the tens place (90 to 99) | Direct count, worked two ways in c37 script.md | c38-shatranj-square |
-| 2026-12-23 | c38-shatranj-square | 4 by 4 board mein kitne square? | 30. 16 + 9 + 4 + 1 (16 is the trap) | Wikipedia "Square pyramidal number"; worked two ways in c38 script.md | |
+| 2026-12-23 | c38-shatranj-square | 4 by 4 board mein kitne square? | 30. 16 + 9 + 4 + 1 (16 is the trap) | Wikipedia "Square pyramidal number"; worked two ways in c38 script.md | c39-domino |
+| 2026-12-23 | c39-domino | 100 rupaye 50% badhe, phir 50% ghate: ab kitne? | 75 rupaye. 100 x 1.5 x 0.5 (100 is the trap) | Arithmetic, worked two ways in c39 script.md | |

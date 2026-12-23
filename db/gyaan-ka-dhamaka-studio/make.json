@@ -502,12 +502,50 @@
         "costUsd": 1.1536468
       },
       "error": null
+    },
+    {
+      "at": "2026-12-23T11:10:42.267Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51314163258",
+      "kind": "make",
+      "ok": true,
+      "reelId": "c39-domino",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed_warning",
+          "resetsAt": 1798117200,
+          "rateLimitType": "seven_day",
+          "utilization": 0.78,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "surpassedThreshold": 0.75,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.5,
+              "resetsAt": 1798032600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.78,
+              "resetsAt": 1798117200,
+              "status": "allowed_warning",
+              "surpassedThreshold": 0.75
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-23T11:05:51.898Z",
+        "minutes": 8.9,
+        "turns": 46,
+        "tokens": 2323335,
+        "outputTokens": 31223,
+        "costUsd": 1.0068363
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-23T10:52:33.361Z",
-  "auto": {
-    "total": 5,
-    "done": 4,
-    "at": "2026-12-23T10:52:33.361Z"
-  }
+  "updatedAt": "2026-12-23T11:10:42.267Z",
+  "auto": null
 }
