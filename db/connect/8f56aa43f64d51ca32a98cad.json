@@ -1,0 +1,83 @@
+{
+  "at": "2026-12-23T23:45:13.878Z",
+  "ok": true,
+  "handles": [
+    {
+      "key": "instagram:antariksh3d",
+      "handle": "antariksh3d",
+      "platform": "instagram",
+      "page": "Fusion finds",
+      "isNew": true
+    },
+    {
+      "key": "facebook:419893637877852",
+      "handle": "Fusion finds",
+      "platform": "facebook",
+      "isNew": true
+    },
+    {
+      "key": "instagram:vasudevkigita",
+      "handle": "vasudevkigita",
+      "platform": "instagram",
+      "page": "Vasudev Ki Geeta",
+      "isNew": false
+    },
+    {
+      "key": "facebook:169279089593392",
+      "handle": "Vasudev Ki Geeta",
+      "platform": "facebook",
+      "isNew": false
+    },
+    {
+      "key": "instagram:toongappe",
+      "handle": "toongappe",
+      "platform": "instagram",
+      "page": "DRD Dogs",
+      "isNew": false
+    },
+    {
+      "key": "facebook:109646645373508",
+      "handle": "DRD Dogs",
+      "platform": "facebook",
+      "isNew": false
+    },
+    {
+      "key": "instagram:scalexdeep",
+      "handle": "scalexdeep",
+      "platform": "instagram",
+      "page": "Deepam Dhanda",
+      "isNew": false
+    },
+    {
+      "key": "facebook:101579575385620",
+      "handle": "Deepam Dhanda",
+      "platform": "facebook",
+      "isNew": false
+    },
+    {
+      "key": "instagram:gyaankadhamaka",
+      "handle": "gyaankadhamaka",
+      "platform": "instagram",
+      "page": "MercedoMart",
+      "isNew": false
+    },
+    {
+      "key": "facebook:111970723791879",
+      "handle": "MercedoMart",
+      "platform": "facebook",
+      "isNew": false
+    }
+  ],
+  "assigned": [
+    {
+      "folder": "antariksh3d-studio",
+      "handle": "antariksh3d"
+    },
+    {
+      "folder": "antariksh3d-studio",
+      "handle": "Fusion finds",
+      "platform": "facebook"
+    }
+  ],
+  "facebook": true
+}
