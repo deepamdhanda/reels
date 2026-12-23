@@ -1,0 +1,32 @@
+{
+  "posts": [],
+  "runs": [],
+  "timing": {
+    "plan": {
+      "2026-12-24": [
+        "08:00"
+      ]
+    },
+    "summary": {
+      "08:00": {
+        "n": 0,
+        "median": null
+      },
+      "12:30": {
+        "n": 0,
+        "median": null
+      },
+      "18:00": {
+        "n": 0,
+        "median": null
+      },
+      "21:00": {
+        "n": 0,
+        "median": null
+      }
+    },
+    "best": null,
+    "mode": "testing"
+  },
+  "updatedAt": "2026-12-23T23:30:20.763Z"
+}
