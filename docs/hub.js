@@ -295,14 +295,15 @@
     const f = folder(name), all = cache.state.accounts || [], on = new Set(f.defaultAccounts || []);
     const s = sheet("📣 Posts to", `<div class="muted small">${esc(pageName(f))}: tick the accounts its reels post to.</div>
       ${all.map((a) => `<label class="check"><input type="checkbox" value="${esc(a.key)}"${on.has(a.key) ? " checked" : ""}> <span><b>${esc(at(a))}</b> <span class="muted small">${pfName(a)}${a.profile?.followers != null ? ` · ${fmt(a.profile.followers)} followers` : ""}</span></span></label>`).join("")}
+      <label class="check"><input type="checkbox" id="ast"${f.cloud?.stories ? " checked" : ""}> <span><b>⭕ Also share every new reel on Stories</b><br><span class="muted small">On the ticked Instagram and Facebook accounts, right after the reel is posted. Stories disappear after 24 hours. YouTube has no Stories.</span></span></label>
       <button class="btn sm" id="aadd" type="button">➕ Add more via login</button><div class="err" id="ae"></div>`, `<button class="btn" data-close>Cancel</button><button class="btn primary" id="asave">Save</button>`);
     $("#aadd", s.el).onclick = () => startConnect();
     $("#asave", s.el).onclick = (e) => run(e.target, async () => {
-      const keys = $$("input[type=checkbox]", s.el).filter((i) => i.checked).map((i) => i.value);
+      const keys = $$("input[type=checkbox]:not(#ast)", s.el).filter((i) => i.checked).map((i) => i.value), stories = $("#ast", s.el).checked;
       const cur = await readFile("reels-hub/data/settings.json"); const json = JSON.parse(cur.text);
-      json.defaults = json.defaults || {}; json.defaults[name] = keys;
+      json.defaults = json.defaults || {}; json.defaults[name] = keys; json.stories = { ...json.stories, [name]: stories };
       await gh(`/contents/reels-hub/data/settings.json`, { method: "PUT", body: JSON.stringify({ message: `Accounts for ${name}`, sha: cur.sha, branch: BRANCH, content: utf8b64(JSON.stringify(json, null, 2) + "\n") }) });
-      f.defaultAccounts = keys; s.close(); toast("Saved."); render();
+      f.defaultAccounts = keys; f.cloud.stories = stories; s.close(); toast("Saved."); render();
     });
   };
   const openVoice = (name) => {
@@ -339,8 +340,13 @@
       ${m.any ? `<div class="metrics"><div><b>${fmt(m.views)}</b><span>views</span></div><div><b>${fmt(m.likes)}</b><span>likes</span></div><div><b>${fmt(m.comments)}</b><span>comments</span></div><div><b>${fmt(m.shares + m.saved)}</b><span>shares+saves</span></div></div>` : ""}
       ${posts ? `<h2 class="sec">Where it's posted</h2><div class="list">${posts}</div>` : ""}
       ${r.caption ? `<h2 class="sec">Caption <button class="link" id="rcopy">Copy</button></h2><div class="caption">${esc(r.caption)}</div>` : ""}`,
-      `${r.videoUrl ? `<button class="btn primary" id="rpost">📤 Post now</button>` : ""}${r.videoUrl ? `<a class="btn" href="${esc(r.videoUrl)}" target="_blank" rel="noopener" download>⬇️ Video</a>` : ""}`);
+      `${r.videoUrl ? `<button class="btn primary" id="rpost">📤 Post now</button><button class="btn" id="rstory">⭕ Story</button>` : ""}${r.videoUrl ? `<a class="btn" href="${esc(r.videoUrl)}" target="_blank" rel="noopener" download>⬇️ Video</a>` : ""}`);
     $("#rcopy", s.el)?.addEventListener("click", async () => { try { await navigator.clipboard.writeText(r.caption); toast("Caption copied."); } catch { toast("Couldn't copy."); } });
+    $("#rstory", s.el)?.addEventListener("click", () => {
+      const all = (cache.state.accounts || []).filter((a) => a.platform !== "youtube"), on = new Set(f.defaultAccounts || []);
+      const p = sheet("⭕ Share on Stories", `<div class="muted small">${esc(r.title)}: pick the accounts.</div>${all.map((a) => `<label class="check"><input type="checkbox" value="${esc(a.key)}"${on.has(a.key) ? " checked" : ""}> <b>${esc(at(a))}</b> <span class="muted small">${pfName(a)}</span></label>`).join("")}<div class="note">The video goes on Stories right away and disappears after 24 hours. No new reel is posted. Up to 60 seconds.</div>`, `<button class="btn" data-close>Cancel</button><button class="btn primary" id="sgo">Share</button>`);
+      $("#sgo", p.el).onclick = (e) => { const keys = $$("input:checked", p.el).map((i) => i.value); if (!keys.length) return toast("Tick at least one account."); run(e.target, async () => { await dispatch("post.yml", { page: fname, reel: id, accounts: keys.join(","), story: "true" }); p.close(); s.close(); toast("Sharing on Stories. Follow it in Activity."); }); };
+    });
     $("#rpost", s.el)?.addEventListener("click", () => {
       const all = cache.state.accounts || [], on = new Set(f.defaultAccounts || []);
       const p = sheet("📤 Post this reel now", `<div class="muted small">${esc(r.title)}: pick the accounts.</div>${all.map((a) => `<label class="check"><input type="checkbox" value="${esc(a.key)}"${on.has(a.key) ? " checked" : ""}> <b>${esc(at(a))}</b> <span class="muted small">${pfName(a)}</span></label>`).join("")}<div class="note">This posts right away, outside the schedule.${r.status === "posted" ? " It was posted before, so the account gets it again." : ""}</div>`, `<button class="btn" data-close>Cancel</button><button class="btn primary" id="pgo">Post</button>`);
@@ -353,6 +359,42 @@
   const folder = (name) => cache.state?.folders.find((f) => f.name === name);
   const top = (title, back) => `<header class="top">${back ? `<button class="back" data-go="${esc(back)}">Back</button>` : ""}<div class="t ${back ? "" : "left"}">${back ? esc(title) : ""}</div>${refreshBtn()}</header>`;
   const refreshBtn = () => `<button class="icon-btn" id="refresh" aria-label="Refresh (hold for a hard refresh)" title="Tap: refresh · Hold: hard refresh"><span>↻</span></button>`;
+
+  // ---------- ➕ new page (cloud/new-page.mjs makes the folder on GitHub) ----------
+  const openNewPage = (pre = {}) => {
+    const LOOKS = [["3d", "3D world"], ["quiz", "Quiz / puzzle"], ["flat", "Text and graphics"]], voices = (cache.state.voiceLibrary || []).filter((v) => v.language === "hi");
+    const s = sheet("➕ New page", `<div class="muted small">Claude sets up the folder, the plan, the look and the voice. Nothing is posted until you connect an account to it.</div>
+      <label class="field"><span>Page name</span><input id="nn" maxlength="40" placeholder="e.g. Kile Ka Raaz" value="${esc(pre.name || "")}"></label>
+      <label class="field"><span>Instagram @handle (optional, you can create the account later)</span><input id="nh" maxlength="31" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="e.g. kilekaraaz"></label>
+      <label class="field"><span>What is it about?</span><textarea id="na" maxlength="1500" placeholder="The topic, who it's for, and anything you want or don't want">${esc(pre.about || "")}</textarea></label>
+      <div class="field"><span>Look</span><div class="seg" id="nl">${LOOKS.map(([k, t]) => `<button type="button" data-l="${k}" class="${k === (pre.look || "3d") ? "on" : ""}">${t}</button>`).join("")}</div></div>
+      <label class="field"><span>Voice (change it any time)</span><select id="nv"><option value="">Same as Gyaan Ka Dhamaka</option>${voices.map((v) => `<option value="${esc(v.id)}">${esc(v.name)}</option>`).join("")}</select></label>
+      <label class="check"><input type="checkbox" id="nf" checked> Make the first reel straight after</label><div class="err" id="ne"></div>`, `<button class="btn" data-close>Cancel</button><button class="btn primary" id="ngo">Create page</button>`);
+    let look = pre.look || "3d";
+    $$("#nl button", s.el).forEach((b) => (b.onclick = () => { look = b.dataset.l; $$("#nl button", s.el).forEach((x) => x.classList.toggle("on", x === b)); }));
+    $("#ngo", s.el).onclick = (e) => {
+      const name = $("#nn", s.el).value.trim(), handle = $("#nh", s.el).value.trim().replace(/^@/, "").toLowerCase(), about = $("#na", s.el).value.trim(), er = $("#ne", s.el), v = $("#nv", s.el);
+      const slug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""), base = [slug(name), slug(handle)].find((x) => x.length >= 3);
+      if (name.length < 3) return (er.textContent = "Give the page a name.");
+      if (handle && !/^[a-z0-9._]{3,30}$/.test(handle)) return (er.textContent = "A handle has only English letters, numbers, dots and underscores.");
+      if (!base) return (er.textContent = "The name is in Hindi letters, so add an @handle in English letters too.");
+      if (cache.state.folders.some((f) => f.name === `${base}-studio`)) return (er.textContent = "You already have a page with that name.");
+      if (about.length < 10) return (er.textContent = "Say in a line or two what the page is about.");
+      run(e.target, async () => { await dispatch("new-page.yml", { name, handle, about, style: look, voice: v.value, voiceName: v.value ? v.selectedOptions[0].textContent : "", first: String($("#nf", s.el).checked) }); s.close(); toast("Creating the page. It shows up on Home in about 5 minutes.", 8000); go("home"); });
+    };
+  };
+  // Pages being created, or that didn't finish today (until one with the same name does).
+  const newPageCards = () => {
+    const seen = new Set();
+    return cache.runs.filter((r) => r.name === "New page" && r.head_branch === BRANCH).map((r) => {
+      const name = (r.display_title || "").replace(/^New page · /, ""), t = Date.parse(r.updated_at || r.run_started_at), done = r.status === "completed", ok = r.conclusion === "success";
+      if (seen.has(name)) return "";
+      seen.add(name);
+      if (r.conclusion === "cancelled" || Date.now() - t > 864e5 || (ok && (Date.now() - t > 15 * 60000 || cache.state.folders.some((f) => pageName(f) === name)))) return "";
+      const bad = done && !ok;
+      return `<div class="card"><b>${esc(name)}</b><div class="pill ${bad ? "bad" : "busy"}"><span class="dot"></span>${bad ? "Couldn't create this page" : done ? "Created. It shows up here in a minute or two" : `Creating the page · ${ago(r.run_started_at).replace(" ago", "")}`}</div>${bad ? `<div class="qa"><a class="btn sm" href="${esc(r.html_url)}" target="_blank" rel="noopener">See why</a><button class="btn sm primary" data-newpage="1">Try again</button></div>` : ""}</div>`;
+    }).join("");
+  };
 
   // ---------- 💡 pages you could start (cloud/ideas.mjs; view counts come from the reels themselves) ----------
   const ideasLeft = () => (cache.ideas?.ideas || []).filter((i) => !cache.hidden.some((h) => h.id === i.id));
@@ -382,7 +424,8 @@
       <h3>Demand right now</h3><p>${esc(i.demand)}${src ? ` <a href="${esc(i.source)}" target="_blank" rel="noopener">${esc(src)}</a>` : ""}</p>
       <h3>How the reels look</h3><p>${esc(i.format)}</p>
       <h3>First 3 reels</h3><ol>${i.firstReels.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>
-      <h3>What could go wrong</h3><p>${esc(i.risk)}</p>`, `<button class="btn" id="inot">Not for me</button><button class="btn primary" id="iplan">💬 Plan this page</button>`);
+      <h3>What could go wrong</h3><p>${esc(i.risk)}</p>`, `<button class="btn" id="inot">Not for me</button><button class="btn" id="iplan">💬 Plan it</button><button class="btn primary" id="istart">➕ Create</button>`);
+    $("#istart", s.el).onclick = () => { s.close(); openNewPage({ name: i.name, about: `${i.topic}. How the reels look: ${i.format}. First reels: ${i.firstReels.join("; ")}.`, look: /3d/i.test(`${i.name} ${i.topic} ${i.format}`) ? "3d" : /quiz|puzzle|timer|guess/i.test(i.format) ? "quiz" : "flat" }); };
     $("#inot", s.el).onclick = () => { s.close(); hideIdea(id); };
     $("#iplan", s.el).onclick = () => { s.close(); ui.chat = "__project"; chatState.view = null; go("chat/__project"); setTimeout(() => { if ($("#cmsg")) $("#cmsg").value = `I want to start a new page: "${i.name}" (${i.topic}). Make me a simple plan: 3 name and @handle options, how the reels should look, the first 10 reel ideas, and exactly what I need to do to set it up. Don't create anything yet.`; }, 600); };
   };
@@ -397,13 +440,15 @@
     return `${top("")}<main><h1 class="big">${hi}</h1><p class="sub">${fs.length} pages · updated ${ago(s.cloud?.builtAt)}${s.cloudError ? ` · <span class="bad-t">${esc(s.cloudError)}</span>` : ""}</p>
       <div class="tiles"><button class="tile" data-go="activity"><b>${running}</b><span>running now</span></button><button class="tile" data-go="reels" data-filter="queue"><b>${queued}</b><span>ready to post</span></button><div class="tile"><b>${pt[0]}/${pt[1]}</b><span>posted today</span></div></div>
       ${alerts.length ? `<h2 class="sec">Needs you</h2>${alerts.map((f) => { const m = making(f); return `<div class="card"><div class="pc-head">${avatar(f)}<div class="grow"><b>${esc(pageName(f))}</b><span class="muted small">${m?.state === "failed" ? esc(m.text) : "Queue is empty"}</span></div><button class="btn sm primary" data-make="${esc(f.name)}">${m?.state === "failed" ? "Try again" : "Make one"}</button></div></div>`; }).join("")}` : ""}
-      <h2 class="sec">Pages</h2>
+      <h2 class="sec">Pages <button class="link" data-newpage="1">＋ New page</button></h2>
       ${fs.map((f) => { const q = f.cloud?.queue?.length || 0, p = plan(f), acc = (s.accounts || []).find((a) => (f.defaultAccounts || []).includes(a.key) && a.platform === "instagram"); return `<div class="card tap" data-page="${esc(f.name)}">
         <div class="pc-head">${avatar(f)}<div class="grow"><b>${esc(pageName(f))}</b><span class="muted small">${acc ? `@${esc(acc.handle)} · ${fmt(acc.profile?.followers)} followers` : esc(f.handle ? "@" + f.handle : "")}</span></div><span class="chev muted" style="font-size:24px">›</span></div>
         <div class="pc-next">⏰ ${nextText(f)}</div>
         <div class="pc-stats"><span>📦 ${q} in queue${q && p.connected ? ` · lasts ~${Math.max(1, Math.ceil(q / (p.P.perDay || 1)))} day${Math.ceil(q / (p.P.perDay || 1)) > 1 ? "s" : ""}` : ""}</span><span>✅ ${p.postedToday}/${p.today.length || p.P.perDay} today</span></div>
         ${statusPill(f)}
         <div class="qa"><button class="btn sm" data-make="${esc(f.name)}">⚡ Make</button><button class="btn sm" data-postnext="${esc(f.name)}"${q ? "" : " disabled"}>📤 Post</button><button class="btn sm" data-chatto="${esc(f.name)}">💬 Chat</button></div></div>`; }).join("")}
+      ${newPageCards()}
+      <button class="btn full" data-newpage="1">➕ New page</button>
       ${homeIdeas()}
     </main>`;
   };
@@ -534,6 +579,10 @@
     }
     for (const r of cache.runs.filter((x) => !x.name.startsWith("Make reels") && x.status !== "completed")) out.push({ at: Date.parse(r.run_started_at), state: "running", ico: r.name.startsWith("Post") ? "📤" : r.name.startsWith("Chat") ? "💬" : r.name === "Clock" ? "⏱" : "🔄", title: r.display_title || r.name, meta: r.name === "Clock" ? "Keeps the schedule running (always on)" : "Running", runId: r.name === "Clock" ? null : r.id, url: r.html_url, hide: r.name === "Clock" || r.name.startsWith("pages") });
     for (const f of s.folders) for (const p of f.cloud?.posts || []) for (const r of p.results || []) out.push({ at: Date.parse(r.at || p.postedAt), state: r.permalink ? "done" : "failed", ico: pfIcon(r), title: `${pageName(f)}: ${p.title}`, meta: r.permalink ? `Posted to ${at(r)}${p.slot === "manual" ? " (by hand)" : p.slot ? ` at ${p.slot}` : ""}` : `${at(r)}: ${r.error}`, link: r.permalink, reel: `${f.name}|${p.id}` });
+    for (const f of s.folders) {
+      for (const p of f.cloud?.posts || []) for (const r of p.results || []) if (r.story) out.push({ at: Date.parse(r.story.at), state: r.story.permalink ? "done" : "failed", ico: "⭕", title: `${pageName(f)}: ${p.title}`, meta: r.story.permalink ? `On ${at(r)}'s Stories` : `Story on ${at(r)}: ${r.story.error}`, link: r.story.permalink, reel: `${f.name}|${p.id}` });
+      for (const x of f.cloud?.postRuns || []) if (x.kind === "story") out.push({ at: Date.parse(x.at), state: x.ok ? "done" : "failed", ico: "⭕", title: `${pageName(f)}: ${x.reelId}`, meta: x.ok ? `Shared on Stories: ${(x.handles || []).join(", ")}` : `Story: ${x.error}`, url: x.runUrl, reel: `${f.name}|${x.reelId}` });
+    }
     const list = out.filter((x) => !x.hide).sort((a, b) => (b.state === "running") - (a.state === "running") || b.at - a.at).slice(0, 80);
     const color = { running: "busy-t", done: "ok-t", failed: "bad-t", cancelled: "muted" };
     const label = { running: "Running", done: "Done", failed: "Failed", cancelled: "Cancelled" };
@@ -709,7 +758,7 @@
     b.oncontextmenu = (e) => e.preventDefault();
   };
   document.addEventListener("click", (e) => {
-    const el = e.target.closest("[data-tab],[data-go],[data-page],[data-reel],[data-make],[data-postnext],[data-idea],[data-auto],[data-posting],[data-voice],[data-accounts],[data-chatto],[data-analytics],[data-cancel],[data-rf],[data-rs],[data-ptab],[data-cs],[data-sugg],[data-hideidea],[data-pageidea],[data-reconnect],#newideas,#connectFb,#connectYt,#csend,#cstop,#cnew,#connect,#npsave,#lock,#refreshAll,#anrefresh,#anask");
+    const el = e.target.closest("[data-tab],[data-go],[data-page],[data-reel],[data-make],[data-postnext],[data-idea],[data-auto],[data-posting],[data-voice],[data-accounts],[data-chatto],[data-analytics],[data-cancel],[data-rf],[data-rs],[data-ptab],[data-cs],[data-sugg],[data-newpage],[data-hideidea],[data-pageidea],[data-reconnect],#newideas,#connectFb,#connectYt,#csend,#cstop,#cnew,#connect,#npsave,#lock,#refreshAll,#anrefresh,#anask");
     if (!el || el.closest(".sheet") && !el.closest("[data-reel]")) return;
     const d = el.dataset;
     if (d.tab) return go(d.tab);
@@ -731,6 +780,7 @@
     if (d.ptab) { ui.pageTab = d.ptab; return render(); }
     if (d.cs) { ui.chat = d.cs; chatState.view = null; history.replaceState(null, "", `#/chat/${encodeURIComponent(d.cs)}`); render(); return loadChat(); }
     if (d.sugg) { $("#cmsg").value = d.sugg; return $("#cmsg").focus(); }
+    if (d.newpage) return openNewPage();
     if (d.hideidea) return hideIdea(d.hideidea);
     if (d.pageidea) return openPageIdea(d.pageidea);
     if (d.reconnect) return d.reconnect === "youtube" ? startYouTube() : startConnect();

@@ -3,7 +3,7 @@
 //   node cloud/snapshot.mjs [--analytics]     --analytics also re-reads every account's views first
 import fs from "node:fs";
 import path from "node:path";
-import { config, pageAccounts, loadDb, loadMake, localDate, postingOf, queueOf, ROOT, slotsFor, timingSummary } from "./lib.mjs";
+import { config, pageAccounts, loadDb, loadMake, localDate, postingOf, queueOf, ROOT, slotsFor, storiesOn, timingSummary } from "./lib.mjs";
 
 const HUB = process.env.HUB || "http://127.0.0.1:4545";
 const repo = process.env.GITHUB_REPOSITORY || "";
@@ -61,6 +61,7 @@ for (const folder of state.folders) {
   folder.cloud = page ? {
     title: config.pages[folder.name]?.name || folder.name,
     postsTo: pageAccounts(folder.name).length,
+    stories: storiesOn(folder.name),
     // 🎥 Film this: the face-reel scripts Claude wrote for the owner to shoot (newest first).
     film: (() => {
       const dir = path.join(ROOT, folder.name, "projects", "film");

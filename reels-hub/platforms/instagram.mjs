@@ -210,7 +210,7 @@ export const publish = async (account, file, caption, log, opts = {}) => {
   // Meta's upload server sometimes refuses a good file and may then lock that container, so retry and use fresh containers.
   for (let slot = 1; slot <= 3 && !uploaded; slot++) {
     await gate();
-    containerId = (await api.post(`${GRAPH}/${account.accountId}/media`, { media_type: "REELS", upload_type: "resumable", caption, share_to_feed: true }, "Bearer")).id;
+    containerId = (await api.post(`${GRAPH}/${account.accountId}/media`, opts.story ? { media_type: "STORIES", upload_type: "resumable" } : { media_type: "REELS", upload_type: "resumable", caption, share_to_feed: true }, "Bearer")).id;
     log(`Uploading ${(data.length / 1048576).toFixed(1)} MB to @${account.handle}…`);
     for (let attempt = 1; attempt <= 3; attempt++) {
       const res = await api.upload(`${UPLOAD}/${containerId}`, data, opts.onProgress, gate);
@@ -239,8 +239,14 @@ export const publish = async (account, file, caption, log, opts = {}) => {
   await gate();
   opts.goingLive?.();
   const post = await api.post(`${GRAPH}/${account.accountId}/media_publish`, { creation_id: containerId });
+  // A story is live now: an unreadable link must not count as a failure, or it would be shared twice.
+  if (opts.story) { try { return (await api.get(`${GRAPH}/${post.id}`, { fields: "permalink" })).permalink || storyHome(account); } catch { return storyHome(account); } }
   return (await api.get(`${GRAPH}/${post.id}`, { fields: "permalink" })).permalink;
 };
+const storyHome = (account) => `https://www.instagram.com/stories/${account.handle}/`;
+
+/** Shares the same video as a story (3 to 60 seconds, gone after 24 hours; Instagram shows no caption on it). */
+export const publishStory = (account, file, log, opts = {}) => publish(account, file, "", log, { ...opts, story: true });
 
 /** Login check: one light read of the account with its token. */
 export const checkLogin = async (account) => {

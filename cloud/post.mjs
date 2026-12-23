@@ -2,15 +2,18 @@
 //   node cloud/post.mjs                     scheduled run: posts what's due, retries failed accounts
 //   node cloud/post.mjs --now <folder>      posts that page's next reel right away (an extra post; today's times still post)
 //   node cloud/post.mjs --now <folder> --reel <id> [--accounts k1,k2]   posts that reel (queued or posted before) by hand
+//   … --story                              shares that reel on Stories only (no new reel post)
+// Pages with Stories on also get each new reel as a story, after the reel itself is posted.
 // One post per page per day. Every result is written to db/<folder>.json.
 import fs from "node:fs";
 import path from "node:path";
-import { addRun, config, isMadeForKids, loadAccounts, loadDb, localDate, localMinutes, pageAccounts, queueOf, postingOf, refreshTiming, removeFromQueue, ROOT, saveDb, slotsFor, slotMinutes } from "./lib.mjs";
+import { addRun, config, isMadeForKids, loadAccounts, loadDb, localDate, localMinutes, pageAccounts, queueOf, postingOf, refreshTiming, removeFromQueue, ROOT, saveDb, slotsFor, slotMinutes, storiesOn } from "./lib.mjs";
 
 const args = process.argv.slice(2);
 const opt = (name) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] || "" : ""; };
 const nowFolder = opt("--now") || null;
 const pickReel = opt("--reel") || null;
+const storyOnly = args.includes("--story");
 const pickAccounts = opt("--accounts").split(",").map((s) => s.trim()).filter(Boolean);
 if (nowFolder && !config.pages[nowFolder]) { console.error(`::error::Unknown page ${nowFolder}`); process.exit(1); }
 
@@ -75,6 +78,29 @@ const postTo = async (folder, entry) => {
   return true;
 };
 
+// ---------- Stories (Instagram and Facebook; YouTube has none) ----------
+// Only after the reel itself is up, and never a reason to fail or repeat the reel: a story problem is a warning.
+const STORY_TRIES = 2;
+const canStory = (key) => !!platforms[key.split(":")[0]]?.publishStory;
+const storiesLeft = (entry) => (entry.stories ? entry.results || [] : []).filter((r) => r.permalink && canStory(r.account) && !r.story?.permalink && (r.story?.tries || 0) < STORY_TRIES);
+const storyTo = async (key, file, story) => {
+  const account = accounts.find((a) => a.key === key);
+  story.tries = (story.tries || 0) + 1; story.at = new Date().toISOString();
+  try {
+    if (!account) throw new Error("This account isn't connected any more.");
+    story.permalink = await platforms[account.platform].publishStory(account, file, (line) => console.log(`  [${account.handle} story] ${line}`));
+    story.error = null;
+    console.log(`  On ${account.handle}'s Stories: ${story.permalink}`);
+  } catch (e) { story.error = e.message.slice(0, 300); console.log(`::warning::Story on ${account?.handle || key}: ${story.error}`); }
+  return story;
+};
+const shareStories = async (entry) => {
+  const left = storiesLeft(entry);
+  if (!left.length) return;
+  const file = await download(entry.url, entry.asset);
+  for (const r of left) r.story = await storyTo(r.account, file, r.story || {});
+};
+
 const finished = (folder, entry) => wanted(folder, entry).every((k) => {
   const r = (entry.results || []).find((x) => x.account === k);
   return r && (r.permalink || r.tries >= MAX_TRIES);
@@ -96,15 +122,31 @@ for (const folder of Object.keys(config.pages)) {
     const before = pickReel && [...db.posts].reverse().find((p) => p.id === pickReel && p.url);
     const src = queued || before;
     if (!src) { console.log(pickReel ? `::error::${pickReel} has no stored video on GitHub (only reels made here can be posted from here).` : `::warning::${folder}: nothing in the queue to post.`); process.exitCode = pickReel ? 1 : 0; continue; }
-    const manual = { id: src.id, title: src.title, caption: src.caption, url: src.url, asset: src.asset, madeAt: src.madeAt, date, slot: "manual", onTime: false, postedAt: new Date().toISOString(), results: [], views: {}, accounts: pickAccounts.length ? pickAccounts : undefined };
+    if (storyOnly) {
+      const file = await download(src.url, src.asset), last = [...db.posts].reverse().find((p) => p.id === src.id);
+      const keys = (pickAccounts.length ? pickAccounts : pageAccounts(folder)).filter(canStory), bad = [];
+      if (!keys.length) { console.error("::error::Pick an Instagram account or a Facebook Page: YouTube has no Stories."); process.exitCode = 1; continue; }
+      for (const key of keys) {
+        const story = await storyTo(key, file, {}), r = last?.results?.find((x) => x.account === key);
+        if (r && last.stories && story.permalink) r.story = story; // so the automatic share doesn't repeat it
+        if (story.error) bad.push(`${accounts.find((a) => a.key === key)?.handle || key}: ${story.error}`);
+      }
+      addRun(db, { kind: "story", date, reelId: src.id, ok: !bad.length, handles: keys.map((k) => accounts.find((a) => a.key === k)?.handle || k), error: bad.join(" | ") || null });
+      saveDb(folder, db);
+      if (bad.length) failures++;
+      continue;
+    }
+    const manual = { id: src.id, title: src.title, caption: src.caption, url: src.url, asset: src.asset, madeAt: src.madeAt, date, slot: "manual", onTime: false, postedAt: new Date().toISOString(), results: [], views: {}, stories: storiesOn(folder), accounts: pickAccounts.length ? pickAccounts : undefined };
     db.posts.push(manual);
     if (queued) removeFromQueue(folder, src.id);
     console.log(`${folder}: posting ${src.id} by hand`);
     await postTo(folder, manual);
+    await shareStories(manual);
     touched.push(manual);
   } else {
     // Retry today's posts whose accounts failed.
-    for (const e of today.filter((p) => !finished(folder, p))) { console.log(`${folder}: retrying accounts that failed for ${e.id}`); await postTo(folder, e); touched.push(e); }
+    for (const e of today.filter((p) => !finished(folder, p))) { console.log(`${folder}: retrying accounts that failed for ${e.id}`); await postTo(folder, e); await shareStories(e); touched.push(e); }
+    for (const e of today.filter((p) => finished(folder, p) && storiesLeft(p).length)) { console.log(`${folder}: trying the story again for ${e.id}`); await shareStories(e); }
     // The latest of today's times that has come and isn't posted yet. Earlier missed times are skipped, so a late
     // run never posts several reels at once.
     const now = localMinutes();
@@ -120,11 +162,12 @@ for (const folder of Object.keys(config.pages)) {
         console.log(`::warning::${folder}: nothing in the queue to post at ${slot}.`);
       } else {
         const late = now - slotMinutes(slot);
-        const entry = { id: next.id, title: next.title, caption: next.caption, url: next.url, asset: next.asset, madeAt: next.madeAt, date, slot, onTime: late <= 75, postedAt: new Date().toISOString(), results: [], views: {}, accounts: pageAccounts(folder) };
+        const entry = { id: next.id, title: next.title, caption: next.caption, url: next.url, asset: next.asset, madeAt: next.madeAt, date, slot, onTime: late <= 75, postedAt: new Date().toISOString(), results: [], views: {}, stories: storiesOn(folder), accounts: pageAccounts(folder) };
         db.posts.push(entry);
         removeFromQueue(folder, next.id);
         console.log(`${folder}: posting ${next.id} (time ${slot})`);
         await postTo(folder, entry);
+        await shareStories(entry);
         touched.push(entry);
       }
     }

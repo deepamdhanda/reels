@@ -17,6 +17,10 @@ on:
         description: "Optional: account keys, comma separated (default: the page's default accounts)"
         type: string
         required: false
+      story:
+        description: "Share the reel on Stories only"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -37,6 +41,7 @@ jobs:
       - name: Post what's due
         run: |
           if [ "$PAGE" = "scheduled" ]; then node cloud/post.mjs
+          elif [ -n "$REEL" ] && [ "$STORY" = "true" ]; then node cloud/post.mjs --now "$PAGE" --reel "$REEL" --accounts "$ACCTS" --story
           elif [ -n "$REEL" ]; then node cloud/post.mjs --now "$PAGE" --reel "$REEL" --accounts "$ACCTS"
           else node cloud/post.mjs --now "$PAGE"; fi
         env:
@@ -45,6 +50,7 @@ jobs:
           PAGE: ${{ inputs.page || 'scheduled' }}
           REEL: ${{ inputs.reel }}
           ACCTS: ${{ inputs.accounts }}
+          STORY: ${{ inputs.story }}
       - name: Save to the repo
         if: always()
         run: |

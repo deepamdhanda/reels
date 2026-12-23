@@ -73,11 +73,11 @@ export const fetchAccount = async (account) => {
 /** Views of one reel. */
 export const reelViews = async (account, permalink) => ({ views: (await call(account).get(`${GRAPH}/${postKey(permalink)}`, { fields: "views" })).views ?? 0 });
 
-/** Facebook takes reels of 3 to 90 seconds. */
-const problemWith = (file) => {
+/** Facebook takes reels of 3 to 90 seconds, and stories up to 60. */
+const problemWith = (file, max = 90) => {
   const r = spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", file], { encoding: "utf8" });
   const s = Number(r.stdout);
-  return r.status === 0 && s && (s < 3 || s > 90) ? `this reel is ${s.toFixed(0)} seconds; Facebook takes 3 to 90` : null;
+  return r.status === 0 && s && (s < 3 || s > max) ? `this reel is ${s.toFixed(0)} seconds; Facebook takes 3 to ${max}` : null;
 };
 
 /** Uploads the file, publishes it on the Page, waits until Facebook has processed it. Returns the link. */
@@ -85,14 +85,15 @@ export const publish = async (account, file, caption, log, opts = {}) => {
   const api = call(account);
   const gate = opts.gate || (async () => {});
   await gate();
-  const bad = problemWith(file);
+  const edge = `${GRAPH}/${account.accountId}/${opts.story ? "video_stories" : "video_reels"}`;
+  const bad = problemWith(file, opts.story ? 60 : 90);
   if (bad) throw new Error(`Not posted: ${bad}.`);
   await checkLogin(account);
   const data = fs.readFileSync(file);
   let videoId = null, lastError = "";
   for (let attempt = 1; attempt <= 3 && !videoId; attempt++) {
     await gate();
-    const { video_id: id } = await api.post(`${GRAPH}/${account.accountId}/video_reels`, { upload_phase: "start" });
+    const { video_id: id } = await api.post(edge, { upload_phase: "start" });
     log(`Uploading ${(data.length / 1048576).toFixed(1)} MB to the Facebook Page ${account.handle}…`);
     const res = await api.upload(`${UPLOAD}/${id}`, data, opts.onProgress, gate);
     const sent = await res.json().catch(() => ({}));
@@ -105,7 +106,7 @@ export const publish = async (account, file, caption, log, opts = {}) => {
   // Last moment to pause or cancel: after this call Facebook publishes the reel as soon as it is processed.
   await gate();
   opts.goingLive?.();
-  await api.post(`${GRAPH}/${account.accountId}/video_reels`, { upload_phase: "finish", video_id: videoId, video_state: "PUBLISHED", description: caption });
+  await api.post(edge, { upload_phase: "finish", video_id: videoId, ...(opts.story ? {} : { video_state: "PUBLISHED", description: caption }) });
   log("Uploaded. Facebook is processing the video…");
   // From here the reel is accepted. Only a clear "error" from Facebook is a failure: a slow or unreadable status is not,
   // because trying again would post the reel twice.
@@ -118,10 +119,17 @@ export const publish = async (account, file, caption, log, opts = {}) => {
     if (s.publishing_phase?.publish_status === "published" || /^complete/.test(s.publishing_phase?.status || "")) break;
     log(`Processing: ${s.video_status || "waiting"}`);
   }
+  if (opts.story) {
+    try { const mine = (await api.get(`${GRAPH}/${account.accountId}/stories`)).data?.find((x) => String(x.media_id) === String(videoId)); if (mine?.url) return mine.url; } catch {}
+    return `https://www.facebook.com/${account.accountId}`;
+  }
   let permalink = null;
   try { permalink = (await api.get(`${GRAPH}/${videoId}`, { fields: "permalink_url" })).permalink_url; } catch {}
   return postKey(permalink) ? linkOf(videoId, permalink) : linkOf(videoId);
 };
+
+/** Shares the same video as a Page story (3 to 60 seconds, gone after 24 hours). */
+export const publishStory = (account, file, log, opts = {}) => publish(account, file, "", log, { ...opts, story: true });
 
 /** Login check: one light read of the Page with its token. */
 export const checkLogin = async (account) => {

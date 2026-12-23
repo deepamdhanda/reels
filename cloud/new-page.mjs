@@ -87,6 +87,7 @@ if (!/^---\nname: page-reels\n/.test(text("PAGE-SKILL.md"))) fail("The page's sk
 if (!text("src/brand.ts").includes(`"@${handle}"`)) fail("The handle went missing from src/brand.ts.");
 fs.mkdirSync(path.join(dir, ".claude/skills/page-reels"), { recursive: true });
 fs.renameSync(path.join(dir, "PAGE-SKILL.md"), path.join(dir, ".claude/skills/page-reels/SKILL.md"));
+fs.writeFileSync(path.join(dir, "CLAUDE.md"), text("CLAUDE.md").replace(/`?PAGE-SKILL\.md`? in this folder, or /g, "").replaceAll("PAGE-SKILL.md", ".claude/skills/page-reels/SKILL.md"));
 fs.writeFileSync(path.join(dir, "README.md"), `# ${name}\n\nReels for @${handle}. Made from the Reels Hub dashboard. How it works: CLAUDE.md. The plan: STRATEGY.md.\n`);
 const sh = (cmd) => spawnSync("/bin/bash", ["-c", cmd], { cwd: dir, stdio: "inherit" }).status === 0;
 if (!process.env.SKIP_INSTALL) {
