@@ -1,0 +1,327 @@
+{
+  "music": "playful",
+  "keywords": [
+    "topi",
+    "tarr!",
+    "mendhak",
+    "kela",
+    "phisal",
+    "Golu",
+    "Sonu",
+    "Gajraj?"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "monkeys"
+      ],
+      "image": "Cheeky happy monkeys dancing in the jungle.",
+      "title": "BOLNE wali TOPI?",
+      "highlight": "TOPI?",
+      "titleWord": 0,
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 0,
+          "volume": 0.6
+        },
+        {
+          "name": "tick",
+          "word": 5
+        }
+      ],
+      "reuse": "sonu-sher-day18/maa",
+      "sticker": {
+        "text": "🎩 ❓",
+        "word": 3,
+        "side": "right"
+      },
+      "hits": [
+        3
+      ]
+    },
+    {
+      "name": "akad",
+      "fromWord": 8,
+      "motion": "pan-left",
+      "cast": [
+        "sonu",
+        "monkeys"
+      ],
+      "image": "Monkeys swinging around Sonu in the jungle.",
+      "title": "Meri nayi TOPI!",
+      "highlight": "TOPI!",
+      "titleWord": 15,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 8,
+          "volume": 0.5
+        },
+        {
+          "name": "sparkle",
+          "word": 16
+        }
+      ],
+      "reuse": "sonu-sher-day14/abc",
+      "sticker": {
+        "text": "🐵👑",
+        "word": 9,
+        "side": "left"
+      }
+    },
+    {
+      "name": "tarr",
+      "fromWord": 18,
+      "motion": "zoom-in",
+      "cast": [
+        "jaadugar-frog"
+      ],
+      "image": "The tiny purple frog croaking loudly on a lily pad.",
+      "title": "Topi boli TARR!",
+      "highlight": "TARR!",
+      "titleWord": 21,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 18,
+          "volume": 0.4
+        },
+        {
+          "name": "boing",
+          "word": 21
+        }
+      ],
+      "reuse": "sonu-sher-day12/tarr",
+      "sticker": {
+        "text": "🐸 TARR!",
+        "word": 21,
+        "side": "right"
+      },
+      "hits": [
+        21
+      ]
+    },
+    {
+      "name": "mendhak",
+      "fromWord": 22,
+      "motion": "pan-up",
+      "cast": [
+        "jaadugar-frog",
+        "sonu",
+        "cub"
+      ],
+      "image": "The purple frog leaping as Sonu and the cub look surprised.",
+      "title": "Ye toh MENDHAK!",
+      "highlight": "MENDHAK!",
+      "titleWord": 31,
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 25
+        },
+        {
+          "name": "pop",
+          "word": 27
+        },
+        {
+          "name": "boom",
+          "word": 31,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day12/kooda",
+      "sticker": {
+        "text": "✋ 🦵",
+        "word": 25,
+        "side": "left"
+      },
+      "hits": [
+        31
+      ]
+    },
+    {
+      "name": "bhaaga",
+      "fromWord": 33,
+      "motion": "pan-right",
+      "cast": [
+        "monkeys",
+        "gajraj"
+      ],
+      "image": "Monkeys scrambling around Gajraj.",
+      "title": "Topi NAHI utri!",
+      "highlight": "NAHI",
+      "titleWord": 40,
+      "sfx": [
+        {
+          "name": "steps",
+          "word": 34
+        },
+        {
+          "name": "boing",
+          "word": 41
+        }
+      ],
+      "reuse": "sonu-sher-day14/golu",
+      "sticker": {
+        "text": "🐒💨 🌳",
+        "word": 35,
+        "side": "right"
+      },
+      "hits": [
+        34
+      ]
+    },
+    {
+      "name": "kela",
+      "fromWord": 42,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu smiling and holding something up.",
+      "title": "Sonu ka KELA!",
+      "highlight": "KELA!",
+      "titleWord": 46,
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 42,
+          "volume": 0.5
+        },
+        {
+          "name": "ding",
+          "word": 46
+        }
+      ],
+      "reuse": "sonu-sher-day1/whistle",
+      "sticker": {
+        "text": "🍌",
+        "word": 46,
+        "side": "right"
+      }
+    },
+    {
+      "name": "phisla",
+      "fromWord": 48,
+      "motion": "zoom-out",
+      "cast": [
+        "jaadugar-frog",
+        "sonu"
+      ],
+      "image": "The purple frog sitting in Sonu's open hand.",
+      "title": "Mendhak PHISLA!",
+      "highlight": "PHISLA!",
+      "titleWord": 52,
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 49
+        },
+        {
+          "name": "whoosh",
+          "word": 52,
+          "volume": 0.6
+        },
+        {
+          "name": "boing",
+          "word": 53
+        }
+      ],
+      "reuse": "sonu-sher-day12/sorry",
+      "sticker": {
+        "text": "🙇 🐸⬇️",
+        "word": 49,
+        "side": "left"
+      },
+      "hits": [
+        52
+      ]
+    },
+    {
+      "name": "jawab",
+      "fromWord": 54,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj",
+        "monkeys"
+      ],
+      "image": "Everyone celebrating happily with the monkeys.",
+      "title": "Jawab: GOLU ka sir!",
+      "highlight": "GOLU",
+      "titleWord": 54,
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 57
+        }
+      ],
+      "reuse": "sonu-sher-day14/mummy",
+      "hits": [
+        57
+      ]
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 61,
+      "motion": "pan-up",
+      "cast": [
+        "jaadugar-frog",
+        "sonu",
+        "gajraj"
+      ],
+      "image": "The purple frog laughing among Sonu, Gajraj and friends.",
+      "title": "Ab kis PAR?",
+      "highlight": "PAR?",
+      "titleWord": 64,
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 61,
+          "volume": 0.4
+        },
+        {
+          "name": "tick",
+          "word": 66
+        },
+        {
+          "name": "trumpet",
+          "word": 68,
+          "volume": 0.35
+        }
+      ],
+      "reuse": "sonu-sher-day12/bulbula",
+      "sticker": {
+        "text": "👦 ya 🐘",
+        "word": 66,
+        "side": "right"
+      }
+    },
+    {
+      "name": "end",
+      "fromWord": 69,
+      "motion": "zoom-out",
+      "cast": [
+        "monkeys"
+      ],
+      "image": "Cheeky happy monkeys dancing in the jungle.",
+      "end": {
+        "keyword": "SONU ya GAJRAJ?",
+        "lead": "Mendhak kis par koodega?",
+        "sub": "Apna andaaza lagao!"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 70
+        }
+      ],
+      "reuse": "sonu-sher-day18/maa"
+    }
+  ]
+}
