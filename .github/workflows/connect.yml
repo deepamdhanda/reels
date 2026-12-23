@@ -1,13 +1,14 @@
 name: Connect account
 run-name: Connect account ${{ inputs.state }}
-# Started by the dashboard after "➕ Add more via login": swaps Facebook's one-time login code for the
-# Instagram accounts behind it. The code is useless without the app secret and works only once.
+# Started by the dashboard after "➕ Add more via login": swaps the one-time login code from Facebook
+# (or Google, for YouTube) for the accounts behind it. The code is useless without the app secret and works only once.
 on:
   workflow_dispatch:
     inputs:
-      code: { description: "One-time login code from Facebook", required: true }
+      code: { description: "One-time login code from Facebook or Google", required: true }
       state: { description: "Login id from the dashboard", required: true }
-      redirect: { description: "The dashboard address Facebook returned to", required: true }
+      redirect: { description: "The dashboard address the login returned to", required: true }
+      platform: { description: "facebook or youtube", required: false, default: "facebook" }
 permissions:
   contents: write
 concurrency:
@@ -29,6 +30,8 @@ jobs:
           CODE: ${{ inputs.code }}
           STATE: ${{ inputs.state }}
           REDIRECT: ${{ inputs.redirect }}
+          PLATFORM: ${{ inputs.platform }}
+          ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}
           META_APP_ID: ${{ secrets.META_APP_ID }}
           META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
           ACCOUNTS_KEY: ${{ secrets.ACCOUNTS_KEY }}
@@ -37,5 +40,6 @@ jobs:
         env:
           CODE: ${{ inputs.code }}
           META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}
           ACCOUNTS_KEY: ${{ secrets.ACCOUNTS_KEY }}
         run: bash cloud/save.sh "Connected an account" db/accounts-extra.enc db/connect reels-hub/data/settings.json

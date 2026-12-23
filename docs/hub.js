@@ -559,9 +559,11 @@
   const screenAccounts = () => {
     const s = cache.state, pagesOf = (k) => s.folders.filter((f) => (f.defaultAccounts || []).includes(k)).map(pageName);
     return `${top("Accounts", "more")}<main><h1 class="big">Accounts</h1><p class="sub">Where reels get posted.</p>
-      <div class="list">${(s.accounts || []).map((a) => `<div class="row">${a.profile?.picture ? `<img class="av" src="${esc(a.profile.picture)}" alt="" style="width:40px;height:40px">` : `<span class="ico">${pfIcon(a)}</span>`}<span class="grow"><span class="title">${esc(at(a))}</span><span class="meta">${pfName(a)}${a.profile?.followers != null ? ` · ${fmt(a.profile.followers)} ${a.platform === "youtube" ? "subscribers" : "followers"}` : ""} · ${pagesOf(a.key).map(esc).join(", ") || "not used by a page"}</span></span><span class="small ${a.login?.state === "ok" ? "ok-t" : a.login?.state ? "bad-t" : "muted"}">${a.login?.state === "ok" ? "● OK" : a.login?.state ? `● ${esc(a.login.state)}` : ""}</span></div>`).join("")}</div>
+      <div class="list">${(s.accounts || []).map((a) => `<div class="row">${a.profile?.picture ? `<img class="av" src="${esc(a.profile.picture)}" alt="" style="width:40px;height:40px">` : `<span class="ico">${pfIcon(a)}</span>`}<span class="grow"><span class="title">${esc(at(a))}</span><span class="meta">${a.login?.state && a.login.state !== "ok" ? `<b class="bad-t">${esc(a.login.state)}</b> · ` : ""}${pfName(a)}${a.profile?.followers != null ? ` · ${fmt(a.profile.followers)} ${a.platform === "youtube" ? "subscribers" : "followers"}` : ""} · ${pagesOf(a.key).map(esc).join(", ") || "not used by a page"}</span></span>${a.login?.state === "ok" ? `<span class="small ok-t">● OK</span>` : ""}${a.login?.state && a.login.state !== "ok" ? `<button class="btn sm primary" data-reconnect="${esc(a.platform)}">Reconnect</button>` : ""}</div>`).join("")}</div>
       ${(s.accounts || []).some((a) => a.platform === "facebook") ? "" : `<button class="btn primary full" id="connectFb">📘 Turn on Facebook posting</button>
       <div class="muted small" style="margin:8px 0 14px">Reels then also go to the Facebook Page linked to each Instagram account. In the login, allow everything it asks for.</div>`}
+      <button class="btn full" id="connectYt">▶️ Connect or reconnect a YouTube channel</button>
+      <div class="muted small" style="margin:8px 0 14px">One channel per login, so repeat it for each channel. Pick the channel, then tick every permission Google asks for.</div>
       <button class="btn full" id="connect">➕ Add more via login</button>
       <div class="muted small" style="margin-top:8px">Log in with the Facebook profile whose Pages have the Instagram accounts. Every Instagram account behind it is added. Choose which page posts to which account in that page's 📣 Posts to.</div></main>`;
   };
@@ -569,7 +571,7 @@
       <div class="card"><h3>Change password</h3><label class="field"><span>New password (10+ characters)</span><input id="np1" type="password" autocomplete="new-password"></label><label class="field"><span>Again</span><input id="np2" type="password" autocomplete="new-password"></label><div class="err" id="npe"></div><button class="btn primary full" id="npsave">Save new password</button></div>
       <button class="btn full danger" id="lock">🔒 Lock this device</button></main>`;
 
-  // ---------- ➕ add accounts with Facebook Login (finished by the "Connect account" workflow) ----------
+  // ---------- ➕ add accounts with Facebook or Google login (finished by the "Connect account" workflow) ----------
   const REDIRECT = location.origin + location.pathname.replace(/index\.html$/, "");
   const startConnect = async (facebook = (cache.state?.accounts || []).some((a) => a.platform === "facebook")) => {
     try {
@@ -579,13 +581,22 @@
       location.href = `https://www.facebook.com/${cfg.version}/dialog/oauth?${new URLSearchParams({ client_id: cfg.appId, redirect_uri: REDIRECT, state, scope: (facebook === true ? cfg.facebookScopes : cfg.scopes).join(","), auth_type: "rerequest", response_type: "code" })}`;
     } catch (e) { toast(`Couldn't start the login: ${e.message}`); }
   };
+  const YT_SCOPES = ["youtube.upload", "youtube.readonly", "yt-analytics.readonly"].map((x) => `https://www.googleapis.com/auth/${x}`).join(" ");
+  const startYouTube = async () => {
+    try {
+      const cfg = await (await fetch(`connect.json?t=${Date.now()}`, { cache: "no-store" })).json();
+      const state = "yt" + Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, "0")).join("");
+      localStorage.setItem("cloud.connect.state", state); localStorage.setItem("cloud.connect.fb", "");
+      location.href = `https://accounts.google.com/o/oauth2/v2/auth?${new URLSearchParams({ client_id: cfg.googleClientId, redirect_uri: REDIRECT, response_type: "code", scope: YT_SCOPES, access_type: "offline", prompt: "select_account consent", state })}`;
+    } catch (e) { toast(`Couldn't start the login: ${e.message}`); }
+  };
   (() => {
     const q = new URLSearchParams(location.search);
     if (!q.has("state") || !(q.has("code") || q.has("error"))) return;
     history.replaceState(null, "", REDIRECT);
     if (q.get("state") !== localStorage.getItem("cloud.connect.state")) return setTimeout(() => toast("That login didn't start from this device, so it was ignored."), 500);
     localStorage.removeItem("cloud.connect.state");
-    if (!q.has("code")) return setTimeout(() => toast(`Facebook login was cancelled${q.get("error_description") ? `: ${q.get("error_description")}` : "."}`), 500);
+    if (!q.has("code")) return setTimeout(() => toast(`The login was cancelled${q.get("error_description") ? `: ${q.get("error_description")}` : "."}`), 500);
     sessionStorage.setItem("cloud.connect.pending", JSON.stringify({ code: q.get("code"), state: q.get("state") }));
   })();
   const finishConnect = async () => {
@@ -594,7 +605,8 @@
     sessionStorage.removeItem("cloud.connect.pending");
     const { code, state } = JSON.parse(raw);
     try {
-      await dispatch("connect.yml", { code, state, redirect: REDIRECT });
+      const youtube = state.startsWith("yt");
+      await dispatch("connect.yml", { code, state, redirect: REDIRECT, platform: youtube ? "youtube" : "facebook" });
       toast("Logged in. Adding the accounts on GitHub (about a minute)…", 8000);
       for (let i = 0; i < 40; i++) {
         await new Promise((r) => setTimeout(r, 6000));
@@ -602,6 +614,12 @@
         if (!r.ok) continue;
         const j = await r.json();
         if (!j.ok) return toast(`Couldn't add the account: ${j.error}`, 9000);
+        if (youtube) {
+          const h = j.handles[0], left = (cache.state?.accounts || []).filter((a) => a.platform === "youtube" && a.login?.state && a.login.state !== "ok" && !j.handles.some((x) => x.key === a.key)).map((a) => at(a));
+          for (const a of cache.state?.accounts || []) if (j.handles.some((x) => x.key === a.key)) a.login = { state: "ok" };
+          render();
+          return toast(`${at(h)} is connected.${h.isNew ? " It's a new channel: tick it in a page's 📣 Posts to." : ""}${left.length ? ` Still to reconnect: ${left.join(", ")}.` : ""}`, 12000);
+        }
         if (localStorage.getItem("cloud.connect.fb") && !j.facebook) return toast("Logged in, but Facebook didn't allow posting on your Pages. Try again and allow every permission.", 12000);
         return toast(`Connected ${j.handles.map((h) => at(h)).join(", ")}${j.assigned?.length ? ` · ${j.assigned.map((a) => `${at(a)} posts for ${a.folder}`).join(", ")}` : ""}.`, 9000);
       }
@@ -650,7 +668,7 @@
     b.oncontextmenu = (e) => e.preventDefault();
   };
   document.addEventListener("click", (e) => {
-    const el = e.target.closest("[data-tab],[data-go],[data-page],[data-reel],[data-make],[data-postnext],[data-idea],[data-auto],[data-posting],[data-voice],[data-accounts],[data-chatto],[data-analytics],[data-cancel],[data-rf],[data-rs],[data-ptab],[data-cs],[data-sugg],#csend,#cstop,#cnew,#connect,#npsave,#lock,#refreshAll,#anrefresh,#anask");
+    const el = e.target.closest("[data-tab],[data-go],[data-page],[data-reel],[data-make],[data-postnext],[data-idea],[data-auto],[data-posting],[data-voice],[data-accounts],[data-chatto],[data-analytics],[data-cancel],[data-rf],[data-rs],[data-ptab],[data-cs],[data-sugg],[data-reconnect],#connectFb,#connectYt,#csend,#cstop,#cnew,#connect,#npsave,#lock,#refreshAll,#anrefresh,#anask");
     if (!el || el.closest(".sheet") && !el.closest("[data-reel]")) return;
     const d = el.dataset;
     if (d.tab) return go(d.tab);
@@ -672,7 +690,10 @@
     if (d.ptab) { ui.pageTab = d.ptab; return render(); }
     if (d.cs) { ui.chat = d.cs; chatState.view = null; history.replaceState(null, "", `#/chat/${encodeURIComponent(d.cs)}`); render(); return loadChat(); }
     if (d.sugg) { $("#cmsg").value = d.sugg; return $("#cmsg").focus(); }
+    if (d.reconnect) return d.reconnect === "youtube" ? startYouTube() : startConnect();
     switch (el.id) {
+      case "connectFb": return startConnect(true);
+      case "connectYt": return startYouTube();
       case "csend": return run(el, () => sendChat($("#cmsg").value));
       case "cstop": return run(el, async () => { const runs = await chatRuns(); for (const p of chatPending(ui.chat)) { const r = runs.find((x) => x.display_title?.endsWith(` ${p.id}`)); if (r && r.status !== "completed") await gh(`/actions/runs/${r.id}/cancel`, { method: "POST" }).catch(() => {}); } setChatPending(ui.chat, []); await loadChat(); });
       case "cnew": return run(el, async () => { const path = `db/chat/${ui.chat}.json`; let json = { turns: [] }; try { json = JSON.parse((await readFile(path)).text); } catch {} json.resetAt = Date.now(); await putFile(path, JSON.stringify(json, null, 1) + "\n", `New chat (${ui.chat})`); setChatPending(ui.chat, []); chatState.file.delete(ui.chat); await loadChat(); toast("New chat started. Claude still keeps the files it changed."); });

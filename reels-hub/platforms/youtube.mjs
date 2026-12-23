@@ -39,6 +39,8 @@ const tokenCall = async (params) => {
 
 export const handleCallback = async (creds, query, redirect) => {
   const t = await tokenCall({ code: query.code, client_id: creds.clientId, client_secret: creds.clientSecret, redirect_uri: redirect, grant_type: "authorization_code" });
+  // Google lets people untick single permissions; without the upload one, every post would fail later.
+  if (t.scope && !t.scope.split(" ").includes(SCOPES[0])) throw new Error("YouTube uploads weren't allowed. Log in again and tick every permission.");
   if (!t.refresh_token) throw new Error("Google didn't return a refresh token. Remove the app's access at myaccount.google.com/permissions and connect again.");
   const res = await fetch(`${API}/channels?part=snippet&mine=true`, { headers: { Authorization: `Bearer ${t.access_token}` } });
   const j = await res.json();
