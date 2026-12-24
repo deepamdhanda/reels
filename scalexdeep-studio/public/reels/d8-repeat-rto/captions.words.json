@@ -1,0 +1,242 @@
+[
+  {
+    "word": "1,000",
+    "start": 0,
+    "end": 0.5
+  },
+  {
+    "word": "COD",
+    "start": 0.5,
+    "end": 1.02
+  },
+  {
+    "word": "order",
+    "start": 1.02,
+    "end": 1.4
+  },
+  {
+    "word": "wale",
+    "start": 1.4,
+    "end": 1.74
+  },
+  {
+    "word": "brands,",
+    "start": 1.74,
+    "end": 2.14
+  },
+  {
+    "word": "wahi",
+    "start": 2.34,
+    "end": 2.719
+  },
+  {
+    "word": "number",
+    "start": 2.719,
+    "end": 2.999
+  },
+  {
+    "word": "phir",
+    "start": 2.999,
+    "end": 3.619
+  },
+  {
+    "word": "RTO?",
+    "start": 3.619,
+    "end": 4.059
+  },
+  {
+    "word": "Example:",
+    "start": 4.348,
+    "end": 4.958
+  },
+  {
+    "word": "50",
+    "start": 5.261,
+    "end": 5.541
+  },
+  {
+    "word": "aise",
+    "start": 5.541,
+    "end": 6.021
+  },
+  {
+    "word": "order,",
+    "start": 6.021,
+    "end": 6.381
+  },
+  {
+    "word": "35",
+    "start": 6.85,
+    "end": 7.25
+  },
+  {
+    "word": "wapas.",
+    "start": 7.25,
+    "end": 7.87
+  },
+  {
+    "word": "Har",
+    "start": 8.17,
+    "end": 8.29
+  },
+  {
+    "word": "RTO",
+    "start": 8.29,
+    "end": 8.91
+  },
+  {
+    "word": "140",
+    "start": 8.91,
+    "end": 9.53
+  },
+  {
+    "word": "rupaye,",
+    "start": 9.53,
+    "end": 10.35
+  },
+  {
+    "word": "loss",
+    "start": 10.559,
+    "end": 11.019
+  },
+  {
+    "word": "4,900.",
+    "start": 11.019,
+    "end": 12.379
+  },
+  {
+    "word": "Fix:",
+    "start": 12.896,
+    "end": 13.146
+  },
+  {
+    "word": "RTO",
+    "start": 13.668,
+    "end": 14.008
+  },
+  {
+    "word": "numbers",
+    "start": 14.008,
+    "end": 14.408
+  },
+  {
+    "word": "ki",
+    "start": 14.408,
+    "end": 14.568
+  },
+  {
+    "word": "sheet",
+    "start": 14.568,
+    "end": 14.808
+  },
+  {
+    "word": "banao,",
+    "start": 14.808,
+    "end": 15.248
+  },
+  {
+    "word": "naya",
+    "start": 15.528,
+    "end": 15.828
+  },
+  {
+    "word": "order",
+    "start": 15.828,
+    "end": 16.188
+  },
+  {
+    "word": "check",
+    "start": 16.188,
+    "end": 16.588
+  },
+  {
+    "word": "karo.",
+    "start": 16.588,
+    "end": 16.928
+  },
+  {
+    "word": "2",
+    "start": 17.126,
+    "end": 17.406
+  },
+  {
+    "word": "baar",
+    "start": 17.406,
+    "end": 17.686
+  },
+  {
+    "word": "RTO?",
+    "start": 17.686,
+    "end": 18.226
+  },
+  {
+    "word": "Sirf",
+    "start": 18.634,
+    "end": 18.934
+  },
+  {
+    "word": "prepaid.",
+    "start": 18.934,
+    "end": 19.374
+  },
+  {
+    "word": "Tumhara",
+    "start": 19.672,
+    "end": 20.012
+  },
+  {
+    "word": "RTO",
+    "start": 20.012,
+    "end": 20.532
+  },
+  {
+    "word": "kitna",
+    "start": 20.532,
+    "end": 20.892
+  },
+  {
+    "word": "hai,",
+    "start": 20.892,
+    "end": 21.072
+  },
+  {
+    "word": "15,",
+    "start": 21.356,
+    "end": 21.596
+  },
+  {
+    "word": "25",
+    "start": 21.596,
+    "end": 22.496
+  },
+  {
+    "word": "ya",
+    "start": 22.496,
+    "end": 22.916
+  },
+  {
+    "word": "35",
+    "start": 22.916,
+    "end": 23.376
+  },
+  {
+    "word": "plus?",
+    "start": 23.376,
+    "end": 23.816
+  },
+  {
+    "word": "Day",
+    "start": 24.184,
+    "end": 24.394
+  },
+  {
+    "word": "9",
+    "start": 24.394,
+    "end": 24.574
+  },
+  {
+    "word": "kal.",
+    "start": 24.574,
+    "end": 24.874
+  }
+]

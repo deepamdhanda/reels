@@ -11,6 +11,7 @@ import * as r_d4_prepaid_discount from "./d4-prepaid-discount/Reel";
 import * as r_d5_cod_confirm from "./d5-cod-confirm/Reel";
 import * as r_d6_ndr_message from "./d6-ndr-message/Reel";
 import * as r_d7_delivered_roas from "./d7-delivered-roas/Reel";
+import * as r_d8_repeat_rto from "./d8-repeat-rto/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -30,6 +31,7 @@ export const REELS: ReelEntry[] = [
   { id: "d5-cod-confirm", Component: r_d5_cod_confirm.Reel, durationInFrames: r_d5_cod_confirm.durationInFrames },
   { id: "d6-ndr-message", Component: r_d6_ndr_message.Reel, durationInFrames: r_d6_ndr_message.durationInFrames },
   { id: "d7-delivered-roas", Component: r_d7_delivered_roas.Reel, durationInFrames: r_d7_delivered_roas.durationInFrames },
+  { id: "d8-repeat-rto", Component: r_d8_repeat_rto.Reel, durationInFrames: r_d8_repeat_rto.durationInFrames },
   // <new-reel-entries>
 ];
 
