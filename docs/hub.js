@@ -34,17 +34,26 @@
   const token = () => sessionToken || localStorage.getItem("cloud.token") || "";
   const remember = (t, keep) => { sessionToken = t; keep ? localStorage.setItem("cloud.token", t) : localStorage.removeItem("cloud.token"); };
   const gh = async (path, opts = {}) => {
-    const res = await fetch(`https://api.github.com/repos/${repo()}${path}`, { ...opts, headers: { Accept: "application/vnd.github+json", ...(token() ? { Authorization: `Bearer ${token()}` } : {}), ...(opts.headers || {}) } });
+    const res = await fetch(`https://api.github.com/repos/${repo()}${path}`, { cache: "no-store", ...opts, headers: { Accept: "application/vnd.github+json", ...(token() ? { Authorization: `Bearer ${token()}` } : {}), ...(opts.headers || {}) } });
     if (res.status === 204) return {};
     const j = await res.json().catch(() => ({}));
-    if (!res.ok) throw new Error(res.status === 401 ? "GitHub refused the saved token (expired or deleted). Lock the app and use “Forgot the password?”." : j.message || `GitHub said ${res.status}`);
+    if (!res.ok) throw Object.assign(new Error(res.status === 401 ? "GitHub refused the saved token (expired or deleted). Lock the app and use “Forgot the password?”." : j.message || `GitHub said ${res.status}`), { status: res.status });
     return j;
   };
   const readFile = async (path) => { const j = await gh(`/contents/${path}?ref=${BRANCH}`); return { sha: j.sha, text: fromB64(j.content) }; };
-  const putFile = async (path, text, message) => {
-    let sha; try { sha = (await gh(`/contents/${path}?ref=${BRANCH}`)).sha; } catch {}
-    await gh(`/contents/${path}`, { method: "PUT", body: JSON.stringify({ message, sha, branch: BRANCH, content: utf8b64(text) }) });
+  // Every save reads the newest copy, applies the change and saves. If something else saved in between (409), it does that again.
+  const changeFile = async (path, change, message) => {
+    for (let i = 0; ; i++) {
+      let cur = null; try { cur = await readFile(path); } catch (e) { if (e.status !== 404) throw e; }
+      try { return await gh(`/contents/${path}`, { method: "PUT", body: JSON.stringify({ message, sha: cur?.sha, branch: BRANCH, content: utf8b64(change(cur?.text)) }) }); }
+      catch (e) {
+        if (e.status !== 409) throw e;
+        if (i >= 4) throw new Error("Something else is saving right now. Try again in a minute.");
+        await new Promise((r) => setTimeout(r, 700 * (i + 1)));
+      }
+    }
   };
+  const putFile = (path, text, message) => changeFile(path, () => text, message);
   const putJson = (path, obj, message) => putFile(path, JSON.stringify(obj, null, 2) + "\n", message);
   const dispatch = async (workflow, inputs) => {
     await gh(`/actions/workflows/${workflow}/dispatches`, { method: "POST", body: JSON.stringify({ ref: BRANCH, inputs }) });
@@ -295,14 +304,16 @@
     const f = folder(name), all = cache.state.accounts || [], on = new Set(f.defaultAccounts || []);
     const s = sheet("📣 Posts to", `<div class="muted small">${esc(pageName(f))}: tick the accounts its reels post to.</div>
       ${all.map((a) => `<label class="check"><input type="checkbox" value="${esc(a.key)}"${on.has(a.key) ? " checked" : ""}> <span><b>${esc(at(a))}</b> <span class="muted small">${pfName(a)}${a.profile?.followers != null ? ` · ${fmt(a.profile.followers)} followers` : ""}</span></span></label>`).join("")}
-      <label class="check"><input type="checkbox" id="ast"${f.cloud?.stories ? " checked" : ""}> <span><b>⭕ Also share every new reel on Stories</b><br><span class="muted small">On the ticked Instagram and Facebook accounts, right after the reel is posted. Stories disappear after 24 hours. YouTube has no Stories.</span></span></label>
+      <label class="check"><input type="checkbox" id="ast"${f.cloud?.stories !== false ? " checked" : ""}> <span><b>⭕ Also share every new reel on Stories</b><br><span class="muted small">On the ticked Instagram and Facebook accounts, right after the reel is posted. Stories disappear after 24 hours. YouTube has no Stories.</span></span></label>
       <button class="btn sm" id="aadd" type="button">➕ Add more via login</button><div class="err" id="ae"></div>`, `<button class="btn" data-close>Cancel</button><button class="btn primary" id="asave">Save</button>`);
     $("#aadd", s.el).onclick = () => startConnect();
     $("#asave", s.el).onclick = (e) => run(e.target, async () => {
       const keys = $$("input[type=checkbox]:not(#ast)", s.el).filter((i) => i.checked).map((i) => i.value), stories = $("#ast", s.el).checked;
-      const cur = await readFile("reels-hub/data/settings.json"); const json = JSON.parse(cur.text);
-      json.defaults = json.defaults || {}; json.defaults[name] = keys; json.stories = { ...json.stories, [name]: stories };
-      await gh(`/contents/reels-hub/data/settings.json`, { method: "PUT", body: JSON.stringify({ message: `Accounts for ${name}`, sha: cur.sha, branch: BRANCH, content: utf8b64(JSON.stringify(json, null, 2) + "\n") }) });
+      await changeFile("reels-hub/data/settings.json", (text) => {
+        const json = JSON.parse(text);
+        json.defaults = { ...json.defaults, [name]: keys }; json.stories = { ...json.stories, [name]: stories };
+        return JSON.stringify(json, null, 2) + "\n";
+      }, `Accounts for ${name}`);
       f.defaultAccounts = keys; f.cloud.stories = stories; s.close(); toast("Saved."); render();
     });
   };

@@ -10,8 +10,8 @@ export const config = JSON.parse(fs.readFileSync(path.join(ROOT, "cloud", "confi
 // Accounts each page posts to = the hub's "Default accounts" (reels-hub/data/settings.json), so the dashboard edits them.
 const hubSettings = () => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "reels-hub", "data", "settings.json"), "utf8")); } catch { return {}; } };
 export const pageAccounts = (folder) => hubSettings().defaults?.[folder] || [];
-// Share every new reel on Stories too? Set per page in the dashboard's "📣 Posts to".
-export const storiesOn = (folder) => !!hubSettings().stories?.[folder];
+// Share every new reel on Stories too? On for every page, new ones included, unless unticked in the dashboard's "📣 Posts to".
+export const storiesOn = (folder) => hubSettings().stories?.[folder] !== false;
 export const isMadeForKids = (key) => !!hubSettings().madeForKids?.[key];
 // The GitHub Secret with a page's voice key. Pages made with "➕ New page" share one, so they need no new secret.
 export const secretOf = (folder) => ({ "geeta-reel-studio": "ENV_GEETA", "gyaan-ka-dhamaka-studio": "ENV_GYAAN", toongappe: "ENV_TOONGAPPE", "scalexdeep-studio": "ENV_SCALEX" })[folder] || config.pages[folder]?.secret || "ENV_GYAAN";
