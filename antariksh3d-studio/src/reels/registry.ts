@@ -4,12 +4,14 @@ import type { ReelProps } from "../components";
 import type { Word } from "../timing";
 import { PRESETS } from "../presets";
 import * as r_a1_chaand_gap from "./a1-chaand-gap/Reel";
+import * as r_a2_sooraj_football from "./a2-sooraj-football/Reel";
 // <new-reel-imports>
 
 type Entry = { id: string; Component: React.FC<ReelProps>; durationInFrames: number; variants?: { suffix: string; props: ReelProps }[] };
 
 export const REELS: Entry[] = [
   { id: "a1-chaand-gap", Component: r_a1_chaand_gap.Reel, durationInFrames: r_a1_chaand_gap.durationInFrames },
+  { id: "a2-sooraj-football", Component: r_a2_sooraj_football.Reel, durationInFrames: r_a2_sooraj_football.durationInFrames },
   // <new-reel-entries>
 ];
 
