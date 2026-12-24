@@ -917,6 +917,66 @@
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
         "facebook:169279089593392"
       ]
+    },
+    {
+      "id": "q18-shalya-ki-daawat",
+      "title": "shalya ki daawat",
+      "caption": "Shalya yuddh mein kiske saarathi bane? A) Bheeshm B) Karna C) Drona. Comment karo 👇 Jawab kal!\n\nPandavon ke mama Kauravon ki taraf kyun lade? Raaste ki ek shaandaar daawat! Shalya ne socha Yudhishthir ne intezaam kiya hai, par saamne Duryodhan tha, aur Shalya vachan de chuke the. (Mahabharata, Udyoga Parva)\n\nUs dost ko bhejo jo khaane ke liye kuch bhi maan jaata hai 😄\n\n#mahabharata #gitaquiz #shalya #duryodhan #mahabharat #hinduism #VasudevKiGita",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/geeta-reel-studio--q18-shalya-ki-daawat.mp4",
+      "asset": "geeta-reel-studio--q18-shalya-ki-daawat.mp4",
+      "madeAt": "2026-12-23T19:51:52.627Z",
+      "date": "2026-12-24",
+      "slot": "21:00",
+      "onTime": true,
+      "postedAt": "2026-12-24T15:30:29.976Z",
+      "results": [
+        {
+          "account": "instagram:vasudevkigita",
+          "platform": "instagram",
+          "handle": "vasudevkigita",
+          "tries": 1,
+          "at": "2026-12-24T15:30:30.508Z",
+          "permalink": "https://www.instagram.com/reel/DhVh2hdOqLC/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-24T15:32:45.686Z",
+            "permalink": "https://www.instagram.com/stories/vasudevkigita/4059300647818358290",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+          "platform": "youtube",
+          "handle": "vasudekigita",
+          "tries": 1,
+          "at": "2026-12-24T15:32:04.876Z",
+          "permalink": "https://www.youtube.com/shorts/4b7XUzTCPFc",
+          "error": null
+        },
+        {
+          "account": "facebook:169279089593392",
+          "platform": "facebook",
+          "handle": "Vasudev Ki Geeta",
+          "tries": 1,
+          "at": "2026-12-24T15:32:07.089Z",
+          "permalink": "https://www.facebook.com/reel/1526699726004550/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-24T15:33:47.407Z",
+            "permalink": "https://facebook.com/stories/122095681784097352/UzpfSVNDOjIwNjU3OTk4MjgxMzg0MTk=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:vasudevkigita",
+        "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+        "facebook:169279089593392"
+      ]
     }
   ],
   "runs": [
@@ -1109,6 +1169,16 @@
       "reelId": "q17-kitne-bache",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-24T15:34:26.579Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51615186952",
+      "kind": "post",
+      "date": "2026-12-24",
+      "slot": "21:00",
+      "reelId": "q18-shalya-ki-daawat",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1172,5 +1242,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-24T15:00:28.169Z"
+  "updatedAt": "2026-12-24T15:34:26.580Z"
 }

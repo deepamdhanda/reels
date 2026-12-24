@@ -634,6 +634,66 @@
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
         "facebook:111970723791879"
       ]
+    },
+    {
+      "id": "c33-dharti-rassi",
+      "title": "5-Second Challenge #33",
+      "caption": "Football pe rassi kaso, 1 meter jodo. Gap Dharti waale se zyaada, kam, ya utna hi? Comment mein guess karo 👇 Jawab kal!\n\nA) Zyaada\nB) Kam\nC) Utna hi\n\n(Dharti ko poora gol maan ke, rassi har jagah barabar uthi hui. Globe waali tasveer scale pe nahi hai.)\n\nKal ke sawaal ka jawab: A, 10 handshake! 🤝 4+3+2+1 = 10. Sahi bataane waalon, shukriya 🙏\n\nApne us dost ko bhejo jo bolta hai \"1 meter se kya hi hoga\" 😄\nFollow @gyaankadhamaka\n\n#gyaankadhamaka #5secondchallenge #mathstrick #brainteaser #paheli #gyaan",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--c33-dharti-rassi.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--c33-dharti-rassi.mp4",
+      "madeAt": "2026-12-22T11:25:37.231Z",
+      "date": "2026-12-24",
+      "slot": "21:00",
+      "onTime": true,
+      "postedAt": "2026-12-24T15:34:26.582Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-24T15:34:27.022Z",
+          "permalink": "https://www.instagram.com/reel/DhViTSIu4wB/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-24T15:36:39.710Z",
+            "permalink": "https://www.instagram.com/stories/gyaankadhamaka/4059302607782947097",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-24T15:36:00.609Z",
+          "permalink": "https://www.youtube.com/shorts/E1gG_kdgtow",
+          "error": null
+        },
+        {
+          "account": "facebook:111970723791879",
+          "platform": "facebook",
+          "handle": "MercedoMart",
+          "tries": 1,
+          "at": "2026-12-24T15:36:03.009Z",
+          "permalink": "https://www.facebook.com/reel/3381556228899814/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-24T15:38:12.151Z",
+            "permalink": "https://facebook.com/stories/110626741075175/UzpfSVNDOjE1MTA0MTU2NTEwNDY2OTk=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:gyaankadhamaka",
+        "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+        "facebook:111970723791879"
+      ]
     }
   ],
   "runs": [
@@ -756,6 +816,16 @@
       "reelId": "3d3-train-mod",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-24T15:38:51.374Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51615186952",
+      "kind": "post",
+      "date": "2026-12-24",
+      "slot": "21:00",
+      "reelId": "c33-dharti-rassi",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -811,5 +881,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-24T15:00:28.171Z"
+  "updatedAt": "2026-12-24T15:38:51.374Z"
 }

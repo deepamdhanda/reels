@@ -627,6 +627,66 @@
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
         "facebook:109646645373508"
       ]
+    },
+    {
+      "id": "sonu-sher-day30",
+      "title": "sonu sher day30",
+      "caption": "Keechad mein kaun phansa: Chhotu haathi ya Golu bandar? 👀 Sahi bataya toh pakke jaasoos!\n\nNadi ke paas do aankhen dekh kar Golu cheekha \"magarmachh!\"... nikla koi bahut chhota 🤭\nChhote Sonu ki nayi kahani roz, follow @toongappe ❤️\n\n#toongappe #hindikahaniya #kidsstories #bacchonkikahani #junglestory #animatedstories #kahani",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/toongappe--sonu-sher-day30.mp4",
+      "asset": "toongappe--sonu-sher-day30.mp4",
+      "madeAt": "2026-12-23T10:20:54.772Z",
+      "date": "2026-12-24",
+      "slot": "21:00",
+      "onTime": true,
+      "postedAt": "2026-12-24T15:38:51.376Z",
+      "results": [
+        {
+          "account": "instagram:toongappe",
+          "platform": "instagram",
+          "handle": "toongappe",
+          "tries": 1,
+          "at": "2026-12-24T15:38:51.896Z",
+          "permalink": "https://www.instagram.com/reel/DhViztPuBiz/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-24T15:41:08.179Z",
+            "permalink": "https://www.instagram.com/stories/toongappe/4059304871113458699",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
+          "platform": "youtube",
+          "handle": "toon_gappe",
+          "tries": 1,
+          "at": "2026-12-24T15:40:26.847Z",
+          "permalink": "https://www.youtube.com/shorts/pCaXusiSck8",
+          "error": null
+        },
+        {
+          "account": "facebook:109646645373508",
+          "platform": "facebook",
+          "handle": "DRD Dogs",
+          "tries": 1,
+          "at": "2026-12-24T15:40:29.438Z",
+          "permalink": "https://www.facebook.com/reel/1150692397738848/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-24T15:42:08.571Z",
+            "permalink": "https://facebook.com/stories/318023794534862/UzpfSVNDOjQ1NzEyNDQ2NjYzNTMyNTM=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:toongappe",
+        "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
+        "facebook:109646645373508"
+      ]
     }
   ],
   "runs": [
@@ -769,6 +829,16 @@
       "reelId": "sonu-sher-day29",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-24T15:42:50.136Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51615186952",
+      "kind": "post",
+      "date": "2026-12-24",
+      "slot": "21:00",
+      "reelId": "sonu-sher-day30",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -824,5 +894,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-24T15:00:28.172Z"
+  "updatedAt": "2026-12-24T15:42:50.136Z"
 }
