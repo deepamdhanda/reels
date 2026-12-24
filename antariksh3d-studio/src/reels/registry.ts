@@ -7,6 +7,7 @@ import * as r_a1_chaand_gap from "./a1-chaand-gap/Reel";
 import * as r_a2_sooraj_football from "./a2-sooraj-football/Reel";
 import * as r_a3_sooraj_gayab from "./a3-sooraj-gayab/Reel";
 import * as r_a4_sooraj_mein_prithvi from "./a4-sooraj-mein-prithvi/Reel";
+import * as r_a5_car_se_chaand from "./a5-car-se-chaand/Reel";
 // <new-reel-imports>
 
 type Entry = { id: string; Component: React.FC<ReelProps>; durationInFrames: number; variants?: { suffix: string; props: ReelProps }[] };
@@ -16,6 +17,7 @@ export const REELS: Entry[] = [
   { id: "a2-sooraj-football", Component: r_a2_sooraj_football.Reel, durationInFrames: r_a2_sooraj_football.durationInFrames },
   { id: "a3-sooraj-gayab", Component: r_a3_sooraj_gayab.Reel, durationInFrames: r_a3_sooraj_gayab.durationInFrames },
   { id: "a4-sooraj-mein-prithvi", Component: r_a4_sooraj_mein_prithvi.Reel, durationInFrames: r_a4_sooraj_mein_prithvi.durationInFrames },
+  { id: "a5-car-se-chaand", Component: r_a5_car_se_chaand.Reel, durationInFrames: r_a5_car_se_chaand.durationInFrames },
   // <new-reel-entries>
 ];
 

@@ -168,12 +168,54 @@
         "costUsd": 0.6547762
       },
       "error": null
+    },
+    {
+      "at": "2026-12-24T00:32:43.371Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51472436638",
+      "kind": "make",
+      "ok": true,
+      "reelId": "a5-car-se-chaand",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed_warning",
+          "resetsAt": 1798117200,
+          "rateLimitType": "seven_day",
+          "utilization": 0.9,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "surpassedThreshold": 0.75,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0,
+              "resetsAt": 1798090200,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.9,
+              "resetsAt": 1798117200,
+              "status": "allowed_warning",
+              "surpassedThreshold": 0.75
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-24T00:30:28.948Z",
+        "minutes": 6.5,
+        "turns": 42,
+        "tokens": 2058596,
+        "outputTokens": 36274,
+        "costUsd": 0.9840154000000001
+      },
+      "error": null
     }
   ],
   "auto": {
     "total": 5,
-    "done": 3,
-    "at": "2026-12-24T00:22:57.820Z"
+    "done": 4,
+    "at": "2026-12-24T00:32:43.371Z"
   },
-  "updatedAt": "2026-12-24T00:22:57.820Z"
+  "updatedAt": "2026-12-24T00:32:43.371Z"
 }
