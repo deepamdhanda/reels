@@ -1,0 +1,357 @@
+[
+  {
+    "word": "Saat",
+    "start": 0,
+    "end": 0.37
+  },
+  {
+    "word": "nikle,",
+    "start": 0.37,
+    "end": 0.84
+  },
+  {
+    "word": "aakhir",
+    "start": 1.02,
+    "end": 1.36
+  },
+  {
+    "word": "tak",
+    "start": 1.36,
+    "end": 1.59
+  },
+  {
+    "word": "sirf",
+    "start": 1.59,
+    "end": 1.86
+  },
+  {
+    "word": "do",
+    "start": 1.86,
+    "end": 2.09
+  },
+  {
+    "word": "chale.",
+    "start": 2.09,
+    "end": 2.45
+  },
+  {
+    "word": "Yudhishthir",
+    "start": 2.51,
+    "end": 3.04
+  },
+  {
+    "word": "ke",
+    "start": 3.04,
+    "end": 3.26
+  },
+  {
+    "word": "saath",
+    "start": 3.26,
+    "end": 3.54
+  },
+  {
+    "word": "doosra",
+    "start": 3.54,
+    "end": 4.02
+  },
+  {
+    "word": "kaun?",
+    "start": 4.02,
+    "end": 4.31
+  },
+  {
+    "word": "A",
+    "start": 4.31,
+    "end": 4.38
+  },
+  {
+    "word": "Bheem,",
+    "start": 4.5,
+    "end": 5.13
+  },
+  {
+    "word": "B",
+    "start": 5.2,
+    "end": 5.47
+  },
+  {
+    "word": "Arjun,",
+    "start": 5.47,
+    "end": 5.94
+  },
+  {
+    "word": "ya",
+    "start": 6.23,
+    "end": 6.41
+  },
+  {
+    "word": "C",
+    "start": 6.41,
+    "end": 6.59
+  },
+  {
+    "word": "ek",
+    "start": 6.59,
+    "end": 6.74
+  },
+  {
+    "word": "kutta?",
+    "start": 6.74,
+    "end": 7.09
+  },
+  {
+    "word": "Paanchon",
+    "start": 7.16,
+    "end": 7.54
+  },
+  {
+    "word": "bhai,",
+    "start": 7.54,
+    "end": 7.88
+  },
+  {
+    "word": "Draupadi",
+    "start": 8.06,
+    "end": 8.5
+  },
+  {
+    "word": "aur",
+    "start": 8.65,
+    "end": 8.75
+  },
+  {
+    "word": "ek",
+    "start": 8.75,
+    "end": 8.99
+  },
+  {
+    "word": "kutta",
+    "start": 8.99,
+    "end": 9.31
+  },
+  {
+    "word": "pahaad",
+    "start": 9.31,
+    "end": 9.7
+  },
+  {
+    "word": "chadhe.",
+    "start": 9.7,
+    "end": 10.04
+  },
+  {
+    "word": "Pehle",
+    "start": 10.04,
+    "end": 10.47
+  },
+  {
+    "word": "Draupadi",
+    "start": 10.47,
+    "end": 11.04
+  },
+  {
+    "word": "girin.",
+    "start": 11.04,
+    "end": 11.32
+  },
+  {
+    "word": "Phir",
+    "start": 11.49,
+    "end": 11.67
+  },
+  {
+    "word": "Sahadev,",
+    "start": 11.67,
+    "end": 12.24
+  },
+  {
+    "word": "Nakul,",
+    "start": 12.43,
+    "end": 12.84
+  },
+  {
+    "word": "Arjun",
+    "start": 13,
+    "end": 13.41
+  },
+  {
+    "word": "aur",
+    "start": 13.41,
+    "end": 13.7
+  },
+  {
+    "word": "Bheem.",
+    "start": 13.7,
+    "end": 14.13
+  },
+  {
+    "word": "Par",
+    "start": 14.21,
+    "end": 14.38
+  },
+  {
+    "word": "kutta",
+    "start": 14.38,
+    "end": 14.79
+  },
+  {
+    "word": "chalta",
+    "start": 14.79,
+    "end": 15.14
+  },
+  {
+    "word": "raha!",
+    "start": 15.14,
+    "end": 15.48
+  },
+  {
+    "word": "Jawab",
+    "start": 15.56,
+    "end": 16.04
+  },
+  {
+    "word": "C!",
+    "start": 16.04,
+    "end": 16.35
+  },
+  {
+    "word": "Indra",
+    "start": 16.5,
+    "end": 16.8
+  },
+  {
+    "word": "rath",
+    "start": 16.8,
+    "end": 17.05
+  },
+  {
+    "word": "laaye,",
+    "start": 17.05,
+    "end": 17.38
+  },
+  {
+    "word": "par",
+    "start": 17.51,
+    "end": 17.66
+  },
+  {
+    "word": "Yudhishthir",
+    "start": 17.66,
+    "end": 18.18
+  },
+  {
+    "word": "bole,",
+    "start": 18.18,
+    "end": 18.48
+  },
+  {
+    "word": "kutte",
+    "start": 18.61,
+    "end": 18.95
+  },
+  {
+    "word": "ko",
+    "start": 18.95,
+    "end": 19.09
+  },
+  {
+    "word": "chhodkar",
+    "start": 19.09,
+    "end": 19.61
+  },
+  {
+    "word": "swarg",
+    "start": 19.61,
+    "end": 19.95
+  },
+  {
+    "word": "nahi",
+    "start": 19.95,
+    "end": 20.16
+  },
+  {
+    "word": "jaunga.",
+    "start": 20.16,
+    "end": 20.55
+  },
+  {
+    "word": "Kal",
+    "start": 20.62,
+    "end": 20.81
+  },
+  {
+    "word": "ka",
+    "start": 20.81,
+    "end": 20.95
+  },
+  {
+    "word": "jawab,",
+    "start": 20.95,
+    "end": 21.33
+  },
+  {
+    "word": "Panchal.",
+    "start": 21.33,
+    "end": 21.98
+  },
+  {
+    "word": "Ab",
+    "start": 21.98,
+    "end": 22.18
+  },
+  {
+    "word": "batao,",
+    "start": 22.18,
+    "end": 22.49
+  },
+  {
+    "word": "woh",
+    "start": 22.49,
+    "end": 22.65
+  },
+  {
+    "word": "kutta",
+    "start": 22.65,
+    "end": 22.95
+  },
+  {
+    "word": "asal",
+    "start": 22.95,
+    "end": 23.18
+  },
+  {
+    "word": "mein",
+    "start": 23.18,
+    "end": 23.38
+  },
+  {
+    "word": "kaun",
+    "start": 23.38,
+    "end": 23.61
+  },
+  {
+    "word": "tha:",
+    "start": 23.61,
+    "end": 23.87
+  },
+  {
+    "word": "Dharmdev,",
+    "start": 23.94,
+    "end": 24.46
+  },
+  {
+    "word": "Vayudev",
+    "start": 24.57,
+    "end": 25.07
+  },
+  {
+    "word": "ya",
+    "start": 25.16,
+    "end": 25.34
+  },
+  {
+    "word": "Agnidev?",
+    "start": 25.34,
+    "end": 26
+  }
+]

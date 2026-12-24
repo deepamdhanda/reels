@@ -712,8 +712,47 @@
         "costUsd": 1.0505157999999999
       },
       "error": null
+    },
+    {
+      "at": "2026-12-24T19:43:46.360Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51653174826",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q24-swarg-ka-saathi",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798158600,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.16,
+              "resetsAt": 1798158600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.02,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-24T19:39:02.770Z",
+        "minutes": 7.5,
+        "turns": 46,
+        "tokens": 2937838,
+        "outputTokens": 31749,
+        "costUsd": 1.1258686000000002
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-24T01:44:26.452Z",
+  "updatedAt": "2026-12-24T19:43:46.361Z",
   "auto": null
 }
