@@ -125,12 +125,55 @@
         "costUsd": 1.0109302
       },
       "error": null
+    },
+    {
+      "at": "2026-12-24T00:22:57.820Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51470919179",
+      "kind": "make",
+      "ok": true,
+      "reelId": "a4-sooraj-mein-prithvi",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed_warning",
+          "resetsAt": 1798072200,
+          "rateLimitType": "five_hour",
+          "utilization": 0.9,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "surpassedThreshold": 0.9,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.9,
+              "resetsAt": 1798072200,
+              "status": "allowed_warning",
+              "surpassedThreshold": 0.9
+            },
+            "seven_day": {
+              "utilization": 0.89,
+              "resetsAt": 1798117200,
+              "status": "allowed_warning",
+              "surpassedThreshold": 0.75
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-24T00:19:32.873Z",
+        "minutes": 4.9,
+        "turns": 30,
+        "tokens": 1255047,
+        "outputTokens": 20589,
+        "costUsd": 0.6547762
+      },
+      "error": null
     }
   ],
   "auto": {
     "total": 5,
-    "done": 2,
-    "at": "2026-12-24T00:13:18.267Z"
+    "done": 3,
+    "at": "2026-12-24T00:22:57.820Z"
   },
-  "updatedAt": "2026-12-24T00:13:18.268Z"
+  "updatedAt": "2026-12-24T00:22:57.820Z"
 }
