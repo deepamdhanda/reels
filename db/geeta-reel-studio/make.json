@@ -670,12 +670,50 @@
         "costUsd": 1.2386332
       },
       "error": null
+    },
+    {
+      "at": "2026-12-24T01:44:26.451Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51482217910",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q23-bheem-ki-thali",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed_warning",
+          "resetsAt": 1798117200,
+          "rateLimitType": "seven_day",
+          "utilization": 0.91,
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "surpassedThreshold": 0.75,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.17,
+              "resetsAt": 1798090200,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.91,
+              "resetsAt": 1798117200,
+              "status": "allowed_warning",
+              "surpassedThreshold": 0.75
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-24T01:35:23.574Z",
+        "minutes": 9,
+        "turns": 50,
+        "tokens": 2420103,
+        "outputTokens": 31539,
+        "costUsd": 1.0505157999999999
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-24T01:25:08.168Z",
-  "auto": {
-    "total": 5,
-    "done": 4,
-    "at": "2026-12-24T01:25:08.168Z"
-  }
+  "updatedAt": "2026-12-24T01:44:26.452Z",
+  "auto": null
 }

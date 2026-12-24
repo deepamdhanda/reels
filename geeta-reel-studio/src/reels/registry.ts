@@ -59,6 +59,7 @@ import * as r_q19_paanch_teer from "./q19-paanch-teer/Reel";
 import * as r_q20_shami_ka_ped from "./q20-shami-ka-ped/Reel";
 import * as r_q21_karna_ki_shakti from "./q21-karna-ki-shakti/Reel";
 import * as r_q22_yaksh_ka_sawaal from "./q22-yaksh-ka-sawaal/Reel";
+import * as r_q23_bheem_ki_thali from "./q23-bheem-ki-thali/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -134,6 +135,7 @@ export const REELS: ReelEntry[] = [
   { id: "q20-shami-ka-ped", Component: r_q20_shami_ka_ped.Reel, durationInFrames: r_q20_shami_ka_ped.durationInFrames },
   { id: "q21-karna-ki-shakti", Component: r_q21_karna_ki_shakti.Reel, durationInFrames: r_q21_karna_ki_shakti.durationInFrames },
   { id: "q22-yaksh-ka-sawaal", Component: r_q22_yaksh_ka_sawaal.Reel, durationInFrames: r_q22_yaksh_ka_sawaal.durationInFrames },
+  { id: "q23-bheem-ki-thali", Component: r_q23_bheem_ki_thali.Reel, durationInFrames: r_q23_bheem_ki_thali.durationInFrames },
   // <new-reel-entries>
 ];
 

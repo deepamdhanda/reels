@@ -16,7 +16,7 @@ const opt = (name, fallback) => {
 if (!from || !to) { console.error("Usage: node tools/tighten-voice.mjs <from-id> <to-id> [--tempo 1.15] [--drop 0.35]"); process.exit(1); }
 const TEMPO = opt("tempo", 1.15);
 const DROP = opt("drop", 0.35);
-const KEEP_GAP = 0.05; // silence left on each side of a trimmed gap
+const KEEP_GAP = opt("gap", 0.05); // silence left on each side of a trimmed gap
 
 const srcDir = path.join(root, "public/reels", from);
 const dstDir = path.join(root, "public/reels", to);
@@ -35,9 +35,9 @@ const ends = [...silent.matchAll(/silence_end: ([\d.]+)/g)].map((m) => Number(m[
 const isSanskrit = (w) => /[ऀ-ॿ]/.test(w.word);
 const first = words.findIndex(isSanskrit);
 const last = words.findLastIndex(isSanskrit);
-if (first < 0) { console.error("No Sanskrit words found."); process.exit(1); }
-const sanskritStart = Math.max(0, words[first].start - 0.08);
-const sanskritEnd = words[last].end;
+// no Sanskrit (quiz reels): trim the whole voice
+const sanskritStart = first < 0 ? total : Math.max(0, words[first].start - 0.08);
+const sanskritEnd = first < 0 ? total : words[last].end;
 
 // Pieces of source audio to keep, each with its tempo.
 const pieces = [];
@@ -56,7 +56,7 @@ const addTrimmed = (a, b) => {
   keep(cursor, b, TEMPO);
 };
 addTrimmed(0, sanskritStart);
-const beforeShloka = pieces.length;
+const beforeShloka = first < 0 ? -1 : pieces.length;
 keep(sanskritStart, sanskritEnd, 1);
 addTrimmed(sanskritEnd, total);
 
@@ -95,4 +95,4 @@ const round = (n) => Math.round(n * 100) / 100;
 const mapped = words.map((w) => ({ word: w.word, start: round(mapTime(w.start)), end: round(mapTime(w.end)) }));
 fs.writeFileSync(path.join(dstDir, "captions.words.json"), JSON.stringify(mapped, null, 2));
 const newTotal = spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out], { encoding: "utf8" }).stdout.trim();
-console.log(`${from} ${total.toFixed(1)} s -> ${to} ${Number(newTotal).toFixed(1)} s, ${pieces.length} pieces, shloka at ${mapped[first].start} s`);
+console.log(`${from} ${total.toFixed(1)} s -> ${to} ${Number(newTotal).toFixed(1)} s, ${pieces.length} pieces, shloka at ${first < 0 ? "-" : mapped[first].start + " s"}`);
