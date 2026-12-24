@@ -47,6 +47,7 @@ import * as r_c37_ghoomta_sikka from "./c37-ghoomta-sikka/Reel";
 import * as r_c38_shatranj_square from "./c38-shatranj-square/Reel";
 import * as r_c39_domino from "./c39-domino/Reel";
 import * as r_c40_everest_se_ooncha from "./c40-everest-se-ooncha/Reel";
+import * as r_c41_barf_glass from "./c41-barf-glass/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -102,6 +103,7 @@ export const REELS: ReelEntry[] = [
   { id: "c38-shatranj-square", Component: r_c38_shatranj_square.Reel, durationInFrames: r_c38_shatranj_square.durationInFrames },
   { id: "c39-domino", Component: r_c39_domino.Reel, durationInFrames: r_c39_domino.durationInFrames },
   { id: "c40-everest-se-ooncha", Component: r_c40_everest_se_ooncha.Reel, durationInFrames: r_c40_everest_se_ooncha.durationInFrames },
+  { id: "c41-barf-glass", Component: r_c41_barf_glass.Reel, durationInFrames: r_c41_barf_glass.durationInFrames },
   // <new-reel-entries>
 ];
 

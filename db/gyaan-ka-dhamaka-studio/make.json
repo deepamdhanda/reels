@@ -586,8 +586,47 @@
         "costUsd": 0.9419207000000002
       },
       "error": null
+    },
+    {
+      "at": "2026-12-24T19:49:48.560Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51653174826",
+      "kind": "make",
+      "ok": true,
+      "reelId": "c41-barf-glass",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798158600,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.17,
+              "resetsAt": 1798158600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.02,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-24T19:41:09.203Z",
+        "minutes": 9.6,
+        "turns": 48,
+        "tokens": 3334717,
+        "outputTokens": 37198,
+        "costUsd": 1.323815
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-23T19:44:01.145Z",
+  "updatedAt": "2026-12-24T19:49:48.560Z",
   "auto": null
 }

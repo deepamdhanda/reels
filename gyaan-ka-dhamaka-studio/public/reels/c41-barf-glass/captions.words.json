@@ -1,0 +1,317 @@
+[
+  {
+    "word": "Labalab",
+    "start": 0,
+    "end": 0.42
+  },
+  {
+    "word": "glass",
+    "start": 0.42,
+    "end": 0.7
+  },
+  {
+    "word": "mein",
+    "start": 0.7,
+    "end": 0.84
+  },
+  {
+    "word": "barf.",
+    "start": 0.84,
+    "end": 1.06
+  },
+  {
+    "word": "Pighli",
+    "start": 2.61,
+    "end": 2.88
+  },
+  {
+    "word": "to",
+    "start": 2.88,
+    "end": 3
+  },
+  {
+    "word": "paani",
+    "start": 3,
+    "end": 3.18
+  },
+  {
+    "word": "girega?",
+    "start": 3.18,
+    "end": 3.48
+  },
+  {
+    "word": "Haan?",
+    "start": 3.96,
+    "end": 4.16
+  },
+  {
+    "word": "Sirf",
+    "start": 4.49,
+    "end": 4.54
+  },
+  {
+    "word": "2",
+    "start": 4.54,
+    "end": 4.6
+  },
+  {
+    "word": "percent",
+    "start": 4.6,
+    "end": 5.1
+  },
+  {
+    "word": "sahi",
+    "start": 5.1,
+    "end": 5.12
+  },
+  {
+    "word": "batate",
+    "start": 5.12,
+    "end": 5.36
+  },
+  {
+    "word": "hain!",
+    "start": 5.36,
+    "end": 6.12
+  },
+  {
+    "word": "Jawab,",
+    "start": 10.91,
+    "end": 11.31
+  },
+  {
+    "word": "ek",
+    "start": 11.31,
+    "end": 12.15
+  },
+  {
+    "word": "boond",
+    "start": 12.15,
+    "end": 12.45
+  },
+  {
+    "word": "bhi",
+    "start": 12.45,
+    "end": 12.71
+  },
+  {
+    "word": "nahi!",
+    "start": 12.71,
+    "end": 13.57
+  },
+  {
+    "word": "Tairti",
+    "start": 13.77,
+    "end": 14.23
+  },
+  {
+    "word": "barf",
+    "start": 14.23,
+    "end": 14.57
+  },
+  {
+    "word": "10",
+    "start": 14.57,
+    "end": 14.87
+  },
+  {
+    "word": "gram",
+    "start": 14.87,
+    "end": 15.17
+  },
+  {
+    "word": "ki",
+    "start": 15.17,
+    "end": 15.37
+  },
+  {
+    "word": "hai,",
+    "start": 15.37,
+    "end": 15.55
+  },
+  {
+    "word": "to",
+    "start": 15.55,
+    "end": 15.79
+  },
+  {
+    "word": "10",
+    "start": 15.79,
+    "end": 16.03
+  },
+  {
+    "word": "gram",
+    "start": 16.03,
+    "end": 16.39
+  },
+  {
+    "word": "paani",
+    "start": 16.39,
+    "end": 16.75
+  },
+  {
+    "word": "hataati",
+    "start": 16.75,
+    "end": 17.11
+  },
+  {
+    "word": "hai.",
+    "start": 17.11,
+    "end": 17.25
+  },
+  {
+    "word": "Pighalkar",
+    "start": 17.89,
+    "end": 18.37
+  },
+  {
+    "word": "wo",
+    "start": 18.37,
+    "end": 18.47
+  },
+  {
+    "word": "10",
+    "start": 18.47,
+    "end": 18.73
+  },
+  {
+    "word": "gram",
+    "start": 18.73,
+    "end": 19.01
+  },
+  {
+    "word": "paani",
+    "start": 19.01,
+    "end": 19.31
+  },
+  {
+    "word": "hi",
+    "start": 19.31,
+    "end": 19.43
+  },
+  {
+    "word": "banti",
+    "start": 19.43,
+    "end": 19.73
+  },
+  {
+    "word": "hai.",
+    "start": 19.73,
+    "end": 19.85
+  },
+  {
+    "word": "Aur",
+    "start": 20.3,
+    "end": 20.43
+  },
+  {
+    "word": "theek",
+    "start": 20.43,
+    "end": 20.79
+  },
+  {
+    "word": "usi",
+    "start": 20.79,
+    "end": 21.11
+  },
+  {
+    "word": "khaali",
+    "start": 21.11,
+    "end": 21.55
+  },
+  {
+    "word": "jagah",
+    "start": 21.55,
+    "end": 21.81
+  },
+  {
+    "word": "mein",
+    "start": 21.81,
+    "end": 21.99
+  },
+  {
+    "word": "sama",
+    "start": 21.99,
+    "end": 22.204
+  },
+  {
+    "word": "jaati",
+    "start": 22.204,
+    "end": 22.49
+  },
+  {
+    "word": "hai!",
+    "start": 22.49,
+    "end": 22.61
+  },
+  {
+    "word": "Pichhla",
+    "start": 23.51,
+    "end": 23.81
+  },
+  {
+    "word": "jawab:",
+    "start": 23.81,
+    "end": 24.23
+  },
+  {
+    "word": "Chimborazo.",
+    "start": 24.7,
+    "end": 25.51
+  },
+  {
+    "word": "Naav",
+    "start": 26.1,
+    "end": 26.41
+  },
+  {
+    "word": "se",
+    "start": 26.41,
+    "end": 26.61
+  },
+  {
+    "word": "bhaari",
+    "start": 26.61,
+    "end": 26.97
+  },
+  {
+    "word": "patthar",
+    "start": 26.97,
+    "end": 27.35
+  },
+  {
+    "word": "talab",
+    "start": 27.35,
+    "end": 27.83
+  },
+  {
+    "word": "mein",
+    "start": 27.83,
+    "end": 28.01
+  },
+  {
+    "word": "phenka.",
+    "start": 28.01,
+    "end": 28.31
+  },
+  {
+    "word": "Paani",
+    "start": 28.87,
+    "end": 29.17
+  },
+  {
+    "word": "upar",
+    "start": 29.17,
+    "end": 29.61
+  },
+  {
+    "word": "ya",
+    "start": 29.61,
+    "end": 29.73
+  },
+  {
+    "word": "neeche?",
+    "start": 29.73,
+    "end": 30.01
+  }
+]
