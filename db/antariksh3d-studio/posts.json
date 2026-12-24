@@ -43,17 +43,17 @@
       ],
       "views": {
         "instagram:antariksh3d": {
-          "latest": 1014,
-          "reach": 123,
-          "at": "2026-12-24T03:45:52.590Z"
+          "latest": 1567,
+          "reach": 1155,
+          "at": "2026-12-24T06:45:45.103Z"
         },
         "facebook:419893637877852": {
           "latest": 0,
-          "at": "2026-12-24T03:45:52.890Z"
+          "at": "2026-12-24T06:45:45.321Z"
         },
         "youtube:UC9Gs48WJdtLgjPiBANXwpuA": {
-          "latest": 1,
-          "at": "2026-12-24T03:45:53.032Z"
+          "latest": 627,
+          "at": "2026-12-24T06:45:45.511Z"
         }
       },
       "stories": false,
@@ -103,5 +103,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-24T06:30:26.254Z"
+  "updatedAt": "2026-12-24T06:45:45.511Z"
 }
