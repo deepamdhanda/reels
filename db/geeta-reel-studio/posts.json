@@ -840,6 +840,66 @@
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
         "facebook:169279089593392"
       ]
+    },
+    {
+      "id": "q17-kitne-bache",
+      "title": "Gita Quiz #17",
+      "caption": "Dhritarashtra ka kaun sa beta Pandavon ki taraf se lada? 🤔 Comment mein guess karo 👇 Jawab kal!\n\nA) Vikarn\nB) Yuyutsu\nC) Dushasan\n\n.\n\n18 akshauhini sena, aur aakhir mein? Mahabharat ke Sauptik Parv mein Ashwatthama ginkar batata hai: udhar sirf saat (paanch Pandav, Satyaki aur Krishna), idhar teen (Kripa, Kritavarma aur Ashwatthama).\n\nKal ka jawab: Vidur! Jinhone sahi bataya, dil se shukriya 🙏\n\nApne Mahabharat wale dost ko challenge karo. Follow @VasudevKiGita\n\n#mahabharat #kurukshetra #ashwatthama #gitaquiz #bhagavadgita #mahabharatfacts",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/geeta-reel-studio--q17-kitne-bache.mp4",
+      "asset": "geeta-reel-studio--q17-kitne-bache.mp4",
+      "madeAt": "2026-12-23T10:52:56.749Z",
+      "date": "2026-12-24",
+      "slot": "18:00",
+      "onTime": true,
+      "postedAt": "2026-12-24T12:30:32.526Z",
+      "results": [
+        {
+          "account": "instagram:vasudevkigita",
+          "platform": "instagram",
+          "handle": "vasudevkigita",
+          "tries": 1,
+          "at": "2026-12-24T12:30:33.013Z",
+          "permalink": "https://www.instagram.com/reel/DhVNQgNgUHs/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-24T12:32:17.137Z",
+            "permalink": "https://www.instagram.com/stories/vasudevkigita/4059209817779508065",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+          "platform": "youtube",
+          "handle": "vasudekigita",
+          "tries": 1,
+          "at": "2026-12-24T12:31:36.892Z",
+          "permalink": "https://www.youtube.com/shorts/NOlTq9u4Jj0",
+          "error": null
+        },
+        {
+          "account": "facebook:169279089593392",
+          "platform": "facebook",
+          "handle": "Vasudev Ki Geeta",
+          "tries": 1,
+          "at": "2026-12-24T12:31:39.952Z",
+          "permalink": "https://www.facebook.com/reel/1802702947489764/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-24T12:33:17.414Z",
+            "permalink": "https://facebook.com/stories/122095681784097352/UzpfSVNDOjExODgyMDk0MDAzNTg4NTE=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:vasudevkigita",
+        "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+        "facebook:169279089593392"
+      ]
     }
   ],
   "runs": [
@@ -1022,6 +1082,16 @@
       "reelId": "q16-paanch-gaon",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-24T12:33:57.604Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51585335818",
+      "kind": "post",
+      "date": "2026-12-24",
+      "slot": "18:00",
+      "reelId": "q17-kitne-bache",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1081,5 +1151,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-24T12:00:24.944Z"
+  "updatedAt": "2026-12-24T12:33:57.605Z"
 }
