@@ -25,9 +25,9 @@
       ],
       "views": {
         "instagram:scalexdeep": {
-          "latest": 133,
+          "latest": 134,
           "reach": 112,
-          "at": "2026-12-24T12:46:00.415Z",
+          "at": "2026-12-24T15:45:55.807Z",
           "h24": 131,
           "h24At": 22.4
         }
@@ -60,7 +60,7 @@
         "instagram:scalexdeep": {
           "latest": 175,
           "reach": 165,
-          "at": "2026-12-24T12:46:00.764Z",
+          "at": "2026-12-24T15:45:56.125Z",
           "h24": 174,
           "h24At": 20.8
         }
@@ -93,7 +93,7 @@
         "instagram:scalexdeep": {
           "latest": 24,
           "reach": 13,
-          "at": "2026-12-24T12:46:01.232Z",
+          "at": "2026-12-24T15:45:56.536Z",
           "h24": 24,
           "h24At": 20.3
         }
@@ -126,7 +126,7 @@
         "instagram:scalexdeep": {
           "latest": 59,
           "reach": 51,
-          "at": "2026-12-24T12:46:01.609Z",
+          "at": "2026-12-24T15:45:56.886Z",
           "h24": 56,
           "h24At": 21.3
         }
@@ -159,7 +159,7 @@
         "instagram:scalexdeep": {
           "latest": 13,
           "reach": 11,
-          "at": "2026-12-24T12:46:01.998Z",
+          "at": "2026-12-24T15:45:57.263Z",
           "h24": 13,
           "h24At": 20.8
         }
@@ -190,7 +190,8 @@
             "at": "2026-12-24T14:02:34.253Z",
             "permalink": "https://www.instagram.com/stories/scalexdeep/4059255254124473553",
             "error": null
-          }
+          },
+          "mediaId": "18026366336958561"
         },
         {
           "account": "facebook:101579575385620",
@@ -208,7 +209,17 @@
           }
         }
       ],
-      "views": {},
+      "views": {
+        "instagram:scalexdeep": {
+          "latest": 22,
+          "reach": 10,
+          "at": "2026-12-24T15:45:58.141Z"
+        },
+        "facebook:101579575385620": {
+          "latest": 0,
+          "at": "2026-12-24T15:45:58.430Z"
+        }
+      },
       "stories": true,
       "accounts": [
         "instagram:scalexdeep",
@@ -326,5 +337,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-24T15:42:50.139Z"
+  "updatedAt": "2026-12-24T15:45:58.431Z"
 }
