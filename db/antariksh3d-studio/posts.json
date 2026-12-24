@@ -19,7 +19,8 @@
           "tries": 1,
           "at": "2026-12-24T02:40:37.425Z",
           "permalink": "https://www.instagram.com/reel/DhUJvjEutXC/",
-          "error": null
+          "error": null,
+          "mediaId": "18134817604870589"
         },
         {
           "account": "facebook:419893637877852",
@@ -40,7 +41,21 @@
           "error": null
         }
       ],
-      "views": {},
+      "views": {
+        "instagram:antariksh3d": {
+          "latest": 1014,
+          "reach": 123,
+          "at": "2026-12-24T03:45:52.590Z"
+        },
+        "facebook:419893637877852": {
+          "latest": 0,
+          "at": "2026-12-24T03:45:52.890Z"
+        },
+        "youtube:UC9Gs48WJdtLgjPiBANXwpuA": {
+          "latest": 1,
+          "at": "2026-12-24T03:45:53.032Z"
+        }
+      },
       "stories": false,
       "accounts": [
         "instagram:antariksh3d",
@@ -88,5 +103,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-24T03:30:23.280Z"
+  "updatedAt": "2026-12-24T03:45:53.032Z"
 }
