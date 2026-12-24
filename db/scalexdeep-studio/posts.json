@@ -164,6 +164,56 @@
           "h24At": 20.8
         }
       }
+    },
+    {
+      "id": "d6-ndr-message",
+      "title": "ndr message",
+      "caption": "Delivery fail on COD orders? Ek WhatsApp follow-up = ₹5,600 bachat (Example) 👇\n\nExample: 1,000 COD orders, 200 delivery fail. Bina follow-up 120 RTO, message ke saath 80.\n40 RTO kam x ₹140 = ₹5,600 / mahina.\nFix: usi din poochho \"1 = aaj shaam, 2 = kal\", phir re-attempt daalo.\n\nTumhara RTO kitna hai: 15%, 25% ya 35%+? Neeche likho 👇\nFollow @scalexdeep for Day 7\n\n#d2cindia #rto #shopifyindia #codorders #ecommerceindia",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/scalexdeep-studio--d6-ndr-message.mp4",
+      "asset": "scalexdeep-studio--d6-ndr-message.mp4",
+      "madeAt": "2026-12-22T19:35:16.850Z",
+      "date": "2026-12-24",
+      "slot": "19:30",
+      "onTime": true,
+      "postedAt": "2026-12-24T14:00:21.260Z",
+      "results": [
+        {
+          "account": "instagram:scalexdeep",
+          "platform": "instagram",
+          "handle": "scalexdeep",
+          "tries": 1,
+          "at": "2026-12-24T14:00:21.658Z",
+          "permalink": "https://www.instagram.com/reel/DhVXiINupuO/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-24T14:02:34.253Z",
+            "permalink": "https://www.instagram.com/stories/scalexdeep/4059255254124473553",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:101579575385620",
+          "platform": "facebook",
+          "handle": "Deepam Dhanda",
+          "tries": 1,
+          "at": "2026-12-24T14:01:54.794Z",
+          "permalink": "https://www.facebook.com/reel/1726025169233292/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-24T14:03:33.515Z",
+            "permalink": "https://facebook.com/stories/101056865621911/UzpfSVNDOjE4MTA1NzE0MTAwMDk5OTk=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:scalexdeep",
+        "facebook:101579575385620"
+      ]
     }
   ],
   "runs": [
@@ -226,6 +276,16 @@
       "reelId": "d5-cod-confirm",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-24T14:04:12.927Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51599946217",
+      "kind": "post",
+      "date": "2026-12-24",
+      "slot": "19:30",
+      "reelId": "d6-ndr-message",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -266,5 +326,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-24T13:30:16.930Z"
+  "updatedAt": "2026-12-24T14:04:12.928Z"
 }
