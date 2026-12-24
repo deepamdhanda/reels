@@ -252,8 +252,47 @@
         "costUsd": 0.818308
       },
       "error": null
+    },
+    {
+      "at": "2026-12-24T19:42:35.527Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51653174826",
+      "kind": "make",
+      "ok": true,
+      "reelId": "a7-jupiter-wazan",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798158600,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.16,
+              "resetsAt": 1798158600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.02,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-24T19:38:33.403Z",
+        "minutes": 7.2,
+        "turns": 42,
+        "tokens": 1814177,
+        "outputTokens": 28091,
+        "costUsd": 0.8437253
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-24T00:44:51.031Z"
+  "updatedAt": "2026-12-24T19:42:35.528Z"
 }
