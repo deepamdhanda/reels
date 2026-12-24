@@ -551,6 +551,66 @@
           "at": "2026-12-24T01:31:05.706Z"
         }
       }
+    },
+    {
+      "id": "3d3-train-mod",
+      "title": "Train bina steering kaise mudti hai",
+      "caption": "Train mein steering nahi hota. Toh mod par mudti kaise hai? 🚆\n\nPahiye seedhe nahi, halke tirchhe hote hain, cone jaise. Mod par pahiye bahar khisakte hain: bahar wala mote hisse par chalta hai aur zyaada door jaata hai, andar wala patle hisse par. Train apne aap mud jaati hai! Kinaari (flange) zyaadatar backup hai.\n\n(Video mein tirchhapan badha kar dikhaya hai. Asli mein lagbhag 20 mein 1 hota hai.)\n\nAise pahiye car mein lagein, toh chalegi? Haan ya Nahi 👇\n\nUs dost ko bhejo jo roz train se jaata hai 😄\nFollow @gyaankadhamaka\n\n#gyaankadhamaka #indianrailways #engineering",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--3d3-train-mod.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--3d3-train-mod.mp4",
+      "madeAt": "2026-12-22T00:39:31.662Z",
+      "date": "2026-12-24",
+      "slot": "08:00",
+      "onTime": true,
+      "postedAt": "2026-12-24T02:33:46.098Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-24T02:33:46.659Z",
+          "permalink": "https://www.instagram.com/reel/DhUI9ZzO28S/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-24T02:35:31.397Z",
+            "permalink": "https://www.instagram.com/stories/gyaankadhamaka/4058909457323358277",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-24T02:34:47.820Z",
+          "permalink": "https://www.youtube.com/shorts/U8cgwGM9uYY",
+          "error": null
+        },
+        {
+          "account": "facebook:111970723791879",
+          "platform": "facebook",
+          "handle": "MercedoMart",
+          "tries": 1,
+          "at": "2026-12-24T02:34:50.694Z",
+          "permalink": "https://www.facebook.com/reel/2178992589383848/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-24T02:36:32.767Z",
+            "permalink": "https://facebook.com/stories/110626741075175/UzpfSVNDOjEyMDYyMzAwNDU0Mjk4OTQ=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:gyaankadhamaka",
+        "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+        "facebook:111970723791879"
+      ]
     }
   ],
   "runs": [
@@ -663,6 +723,16 @@
       "reelId": "3d2-gol-dhakkan",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-24T02:37:14.143Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51491962299",
+      "kind": "post",
+      "date": "2026-12-24",
+      "slot": "08:00",
+      "reelId": "3d3-train-mod",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -718,5 +788,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-24T02:00:33.403Z"
+  "updatedAt": "2026-12-24T02:37:14.144Z"
 }

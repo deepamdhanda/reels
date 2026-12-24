@@ -546,6 +546,66 @@
           "at": "2026-12-24T01:31:12.396Z"
         }
       }
+    },
+    {
+      "id": "sonu-sher-day29",
+      "title": "sonu sher day29",
+      "caption": "Lakdi ke andar khat khat kaun kar raha hai? 🪵👀 Sher bola bhoot... nikla koi pet-gol mehmaan!\n\nNadi mein do aankhen: magarmachh ya battakh? Ek shabd mein likho 👇\nChhote Sonu ki nayi kahani roz, follow @toongappe ❤️\n\n#toongappe #hindikahaniya #kidsstories #bacchonkikahani #junglestory #animatedstories #kahani",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/toongappe--sonu-sher-day29.mp4",
+      "asset": "toongappe--sonu-sher-day29.mp4",
+      "madeAt": "2026-12-23T10:12:56.864Z",
+      "date": "2026-12-24",
+      "slot": "08:00",
+      "onTime": true,
+      "postedAt": "2026-12-24T02:37:14.145Z",
+      "results": [
+        {
+          "account": "instagram:toongappe",
+          "platform": "instagram",
+          "handle": "toongappe",
+          "tries": 1,
+          "at": "2026-12-24T02:37:14.916Z",
+          "permalink": "https://www.instagram.com/reel/DhUJW9su4ul/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-24T02:38:57.407Z",
+            "permalink": "https://www.instagram.com/stories/toongappe/4058911180511134108",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
+          "platform": "youtube",
+          "handle": "toon_gappe",
+          "tries": 1,
+          "at": "2026-12-24T02:38:15.186Z",
+          "permalink": "https://www.youtube.com/shorts/sG73BHofdfU",
+          "error": null
+        },
+        {
+          "account": "facebook:109646645373508",
+          "platform": "facebook",
+          "handle": "DRD Dogs",
+          "tries": 1,
+          "at": "2026-12-24T02:38:17.660Z",
+          "permalink": "https://www.facebook.com/reel/1507172131545949/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-24T02:39:57.008Z",
+            "permalink": "https://facebook.com/stories/318023794534862/UzpfSVNDOjE5Njc1MzcxNTA5MDA3OTk=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:toongappe",
+        "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
+        "facebook:109646645373508"
+      ]
     }
   ],
   "runs": [
@@ -678,6 +738,16 @@
       "reelId": "sonu-sher-day28",
       "ok": false,
       "error": "toon_gappe: Google said: Token has been expired or revoked."
+    },
+    {
+      "at": "2026-12-24T02:40:36.947Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51491962299",
+      "kind": "post",
+      "date": "2026-12-24",
+      "slot": "08:00",
+      "reelId": "sonu-sher-day29",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -733,5 +803,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-24T02:00:33.405Z"
+  "updatedAt": "2026-12-24T02:40:36.948Z"
 }
