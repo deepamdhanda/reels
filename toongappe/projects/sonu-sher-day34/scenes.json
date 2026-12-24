@@ -1,0 +1,305 @@
+{
+  "music": "playful",
+  "keywords": [
+    "naak",
+    "mendhak",
+    "chipka",
+    "panja",
+    "phoonk",
+    "gudgudi",
+    "Sonu!",
+    "aam",
+    "nariyal?"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "jaadugar-frog",
+        "sonu",
+        "cub"
+      ],
+      "image": "The purple frog with Sonu and the cub in the jungle.",
+      "title": "NAAK par MENDHAK!",
+      "highlight": "MENDHAK!",
+      "titleWord": 0,
+      "sticker": {
+        "text": "👃 🐸",
+        "word": 2,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 0,
+          "volume": 0.6
+        },
+        {
+          "name": "tick",
+          "word": 6
+        }
+      ],
+      "hits": [
+        4
+      ],
+      "reuse": "sonu-sher-day12/kya-diya"
+    },
+    {
+      "name": "hilaya",
+      "fromWord": 7,
+      "motion": "pan-left",
+      "cast": [
+        "sonu",
+        "jaadugar-frog"
+      ],
+      "image": "Sonu swinging around with the frog nearby.",
+      "title": "CHIPKA raha!",
+      "highlight": "CHIPKA",
+      "titleWord": 14,
+      "sticker": {
+        "text": "↔️ 😵",
+        "word": 11,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 9,
+          "volume": 0.6
+        },
+        {
+          "name": "boing",
+          "word": 14
+        }
+      ],
+      "hits": [
+        11
+      ],
+      "reuse": "sonu-sher-day12/thaila"
+    },
+    {
+      "name": "panja",
+      "fromWord": 16,
+      "motion": "zoom-in",
+      "cast": [
+        "cub",
+        "sonu",
+        "jaadugar-frog"
+      ],
+      "image": "The purple frog leaping as Sonu and the cub look surprised.",
+      "title": "Wapas NAAK par!",
+      "highlight": "NAAK",
+      "titleWord": 24,
+      "sticker": {
+        "text": "🐾 💨",
+        "word": 20,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 20,
+          "volume": 0.5
+        },
+        {
+          "name": "boing",
+          "word": 23
+        },
+        {
+          "name": "pop",
+          "word": 27
+        }
+      ],
+      "hits": [
+        21,
+        27
+      ],
+      "reuse": "sonu-sher-day12/kooda"
+    },
+    {
+      "name": "phoonk",
+      "fromWord": 28,
+      "motion": "zoom-out",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "Gajraj the elephant rearing with his trunk raised high.",
+      "title": "Gajraj ki PHOONK!",
+      "highlight": "PHOONK!",
+      "titleWord": 28,
+      "sticker": {
+        "text": "🌬️🍃🍃",
+        "word": 32,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 28,
+          "volume": 0.4
+        },
+        {
+          "name": "whoosh",
+          "word": 31
+        },
+        {
+          "name": "ding",
+          "word": 36,
+          "volume": 0.5
+        }
+      ],
+      "hits": [
+        31
+      ],
+      "reuse": "sonu-sher-day3/gajraj-stone"
+    },
+    {
+      "name": "gudgudi",
+      "fromWord": 37,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu close up with a clever smile.",
+      "title": "Ab GUDGUDI!",
+      "highlight": "GUDGUDI!",
+      "titleWord": 40,
+      "sticker": {
+        "text": "🪶 😏",
+        "word": 40,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 37,
+          "volume": 0.4
+        },
+        {
+          "name": "sparkle",
+          "word": 40
+        }
+      ],
+      "reuse": "sonu-sher-day3/mirror"
+    },
+    {
+      "name": "gira",
+      "fromWord": 44,
+      "motion": "pan-down",
+      "cast": [
+        "sonu",
+        "monkeys"
+      ],
+      "image": "Monkeys laughing around Sonu in the jungle.",
+      "title": "Mendhak GIRA!",
+      "highlight": "GIRA!",
+      "titleWord": 47,
+      "sticker": {
+        "text": "😂 🐸⬇️",
+        "word": 44,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 42
+        },
+        {
+          "name": "pop",
+          "word": 43
+        },
+        {
+          "name": "boom",
+          "word": 48,
+          "volume": 0.5
+        }
+      ],
+      "hits": [
+        48
+      ],
+      "reuse": "sonu-sher-day14/abc"
+    },
+    {
+      "name": "jawab",
+      "fromWord": 49,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu smiling happily in the jungle.",
+      "title": "Jawab: SONU!",
+      "highlight": "SONU!",
+      "titleWord": 49,
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 52
+        }
+      ],
+      "hits": [
+        52
+      ],
+      "reuse": "sonu-sher-day1/whistle"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 53,
+      "motion": "pan-up",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu and the cub sitting happily on the elephant.",
+      "title": "Sir par KYA?",
+      "highlight": "KYA?",
+      "titleWord": 58,
+      "sticker": {
+        "text": "🥭 ya 🥥",
+        "word": 60,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 53,
+          "volume": 0.4
+        },
+        {
+          "name": "tick",
+          "word": 60
+        },
+        {
+          "name": "tick",
+          "word": 62
+        }
+      ],
+      "reuse": "sonu-sher-day4/end"
+    },
+    {
+      "name": "end",
+      "fromWord": 63,
+      "motion": "zoom-out",
+      "cast": [
+        "jaadugar-frog",
+        "sonu",
+        "cub"
+      ],
+      "image": "The purple frog with Sonu and the cub in the jungle.",
+      "end": {
+        "keyword": "AAM ya NARIYAL?",
+        "lead": "Sir par kya girega?",
+        "sub": "Gudgudi wale dost ko bhejo!"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 69,
+          "volume": 0.7
+        }
+      ],
+      "reuse": "sonu-sher-day12/kya-diya"
+    }
+  ]
+}
