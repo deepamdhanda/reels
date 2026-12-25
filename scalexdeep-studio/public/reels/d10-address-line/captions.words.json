@@ -1,0 +1,302 @@
+[
+  {
+    "word": "1,000",
+    "start": 0,
+    "end": 0.4
+  },
+  {
+    "word": "COD",
+    "start": 0.4,
+    "end": 0.84
+  },
+  {
+    "word": "order",
+    "start": 0.84,
+    "end": 1.08
+  },
+  {
+    "word": "wale",
+    "start": 1.08,
+    "end": 1.34
+  },
+  {
+    "word": "Shopify",
+    "start": 1.34,
+    "end": 1.58
+  },
+  {
+    "word": "brands,",
+    "start": 1.58,
+    "end": 2.08
+  },
+  {
+    "word": "adhoore",
+    "start": 2.24,
+    "end": 2.74
+  },
+  {
+    "word": "address",
+    "start": 2.74,
+    "end": 3.02
+  },
+  {
+    "word": "se",
+    "start": 3.02,
+    "end": 3.18
+  },
+  {
+    "word": "14,500",
+    "start": 3.18,
+    "end": 4.2
+  },
+  {
+    "word": "ka",
+    "start": 4.2,
+    "end": 4.48
+  },
+  {
+    "word": "loss?",
+    "start": 4.48,
+    "end": 4.7
+  },
+  {
+    "word": "Example:",
+    "start": 5.08,
+    "end": 5.64
+  },
+  {
+    "word": "100",
+    "start": 5.96,
+    "end": 6.16
+  },
+  {
+    "word": "orders",
+    "start": 6.16,
+    "end": 6.54
+  },
+  {
+    "word": "ka",
+    "start": 6.54,
+    "end": 6.68
+  },
+  {
+    "word": "address",
+    "start": 6.68,
+    "end": 6.9
+  },
+  {
+    "word": "adhoora,",
+    "start": 6.9,
+    "end": 7.38
+  },
+  {
+    "word": "50",
+    "start": 7.56,
+    "end": 7.92
+  },
+  {
+    "word": "RTO.",
+    "start": 7.92,
+    "end": 8.68
+  },
+  {
+    "word": "Har",
+    "start": 9,
+    "end": 9.12
+  },
+  {
+    "word": "RTO",
+    "start": 9.12,
+    "end": 9.56
+  },
+  {
+    "word": "par",
+    "start": 9.56,
+    "end": 9.72
+  },
+  {
+    "word": "shipping",
+    "start": 9.72,
+    "end": 9.98
+  },
+  {
+    "word": "140,",
+    "start": 9.98,
+    "end": 10.56
+  },
+  {
+    "word": "ads",
+    "start": 11.08,
+    "end": 11.4
+  },
+  {
+    "word": "150.",
+    "start": 11.4,
+    "end": 11.88
+  },
+  {
+    "word": "Loss",
+    "start": 12.54,
+    "end": 12.88
+  },
+  {
+    "word": "14,500",
+    "start": 12.88,
+    "end": 13.92
+  },
+  {
+    "word": "rupaye",
+    "start": 13.92,
+    "end": 14.26
+  },
+  {
+    "word": "mahina.",
+    "start": 14.26,
+    "end": 14.56
+  },
+  {
+    "word": "Fix:",
+    "start": 14.88,
+    "end": 15.1
+  },
+  {
+    "word": "Shopify",
+    "start": 15.56,
+    "end": 15.8
+  },
+  {
+    "word": "Settings,",
+    "start": 15.8,
+    "end": 16.26
+  },
+  {
+    "word": "Checkout",
+    "start": 16.68,
+    "end": 17.04
+  },
+  {
+    "word": "mein",
+    "start": 17.04,
+    "end": 17.22
+  },
+  {
+    "word": "Address",
+    "start": 17.22,
+    "end": 17.68
+  },
+  {
+    "word": "line",
+    "start": 17.68,
+    "end": 17.88
+  },
+  {
+    "word": "2",
+    "start": 17.88,
+    "end": 18.18
+  },
+  {
+    "word": "ko",
+    "start": 18.18,
+    "end": 18.34
+  },
+  {
+    "word": "Required",
+    "start": 18.34,
+    "end": 18.76
+  },
+  {
+    "word": "karo.",
+    "start": 18.76,
+    "end": 19.08
+  },
+  {
+    "word": "Label",
+    "start": 19.32,
+    "end": 19.68
+  },
+  {
+    "word": "likho,",
+    "start": 19.68,
+    "end": 19.98
+  },
+  {
+    "word": "flat",
+    "start": 20.2,
+    "end": 20.44
+  },
+  {
+    "word": "number",
+    "start": 20.44,
+    "end": 20.76
+  },
+  {
+    "word": "aur",
+    "start": 20.76,
+    "end": 21.12
+  },
+  {
+    "word": "landmark.",
+    "start": 21.12,
+    "end": 21.5
+  },
+  {
+    "word": "Tumhara",
+    "start": 22,
+    "end": 22.26
+  },
+  {
+    "word": "RTO",
+    "start": 22.26,
+    "end": 22.66
+  },
+  {
+    "word": "kitna",
+    "start": 22.66,
+    "end": 22.98
+  },
+  {
+    "word": "hai,",
+    "start": 22.98,
+    "end": 23.14
+  },
+  {
+    "word": "15,",
+    "start": 23.42,
+    "end": 23.66
+  },
+  {
+    "word": "25",
+    "start": 24.02,
+    "end": 24.46
+  },
+  {
+    "word": "ya",
+    "start": 24.46,
+    "end": 24.82
+  },
+  {
+    "word": "35",
+    "start": 24.82,
+    "end": 25.22
+  },
+  {
+    "word": "plus?",
+    "start": 25.22,
+    "end": 25.62
+  },
+  {
+    "word": "Day",
+    "start": 25.94,
+    "end": 26.08
+  },
+  {
+    "word": "11",
+    "start": 26.08,
+    "end": 26.28
+  },
+  {
+    "word": "kal.",
+    "start": 26.28,
+    "end": 26.8
+  }
+]

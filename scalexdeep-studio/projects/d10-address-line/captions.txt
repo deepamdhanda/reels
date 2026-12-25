@@ -1,0 +1,1 @@
+1,000 COD order wale Shopify brands, adhoore address se 14,500 ka loss? Example: 100 orders ka address adhoora, 50 RTO. Har RTO par shipping 140, ads 150. Loss 14,500 rupaye mahina. Fix: Shopify Settings, Checkout mein Address line 2 ko Required karo. Label likho, flat number aur landmark. Tumhara RTO kitna hai, 15, 25 ya 35 plus? Day 11 kal.
