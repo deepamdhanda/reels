@@ -24,6 +24,13 @@
       "makeEveryDay": true,
       "instagram": "antariksh3d",
       "secret": "ENV_GYAAN"
+    },
+    "pehle-kaun-jayega-studio": {
+      "name": "Pehle Kaun Jayega?",
+      "makeEveryDay": true,
+      "instagram": "pehlekaunjayega",
+      "secret": "ENV_GYAAN",
+      "createdAt": "2026-12-25T14:45:13.831Z"
     }
   },
   "timing": {
