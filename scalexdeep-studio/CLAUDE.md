@@ -10,7 +10,7 @@ Two kinds of reel come out of this folder:
 ## The page
 
 - **Handle:** @scalexdeep (set in `src/brand.ts`). Name field: "Deep | D2C RTO & Shopify".
-- **Promise:** "RTO Loss Diary": one real D2C money leak a day, with the calculation and 3 fixes.
+- **Promise:** "RTO Loss Diary": one real D2C money leak a day, with one fix.
 - **Audience:** Indian D2C and Shopify founders, 25–34, Hindi and English. Hinglish speech, English keywords on screen.
 - **Proof in the bio (real):** "47K RTO loss → Saving 1 Lakh+ monthly".
 

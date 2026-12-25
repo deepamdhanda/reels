@@ -12,7 +12,7 @@ Turn one line (`geeta reel banao: krodh par kaabu` or `reel on Gita 2.47`) into 
 - **Handle:** @VasudevKiGita (Instagram). It is set in `src/brand.ts`, and it goes on the opening title and the closing card. Say it in the CTA when it fits, and use it in every caption.
 - **Page promise:** one reel per day: "Roz ek shlok. Roz ek reel."
 - **Style:** punchy and high-energy, with real sound effects and hits on the key words. The shloka itself stays calm and clear.
-- **Series:** reels run as "Day 1 · Verse 1", shown with `<SeriesTag label="Day 1 · Verse 1" reference="Gita 2.47" />` from about 2 s, after the hook. Verses are chosen for a daily theme, so always show the real reference. The approved list is `projects/week-1-plan.md`, `src/reels/q1-pehla-sawaal/Reel.tsx` has the opening that works best (see STRATEGY.md section 0), and `src/reels/d1v1-karm-2-47/Reel.tsx` shows the verse scenes.
+- **Series:** reels run as "Day 1 · Verse 1", shown with `<SeriesTag label="Day 1 · Verse 1" reference="Gita 2.47" />` from about 2 s, after the hook. Verses are chosen for a daily theme, so always show the real reference. The approved list is `projects/week-1-plan.md`, `src/reels/q1-pehla-sawaal/Reel.tsx` has the opening that works best, and `src/reels/d1v1-karm-2-47/Reel.tsx` shows the verse scenes.
 - **Audience:** Gen Z. Use Hinglish that sounds like how people text, everyday situations (results, overthinking, comparison, burnout, relationships), and a send-to-a-friend CTA. Jokes are about us and our habits, never about Krishna or the Gita.
 - **Captions:** use `<Karaoke hideDevanagari ... />`, so captions clear while the shloka card shows the verse. Do not put a shake or flash on frame 0, so the first frame works as a cover. Heavy scenes such as grief or asking for help stay calm, with no hits.
 - **Motion graphics:** every reel uses `src/motion/`. `VerseReelShell`, `IntroScene`, `ShlokaScene`, `MeriSamajh` and `EndScene` give the moving backdrop, scene wipes and the paper plane on "bhejo". Add at least one graphic that fits the verse's topic, in `Topics.tsx` if none suits. Cues come from word indices. The recited shloka gets only a soft glow, and its range goes in `calm`. Grief, help and other gentle reels use `soft` changes in place of `cuts`, with no hits. Decoration has no `data-el`, so the probe cannot see it: look at the frames for overlaps.
@@ -32,15 +32,15 @@ Turn one line (`geeta reel banao: krodh par kaabu` or `reel on Gita 2.47`) into 
 
 ## The rules every reel follows
 
-- **Challenge hook (STRATEGY.md section 0):** frame 0 has a big character (`src/characters/`, human only) and a challenge to the viewer in 5 words or fewer ("Busy rehte ho?"). By second 3, promise an answer the viewer can guess: "Krishna ka jawab ek shabd ka hai. 5 second mein guess karo!" Never "Hi guys" or "In this video".
+- **Challenge hook:** frame 0 has a big character (`src/characters/`, human only) and a challenge to the viewer in 5 words or fewer ("Busy rehte ho?"). By second 3, promise an answer the viewer can guess: "Krishna ka jawab ek shabd ka hai. 5 second mein guess karo!" Never "Hi guys" or "In this video".
 - **Guess beat:** after the hook and the problem, a 3-5 s countdown (`Countdown`, `CountdownTicks`, `CommentBanner` from `src/puzzle/`) while the viewer guesses the verse's key word. Use `[[PAUSE 3]]` in `voice.txt`. Then the reveal leads into the shloka. The guess must come from the verse itself (from the library meaning), never a slogan the verse doesn't say.
 - **Series tag after the hook:** show `SeriesTag` from about 2 s, not in frame 0.
 - **One verse, one idea.** Two only when they run together, such as 2.62 with 2.63.
-- **Structure:** concrete question hook (a fact from the verse or the Mahabharata, not a life problem), guess countdown, reveal, the shloka in one line, meaning in one line, yesterday's answer (at most 2 s), closing question for tomorrow, CTA. (Analytics review 2026-12-15: quiz-style reels got 10-100x the views of life-problem shloka reels.)
+- **Structure:** concrete question hook (a fact from the verse or the Mahabharata, not a life problem), guess countdown, reveal, the shloka in one line, meaning in one line, debate question, spoken follow promise with tomorrow's topic.
 - **Pacing:** a new scene every 4-8 s, except the shloka scene, which may run up to 15 s so it can be recited with respect. Something moves about every 2 s, and the diya and mandala do not count alone.
 - **25-35 seconds, never over 40.** Spoken text runs about 2.5 words per second, and Sanskrit is slower, so quote one line of the shloka, not the whole verse.
-- **Question loop (every reel):** open with a question, answer yesterday's closing question in 2 s near the end, and end with a new question whose answer comes only in tomorrow's reel. **Load and follow `.claude/skills/question-loop/SKILL.md`** and its log `projects/QUESTIONS.md`. The closing question is about tomorrow's verse.
-- **Comment-keyword CTA** in the last 3-4 s, with or after the closing question.
+- **Opening and ending (every reel):** load and follow `.claude/skills/question-loop/SKILL.md`. The answer is given in this reel, never "jawab kal".
+- **No comment-keyword CTA.** The ending is the debate question plus the follow promise.
 - **Stay in the safe zone** (`src/layout.ts`). Captions sit at the bottom of the safe box, with the diya above them.
 
 ## Show time remaining while making every reel
@@ -59,12 +59,12 @@ The user wants to see how long is left at every stage, without having to ask. Th
 ## Step 1: Shloka + script  (projects/<id>/script.md)
 
 1. Find a verse in the library by its `themes`. If the right one is missing, follow "Adding a shloka".
-2. Run `npm run new -- <id>`, then fill in `script.md`: `## Shloka` (id and speaker), `## Hook`, `## Beats`, `## Reflection`, `## CTA`, `## Opening question`, `## Yesterday's answer`, `## Closing question` (read `projects/QUESTIONS.md` first), `## Sources`, `## Spoken script` (word count and estimated seconds).
+2. Run `npm run new -- <id>`, then fill in `script.md`: `## Shloka` (id and speaker), `## Hook`, `## Beats`, `## Reflection`, `## CTA`, `## Opening question`, `## Payoff`, `## Ending` (read `projects/QUESTIONS.md` first), `## Sources`, `## Spoken script` (word count and estimated seconds).
 3. Write `projects/<id>/voice.txt` and `projects/<id>/captions.txt`. Captions keep the same words in the same order. Sanskrit in both must match the library.
 
 ### GATE: show the script and STOP.
 
-Print the verse with its reference, the hook, beats, reflection, CTA, yesterday's answer, the closing question with its secret answer (and tomorrow's verse), sources, word count and estimated length. Ask: "Approve, or what should I change?" Do **not** go on until the user says yes.
+Print the verse with its reference, the hook, beats, reflection, CTA, the debate question and tomorrow's promised topic, sources, word count and estimated length. Ask: "Approve, or what should I change?" Do **not** go on until the user says yes.
 
 ## Adding a shloka
 
@@ -123,7 +123,7 @@ Every reel gets sound effects, placed on spoken words with `<Sfx name="boom" at=
 
 ## Step 7: Caption + hashtags
 
-After approval, update `projects/QUESTIONS.md`. Write `projects/<id>/post.md`: the closing question + "Jawab kal!" first (never its answer), the hook line, the verse reference, the meaning, the CTA, then 5-8 hashtags. Add sources for the user's reference. Finish with the path to `out/<id>.mp4`, the contact sheet, the caption, what you checked, and anything uncertain.
+After approval, update `projects/QUESTIONS.md`. Write `projects/<id>/post.md`: today's hook question first, the verse reference, the meaning, the follow promise, then 3-5 hashtags. Add sources for the user's reference. Finish with the path to `out/<id>.mp4`, the contact sheet, the caption, what you checked, and anything uncertain.
 
 ## Step 8: Queue for Instagram (only when the user asks)
 

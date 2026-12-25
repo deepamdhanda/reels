@@ -2,7 +2,7 @@
 
 This is the studio for **@toongappe** (Kids stories). **Read `BRIEF.md` and `STRATEGY.md` before writing any reel**, and follow them. If `.claude/skills/viral-playbook/SKILL.md` exists, every script, hook and caption follows it. **Every reel here is a photo-animation reel** (pictures + music + sound effects, see "Reel format" in `BRIEF.md`): it overrides the text-card scenes in the reels skill's Step 4.
 
-**Question loop (every reel):** every reel opens with a question and ends with a new question whose answer comes only in the next day's reel. Follow `.claude/skills/question-loop/SKILL.md` and keep `projects/QUESTIONS.md` up to date.
+**Opening and ending (every reel, 2026-12-25):** question at the start, answer in the SAME reel, then a debate question and a spoken follow promise with tomorrow's exact topic. Never "jawab kal". Follow `.claude/skills/question-loop/SKILL.md` and `STRATEGY.md`.
 
 This folder makes vertical (9:16) social reels end to end. The user types one line, for example:
 
@@ -56,7 +56,7 @@ One-time for caption sync: `npm run setup:captions` (Python 3.11+ and ffmpeg nee
 - Facts need sources. No number or claim goes into the script without a source you actually opened; otherwise cut it or say it is an opinion.
 - Never render the final video without running the self-check (`npm run check`) and LOOKING at the contact sheet.
 - Do not restyle the brand unless asked. Use `src/brand.ts` values, do not hard-code colours inside reels.
-- Keep reels 25-35 s, never over 40 s (STRATEGY.md, analytics review 2026-12-15). Never ask the user to install things you can check for first (`ffmpeg -version`, `node -v`).
+- Keep reels 30-35 s, never over 40 s (STRATEGY.md). Never ask the user to install things you can check for first (`ffmpeg -version`, `node -v`).
 - If Remotion's browser fails to start, set `BROWSER_EXECUTABLE` (macOS: `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`). The render and check scripts already retry with it.
 - Sprite sheets are 5 columns x 4 rows = 20 poses (names in `src/avatars/sheets.ts`, `POSE_NAMES`).
 - The sprite avatars are intentionally basic: you write the pose list by hand. Do not build an automatic pose engine unless asked.

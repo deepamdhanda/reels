@@ -647,6 +647,113 @@
    },
    "seconds": 214,
    "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51458281490"
+  },
+  {
+   "id": "my32fvgdjsdg",
+   "user": "Deep analysis done, Deepam. I checked all 8 @scalexdeep comeback reels with private insights, plus the latest 30 reels each on @vasudevkigita, @gyaankadhamaka and @toongappe.\n\n**The main problem is not reach or volume. It’s conversion.**\n\nIn 7 days you posted **51 reels** across four pages. Yet @vasudevkigita’s latest 13 Mahabharat reels made **13,821 Views** with followers flat at **18**; @gyaankadhamaka’s [“Sadak ka dhakkan gol…”](https://www.instagram.com/reel/DhSocu8PPaf/) made **12,985 Views** but followers only went **3 → 11**; @toongappe has **0 followers and 0 Comments across 30 reels**; @scalexdeep’s 8 comeback reels made **0 Comments, 0 Follows and 0 Profile activity**.\n\n**Why, page by page**\n\n- **@scalexdeep — hook collapse.** Day 1–2 averaged **154.5 Views, 48% Reels skip rate, 6s Average watch time**. Day 3–8 fell to **27.5 Views, 75.2% skip rate, 3s watch time**. The repeated hypothetical “Example: 1,000 COD orders…” animated-text format, shrinking stakes, no face/proof, and an end CTA nobody reaches are killing it. Posting time is not the main issue.\n- **@vasudevkigita — no follow reason.** Mahabharat hooks work: latest 13 median **1,315 Views**. But there’s no spoken follow CTA, the bio promises daily Gita shlokas, many reels carry two questions, and captions often lead with tomorrow’s teaser instead of today’s story.\n- **@gyaankadhamaka — breakout format found.** Old “jawab kal” / “sirf 2%” reels medianed about **134–135 Views**. Everyday-science explainers broke out: manhole **12,985**, train steering **1,838**, watermelon **1,565**. But the bio still promises a shloka/lesson and the breakout had no spoken follow reason.\n- **@toongappe — wrong format for Instagram.** Median **97.5 Views**, but serialized Sonu cliffhangers, “Jawab kal” in 26/30 and A/B/C asks in 21/30 produced zero comments. Parents hold the accounts, not kids, so the ask is too much friction.\n\n**Put this into upcoming videos**\n\n1. **Last 3 seconds, every reel:** spoken series promise + tomorrow’s exact topic. Example: “Roz ek Mahabharat rahasya. Kal: Karna ne kavach kyun diya? Follow karke kal ka jawab dekho.” Generic “follow karo” is dead.\n2. **One topic, payoff in the same reel,** then an opinion debate. No second puzzle, previous-answer recap, or “jawab kal” in the test batch.\n3. **@scalexdeep:** open on face or real proof, identity + loss + contradiction in 2 seconds, payoff number by second 3, 18–24s, one fix shown on screen, question by ~12s. Rotate proof teardown / mistake story / myth-vs-data; stop repeating example calculations.\n4. **@gyaankadhamaka:** run a 6-reel “Roz ka Kyun?” series — familiar object, wrong belief, visual proof by 8s, one mechanism, debate + follow promise.\n5. **@toongappe:** pause 2/day serialized Instagram reels. Test 6 standalone complete stories, Shorts-first; if still 0 followers/comments, keep it Shorts-only.\n6. **Judge conversion at 48 hours:** follower change, Comments and Likes per 1,000 Views, plus @scalexdeep skip rate/watch time — not Views alone.\n\nFull evidence, tables and per-page test rules are in the report.\n\n\n\ndeep analysis by muse, can you explore it, do whatever will make our reels viral",
+   "at": 1798207724327,
+   "text": "Muse ki report apply kar di hai, chaaron pages pe (Antariksh mein sirf naya ending).\n\n**Ek badi galti mili, jo meri thi.** Pehle maine sirf strategy files badli thi. Skills abhi bhi \"jawab kal\" maang rahi thi, aur 24 tareekh tak ki reels wahi bana rahi thi. Ab skills, briefs aur strategy teeno badal di hain.\n\n**Har nayi reel mein**\n- Jawab usi reel mein, \"jawab kal\" aur \"sirf 2%\" band.\n- Ant mein ek raay wala sawaal, phir bolkar: \"Roz ek ___. Kal: (exact topic). Follow karo.\"\n\n**Page ke hisaab se**\n- **Geeta:** Mahabharat rahasya, ek reel mein ek hi sawaal.\n- **Gyaan:** 6 reels ki \"Roz ka Kyun?\" series (roz ki cheezon ka science).\n- **Toon Gappe:** \"Day X\" series band, har reel poori kahani.\n- **ScalexDeep:** 18–24 s, ek fix screen pe, wahi \"1,000 orders\" calculation band.\n\n**Aapko kya karna hai**\n1. **⚙ Posting settings** mein har page ko **1 reel per day** karo. Abhi Geeta 3 aur Gyaan, Toon Gappe, ScalexDeep 2-2 post kar rahe hain. Pehle maine iski wajah Mac ya queue batayi thi; asal mein yeh setting hai.\n2. Bio badlo:\n   - Geeta: \"Roz ek Mahabharat rahasya | 30 second mein | Follow karo\"\n   - Gyaan: \"Roz ka Kyun? | Aas-paas ki cheezon ka science | Follow karo\"\n3. ScalexDeep ke liye apna **chehra wala reel** film karo. Report ke hisaab se chehra ya proof na hona badi wajah hai, aur automatic reel mein chehra nahi aa sakta.\n\n**Dhyan rahe**\n- Queue mein purane style ki reels padi hain (Gyaan 6, ScalexDeep 5, Geeta 4, Toon Gappe 2). Woh pehle post hongi, isliye naya style kuch din baad dikhega.\n- Report ke numbers Muse ke hain, maine khud verify nahi kiye.\n- Maine \"42 fold\" ko agla topic banaya tha, par woh reel pehle hi ban chuki thi. Hata diya.\n- Kuch render ya test nahi kiya. Aaj raat ki reels check kar lena. Viral ki guarantee nahi hai, 48 ghante baad follows aur comments se judge karenge.",
+   "steps": [
+    "Ran cd /home/runner/work/reels/reels; for f in geeta-reel-studio",
+    "Ran ls /home/runner/work/reels/reels/geeta-reel-studio /home/run",
+    "Read cloud/config.json",
+    "Read geeta-reel-studio/STRATEGY.md",
+    "Read gyaan-ka-dhamaka-studio/STRATEGY.md",
+    "Read toongappe/STRATEGY.md",
+    "Read cloud/make.mjs",
+    "Read scalexdeep-studio/STRATEGY.md",
+    "Read scalexdeep-studio/CLAUDE.md",
+    "Read antariksh3d-studio/STRATEGY.md",
+    "Read antariksh3d-studio/CLAUDE.md",
+    "Searched (?i)jawab kal|sirf 2%|follow kar|question.?loop|Day [0-9X]",
+    "Ran ls -a geeta-reel-studio/.claude/skills gyaan-ka-dhamaka-stud",
+    "Read gyaan-ka-dhamaka-studio/.claude/skills/question-loop/SKILL.md",
+    "Read geeta-reel-studio/.claude/skills/question-loop/SKILL.md",
+    "Read toongappe/.claude/skills/question-loop/SKILL.md",
+    "Read gyaan-ka-dhamaka-studio/.claude/skills/puzzle-reels/SKILL.md",
+    "Read geeta-reel-studio/.claude/skills/puzzle-reels/SKILL.md",
+    "Read geeta-reel-studio/.claude/skills/geeta-reels/SKILL.md",
+    "Read toongappe/.claude/skills/viral-playbook/SKILL.md",
+    "Read toongappe/BRIEF.md",
+    "Read scalexdeep-studio/.claude/skills/teardown-reels/SKILL.md",
+    "Searched (?i)jawab|kal |follow|comment|question.?loop|held|hold.*back|2%|Day [0-9NX]|cliffhanger",
+    "Ran tail -n 15 gyaan-ka-dhamaka-studio/projects/QUESTIONS.md gee",
+    "Ran ls cloud/state state .state 2>/dev/null; git ls-files | grep",
+    "Searched queueOf|perDay|slot|today|auto",
+    "Searched STRATEGY\\.md",
+    "Ran cat /home/runner/work/reels/reels/cloud/post.mjs; grep -rnE ",
+    "Ran ls db; for f in db/*.json db/*/posting.json db/*/db.json; do",
+    "Searched (?i)(delete|remove|discard)[^\\n]{0,60}(reel|queue)",
+    "Ran node -e 'const fs=require(\"fs\");const walk=d=>fs.readdirSync",
+    "Ran node -e 'const fs=require(\"fs\");for(const p of [\"geeta-reel-",
+    "Ran cat > /tmp/edit.py <<'PY'\nimport re, io\n\ndef rd(p): return o",
+    "Wrote geeta-reel-studio/STRATEGY.md",
+    "Wrote gyaan-ka-dhamaka-studio/STRATEGY.md",
+    "Wrote toongappe/STRATEGY.md",
+    "Wrote scalexdeep-studio/STRATEGY.md",
+    "Wrote ../../../../../tmp/reel-edit/edit.py",
+    "Ran python3 -I /tmp/reel-edit/edit.py && git diff --stat",
+    "Searched (?i)jawab kal|HeldBack|sirf 2%|Sirf do percent|STRATEGY\\.md (section|sections)|closing question|yesterday's answer",
+    "Wrote ../../../../../tmp/reel-edit/fix.py",
+    "Ran python3 -I /tmp/reel-edit/fix.py && git status --short"
+   ],
+   "changed": [
+    "antariksh3d-studio/CLAUDE.md",
+    "geeta-reel-studio/.claude/skills/geeta-reels/SKILL.md",
+    "geeta-reel-studio/.claude/skills/puzzle-reels/SKILL.md",
+    "geeta-reel-studio/.claude/skills/question-loop/SKILL.md",
+    "geeta-reel-studio/CLAUDE.md",
+    "geeta-reel-studio/STRATEGY.md",
+    "gyaan-ka-dhamaka-studio/.claude/skills/puzzle-reels/SKILL.md",
+    "gyaan-ka-dhamaka-studio/.claude/skills/question-loop/SKILL.md",
+    "gyaan-ka-dhamaka-studio/.claude/skills/world3d-reels/SKILL.md",
+    "gyaan-ka-dhamaka-studio/CLAUDE.md",
+    "gyaan-ka-dhamaka-studio/STRATEGY.md",
+    "scalexdeep-studio/.claude/skills/teardown-reels/SKILL.md",
+    "scalexdeep-studio/CLAUDE.md",
+    "scalexdeep-studio/STRATEGY.md",
+    "toongappe/.claude/skills/question-loop/SKILL.md",
+    "toongappe/.claude/skills/reels/SKILL.md",
+    "toongappe/.claude/skills/viral-playbook/SKILL.md",
+    "toongappe/BRIEF.md",
+    "toongappe/CLAUDE.md",
+    "toongappe/STRATEGY.md"
+   ],
+   "done": true,
+   "error": null,
+   "claude": {
+    "rateLimit": {
+     "status": "allowed",
+     "resetsAt": 1798223400,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.19,
+       "resetsAt": 1798223400,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.08,
+       "resetsAt": 1798722000,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    },
+    "at": "2026-12-25T14:11:22.072Z",
+    "minutes": 2.6,
+    "turns": 43,
+    "tokens": 1640015,
+    "outputTokens": 26813,
+    "costUsd": 1.0110111
+   },
+   "seconds": 158,
+   "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51797269893"
   }
  ]
 }

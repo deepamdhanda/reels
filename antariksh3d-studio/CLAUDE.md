@@ -8,6 +8,9 @@ For every reel's scenes, follow `3D-STYLE.md`. The parts of the 3D kit are expla
 
 Add a line to `projects/TOPICS.md` for every reel.
 
+## Ending (2026-12-25, also applies to SCRIPTS.md)
+The answer is in the same reel. The last 3 s are spoken and on screen: "Roz ek antariksh sawaal. Kal: <topic>. Follow karo." Name the topic of the next unused script, and make that one next. A ready script's own question stays just before it.
+
 ## Commands (all from this folder)
 
 | What | Command |

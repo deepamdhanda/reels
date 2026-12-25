@@ -5,7 +5,7 @@ description: Make a fully automatic @scalexdeep "RTO Loss Diary" money-leak tear
 
 # Teardown reels (@scalexdeep)
 
-One reel = **one money leak, the calculation, ONE fix explained properly**, **22–28 seconds** (Day 1–2 ran 38 s and viewers left at 5–7 s; keep it short). Read `STRATEGY.md` and `CLAUDE.md` (ground rules) first, and `projects/DIARY.md` (create it if missing) for the next Day number and recent topics.
+One reel = **one money leak, the calculation, ONE fix explained properly**, **18–24 seconds**. Read `STRATEGY.md` and `CLAUDE.md` (ground rules) first, and `projects/DIARY.md` (create it if missing) for the next Day number and recent topics.
 
 ## 1. Pick the leak
 
@@ -20,12 +20,16 @@ From the pillars in `STRATEGY.md`: RTO, fake COD, COD remittance delay, courier 
 
 ## 3. Script (projects/<id>/script.md, voice.txt, captions.txt, post.md)
 
-`npm run new -- <id>` (id like `d3-cod-late`). Spoken Hinglish, short lines, **55–70 words total**:
-- 0–3 s hook: the loss or the number, **qualified for the target** (e.g. "Shopify brand, 25+ COD orders/day?" / "1,000 COD orders/month wale brands…"), so 18–24 dropshipping aspirants don't dilute the audience
-- 3–10 s the calculation, one line per ledger row; **the result (total loss/saving) must be on screen by second 8–10**
-- 10–22 s **one fix**, explained properly with a concrete before/after (a message template, a setting, a number), doable this week. Not a rushed list of three.
-- last 4 s: the debate question "Tumhara RTO kitna hai: 15%, 25% ya 35%+?" (people answer numbers about themselves). No "Comment RTO" ask (0 comments on Day 1–2). Then "Day N+1 kal." Pin the same question as the first comment (put it in `post.md` under `## Caption` last line before the follow line).
-`captions.txt` = exactly the spoken words. `post.md` has exactly two sections, `## Caption` and `## Hashtags` (the queue reads only these). Caption: first line = the hook in English keywords + Hinglish; 2–4 short lines of value; "Tumhara RTO kitna hai: 15%, 25% ya 35%+? Neeche likho 👇"; "Follow @scalexdeep for Day N+1"; then under `## Hashtags` 3–5 specific hashtags (#d2cindia #rto #shopifyindia #codorders #ecommerceindia). No other accounts, no OrderZup pitch.
+`npm run new -- <id>` (id like `d3-cod-late`). Spoken Hinglish, short lines, **45–60 words total**:
+- 0–2 s hook: who it is for + the loss + a contradiction ("COD brand? Sale dikh rahi hai, paisa gayab."), with the object on screen (order screen, message, label, marked "Example")
+- by second 3: the loss number on screen
+- 3–16 s: **one fix shown on screen** as a concrete before/after
+- by about second 12: the question "Tumhara RTO kitna hai: 15%, 25% ya 35%+?" appears and stays while the fix finishes
+- last 3 s, spoken: the follow promise with tomorrow's exact topic ("Roz ek D2C leak. Kal: COD paisa late kyun aata hai? Follow karo."). Write it in DIARY.md and make that topic next.
+
+**Rotate the format**, never the same one two days running: (1) proof teardown (a realistic screen or message marked "Example", taken apart), (2) mistake story (only STRATEGY.md "Real numbers"), (3) myth vs data (public source named). Never open with an "Example: 1,000 orders" calculation.
+
+`captions.txt` = exactly the spoken words. `post.md` has exactly two sections, `## Caption` and `## Hashtags` (the queue reads only these). Caption: first line = the hook in English keywords + Hinglish; 2–4 short lines of value; "Tumhara RTO kitna hai: 15%, 25% ya 35%+? Neeche likho 👇"; the follow promise with tomorrow's topic; then under `## Hashtags` 3–5 specific hashtags (#d2cindia #rto #shopifyindia #codorders #ecommerceindia). No other accounts, no OrderZup pitch.
 
 ## 4. Voice and timings
 
@@ -36,7 +40,7 @@ From the pillars in `STRATEGY.md`: RTO, fake COD, COD remittance delay, courier 
 ## 5. Scenes (src/reels/<id>/Reel.tsx)
 
 Copy the structure of `src/reels/preview/Reel.tsx` (the house example) and use the kit in `src/teardown/`:
-`DiaryTag day={N}` + `HookLine` (frame 0, red highlight on the scary number) → `Ledger` rows timed to the spoken words (`t.at(i)` from the timings, like other reels) with the last row `total: "loss"` (or `"saving"`) → `FixList` → `HookLine` question + `AskBanner next="Day N+1 kal · Follow @scalexdeep"`.
+`DiaryTag day={N}` + `HookLine` (frame 0, red highlight on the scary number) → the fix, using `Ledger` rows only if the format needs a calculation, timed to the spoken words (`t.at(i)` from the timings, like other reels) with the last row `total: "loss"` (or `"saving"`) → `FixList` → `HookLine` question + `AskBanner next="Kal: <topic> · Follow @scalexdeep"`.
 Pass the real `words`, `audio`, `keywords` (the numbers and "RTO"/"COD") to `PuzzleReelShell` so captions show. `boom` on the hook and on the total; `whoosh` on cuts. Register the reel (`npm run new` does it).
 
 ## 6. Self-check (never skip)

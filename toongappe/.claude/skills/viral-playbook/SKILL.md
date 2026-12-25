@@ -72,26 +72,9 @@ Total target duration: **22 to 30 seconds** (optimal completion rate for Remotio
   - *Layer 3 (BGM):* Cinematic Indian cinematic suspense percussion transitioning into emotional shehnai/violin at the final 5 seconds (-18 dB under dialogue).
 - **Target Runtime:** 23–28 seconds. Never exceed 32 seconds for animated kids' shorts.
 
-## Endings and CTAs that worked
+## Ending and captions (changed 2026-12-25; overrides the rest of this file)
 
-Standard "Subscribe for more videos" fails. The two patterns generating 1M+ views are:
-
-1. **The Sympathy Character Guilt-Trip (Direct 4th Wall):**
-   - *Visual:* Tearful close-up of the victim or elderly character looking straight into the lens.
-   - *Line:* "Itna sab kuch ho gaya, par aapne abhi tak Toongappe ko subscribe nahi kiya? Ek like toh banta hai na? 🥺"
-2. **The Hero Trophy Reward:**
-   - *Visual:* The savior (lion, superhero child, warrior) carries an oversized, gleaming 3D Golden YouTube Subscribe button while walking down the road.
-   - *Line:* "Itne bahadur sher ne sabki jaan bachai, par kya aapne channel ko subscribe kiya?"
-
-## Caption and hashtag pattern
-
-- **Line 1 (Hook Title + Shock Emoji):** One short dramatic question or click-worthy statement in Hindi/Hinglish (e.g., `जंगल में शेर ने बचाई मासूमों की जान! 😱` or `लालच का ऐसा अंजाम कभी नहीं देखा होगा! 🐍`).
-- **Line 2 (Call to Action / Link to Full Story):** `Subscribe to @toongappe for daily magical stories! ❤️`
-- **Line 3 (Category Tags):** 5 to 7 high-traffic short tags combining moral niche and broad kids reach.
-- **Standard Tag Block:**
-  ```text
-  #toongappe #hindikahaniya #moralstories #shorts #junglestory #animatedstories #chudailepisode #kahani
-  ```
+STRATEGY.md and the question-loop skill decide the ending: story finished, one easy question, spoken promise of tomorrow's NEW story. No guilt-trip "you didn't subscribe" plea, no subscribe plate, no crying ask. No gore, no slicing or "ripping apart": this is a kids' page. Where the beat table above differs (length, CTA scene), STRATEGY.md wins.
 
 ## 10 reel ideas in this style (each: title + its hook line)
 

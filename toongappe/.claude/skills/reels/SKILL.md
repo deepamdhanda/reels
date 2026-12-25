@@ -16,8 +16,8 @@ Pick a short kebab-case `<id>` from the topic (`sleep-mistakes`). Check the basi
 - **Something moves every ~2 seconds.** A word-pop, a count-up, a sticker, a swap. Captions and the avatar moving do not count alone.
 - **30-40 seconds, never over 40.** About 2.5 words per second, so 70-95 words. Each episode is a complete mini-story that works without the others.
 - **One idea.** Beats, a twist (the part that changes what they thought), then the CTA.
-- **Question loop (every reel):** open with a question, answer yesterday's closing question in 2 s near the end, and end with a new question whose answer comes only in tomorrow's reel. **Load and follow `.claude/skills/question-loop/SKILL.md`** and its log `projects/QUESTIONS.md`.
-- **Comment-keyword CTA.** Last 3-4 s (with or after the closing question): "Comment KIT and I will send it". One short uppercase keyword. Only promise something the user can actually send.
+- **Opening and ending (every reel):** load and follow `.claude/skills/question-loop/SKILL.md`. The story is finished in this reel, never "kal".
+- **No comment-keyword CTA** ("Comment KIT"). End with one easy question and the spoken follow promise.
 - **Stay in the safe zone** (`src/layout.ts`). Captions at the bottom of the safe box, avatar above them.
 
 ## Show time remaining while making every reel
@@ -36,8 +36,8 @@ The user wants to see how long is left at every stage, without having to ask. Th
    - `## Hook` (max 3 s)
    - `## Beats` (numbered, one line each: what is said, what is shown)
    - `## Twist`
-   - `## CTA` (comment keyword + what the user sends)
-   - `## Opening question`, `## Yesterday's answer`, `## Closing question` (question-loop skill; read `projects/QUESTIONS.md` first)
+   - `## CTA` (the follow promise)
+   - `## Opening question`, `## Payoff`, `## Ending` (question-loop skill; read `projects/QUESTIONS.md` first)
    - `## Facts and sources` (every number/claim -> URL). Drop anything you cannot source.
    - `## Spoken script` (the exact words, count them, estimate seconds at 2.5 words/s)
 3. Write the spoken script to `projects/<id>/voice.txt` and the on-screen words to `projects/<id>/captions.txt`. Normally identical. Differ only when TTS needs a respelling (e.g. "KIT" -> "kit"): captions keep the spelling the viewer should read, same words in the same order.
@@ -45,7 +45,7 @@ The user wants to see how long is left at every stage, without having to ask. Th
 
 ### GATE: show the script and STOP.
 
-Print the hook, the beats, the twist, the CTA, the opening question, yesterday's answer, the closing question with its secret answer, the sources, the word count and estimated length. Ask: "Approve, or what should I change?" Do **not** go on until the user says yes. Apply their edits and show it again if they ask.
+Print the hook, the beats, the twist, the CTA, the opening question, the payoff, the debate question, tomorrow's promised topic, the sources, the word count and estimated length. Ask: "Approve, or what should I change?" Do **not** go on until the user says yes. Apply their edits and show it again if they ask.
 
 ## Step 2: Voice  (public/reels/<id>/vo.wav)
 
@@ -77,7 +77,7 @@ First time only: `npm run setup:captions`.
 2. Edit `src/reels/<id>/Reel.tsx` (the scaffold shows the pattern; `src/reels/demo/Reel.tsx` is a full example):
    - Scene cut frames from words: `t.at(index)` or `t.atText("word", fallbackSec, occurrence)`.
    - Elements pop on the word they illustrate: `<Title at={t.atText(...)}>`, `<Card>` with `<Line>`, `<BigNumber>`, `<Sticker>`, and `<EndCard keyword="...">` for the CTA.
-   - Hook scene starts at frame 0 with a Title. Last scene is the EndCard with the comment keyword, starting when the CTA is spoken.
+   - Hook scene starts at frame 0 with a Title. Last scene is the end card with the follow promise, starting when it is spoken.
    - Colours and fonts come from the brand (`src/brand.ts`). If the user named a style or colours, change `brand.ts` or pick a preset from `src/presets.ts`, not the reel.
    - Captions: keep `<Karaoke>`; highlight 2-4 keywords with `keywords={[...]}`.
 3. Avatar. Ask once which style they want if they have not said (default `flat`):
@@ -101,7 +101,7 @@ First time only: `npm run setup:captions`.
 
 ## Step 7: Caption + hashtags
 
-After approval, update `projects/QUESTIONS.md` (question-loop skill). Write `projects/<id>/post.md`: an Instagram caption (the closing question + "Jawab kal!" first, never its answer, 2-4 short lines, the comment-keyword CTA repeated, no fake claims), then 5-8 hashtags (mix of 2 broad, 3-4 niche). Add the source links under it for the user's reference (not for posting unless they want).
+After approval, update `projects/QUESTIONS.md` (question-loop skill). Write `projects/<id>/post.md`: an Instagram caption (today's question first, 2-4 short lines, the follow promise last, no fake claims), then 5-8 hashtags (mix of 2 broad, 3-4 niche). Add the source links under it for the user's reference (not for posting unless they want).
 
 Finish with: the path to `out/<id>.mp4`, the contact sheet path, the caption + hashtags, what you checked, and anything uncertain (unverified facts, filled caption stretches, warnings left).
 

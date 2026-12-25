@@ -11,7 +11,7 @@ For a quiz, riddle or "comment your answer" reel (`puzzle reel banao: ...`, `Git
 
 The page is **@VasudevKiGita** on Instagram. Its promise is one reel per day.
 
-**Question loop (every reel):** every reel opens with a question and ends with a new question whose answer comes only in the next day's reel. Follow `.claude/skills/question-loop/SKILL.md` and keep `projects/QUESTIONS.md` up to date.
+**Opening and ending (every reel, 2026-12-25):** question at the start, answer in the SAME reel, then a debate question and a spoken follow promise with tomorrow's exact topic. Never "jawab kal". Follow `.claude/skills/question-loop/SKILL.md` and `STRATEGY.md`.
 
 **3D is the daily style (from 2026-12-22, at the user's request):** every new reel's scenes are a low-poly 3D world with a moving camera, like `3d1`, `3d2` and `3d3`. Follow `.claude/skills/world3d-reels/SKILL.md` for the scenes, captions and look check. The flat style is only the fallback. Script, facts, question loop and all rules below are unchanged.
 
@@ -67,4 +67,4 @@ One-time for caption sync: `npm run setup:captions` (Python 3.11+ and ffmpeg nee
 - Never approve a reel for the Instagram queue, or post one, without a clear yes in chat for that specific reel.
 - Never use ripped or unverified audio. A "CC0" label alone is not proof.
 - Use `src/brand.ts` values, and do not hard-code colours inside reels.
-- Keep reels 25-35 s, never over 40 s (STRATEGY.md, analytics review 2026-12-15). Keep text inside `SAFE_BOX`.
+- Keep reels 20-35 s, never over 40 s (STRATEGY.md). Keep text inside `SAFE_BOX`.

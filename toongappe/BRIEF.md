@@ -11,8 +11,8 @@ Kids like illustrated pictures that move far more than text cards, so **every To
   - `name`, `fromWord` (the spoken word it starts on), `image` (what to draw, one clear moment), `cast` (character keys from `brand/art.json`) and `motion` (zoom-in, zoom-out, pan-left, pan-right, pan-up or pan-down);
   - a short `title` (2–4 words) with `highlight`, and an optional `sticker`;
   - `sfx` on words, and `hits` (words that shake the frame).
-  - The last scene has `end` (the CTA keyword).
-- **A new picture every 3–6 s**, about 9–13 scenes for a 40–55 s reel. Every picture shows the moment the voice is describing.
+  - The last scene has `end` (a short word such as FOLLOW).
+- **A new picture every 3-5 s**, about 7-9 scenes for a 30-35 s reel. Every picture shows the moment the voice is describing.
 - **Characters stay the same across episodes.** Reuse keys from `brand/art.json`, and add new ones there (one-line look). Their reference sheets are in `brand/characters/`.
 - **Music:** `"music": "adventure"` for danger and chase stories, `"playful"` for funny ones. It's ducked under the voice automatically.
 - **Sound effects** (original, `public/audio/sfx/`): roar, trumpet, steps, boom, whoosh, riser, clang, pop, boing, sparkle, ding, tick, dhol. Put one on most scene changes and on every action word, but don't stack many at once.
