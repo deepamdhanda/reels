@@ -27,7 +27,7 @@
         "instagram:scalexdeep": {
           "latest": 134,
           "reach": 112,
-          "at": "2026-12-25T12:45:39.061Z",
+          "at": "2026-12-25T15:45:51.911Z",
           "h24": 131,
           "h24At": 22.4
         }
@@ -60,7 +60,7 @@
         "instagram:scalexdeep": {
           "latest": 175,
           "reach": 165,
-          "at": "2026-12-25T12:45:39.387Z",
+          "at": "2026-12-25T15:45:52.572Z",
           "h24": 174,
           "h24At": 20.8
         }
@@ -93,7 +93,7 @@
         "instagram:scalexdeep": {
           "latest": 24,
           "reach": 13,
-          "at": "2026-12-25T12:45:39.739Z",
+          "at": "2026-12-25T15:45:52.948Z",
           "h24": 24,
           "h24At": 20.3
         }
@@ -126,7 +126,7 @@
         "instagram:scalexdeep": {
           "latest": 59,
           "reach": 51,
-          "at": "2026-12-25T12:45:40.072Z",
+          "at": "2026-12-25T15:45:53.373Z",
           "h24": 56,
           "h24At": 21.3
         }
@@ -159,7 +159,7 @@
         "instagram:scalexdeep": {
           "latest": 13,
           "reach": 11,
-          "at": "2026-12-25T12:45:40.417Z",
+          "at": "2026-12-25T15:45:53.963Z",
           "h24": 13,
           "h24At": 20.8
         }
@@ -212,14 +212,14 @@
       "views": {
         "instagram:scalexdeep": {
           "latest": 25,
-          "reach": 12,
-          "at": "2026-12-25T12:45:40.744Z",
+          "reach": 13,
+          "at": "2026-12-25T15:45:54.388Z",
           "h24": 24,
           "h24At": 20.7
         },
         "facebook:101579575385620": {
           "latest": 0,
-          "at": "2026-12-25T12:45:41.118Z",
+          "at": "2026-12-25T15:45:54.784Z",
           "h24": 0,
           "h24At": 20.7
         }
@@ -276,13 +276,13 @@
       ],
       "views": {
         "instagram:scalexdeep": {
-          "latest": 32,
-          "reach": 21,
-          "at": "2026-12-25T12:45:41.422Z"
+          "latest": 35,
+          "reach": 23,
+          "at": "2026-12-25T15:45:55.104Z"
         },
         "facebook:101579575385620": {
           "latest": 1,
-          "at": "2026-12-25T12:45:41.656Z"
+          "at": "2026-12-25T15:45:55.332Z"
         }
       },
       "stories": true,
@@ -316,7 +316,8 @@
             "at": "2026-12-25T13:31:55.869Z",
             "permalink": "https://www.instagram.com/stories/scalexdeep/4059964615065655486",
             "error": null
-          }
+          },
+          "mediaId": "18135608500830489"
         },
         {
           "account": "facebook:101579575385620",
@@ -334,7 +335,17 @@
           }
         }
       ],
-      "views": {},
+      "views": {
+        "instagram:scalexdeep": {
+          "latest": 9,
+          "reach": 6,
+          "at": "2026-12-25T15:45:56.661Z"
+        },
+        "facebook:101579575385620": {
+          "latest": 0,
+          "at": "2026-12-25T15:45:56.948Z"
+        }
+      },
       "stories": true,
       "accounts": [
         "instagram:scalexdeep",
@@ -476,5 +487,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-25T15:34:03.715Z"
+  "updatedAt": "2026-12-25T15:45:56.949Z"
 }
