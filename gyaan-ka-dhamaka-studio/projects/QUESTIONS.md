@@ -37,4 +37,10 @@ One row per reel. The newest row with an empty "Answered in" is the open questio
 | 2026-12-23 | c38-shatranj-square | 4 by 4 board mein kitne square? | 30. 16 + 9 + 4 + 1 (16 is the trap) | Wikipedia "Square pyramidal number"; worked two ways in c38 script.md | c39-domino |
 | 2026-12-23 | c39-domino | 100 rupaye 50% badhe, phir 50% ghate: ab kitne? | 75 rupaye. 100 x 1.5 x 0.5 (100 is the trap) | Arithmetic, worked two ways in c39 script.md | c40-everest-se-ooncha |
 | 2026-12-23 | c40-everest-se-ooncha | Dharti ke center se sabse door choti: A) Everest B) Chimborazo? | B) Chimborazo. The Earth bulges at the equator, so its summit is over 2,000 m farther from the centre than Everest's | NOAA Ocean Service "highest point on Earth"; c40 script.md | c41-barf-glass |
-| 2026-12-24 | c41-barf-glass | Naav se bhaari patthar talab mein phenka: paani ka level A) upar B) neeche? | B) Neeche. In the boat the stone displaces its weight of water; sunk, only its own smaller volume | Plus Maths puzzle page 32; Stony Brook "boat and rock" demo; c41 script.md | |
+| 2026-12-24 | c41-barf-glass | Naav se bhaari patthar talab mein phenka: paani ka level A) upar B) neeche? | B) Neeche. In the boat the stone displaces its weight of water; sunk, only its own smaller volume | Plus Maths puzzle page 32; Stony Brook "boat and rock" demo; c41 script.md | c42-patri-patthar (caption) |
+
+## Promised topics
+
+| Made | Reel | Topic promised for the next reel |
+|---|---|---|
+| 2026-12-25 | c42-patri-patthar | Hawaijahaz ki khidki gol kyun? |
