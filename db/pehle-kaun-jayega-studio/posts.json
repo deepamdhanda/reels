@@ -1,5 +1,22 @@
 {
-  "posts": [],
+  "posts": [
+    {
+      "id": "r1-teen-gaadi",
+      "title": "char raaste, teen gaadi (pillar: Pehle kaun)",
+      "caption": "Char raaste, teen gaadi: pehle kaun niklega? 🚦 A: Laal, B: Neeli, C: Peeli\nBarabar sadkon ke chauraahe par signal, sign ya police na ho, toh daayin taraf se aane wali gaadi ka haq pehle hai (Motor Vehicles (Driving) Regulations 2017, niyam 9(2) aur 15(2)).\nHaq aapka ho tab bhi chauraahe par dheere chalein aur dekh kar niklein. Aap laal gaadi mein hote, toh rukte? Agla chauraha miss mat karna, follow karo.\n\n#trafficrules #roadsafety #drivingtest #learnerslicence #pehlekaunjayega",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/pehle-kaun-jayega-studio--r1-teen-gaadi.mp4",
+      "asset": "pehle-kaun-jayega-studio--r1-teen-gaadi.mp4",
+      "madeAt": "2026-12-25T15:04:56.352Z",
+      "date": "2026-12-25",
+      "slot": "08:00",
+      "onTime": false,
+      "postedAt": "2026-12-25T15:34:03.718Z",
+      "results": [],
+      "views": {},
+      "stories": true,
+      "accounts": []
+    }
+  ],
   "runs": [
     {
       "at": "2026-12-25T15:00:33.126Z",
@@ -10,6 +27,16 @@
       "ok": false,
       "empty": true,
       "error": "No reel was ready to post at 08:00."
+    },
+    {
+      "at": "2026-12-25T15:34:04.028Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51807391618",
+      "kind": "post",
+      "date": "2026-12-25",
+      "slot": "08:00",
+      "reelId": "r1-teen-gaadi",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -39,5 +66,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-25T15:00:33.126Z"
+  "updatedAt": "2026-12-25T15:34:04.028Z"
 }
