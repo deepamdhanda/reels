@@ -68,6 +68,66 @@
         "facebook:419893637877852",
         "youtube:UC9Gs48WJdtLgjPiBANXwpuA"
       ]
+    },
+    {
+      "id": "a2-sooraj-football",
+      "title": "Sooraj football jitna ho to?",
+      "caption": "Sooraj football jitna ho, to Prithvi kahan hogi? ⚽\nSirf 2 mm ka daana, lagbhag 24 metre door! Jupiter kancha jitna, lagbhag 123 metre door. Size aur doori ek hi scale par hain; chamakte pin aur line sirf nishaan hain. Sirf kalpana.\nAapke ghar se 24 metre door kya hai?\n\n#space #solarsystem #scale #hindifacts #antariksh3d",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/antariksh3d-studio--a2-sooraj-football.mp4",
+      "asset": "antariksh3d-studio--a2-sooraj-football.mp4",
+      "madeAt": "2026-12-24T00:01:57.229Z",
+      "date": "2026-12-25",
+      "slot": "12:30",
+      "onTime": true,
+      "postedAt": "2026-12-25T07:11:08.731Z",
+      "results": [
+        {
+          "account": "instagram:antariksh3d",
+          "platform": "instagram",
+          "handle": "antariksh3d",
+          "tries": 1,
+          "at": "2026-12-25T07:11:09.149Z",
+          "permalink": "https://www.instagram.com/reel/DhXNf8Rhdl6/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-25T07:12:53.143Z",
+            "permalink": "https://www.instagram.com/stories/antariksh3d/4059773826341768797",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:419893637877852",
+          "platform": "facebook",
+          "handle": "Fusion finds",
+          "tries": 1,
+          "at": "2026-12-25T07:12:12.138Z",
+          "permalink": "https://www.facebook.com/reel/1479566174383729/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-25T07:13:53.960Z",
+            "permalink": "https://facebook.com/stories/122236252262543919/UzpfSVNDOjEyMTc3NDM4MzA5NTAzNzE=/?view_single=1",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UC9Gs48WJdtLgjPiBANXwpuA",
+          "platform": "youtube",
+          "handle": "antariksh3d",
+          "tries": 1,
+          "at": "2026-12-25T07:12:51.131Z",
+          "permalink": "https://www.youtube.com/shorts/-Oy17jk7Vmc",
+          "error": null
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:antariksh3d",
+        "facebook:419893637877852",
+        "youtube:UC9Gs48WJdtLgjPiBANXwpuA"
+      ]
     }
   ],
   "runs": [
@@ -78,6 +138,16 @@
       "date": "2026-12-24",
       "slot": "08:00",
       "reelId": "a1-chaand-gap",
+      "ok": true,
+      "error": null
+    },
+    {
+      "at": "2026-12-25T07:14:19.624Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51743768290",
+      "kind": "post",
+      "date": "2026-12-25",
+      "slot": "12:30",
+      "reelId": "a2-sooraj-football",
       "ok": true,
       "error": null
     }
@@ -112,5 +182,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-25T06:45:45.308Z"
+  "updatedAt": "2026-12-25T07:14:19.625Z"
 }

@@ -715,6 +715,66 @@
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
         "facebook:111970723791879"
       ]
+    },
+    {
+      "id": "c34-badi-pizza",
+      "title": "5-Second Challenge #34",
+      "caption": "100 kilo tarbooz, 99% paani (maan lo). Dhoop mein 98% paani reh gaya. Ab kitne kilo? Apna number comment mein likho 👇 Kal milte hain!\n\nAaj ka sawaal: 18 inch ki ek pizza, ya 12 inch ki do? Jawab: EK BADI 🍕 Radius 9 aur 6: 9×9 = 81, aur 6×6 + 6×6 = 72. (Gol pizza, barabar motai.)\n\nPichhla jawab: C, utna hi! ⚽ Football ho ya Dharti, gap lagbhag 16 cm.\n\nUs dost ko bhejo jo hamesha \"do chhoti mangwao\" bolta hai 😄\nFollow @gyaankadhamaka\n\n#gyaankadhamaka #5secondchallenge #pizza #mathstrick #brainteaser #paheli",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--c34-badi-pizza.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--c34-badi-pizza.mp4",
+      "madeAt": "2026-12-22T20:06:11.606Z",
+      "date": "2026-12-25",
+      "slot": "12:30",
+      "onTime": true,
+      "postedAt": "2026-12-25T07:04:15.405Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-25T07:04:15.943Z",
+          "permalink": "https://www.instagram.com/reel/DhXMtlKvBXp/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-25T07:05:59.636Z",
+            "permalink": "https://www.instagram.com/stories/gyaankadhamaka/4059770368846232610",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-25T07:05:16.810Z",
+          "permalink": "https://www.youtube.com/shorts/QPfWHfLKUhk",
+          "error": null
+        },
+        {
+          "account": "facebook:111970723791879",
+          "platform": "facebook",
+          "handle": "MercedoMart",
+          "tries": 1,
+          "at": "2026-12-25T07:05:19.963Z",
+          "permalink": "https://www.facebook.com/reel/1937783747579686/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-25T07:07:02.053Z",
+            "permalink": "https://facebook.com/stories/110626741075175/UzpfSVNDOjE4OTY4MTE0NDgxNjM3MTE=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:gyaankadhamaka",
+        "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+        "facebook:111970723791879"
+      ]
     }
   ],
   "runs": [
@@ -847,6 +907,16 @@
       "reelId": "c33-dharti-rassi",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-25T07:07:41.758Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51743768290",
+      "kind": "post",
+      "date": "2026-12-25",
+      "slot": "12:30",
+      "reelId": "c34-badi-pizza",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -906,5 +976,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-25T06:45:33.402Z"
+  "updatedAt": "2026-12-25T07:07:41.758Z"
 }
