@@ -751,8 +751,47 @@
         "costUsd": 1.1258686000000002
       },
       "error": null
+    },
+    {
+      "at": "2026-12-25T19:53:58.499Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51836712079",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q25-pehla-mauka",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798245000,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.17,
+              "resetsAt": 1798245000,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.12,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-25T19:43:26.102Z",
+        "minutes": 12.4,
+        "turns": 61,
+        "tokens": 3839483,
+        "outputTokens": 36986,
+        "costUsd": 1.3722397999999998
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-24T19:43:46.361Z",
+  "updatedAt": "2026-12-25T19:53:58.499Z",
   "auto": null
 }

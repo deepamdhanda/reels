@@ -36,4 +36,10 @@ One row per reel. The newest row with an empty "Answered in" is the open questio
 | 2026-12-24 | q21-karna-ki-shakti | Kal ka sawaal: Ghatotkach ki maa kaun thi? A) Hidimba B) Uloopi C) Subhadra | A, Hidimba (bore Ghatotkacha to Bhima). Mahabharata fact quiz, no Gita verse; Gita 4.9 still unmade | Adi Parva, Section CLVII, Ganguli (read 2026-12-24) | q22-yaksh-ka-sawaal |
 | 2026-12-24 | q22-yaksh-ka-sawaal | Kal ka sawaal: dharti se bhi bhaari kaun? A) Maa B) Parvat C) Haathi | A, Maa (Yudhishthira's answer to the Yaksha). Mahabharata fact quiz, no Gita verse; Gita 4.9 still unmade | Vana Parva, Section CCCXI, Ganguli (read 2026-12-24) | q23-bheem-ki-thali |
 | 2026-12-24 | q23-bheem-ki-thali | Kal ka sawaal: Draupadi ka swayamvar kis rajya mein hua? A) Panchal B) Matsya C) Gandhar | A, Panchal (Drupada's kingdom). Mahabharata fact quiz, no Gita verse; Gita 4.9 still unmade | Adi Parva, Section CLXXXVI, Ganguli (read 2026-12-24) | q24-swarg-ka-saathi |
-| 2026-12-24 | q24-swarg-ka-saathi | Kal ka sawaal: woh kutta asal mein kaun tha? A) Dharmdev B) Vayudev C) Agnidev | A, Dharmdev (the dog was the deity of Righteousness; never draw the deity). Mahabharata fact quiz, no Gita verse; Gita 4.9 still unmade | Mahaprasthanika Parva, Section 3, Ganguli (read 2026-12-24) | |
+| 2026-12-24 | q24-swarg-ka-saathi | Kal ka sawaal: woh kutta asal mein kaun tha? A) Dharmdev B) Vayudev C) Agnidev | A, Dharmdev (the dog was the deity of Righteousness; never draw the deity). Mahabharata fact quiz, no Gita verse; Gita 4.9 still unmade | Mahaprasthanika Parva, Section 3, Ganguli (read 2026-12-24) | q25-pehla-mauka (caption) |
+
+## Promised topics
+
+| Made | Reel | Topic promised for the next reel |
+|---|---|---|
+| 2026-12-25 | q25-pehla-mauka | Yuddh se pehle Yudhishthir ne kavach kyun utaara? (Bhishma Parva, Section XLIII, Ganguli: he took off armour, laid down weapons and went to the elders for leave and blessing) |
