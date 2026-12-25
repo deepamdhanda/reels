@@ -1,0 +1,43 @@
+{
+  "posts": [],
+  "runs": [
+    {
+      "at": "2026-12-25T15:00:33.126Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51803607041",
+      "kind": "post",
+      "date": "2026-12-25",
+      "slot": "08:00",
+      "ok": false,
+      "empty": true,
+      "error": "No reel was ready to post at 08:00."
+    }
+  ],
+  "timing": {
+    "plan": {
+      "2026-12-25": [
+        "08:00"
+      ]
+    },
+    "summary": {
+      "08:00": {
+        "n": 0,
+        "median": null
+      },
+      "12:30": {
+        "n": 0,
+        "median": null
+      },
+      "18:00": {
+        "n": 0,
+        "median": null
+      },
+      "21:00": {
+        "n": 0,
+        "median": null
+      }
+    },
+    "best": null,
+    "mode": "testing"
+  },
+  "updatedAt": "2026-12-25T15:00:33.126Z"
+}
