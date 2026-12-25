@@ -1,0 +1,327 @@
+[
+  {
+    "word": "1,000",
+    "start": 0,
+    "end": 0.4
+  },
+  {
+    "word": "COD",
+    "start": 0.4,
+    "end": 0.82
+  },
+  {
+    "word": "order",
+    "start": 0.82,
+    "end": 1.06
+  },
+  {
+    "word": "wale",
+    "start": 1.06,
+    "end": 1.3
+  },
+  {
+    "word": "brands,",
+    "start": 1.3,
+    "end": 1.58
+  },
+  {
+    "word": "ek",
+    "start": 1.72,
+    "end": 2.08
+  },
+  {
+    "word": "customer",
+    "start": 2.08,
+    "end": 2.4
+  },
+  {
+    "word": "ke",
+    "start": 2.4,
+    "end": 2.48
+  },
+  {
+    "word": "2",
+    "start": 2.48,
+    "end": 2.6
+  },
+  {
+    "word": "order",
+    "start": 2.6,
+    "end": 2.84
+  },
+  {
+    "word": "bhej",
+    "start": 2.84,
+    "end": 3.08
+  },
+  {
+    "word": "rahe",
+    "start": 3.08,
+    "end": 3.28
+  },
+  {
+    "word": "ho?",
+    "start": 3.28,
+    "end": 3.4
+  },
+  {
+    "word": "Example:",
+    "start": 3.89,
+    "end": 4.38
+  },
+  {
+    "word": "30",
+    "start": 4.8,
+    "end": 4.9
+  },
+  {
+    "word": "double",
+    "start": 4.9,
+    "end": 5.2
+  },
+  {
+    "word": "order,",
+    "start": 5.2,
+    "end": 5.5
+  },
+  {
+    "word": "doosra",
+    "start": 5.82,
+    "end": 6.24
+  },
+  {
+    "word": "parcel",
+    "start": 6.24,
+    "end": 6.46
+  },
+  {
+    "word": "wapas.",
+    "start": 6.46,
+    "end": 6.96
+  },
+  {
+    "word": "Har",
+    "start": 7.36,
+    "end": 7.52
+  },
+  {
+    "word": "RTO",
+    "start": 7.52,
+    "end": 7.94
+  },
+  {
+    "word": "140",
+    "start": 7.94,
+    "end": 8.54
+  },
+  {
+    "word": "rupaye.",
+    "start": 8.54,
+    "end": 9.12
+  },
+  {
+    "word": "Mahine",
+    "start": 9.52,
+    "end": 9.82
+  },
+  {
+    "word": "ke",
+    "start": 9.82,
+    "end": 9.98
+  },
+  {
+    "word": "4,200",
+    "start": 9.98,
+    "end": 10.94
+  },
+  {
+    "word": "rupaye",
+    "start": 10.94,
+    "end": 11.38
+  },
+  {
+    "word": "gaye.",
+    "start": 11.38,
+    "end": 11.6
+  },
+  {
+    "word": "Fix:",
+    "start": 11.95,
+    "end": 12.12
+  },
+  {
+    "word": "bhejne",
+    "start": 12.68,
+    "end": 13.06
+  },
+  {
+    "word": "se",
+    "start": 13.06,
+    "end": 13.18
+  },
+  {
+    "word": "pehle",
+    "start": 13.18,
+    "end": 13.42
+  },
+  {
+    "word": "phone",
+    "start": 13.42,
+    "end": 13.66
+  },
+  {
+    "word": "number",
+    "start": 13.66,
+    "end": 13.96
+  },
+  {
+    "word": "se",
+    "start": 13.96,
+    "end": 14.14
+  },
+  {
+    "word": "order",
+    "start": 14.14,
+    "end": 14.54
+  },
+  {
+    "word": "sort",
+    "start": 14.54,
+    "end": 14.88
+  },
+  {
+    "word": "karo.",
+    "start": 14.88,
+    "end": 15.18
+  },
+  {
+    "word": "Ek",
+    "start": 15.5,
+    "end": 15.68
+  },
+  {
+    "word": "hi",
+    "start": 15.68,
+    "end": 15.78
+  },
+  {
+    "word": "number,",
+    "start": 15.78,
+    "end": 16
+  },
+  {
+    "word": "ek",
+    "start": 16.36,
+    "end": 16.52
+  },
+  {
+    "word": "hi",
+    "start": 16.52,
+    "end": 16.64
+  },
+  {
+    "word": "product?",
+    "start": 16.64,
+    "end": 16.86
+  },
+  {
+    "word": "Parcel",
+    "start": 17.29,
+    "end": 17.66
+  },
+  {
+    "word": "roko",
+    "start": 17.66,
+    "end": 18
+  },
+  {
+    "word": "aur",
+    "start": 18,
+    "end": 18.14
+  },
+  {
+    "word": "pucho:",
+    "start": 18.14,
+    "end": 18.9
+  },
+  {
+    "word": "1",
+    "start": 18.9,
+    "end": 19.127
+  },
+  {
+    "word": "bhejein",
+    "start": 19.127,
+    "end": 19.74
+  },
+  {
+    "word": "ya",
+    "start": 19.74,
+    "end": 19.94
+  },
+  {
+    "word": "2?",
+    "start": 19.94,
+    "end": 20.18
+  },
+  {
+    "word": "Tumhara",
+    "start": 20.64,
+    "end": 20.92
+  },
+  {
+    "word": "RTO",
+    "start": 20.92,
+    "end": 21.32
+  },
+  {
+    "word": "kitna",
+    "start": 21.32,
+    "end": 21.62
+  },
+  {
+    "word": "hai,",
+    "start": 21.62,
+    "end": 21.74
+  },
+  {
+    "word": "15,",
+    "start": 22.08,
+    "end": 22.32
+  },
+  {
+    "word": "25",
+    "start": 22.32,
+    "end": 22.34
+  },
+  {
+    "word": "ya",
+    "start": 22.34,
+    "end": 22.56
+  },
+  {
+    "word": "35",
+    "start": 22.56,
+    "end": 23.74
+  },
+  {
+    "word": "plus?",
+    "start": 23.74,
+    "end": 24.32
+  },
+  {
+    "word": "Day",
+    "start": 24.84,
+    "end": 25.02
+  },
+  {
+    "word": "14",
+    "start": 25.02,
+    "end": 25.24
+  },
+  {
+    "word": "kal.",
+    "start": 25.24,
+    "end": 25.56
+  }
+]

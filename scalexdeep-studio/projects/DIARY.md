@@ -13,3 +13,4 @@ Day 9 · 2026-12-25 · d9-box-weight · Oversized box / volumetric weight (examp
 Day 10 · 2026-12-25 · d10-address-line · Incomplete COD address at checkout (example) · Adhoora address = ₹14,500 ka loss?
 Day 11 · 2026-12-25 · d11-rto-missing · RTO parcel never reaches warehouse (example) · RTO parcel wapas aaya hi nahi? ₹4,800 gayab
 Day 12 · 2026-12-25 · d12-pincode-cod · Blocking COD on high-RTO pincodes without the net calculation (example) · 40% RTO pincode pe COD band? ₹9,400 gaye
+Day 13 · 2026-12-25 · d13-duplicate-order · Same customer, two open COD orders (example) · Ek customer, 2 COD order? ₹4,200 gaye

@@ -16,6 +16,7 @@ import * as r_d9_box_weight from "./d9-box-weight/Reel";
 import * as r_d10_address_line from "./d10-address-line/Reel";
 import * as r_d11_rto_missing from "./d11-rto-missing/Reel";
 import * as r_d12_pincode_cod from "./d12-pincode-cod/Reel";
+import * as r_d13_duplicate_order from "./d13-duplicate-order/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -40,6 +41,7 @@ export const REELS: ReelEntry[] = [
   { id: "d10-address-line", Component: r_d10_address_line.Reel, durationInFrames: r_d10_address_line.durationInFrames },
   { id: "d11-rto-missing", Component: r_d11_rto_missing.Reel, durationInFrames: r_d11_rto_missing.durationInFrames },
   { id: "d12-pincode-cod", Component: r_d12_pincode_cod.Reel, durationInFrames: r_d12_pincode_cod.durationInFrames },
+  { id: "d13-duplicate-order", Component: r_d13_duplicate_order.Reel, durationInFrames: r_d13_duplicate_order.durationInFrames },
   // <new-reel-entries>
 ];
 
