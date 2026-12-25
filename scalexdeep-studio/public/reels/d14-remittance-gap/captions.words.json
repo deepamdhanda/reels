@@ -1,0 +1,267 @@
+[
+  {
+    "word": "COD",
+    "start": 0,
+    "end": 0.42
+  },
+  {
+    "word": "brand?",
+    "start": 0.42,
+    "end": 0.71
+  },
+  {
+    "word": "Order",
+    "start": 0.97,
+    "end": 1.16
+  },
+  {
+    "word": "deliver,",
+    "start": 1.16,
+    "end": 1.5
+  },
+  {
+    "word": "par",
+    "start": 1.73,
+    "end": 1.89
+  },
+  {
+    "word": "paisa",
+    "start": 1.89,
+    "end": 2.28
+  },
+  {
+    "word": "gayab.",
+    "start": 2.28,
+    "end": 2.58
+  },
+  {
+    "word": "Example:",
+    "start": 2.65,
+    "end": 3.16
+  },
+  {
+    "word": "9,600",
+    "start": 3.35,
+    "end": 4.52
+  },
+  {
+    "word": "rupaye.",
+    "start": 4.52,
+    "end": 4.91
+  },
+  {
+    "word": "600",
+    "start": 5.02,
+    "end": 5.32
+  },
+  {
+    "word": "deliver,",
+    "start": 5.32,
+    "end": 5.69
+  },
+  {
+    "word": "12",
+    "start": 5.94,
+    "end": 6.23
+  },
+  {
+    "word": "ka",
+    "start": 6.23,
+    "end": 6.47
+  },
+  {
+    "word": "paisa",
+    "start": 6.47,
+    "end": 6.86
+  },
+  {
+    "word": "aaya",
+    "start": 6.86,
+    "end": 7.16
+  },
+  {
+    "word": "hi",
+    "start": 7.16,
+    "end": 7.31
+  },
+  {
+    "word": "nahi.",
+    "start": 7.31,
+    "end": 7.53
+  },
+  {
+    "word": "Fix:",
+    "start": 7.62,
+    "end": 7.81
+  },
+  {
+    "word": "har",
+    "start": 8.17,
+    "end": 8.29
+  },
+  {
+    "word": "hafte",
+    "start": 8.29,
+    "end": 8.53
+  },
+  {
+    "word": "delivered",
+    "start": 8.53,
+    "end": 8.8
+  },
+  {
+    "word": "list",
+    "start": 8.8,
+    "end": 9.17
+  },
+  {
+    "word": "aur",
+    "start": 9.17,
+    "end": 9.44
+  },
+  {
+    "word": "remittance",
+    "start": 9.44,
+    "end": 9.86
+  },
+  {
+    "word": "file,",
+    "start": 9.86,
+    "end": 10.15
+  },
+  {
+    "word": "AWB",
+    "start": 10.36,
+    "end": 10.85
+  },
+  {
+    "word": "number",
+    "start": 10.85,
+    "end": 11.07
+  },
+  {
+    "word": "se",
+    "start": 11.07,
+    "end": 11.32
+  },
+  {
+    "word": "match",
+    "start": 11.32,
+    "end": 11.63
+  },
+  {
+    "word": "karo.",
+    "start": 11.63,
+    "end": 11.9
+  },
+  {
+    "word": "AWB",
+    "start": 12.01,
+    "end": 12.51
+  },
+  {
+    "word": "gayab",
+    "start": 12.51,
+    "end": 12.84
+  },
+  {
+    "word": "hai?",
+    "start": 12.84,
+    "end": 12.96
+  },
+  {
+    "word": "Delivery",
+    "start": 13.23,
+    "end": 13.46
+  },
+  {
+    "word": "proof",
+    "start": 13.46,
+    "end": 13.73
+  },
+  {
+    "word": "ke",
+    "start": 13.73,
+    "end": 13.9
+  },
+  {
+    "word": "saath",
+    "start": 13.9,
+    "end": 14.15
+  },
+  {
+    "word": "ticket",
+    "start": 14.15,
+    "end": 14.29
+  },
+  {
+    "word": "daalo.",
+    "start": 14.29,
+    "end": 14.58
+  },
+  {
+    "word": "Roz",
+    "start": 14.79,
+    "end": 14.96
+  },
+  {
+    "word": "ek",
+    "start": 14.96,
+    "end": 15.16
+  },
+  {
+    "word": "D2C",
+    "start": 15.16,
+    "end": 15.69
+  },
+  {
+    "word": "leak.",
+    "start": 15.69,
+    "end": 15.89
+  },
+  {
+    "word": "Kal:",
+    "start": 16.1,
+    "end": 16.23
+  },
+  {
+    "word": "RTO",
+    "start": 16.43,
+    "end": 16.81
+  },
+  {
+    "word": "ka",
+    "start": 16.81,
+    "end": 16.94
+  },
+  {
+    "word": "saamaan",
+    "start": 16.94,
+    "end": 17.25
+  },
+  {
+    "word": "kahan",
+    "start": 17.25,
+    "end": 17.52
+  },
+  {
+    "word": "atakta",
+    "start": 17.52,
+    "end": 17.84
+  },
+  {
+    "word": "hai?",
+    "start": 17.84,
+    "end": 17.99
+  },
+  {
+    "word": "Follow",
+    "start": 18.14,
+    "end": 18.3
+  },
+  {
+    "word": "karo.",
+    "start": 18.3,
+    "end": 18.61
+  }
+]

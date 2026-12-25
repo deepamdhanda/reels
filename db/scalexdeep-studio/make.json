@@ -566,8 +566,47 @@
         "costUsd": 0.3516172000000001
       },
       "error": null
+    },
+    {
+      "at": "2026-12-25T19:34:55.019Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51836712079",
+      "kind": "make",
+      "ok": true,
+      "reelId": "d14-remittance-gap",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798245000,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.1,
+              "resetsAt": 1798245000,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.11,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-25T19:34:04.056Z",
+        "minutes": 3,
+        "turns": 33,
+        "tokens": 873027,
+        "outputTokens": 17569,
+        "costUsd": 0.4872645
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-25T02:31:32.377Z"
+  "updatedAt": "2026-12-25T19:34:55.019Z"
 }

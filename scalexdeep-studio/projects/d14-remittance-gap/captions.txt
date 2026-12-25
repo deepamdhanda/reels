@@ -1,0 +1,1 @@
+COD brand? Order deliver, par paisa gayab. Example: 9,600 rupaye. 600 deliver, 12 ka paisa aaya hi nahi. Fix: har hafte delivered list aur remittance file, AWB number se match karo. AWB gayab hai? Delivery proof ke saath ticket daalo. Roz ek D2C leak. Kal: RTO ka saamaan kahan atakta hai? Follow karo.
