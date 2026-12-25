@@ -43,21 +43,21 @@
       ],
       "views": {
         "instagram:antariksh3d": {
-          "latest": 1580,
-          "reach": 1170,
-          "at": "2026-12-25T06:45:44.681Z",
+          "latest": 1583,
+          "reach": 1172,
+          "at": "2026-12-25T09:45:47.459Z",
           "h24": 1578,
           "h24At": 22.1
         },
         "facebook:419893637877852": {
           "latest": 0,
-          "at": "2026-12-25T06:45:44.995Z",
+          "at": "2026-12-25T09:45:47.866Z",
           "h24": 0,
           "h24At": 22.1
         },
         "youtube:UC9Gs48WJdtLgjPiBANXwpuA": {
           "latest": 1223,
-          "at": "2026-12-25T06:45:45.308Z",
+          "at": "2026-12-25T09:45:48.066Z",
           "h24": 1223,
           "h24At": 22.1
         }
@@ -94,7 +94,8 @@
             "at": "2026-12-25T07:12:53.143Z",
             "permalink": "https://www.instagram.com/stories/antariksh3d/4059773826341768797",
             "error": null
-          }
+          },
+          "mediaId": "17874110871662221"
         },
         {
           "account": "facebook:419893637877852",
@@ -121,7 +122,21 @@
           "error": null
         }
       ],
-      "views": {},
+      "views": {
+        "instagram:antariksh3d": {
+          "latest": 318,
+          "reach": 251,
+          "at": "2026-12-25T09:45:49.098Z"
+        },
+        "facebook:419893637877852": {
+          "latest": 0,
+          "at": "2026-12-25T09:45:49.454Z"
+        },
+        "youtube:UC9Gs48WJdtLgjPiBANXwpuA": {
+          "latest": 629,
+          "at": "2026-12-25T09:45:49.554Z"
+        }
+      },
       "stories": true,
       "accounts": [
         "instagram:antariksh3d",
@@ -182,5 +197,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-25T09:30:33.687Z"
+  "updatedAt": "2026-12-25T09:45:49.554Z"
 }
