@@ -290,6 +290,56 @@
         "instagram:scalexdeep",
         "facebook:101579575385620"
       ]
+    },
+    {
+      "id": "d8-repeat-rto",
+      "title": "repeat rto",
+      "caption": "Wahi phone number, phir se COD RTO? Example mein ₹4,900 / mahina ka leak 👇\n\nExample: 1,000 COD orders, 50 aise numbers se jinke 2+ RTO ho chuke. 35 phir wapas x ₹140 = ₹4,900.\nFix: RTO numbers ki sheet banao, har naya COD order check karo. 2+ RTO? Sirf prepaid link.\nDhyan rahe: kuch genuine orders bhi chhoot sakte hain, isliye ye rule sirf 2+ RTO wale numbers par.\n\nTumhara RTO kitna hai: 15%, 25% ya 35%+? Neeche likho 👇\nFollow @scalexdeep for Day 9\n\n#d2cindia #rto #shopifyindia #codorders #ecommerceindia",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/scalexdeep-studio--d8-repeat-rto.mp4",
+      "asset": "scalexdeep-studio--d8-repeat-rto.mp4",
+      "madeAt": "2026-12-24T19:34:55.282Z",
+      "date": "2026-12-25",
+      "slot": "18:30",
+      "onTime": true,
+      "postedAt": "2026-12-25T13:30:25.156Z",
+      "results": [
+        {
+          "account": "instagram:scalexdeep",
+          "platform": "instagram",
+          "handle": "scalexdeep",
+          "tries": 1,
+          "at": "2026-12-25T13:30:25.658Z",
+          "permalink": "https://www.instagram.com/reel/DhX45ylJuyI/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-25T13:31:55.869Z",
+            "permalink": "https://www.instagram.com/stories/scalexdeep/4059964615065655486",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:101579575385620",
+          "platform": "facebook",
+          "handle": "Deepam Dhanda",
+          "tries": 1,
+          "at": "2026-12-25T13:31:32.182Z",
+          "permalink": "https://www.facebook.com/reel/1176413705216782/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-25T13:32:58.565Z",
+            "permalink": "https://facebook.com/stories/101056865621911/UzpfSVNDOjEwNTk1MDU2MjMwNzYwMDI=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:scalexdeep",
+        "facebook:101579575385620"
+      ]
     }
   ],
   "runs": [
@@ -372,6 +422,16 @@
       "reelId": "d7-delivered-roas",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-25T13:33:37.665Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51792603988",
+      "kind": "post",
+      "date": "2026-12-25",
+      "slot": "18:30",
+      "reelId": "d8-repeat-rto",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -395,7 +455,8 @@
         "19:30"
       ],
       "2026-12-25": [
-        "09:00"
+        "09:00",
+        "18:30"
       ]
     },
     "summary": {
@@ -415,5 +476,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-25T13:00:21.617Z"
+  "updatedAt": "2026-12-25T13:33:37.666Z"
 }
