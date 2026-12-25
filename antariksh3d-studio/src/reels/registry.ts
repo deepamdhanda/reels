@@ -10,6 +10,7 @@ import * as r_a4_sooraj_mein_prithvi from "./a4-sooraj-mein-prithvi/Reel";
 import * as r_a5_car_se_chaand from "./a5-car-se-chaand/Reel";
 import * as r_a6_venus_ulta_din from "./a6-venus-ulta-din/Reel";
 import * as r_a7_jupiter_wazan from "./a7-jupiter-wazan/Reel";
+import * as r_a8_shani_tairega from "./a8-shani-tairega/Reel";
 // <new-reel-imports>
 
 type Entry = { id: string; Component: React.FC<ReelProps>; durationInFrames: number; variants?: { suffix: string; props: ReelProps }[] };
@@ -22,6 +23,7 @@ export const REELS: Entry[] = [
   { id: "a5-car-se-chaand", Component: r_a5_car_se_chaand.Reel, durationInFrames: r_a5_car_se_chaand.durationInFrames },
   { id: "a6-venus-ulta-din", Component: r_a6_venus_ulta_din.Reel, durationInFrames: r_a6_venus_ulta_din.durationInFrames },
   { id: "a7-jupiter-wazan", Component: r_a7_jupiter_wazan.Reel, durationInFrames: r_a7_jupiter_wazan.durationInFrames },
+  { id: "a8-shani-tairega", Component: r_a8_shani_tairega.Reel, durationInFrames: r_a8_shani_tairega.durationInFrames },
   // <new-reel-entries>
 ];
 
