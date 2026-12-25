@@ -1,0 +1,45 @@
+{
+  "runs": [
+    {
+      "at": "2026-12-25T15:04:56.415Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51801809047",
+      "kind": "make",
+      "ok": true,
+      "reelId": "r1-teen-gaadi",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798223400,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.35,
+              "resetsAt": 1798223400,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.09,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-25T14:54:33.967Z",
+        "minutes": 8,
+        "turns": 43,
+        "tokens": 1857486,
+        "outputTokens": 20956,
+        "costUsd": 0.8168043999999998
+      },
+      "error": null
+    }
+  ],
+  "auto": null,
+  "updatedAt": "2026-12-25T15:04:56.415Z"
+}
