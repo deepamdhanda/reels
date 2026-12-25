@@ -790,6 +790,66 @@
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
         "facebook:111970723791879"
       ]
+    },
+    {
+      "id": "c35-average-speed",
+      "title": "5-Second Challenge #35",
+      "caption": "Ek eent = 1 kilo + aadhi eent. Poori eent kitne kilo? Apna number comment mein likho 👇\n\nAaj ka sawaal: 30 par jaao, 60 par lauto. Average 45 nahi, 40! 🚗\n60 km maano: jaana 2 ghante, aana 1 ghanta. Kul 120 km, 3 ghante. (Raasta dono taraf ek hi.)\n\nPichhla jawab: 50 kilo 🍉 1 kilo sookha hissa ab 2% hai.\n\nUs dost ko bhejo jo har road trip pe hisaab lagata hai 😄\nFollow @gyaankadhamaka\n\n#gyaankadhamaka #5secondchallenge #mathstrick #brainteaser #averagespeed #paheli",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--c35-average-speed.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--c35-average-speed.mp4",
+      "madeAt": "2026-12-23T10:07:53.443Z",
+      "date": "2026-12-25",
+      "slot": "18:00",
+      "onTime": true,
+      "postedAt": "2026-12-25T12:30:37.742Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-25T12:30:38.065Z",
+          "permalink": "https://www.instagram.com/reel/DhXyD9eK7_V/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-25T12:32:28.877Z",
+            "permalink": "https://www.instagram.com/stories/gyaankadhamaka/4059934696684605315",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-25T12:31:45.344Z",
+          "permalink": "https://www.youtube.com/shorts/0hfARqjquuA",
+          "error": null
+        },
+        {
+          "account": "facebook:111970723791879",
+          "platform": "facebook",
+          "handle": "MercedoMart",
+          "tries": 1,
+          "at": "2026-12-25T12:31:47.192Z",
+          "permalink": "https://www.facebook.com/reel/1787907278968331/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-25T12:33:33.904Z",
+            "permalink": "https://facebook.com/stories/110626741075175/UzpfSVNDOjEwMzg0MzMzMzg3Mjg3MDI=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:gyaankadhamaka",
+        "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+        "facebook:111970723791879"
+      ]
     }
   ],
   "runs": [
@@ -932,6 +992,16 @@
       "reelId": "c34-badi-pizza",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-25T12:34:17.278Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51785326250",
+      "kind": "post",
+      "date": "2026-12-25",
+      "slot": "18:00",
+      "reelId": "c35-average-speed",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -991,5 +1061,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-25T12:00:31.663Z"
+  "updatedAt": "2026-12-25T12:34:17.278Z"
 }
