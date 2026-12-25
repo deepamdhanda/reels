@@ -11,3 +11,4 @@ Day 7 · 2026-12-23 · d7-delivered-roas · Ads Manager ROAS vs delivered ROAS (
 Day 8 · 2026-12-24 · d8-repeat-rto · Repeat-RTO phone numbers on COD (example) · Wahi number, phir RTO? ₹4,900 ka loss
 Day 9 · 2026-12-25 · d9-box-weight · Oversized box / volumetric weight (example) · 400 g product, bill 1 kg ka?
 Day 10 · 2026-12-25 · d10-address-line · Incomplete COD address at checkout (example) · Adhoora address = ₹14,500 ka loss?
+Day 11 · 2026-12-25 · d11-rto-missing · RTO parcel never reaches warehouse (example) · RTO parcel wapas aaya hi nahi? ₹4,800 gayab

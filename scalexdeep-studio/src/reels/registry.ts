@@ -14,6 +14,7 @@ import * as r_d7_delivered_roas from "./d7-delivered-roas/Reel";
 import * as r_d8_repeat_rto from "./d8-repeat-rto/Reel";
 import * as r_d9_box_weight from "./d9-box-weight/Reel";
 import * as r_d10_address_line from "./d10-address-line/Reel";
+import * as r_d11_rto_missing from "./d11-rto-missing/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -36,6 +37,7 @@ export const REELS: ReelEntry[] = [
   { id: "d8-repeat-rto", Component: r_d8_repeat_rto.Reel, durationInFrames: r_d8_repeat_rto.durationInFrames },
   { id: "d9-box-weight", Component: r_d9_box_weight.Reel, durationInFrames: r_d9_box_weight.durationInFrames },
   { id: "d10-address-line", Component: r_d10_address_line.Reel, durationInFrames: r_d10_address_line.durationInFrames },
+  { id: "d11-rto-missing", Component: r_d11_rto_missing.Reel, durationInFrames: r_d11_rto_missing.durationInFrames },
   // <new-reel-entries>
 ];
 

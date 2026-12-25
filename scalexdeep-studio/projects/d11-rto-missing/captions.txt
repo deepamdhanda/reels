@@ -1,0 +1,1 @@
+1,000 COD order wale Shopify brands, RTO parcel wapas aaya hi nahi? 4,800 gayab! Example: 300 RTO, 12 parcel godown nahi pahunche. Har product ki cost 400. Loss 4,800 rupaye mahina. Fix: har Monday courier ki RTO delivered list lo, aur godown ke scan se AWB match karo. Jo match nahi, uska claim usi din daalo. Tumhara RTO kitna hai, 15, 25 ya 35 plus? Day 12 kal.
