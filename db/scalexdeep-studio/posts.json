@@ -225,6 +225,56 @@
         "instagram:scalexdeep",
         "facebook:101579575385620"
       ]
+    },
+    {
+      "id": "d7-delivered-roas",
+      "title": "delivered roas",
+      "caption": "ROAS 3x dikh raha hai? COD brand ka asli (delivered) ROAS 2.1x ho sakta hai (Example) 👇\n\nExample: ₹1 lakh ads, ₹3 lakh orders, 30% RTO. Delivered sirf ₹2.1 lakh, aur ₹30,000 ke ads RTO orders par gaye.\nFix: har campaign ka delivered order value ÷ ads kharch nikalo, 2–3 hafte purane orders se.\n\nTumhara RTO kitna hai: 15%, 25% ya 35%+? Neeche likho 👇\nFollow @scalexdeep for Day 8\n\n#d2cindia #rto #shopifyindia #codorders #ecommerceindia",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/scalexdeep-studio--d7-delivered-roas.mp4",
+      "asset": "scalexdeep-studio--d7-delivered-roas.mp4",
+      "madeAt": "2026-12-23T19:40:16.533Z",
+      "date": "2026-12-25",
+      "slot": "09:00",
+      "onTime": true,
+      "postedAt": "2026-12-25T03:30:34.080Z",
+      "results": [
+        {
+          "account": "instagram:scalexdeep",
+          "platform": "instagram",
+          "handle": "scalexdeep",
+          "tries": 1,
+          "at": "2026-12-25T03:30:34.522Z",
+          "permalink": "https://www.instagram.com/reel/DhW0QUwMU7U/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-25T03:32:16.410Z",
+            "permalink": "https://www.instagram.com/stories/scalexdeep/4059662797757385902",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:101579575385620",
+          "platform": "facebook",
+          "handle": "Deepam Dhanda",
+          "tries": 1,
+          "at": "2026-12-25T03:31:38.277Z",
+          "permalink": "https://www.facebook.com/reel/1548983333790065/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-25T03:33:18.863Z",
+            "permalink": "https://facebook.com/stories/101056865621911/UzpfSVNDOjExOTY4NzM2NDk1OTgxNTE=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:scalexdeep",
+        "facebook:101579575385620"
+      ]
     }
   ],
   "runs": [
@@ -297,6 +347,16 @@
       "reelId": "d6-ndr-message",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-25T03:33:58.941Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51717388612",
+      "kind": "post",
+      "date": "2026-12-25",
+      "slot": "09:00",
+      "reelId": "d7-delivered-roas",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -340,5 +400,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-25T03:00:31.130Z"
+  "updatedAt": "2026-12-25T03:33:58.942Z"
 }
