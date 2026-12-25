@@ -1,0 +1,267 @@
+[
+  {
+    "word": "1,000",
+    "start": 0,
+    "end": 0.44
+  },
+  {
+    "word": "order",
+    "start": 0.44,
+    "end": 0.8
+  },
+  {
+    "word": "wale",
+    "start": 0.8,
+    "end": 1.08
+  },
+  {
+    "word": "brands,",
+    "start": 1.08,
+    "end": 1.4
+  },
+  {
+    "word": "400",
+    "start": 1.58,
+    "end": 2.14
+  },
+  {
+    "word": "gram",
+    "start": 2.14,
+    "end": 2.46
+  },
+  {
+    "word": "ka",
+    "start": 2.46,
+    "end": 2.64
+  },
+  {
+    "word": "product,",
+    "start": 2.64,
+    "end": 2.92
+  },
+  {
+    "word": "bill",
+    "start": 3.16,
+    "end": 3.5
+  },
+  {
+    "word": "1",
+    "start": 3.5,
+    "end": 3.82
+  },
+  {
+    "word": "kilo",
+    "start": 3.82,
+    "end": 4
+  },
+  {
+    "word": "ka?",
+    "start": 4,
+    "end": 4.2
+  },
+  {
+    "word": "Example:",
+    "start": 4.5,
+    "end": 5.08
+  },
+  {
+    "word": "box",
+    "start": 5.46,
+    "end": 5.64
+  },
+  {
+    "word": "30,",
+    "start": 5.64,
+    "end": 6.22
+  },
+  {
+    "word": "20,",
+    "start": 6.64,
+    "end": 6.98
+  },
+  {
+    "word": "8",
+    "start": 7.26,
+    "end": 7.66
+  },
+  {
+    "word": "cm.",
+    "start": 7.66,
+    "end": 7.98
+  },
+  {
+    "word": "Volumetric",
+    "start": 8.68,
+    "end": 9.16
+  },
+  {
+    "word": "weight",
+    "start": 9.16,
+    "end": 9.46
+  },
+  {
+    "word": "960",
+    "start": 9.46,
+    "end": 10.48
+  },
+  {
+    "word": "gram.",
+    "start": 10.48,
+    "end": 10.94
+  },
+  {
+    "word": "Extra",
+    "start": 11.22,
+    "end": 11.56
+  },
+  {
+    "word": "slab",
+    "start": 11.56,
+    "end": 11.86
+  },
+  {
+    "word": "40",
+    "start": 11.86,
+    "end": 12.3
+  },
+  {
+    "word": "rupaye,",
+    "start": 12.3,
+    "end": 12.74
+  },
+  {
+    "word": "loss",
+    "start": 13.1,
+    "end": 13.4
+  },
+  {
+    "word": "40,000.",
+    "start": 13.4,
+    "end": 13.77
+  },
+  {
+    "word": "Fix:",
+    "start": 13.77,
+    "end": 14.92
+  },
+  {
+    "word": "chhota",
+    "start": 15.36,
+    "end": 15.62
+  },
+  {
+    "word": "box,",
+    "start": 15.62,
+    "end": 15.92
+  },
+  {
+    "word": "25,",
+    "start": 16.18,
+    "end": 16.56
+  },
+  {
+    "word": "18,",
+    "start": 16.84,
+    "end": 17.1
+  },
+  {
+    "word": "5",
+    "start": 17.38,
+    "end": 17.8
+  },
+  {
+    "word": "cm.",
+    "start": 17.8,
+    "end": 18.32
+  },
+  {
+    "word": "Weight",
+    "start": 18.84,
+    "end": 19.12
+  },
+  {
+    "word": "450",
+    "start": 19.12,
+    "end": 19.4
+  },
+  {
+    "word": "gram,",
+    "start": 19.4,
+    "end": 20.28
+  },
+  {
+    "word": "ek",
+    "start": 20.7,
+    "end": 20.88
+  },
+  {
+    "word": "hi",
+    "start": 20.88,
+    "end": 21.04
+  },
+  {
+    "word": "slab.",
+    "start": 21.04,
+    "end": 21.3
+  },
+  {
+    "word": "Tumhara",
+    "start": 21.64,
+    "end": 21.96
+  },
+  {
+    "word": "RTO",
+    "start": 21.96,
+    "end": 22.32
+  },
+  {
+    "word": "kitna",
+    "start": 22.32,
+    "end": 22.64
+  },
+  {
+    "word": "hai,",
+    "start": 22.64,
+    "end": 22.78
+  },
+  {
+    "word": "15,",
+    "start": 23.06,
+    "end": 23.32
+  },
+  {
+    "word": "25",
+    "start": 23.58,
+    "end": 24.12
+  },
+  {
+    "word": "ya",
+    "start": 24.12,
+    "end": 24.4
+  },
+  {
+    "word": "35",
+    "start": 24.4,
+    "end": 24.76
+  },
+  {
+    "word": "plus?",
+    "start": 24.76,
+    "end": 25.1
+  },
+  {
+    "word": "Day",
+    "start": 25.56,
+    "end": 25.78
+  },
+  {
+    "word": "10",
+    "start": 25.78,
+    "end": 26.1
+  },
+  {
+    "word": "kal.",
+    "start": 26.1,
+    "end": 26.56
+  }
+]
