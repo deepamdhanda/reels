@@ -1,0 +1,417 @@
+[
+  {
+    "word": "Aam",
+    "start": 0.0,
+    "end": 0.3
+  },
+  {
+    "word": "chillaya",
+    "start": 0.3,
+    "end": 0.62
+  },
+  {
+    "word": "kyun?",
+    "start": 0.62,
+    "end": 0.88
+  },
+  {
+    "word": "Golu",
+    "start": 1.38,
+    "end": 1.78
+  },
+  {
+    "word": "bandar",
+    "start": 1.78,
+    "end": 2.1
+  },
+  {
+    "word": "ko",
+    "start": 2.1,
+    "end": 2.22
+  },
+  {
+    "word": "mila",
+    "start": 2.22,
+    "end": 2.5
+  },
+  {
+    "word": "ek",
+    "start": 2.5,
+    "end": 2.84
+  },
+  {
+    "word": "jaadui",
+    "start": 2.84,
+    "end": 3.38
+  },
+  {
+    "word": "aam!",
+    "start": 3.38,
+    "end": 3.72
+  },
+  {
+    "word": "Golu",
+    "start": 4.06,
+    "end": 4.56
+  },
+  {
+    "word": "bola,",
+    "start": 4.56,
+    "end": 4.7
+  },
+  {
+    "word": "ye",
+    "start": 5.36,
+    "end": 5.46
+  },
+  {
+    "word": "sirf",
+    "start": 5.46,
+    "end": 5.72
+  },
+  {
+    "word": "mera!",
+    "start": 5.72,
+    "end": 6.02
+  },
+  {
+    "word": "Wo",
+    "start": 6.46,
+    "end": 6.52
+  },
+  {
+    "word": "jhaadi",
+    "start": 6.52,
+    "end": 6.86
+  },
+  {
+    "word": "mein",
+    "start": 6.86,
+    "end": 6.98
+  },
+  {
+    "word": "chhupa...",
+    "start": 6.98,
+    "end": 7.22
+  },
+  {
+    "word": "aam",
+    "start": 7.72,
+    "end": 8.16
+  },
+  {
+    "word": "chillaya,",
+    "start": 8.16,
+    "end": 8.46
+  },
+  {
+    "word": "Golu",
+    "start": 9.12,
+    "end": 9.72
+  },
+  {
+    "word": "yahan",
+    "start": 9.72,
+    "end": 10.02
+  },
+  {
+    "word": "hai!",
+    "start": 10.02,
+    "end": 10.22
+  },
+  {
+    "word": "Haathi",
+    "start": 10.78,
+    "end": 11.12
+  },
+  {
+    "word": "ke",
+    "start": 11.12,
+    "end": 11.3
+  },
+  {
+    "word": "peechhe",
+    "start": 11.3,
+    "end": 11.62
+  },
+  {
+    "word": "chhupa...",
+    "start": 11.62,
+    "end": 11.86
+  },
+  {
+    "word": "aam",
+    "start": 12.56,
+    "end": 12.9
+  },
+  {
+    "word": "phir",
+    "start": 12.9,
+    "end": 13.14
+  },
+  {
+    "word": "chillaya!",
+    "start": 13.14,
+    "end": 13.5
+  },
+  {
+    "word": "Phir",
+    "start": 14.12,
+    "end": 14.28
+  },
+  {
+    "word": "Golu",
+    "start": 14.28,
+    "end": 14.68
+  },
+  {
+    "word": "gufa",
+    "start": 14.68,
+    "end": 14.96
+  },
+  {
+    "word": "mein",
+    "start": 14.96,
+    "end": 15.14
+  },
+  {
+    "word": "ghusa...",
+    "start": 15.14,
+    "end": 16.0
+  },
+  {
+    "word": "Golu",
+    "start": 16.0,
+    "end": 16.46
+  },
+  {
+    "word": "yahan",
+    "start": 16.46,
+    "end": 16.76
+  },
+  {
+    "word": "hai!",
+    "start": 16.76,
+    "end": 17.02
+  },
+  {
+    "word": "Saare",
+    "start": 17.7,
+    "end": 18.02
+  },
+  {
+    "word": "dost",
+    "start": 18.02,
+    "end": 18.6
+  },
+  {
+    "word": "aa",
+    "start": 18.6,
+    "end": 18.686
+  },
+  {
+    "word": "gaye!",
+    "start": 18.686,
+    "end": 18.9
+  },
+  {
+    "word": "Aakhir",
+    "start": 19.42,
+    "end": 19.76
+  },
+  {
+    "word": "Golu",
+    "start": 19.76,
+    "end": 20.1
+  },
+  {
+    "word": "ne",
+    "start": 20.1,
+    "end": 20.22
+  },
+  {
+    "word": "aam",
+    "start": 20.22,
+    "end": 20.6
+  },
+  {
+    "word": "baant",
+    "start": 20.6,
+    "end": 20.82
+  },
+  {
+    "word": "diya...",
+    "start": 20.82,
+    "end": 21.08
+  },
+  {
+    "word": "aur",
+    "start": 21.6,
+    "end": 21.74
+  },
+  {
+    "word": "ek",
+    "start": 21.74,
+    "end": 22.08
+  },
+  {
+    "word": "aam",
+    "start": 22.08,
+    "end": 22.44
+  },
+  {
+    "word": "ke",
+    "start": 22.44,
+    "end": 22.6
+  },
+  {
+    "word": "das",
+    "start": 22.6,
+    "end": 22.94
+  },
+  {
+    "word": "aam",
+    "start": 22.94,
+    "end": 23.26
+  },
+  {
+    "word": "ban",
+    "start": 23.26,
+    "end": 23.42
+  },
+  {
+    "word": "gaye!",
+    "start": 23.42,
+    "end": 23.7
+  },
+  {
+    "word": "Jaadui",
+    "start": 24.14,
+    "end": 24.58
+  },
+  {
+    "word": "aam",
+    "start": 24.58,
+    "end": 24.88
+  },
+  {
+    "word": "ko",
+    "start": 24.88,
+    "end": 25.04
+  },
+  {
+    "word": "akele",
+    "start": 25.04,
+    "end": 25.5
+  },
+  {
+    "word": "khana",
+    "start": 25.5,
+    "end": 25.78
+  },
+  {
+    "word": "pasand",
+    "start": 25.78,
+    "end": 26.16
+  },
+  {
+    "word": "nahi!",
+    "start": 26.16,
+    "end": 26.4
+  },
+  {
+    "word": "Tum",
+    "start": 26.84,
+    "end": 27.06
+  },
+  {
+    "word": "hote",
+    "start": 27.06,
+    "end": 27.3
+  },
+  {
+    "word": "to",
+    "start": 27.3,
+    "end": 27.48
+  },
+  {
+    "word": "kya",
+    "start": 27.48,
+    "end": 27.62
+  },
+  {
+    "word": "karte?",
+    "start": 27.62,
+    "end": 27.84
+  },
+  {
+    "word": "Roz",
+    "start": 28.34,
+    "end": 28.7
+  },
+  {
+    "word": "ek",
+    "start": 28.7,
+    "end": 28.96
+  },
+  {
+    "word": "nayi",
+    "start": 28.96,
+    "end": 29.26
+  },
+  {
+    "word": "kahani.",
+    "start": 29.26,
+    "end": 29.54
+  },
+  {
+    "word": "Kal:",
+    "start": 30.0,
+    "end": 30.38
+  },
+  {
+    "word": "Gajraj",
+    "start": 30.8,
+    "end": 31.4
+  },
+  {
+    "word": "ki",
+    "start": 31.4,
+    "end": 31.58
+  },
+  {
+    "word": "chheenk",
+    "start": 31.58,
+    "end": 31.94
+  },
+  {
+    "word": "se",
+    "start": 31.94,
+    "end": 32.3
+  },
+  {
+    "word": "udd",
+    "start": 32.5,
+    "end": 32.62
+  },
+  {
+    "word": "gaya",
+    "start": 32.62,
+    "end": 32.78
+  },
+  {
+    "word": "ghar.",
+    "start": 32.78,
+    "end": 32.94
+  },
+  {
+    "word": "Follow",
+    "start": 33.34,
+    "end": 33.62
+  },
+  {
+    "word": "karo!",
+    "start": 33.62,
+    "end": 33.82
+  }
+]

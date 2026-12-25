@@ -36,7 +36,8 @@ export const EndCard: React.FC<Props> = ({ keyword, lead = "Want it?", sub = "I 
       }}
     >
       <div style={{ fontSize: 56, fontWeight: 700, opacity: 0.75 }}>{lead}</div>
-      <div style={{ fontSize: 44, fontWeight: 600, margin: "28px 0 12px", opacity: 0.6 }}>Comment</div>
+      {/* A follow card is not a comment-keyword ask. */}
+      <div style={{ fontSize: 44, fontWeight: 600, margin: "28px 0 12px", opacity: 0.6 }}>{keyword === "FOLLOW" ? null : "Comment"}</div>
       <div style={{ ...pill.style, display: "inline-block" }}>
         <div
           style={{

@@ -1,0 +1,302 @@
+{
+  "music": "playful",
+  "keywords": [
+    "Aam",
+    "Golu",
+    "mera!",
+    "das",
+    "aam!",
+    "Gajraj",
+    "Follow"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "monkeys"
+      ],
+      "image": "A startled boy surrounded by jumping monkeys, as if something just shouted.",
+      "title": "AAM chillaya?!",
+      "highlight": "AAM",
+      "titleWord": 0,
+      "sticker": {
+        "text": "🥭 😱",
+        "word": 0,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 0,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        1
+      ],
+      "reuse": "sonu-sher-day14/abc"
+    },
+    {
+      "name": "mila",
+      "fromWord": 3,
+      "motion": "zoom-out",
+      "cast": [
+        "monkeys"
+      ],
+      "image": "A magical golden burst of light among curious animals.",
+      "title": "Jaadui AAM!",
+      "highlight": "AAM!",
+      "titleWord": 8,
+      "sticker": {
+        "text": "✨🥭✨",
+        "word": 8,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "word": 8
+        }
+      ],
+      "reuse": "sonu-sher-day9/chatak"
+    },
+    {
+      "name": "mera",
+      "fromWord": 10,
+      "motion": "zoom-in",
+      "cast": [
+        "golu"
+      ],
+      "image": "Close-up of a grinning baby monkey.",
+      "title": "Sirf MERA!",
+      "highlight": "MERA!",
+      "titleWord": 13,
+      "sticker": {
+        "text": "🐒 🥭",
+        "word": 13,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 14
+        }
+      ],
+      "hits": [
+        14
+      ]
+    },
+    {
+      "name": "jhaadi",
+      "fromWord": 15,
+      "motion": "pan-right",
+      "cast": [],
+      "image": "Birds bursting out of the bushes at night.",
+      "title": "Golu YAHAN hai!",
+      "highlight": "YAHAN",
+      "titleWord": 21,
+      "sticker": {
+        "text": "🥭 📢",
+        "word": 19,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 16,
+          "volume": 0.5
+        },
+        {
+          "name": "boing",
+          "word": 21
+        }
+      ],
+      "hits": [
+        21
+      ]
+    },
+    {
+      "name": "haathi",
+      "fromWord": 24,
+      "motion": "pan-up",
+      "cast": [
+        "gajraj",
+        "monkeys"
+      ],
+      "image": "Monkeys in front of Gajraj the elephant.",
+      "title": "Phir CHILLAYA!",
+      "highlight": "CHILLAYA!",
+      "titleWord": 30,
+      "sticker": {
+        "text": "🐘 🤫",
+        "word": 24,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 24,
+          "volume": 0.35
+        },
+        {
+          "name": "boing",
+          "word": 30
+        }
+      ],
+      "hits": [
+        30
+      ]
+    },
+    {
+      "name": "gufa",
+      "fromWord": 31,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "A boy and a lion cub peeking at a dark cave mouth.",
+      "title": "Gufa mein bhi!",
+      "highlight": "bhi!",
+      "titleWord": 33,
+      "sticker": {
+        "text": "🤫 🥭",
+        "word": 33,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 31,
+          "volume": 0.4
+        },
+        {
+          "name": "boom",
+          "word": 36,
+          "volume": 0.5
+        }
+      ],
+      "hits": [
+        36
+      ]
+    },
+    {
+      "name": "dost",
+      "fromWord": 39,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj",
+        "monkeys"
+      ],
+      "image": "All the jungle friends gather happily.",
+      "title": "Golu ne BAANTA!",
+      "highlight": "BAANTA!",
+      "titleWord": 47,
+      "sticker": {
+        "text": "🥭 🤝",
+        "word": 47,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 39
+        },
+        {
+          "name": "ding",
+          "word": 47
+        }
+      ]
+    },
+    {
+      "name": "das",
+      "fromWord": 49,
+      "motion": "zoom-in",
+      "cast": [
+        "monkeys",
+        "gajraj"
+      ],
+      "image": "Monkeys cheering as magic light swirls around them.",
+      "title": "EK ke DAS!",
+      "highlight": "DAS!",
+      "titleWord": 53,
+      "sticker": {
+        "text": "🥭🥭🥭🥭🥭",
+        "word": 53,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "word": 53
+        },
+        {
+          "name": "dhol",
+          "word": 56,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        53
+      ]
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 64,
+      "motion": "pan-up",
+      "cast": [
+        "sonu",
+        "cub",
+        "monkeys"
+      ],
+      "image": "Sonu, the cub and monkeys riding Gajraj.",
+      "title": "Tum KYA karte?",
+      "highlight": "KYA",
+      "titleWord": 67,
+      "sticker": {
+        "text": "🤔 💭",
+        "word": 67,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 67
+        }
+      ]
+    },
+    {
+      "name": "end",
+      "fromWord": 73,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "gajraj",
+        "cub"
+      ],
+      "image": "Sonu rides happily on Gajraj with the cub while jungle animals cheer.",
+      "end": {
+        "keyword": "FOLLOW",
+        "lead": "Kal ki kahani:",
+        "sub": "Gajraj ki chheenk se udd gaya ghar"
+      },
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 74,
+          "volume": 0.35
+        },
+        {
+          "name": "ding",
+          "word": 81
+        }
+      ],
+      "reuse": "sonu-sher-day2/rakshak"
+    }
+  ]
+}

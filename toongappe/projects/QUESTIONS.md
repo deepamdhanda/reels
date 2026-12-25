@@ -34,4 +34,10 @@ One row per reel. The newest row with an empty "Answered in" is the open questio
 | 2026-12-23 | sonu-sher-day31 | Ab sabko kaun nahlayega: Gajraj ya baarish? | Gajraj. Chhotu's papa washes the muddy team with his trunk at the waterfall; Day 32 opens with Gajraj filling his trunk | story plan | sonu-sher-day32 |
 | 2026-12-23 | sonu-sher-day32 | Ab mendhak kahaan gira: Golu ke sir par ya patte par? | Golu. The sneezed-out frog lands on Golu's head; Day 33 opens with the frog sitting on Golu's head like a cap | story plan | sonu-sher-day33 |
 | 2026-12-23 | sonu-sher-day33 | Ab mendhak kis par koodega: Sonu ya Gajraj? | Sonu. The frog jumps onto Sonu's nose; Day 34 opens with the frog sitting on Sonu's nose | story plan | sonu-sher-day34 |
-| 2026-12-24 | sonu-sher-day34 | Ab Sonu ke sir par kya girega: aam ya nariyal? | aam. A ripe mango drops onto Sonu's head; Day 35 opens with the mango falling from the tree | story plan | |
+| 2026-12-24 | sonu-sher-day34 | Ab Sonu ke sir par kya girega: aam ya nariyal? | aam. A ripe mango drops onto Sonu's head; Day 35 opens with the mango falling from the tree | story plan | golu-jaadui-aam |
+
+## Promised topics
+
+| Made | Reel | Topic promised for the next reel |
+|---|---|---|
+| 2026-12-25 | golu-jaadui-aam | Gajraj ki chheenk se udd gaya ghar |
