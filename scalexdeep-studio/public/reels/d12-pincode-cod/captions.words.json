@@ -1,0 +1,287 @@
+[
+  {
+    "word": "Shopify",
+    "start": 0,
+    "end": 0.52
+  },
+  {
+    "word": "COD",
+    "start": 0.52,
+    "end": 0.8
+  },
+  {
+    "word": "brands,",
+    "start": 0.8,
+    "end": 1.2
+  },
+  {
+    "word": "40%",
+    "start": 1.2,
+    "end": 1.38
+  },
+  {
+    "word": "RTO",
+    "start": 1.38,
+    "end": 2.16
+  },
+  {
+    "word": "wale",
+    "start": 2.16,
+    "end": 2.42
+  },
+  {
+    "word": "pincode",
+    "start": 2.42,
+    "end": 2.72
+  },
+  {
+    "word": "band",
+    "start": 2.72,
+    "end": 2.98
+  },
+  {
+    "word": "kiye?",
+    "start": 2.98,
+    "end": 3.22
+  },
+  {
+    "word": "9,400",
+    "start": 3.62,
+    "end": 4.62
+  },
+  {
+    "word": "rupaye",
+    "start": 4.62,
+    "end": 4.88
+  },
+  {
+    "word": "gaye!",
+    "start": 4.88,
+    "end": 5.33
+  },
+  {
+    "word": "Example:",
+    "start": 5.68,
+    "end": 6.34
+  },
+  {
+    "word": "100",
+    "start": 6.67,
+    "end": 6.971
+  },
+  {
+    "word": "orders,",
+    "start": 6.971,
+    "end": 7.551
+  },
+  {
+    "word": "60",
+    "start": 7.551,
+    "end": 7.8
+  },
+  {
+    "word": "delivered,",
+    "start": 7.8,
+    "end": 8.26
+  },
+  {
+    "word": "har",
+    "start": 8.6,
+    "end": 8.74
+  },
+  {
+    "word": "ek",
+    "start": 8.74,
+    "end": 9.02
+  },
+  {
+    "word": "250",
+    "start": 9.02,
+    "end": 9.36
+  },
+  {
+    "word": "profit.",
+    "start": 9.36,
+    "end": 9.98
+  },
+  {
+    "word": "40",
+    "start": 10.42,
+    "end": 10.84
+  },
+  {
+    "word": "RTO,",
+    "start": 10.84,
+    "end": 11.38
+  },
+  {
+    "word": "har",
+    "start": 11.8,
+    "end": 12.3
+  },
+  {
+    "word": "ek",
+    "start": 12.3,
+    "end": 12.52
+  },
+  {
+    "word": "140",
+    "start": 12.52,
+    "end": 13.08
+  },
+  {
+    "word": "loss.",
+    "start": 13.08,
+    "end": 13.38
+  },
+  {
+    "word": "Net",
+    "start": 13.8,
+    "end": 14.08
+  },
+  {
+    "word": "profit",
+    "start": 14.08,
+    "end": 14.42
+  },
+  {
+    "word": "9,400.",
+    "start": 14.42,
+    "end": 15.56
+  },
+  {
+    "word": "Fix:",
+    "start": 15.99,
+    "end": 16.34
+  },
+  {
+    "word": "har",
+    "start": 16.72,
+    "end": 16.92
+  },
+  {
+    "word": "pincode",
+    "start": 16.92,
+    "end": 17.28
+  },
+  {
+    "word": "ka",
+    "start": 17.28,
+    "end": 17.44
+  },
+  {
+    "word": "yahi",
+    "start": 17.44,
+    "end": 17.68
+  },
+  {
+    "word": "hisaab",
+    "start": 17.68,
+    "end": 17.98
+  },
+  {
+    "word": "nikalo.",
+    "start": 17.98,
+    "end": 18.36
+  },
+  {
+    "word": "70",
+    "start": 18.78,
+    "end": 19.18
+  },
+  {
+    "word": "RTO",
+    "start": 19.18,
+    "end": 19.52
+  },
+  {
+    "word": "pe",
+    "start": 19.52,
+    "end": 19.68
+  },
+  {
+    "word": "minus",
+    "start": 19.68,
+    "end": 20.1
+  },
+  {
+    "word": "2,300,",
+    "start": 20.1,
+    "end": 20.52
+  },
+  {
+    "word": "wahan",
+    "start": 20.52,
+    "end": 21.24
+  },
+  {
+    "word": "sirf",
+    "start": 21.24,
+    "end": 21.5
+  },
+  {
+    "word": "prepaid.",
+    "start": 21.5,
+    "end": 21.92
+  },
+  {
+    "word": "Tumhara",
+    "start": 22.3,
+    "end": 22.66
+  },
+  {
+    "word": "RTO",
+    "start": 22.66,
+    "end": 23
+  },
+  {
+    "word": "kitna",
+    "start": 23,
+    "end": 23.32
+  },
+  {
+    "word": "hai,",
+    "start": 23.32,
+    "end": 23.48
+  },
+  {
+    "word": "15,",
+    "start": 23.75,
+    "end": 24.012
+  },
+  {
+    "word": "25",
+    "start": 24.012,
+    "end": 24.275
+  },
+  {
+    "word": "ya",
+    "start": 24.275,
+    "end": 24.538
+  },
+  {
+    "word": "35",
+    "start": 24.538,
+    "end": 24.8
+  },
+  {
+    "word": "plus?",
+    "start": 24.8,
+    "end": 25.06
+  },
+  {
+    "word": "Day",
+    "start": 25.43,
+    "end": 25.66
+  },
+  {
+    "word": "13",
+    "start": 25.66,
+    "end": 25.86
+  },
+  {
+    "word": "kal.",
+    "start": 25.86,
+    "end": 26.24
+  }
+]
