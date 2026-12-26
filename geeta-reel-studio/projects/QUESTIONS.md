@@ -43,3 +43,4 @@ One row per reel. The newest row with an empty "Answered in" is the open questio
 | Made | Reel | Topic promised for the next reel |
 |---|---|---|
 | 2026-12-25 | q25-pehla-mauka | Yuddh se pehle Yudhishthir ne kavach kyun utaara? (Bhishma Parva, Section XLIII, Ganguli: he took off armour, laid down weapons and went to the elders for leave and blessing) |
+| 2026-12-26 | q26-kavach-kyun-utaara | Bhishma ne apni haar ka raaz kyun bataya? (Bhishma Parva, Section CVIII, Ganguli: the Pandavas went to Bhishma at night and asked how Bhishma could be slain; the answer points to Sikhandin in front) |
