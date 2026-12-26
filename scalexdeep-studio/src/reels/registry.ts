@@ -18,6 +18,7 @@ import * as r_d11_rto_missing from "./d11-rto-missing/Reel";
 import * as r_d12_pincode_cod from "./d12-pincode-cod/Reel";
 import * as r_d13_duplicate_order from "./d13-duplicate-order/Reel";
 import * as r_d14_remittance_gap from "./d14-remittance-gap/Reel";
+import * as r_d15_rto_restock from "./d15-rto-restock/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -44,6 +45,7 @@ export const REELS: ReelEntry[] = [
   { id: "d12-pincode-cod", Component: r_d12_pincode_cod.Reel, durationInFrames: r_d12_pincode_cod.durationInFrames },
   { id: "d13-duplicate-order", Component: r_d13_duplicate_order.Reel, durationInFrames: r_d13_duplicate_order.durationInFrames },
   { id: "d14-remittance-gap", Component: r_d14_remittance_gap.Reel, durationInFrames: r_d14_remittance_gap.durationInFrames },
+  { id: "d15-rto-restock", Component: r_d15_rto_restock.Reel, durationInFrames: r_d15_rto_restock.durationInFrames },
   // <new-reel-entries>
 ];
 

@@ -15,3 +15,4 @@ Day 11 · 2026-12-25 · d11-rto-missing · RTO parcel never reaches warehouse (e
 Day 12 · 2026-12-25 · d12-pincode-cod · Blocking COD on high-RTO pincodes without the net calculation (example) · 40% RTO pincode pe COD band? ₹9,400 gaye
 Day 13 · 2026-12-25 · d13-duplicate-order · Same customer, two open COD orders (example) · Ek customer, 2 COD order? ₹4,200 gaye
 Day 14 · 2026-12-25 · d14-remittance-gap · Delivered COD orders missing from remittance (example) · Order delivered. Paisa gayab? ₹9,600 (Day 15 promised: returned RTO stock stuck, not back on sale)
+Day 15 · 2026-12-26 · d15-rto-restock · RTO stock received but not restocked (myth vs data) · RTO wapas aaya, website pe Sold out? ₹20,000 (Day 16 promised: COD charge billed on RTO orders)

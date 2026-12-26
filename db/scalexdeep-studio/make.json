@@ -605,8 +605,47 @@
         "costUsd": 0.4872645
       },
       "error": null
+    },
+    {
+      "at": "2026-12-26T19:35:38.739Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51997323634",
+      "kind": "make",
+      "ok": true,
+      "reelId": "d15-rto-restock",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798314000,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.15,
+              "resetsAt": 1798314000,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.15,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-26T19:34:27.019Z",
+        "minutes": 3.3,
+        "turns": 23,
+        "tokens": 928689,
+        "outputTokens": 13581,
+        "costUsd": 0.43712049999999997
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-25T19:34:55.019Z"
+  "updatedAt": "2026-12-26T19:35:38.739Z"
 }
