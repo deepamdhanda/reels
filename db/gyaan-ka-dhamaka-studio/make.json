@@ -664,8 +664,47 @@
         "costUsd": 1.0685794
       },
       "error": null
+    },
+    {
+      "at": "2026-12-26T19:44:04.363Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51997323634",
+      "kind": "make",
+      "ok": true,
+      "reelId": "c43-khidki-gol",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798314000,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.2,
+              "resetsAt": 1798314000,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.15,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-26T19:39:05.366Z",
+        "minutes": 7.9,
+        "turns": 58,
+        "tokens": 2100821,
+        "outputTokens": 33949,
+        "costUsd": 1.0476932
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-25T19:50:41.436Z",
+  "updatedAt": "2026-12-26T19:44:04.363Z",
   "auto": null
 }

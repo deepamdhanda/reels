@@ -44,3 +44,4 @@ One row per reel. The newest row with an empty "Answered in" is the open questio
 | Made | Reel | Topic promised for the next reel |
 |---|---|---|
 | 2026-12-25 | c42-patri-patthar | Hawaijahaz ki khidki gol kyun? |
+| 2026-12-26 | c43-khidki-gol | Plane ki khidki mein chhota sa chhed kyun? |
