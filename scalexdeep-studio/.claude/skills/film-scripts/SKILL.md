@@ -14,14 +14,14 @@ One file per reel: `projects/film/<YYYY-MM-DD>-<n>.md` (date = the Sunday of the
 ## Each script
 
 ```
-# <short title>  ·  <pillar>  ·  ~<seconds> s
+# <short title>  ·  <pillar>  ·  ~18-24 s
 **Hook on screen (frame 0):** <max 8 words, the loss/number>
-**Say (Hinglish, natural, max 85 words):**
+**Say (Hinglish, natural, max 60 words):**
 <lines, one breath each>
 **On-screen text per line:** <English keywords>
 **Shots:** <e.g. 1 talking head eye-level; 2 screen recording of Shopify RTO report; 3 hand holding returned parcel>
-**End:** <real question> + "Comment RTO, free checklist DM karunga" + "Follow @scalexdeep"
-**Caption (post.md style):** <hook line, 2–3 value lines, comment ask, follow line, 3–5 hashtags>
+**End:** by about second 12 ask "Tumhara RTO kitna hai: 15%, 25% ya 35%+?"; last 3 s spoken: "Follow @scalexdeep" + the exact next topic (STRATEGY.md "Every reel"). Never "Comment RTO".
+**Caption (post.md style):** <hook line, 2–3 value lines, RTO % question, follow line, 3–5 hashtags>
 **Alternate hook for a trial reel:** <a different opening>
 ```
 
