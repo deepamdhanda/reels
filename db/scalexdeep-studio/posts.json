@@ -420,6 +420,56 @@
         "instagram:scalexdeep",
         "facebook:101579575385620"
       ]
+    },
+    {
+      "id": "d10-address-line",
+      "title": "address line",
+      "caption": "Adhoora address = RTO. 1,000 COD order wale Shopify brands, checkout check karo 👇\n\nExample: 100 adhoore address, 50 RTO × (₹140 shipping + ₹150 ads) = ₹14,500 / mahina.\nFix: Settings → Checkout → Customer information → Address line 2 = Required. Label: flat / house no. + landmark.\nThird-party COD checkout use karte ho toh wahan yahi field mandatory karo. Required karne ke baad checkout completion bhi dekhte raho.\n\nTumhara RTO kitna hai: 15%, 25% ya 35%+? Neeche likho 👇\nFollow @scalexdeep for Day 11\n\n#d2cindia #shopifyindia #codorders #rto #ecommerceindia",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/scalexdeep-studio--d10-address-line.mp4",
+      "asset": "scalexdeep-studio--d10-address-line.mp4",
+      "madeAt": "2026-12-25T02:12:02.453Z",
+      "date": "2026-12-26",
+      "slot": "19:30",
+      "onTime": true,
+      "postedAt": "2026-12-26T14:00:22.282Z",
+      "results": [
+        {
+          "account": "instagram:scalexdeep",
+          "platform": "instagram",
+          "handle": "scalexdeep",
+          "tries": 1,
+          "at": "2026-12-26T14:00:22.684Z",
+          "permalink": "https://www.instagram.com/reel/DhahIEzBYHH/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-26T14:02:36.442Z",
+            "permalink": "https://www.instagram.com/stories/scalexdeep/4060704827653929873",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:101579575385620",
+          "platform": "facebook",
+          "handle": "Deepam Dhanda",
+          "tries": 1,
+          "at": "2026-12-26T14:01:55.877Z",
+          "permalink": "https://www.facebook.com/reel/2690241838065051/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-26T14:03:37.020Z",
+            "permalink": "https://facebook.com/stories/101056865621911/UzpfSVNDOjE1MzAwOTgyMDU5Mjk1MjI=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:scalexdeep",
+        "facebook:101579575385620"
+      ]
     }
   ],
   "runs": [
@@ -522,6 +572,16 @@
       "reelId": "d9-box-weight",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-26T14:04:17.379Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51957936512",
+      "kind": "post",
+      "date": "2026-12-26",
+      "slot": "19:30",
+      "reelId": "d10-address-line",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -570,5 +630,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-26T13:30:14.525Z"
+  "updatedAt": "2026-12-26T14:04:17.379Z"
 }
