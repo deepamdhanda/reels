@@ -149,6 +149,66 @@
         "facebook:419893637877852",
         "youtube:UC9Gs48WJdtLgjPiBANXwpuA"
       ]
+    },
+    {
+      "id": "a3-sooraj-gayab",
+      "title": "Sooraj achanak gayab ho jaaye to?",
+      "caption": "Sooraj abhi gayab ho jaaye, to aapko kab pata chalega? ☀️\nLagbhag 8 minute 20 second baad: roshni aur gravity dono ko itna time lagta hai. Sirf kalpana, Sooraj gayab nahin hone wala. Picture scale par nahin hai.\nAap un 8 minute mein kya karte?\n\n#whatif #space #sun #hindifacts #antariksh3d",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/antariksh3d-studio--a3-sooraj-gayab.mp4",
+      "asset": "antariksh3d-studio--a3-sooraj-gayab.mp4",
+      "madeAt": "2026-12-24T00:13:18.212Z",
+      "date": "2026-12-26",
+      "slot": "18:00",
+      "onTime": true,
+      "postedAt": "2026-12-26T12:34:17.614Z",
+      "results": [
+        {
+          "account": "instagram:antariksh3d",
+          "platform": "instagram",
+          "handle": "antariksh3d",
+          "tries": 1,
+          "at": "2026-12-26T12:34:18.000Z",
+          "permalink": "https://www.instagram.com/reel/DhaXRsQyhm7/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-26T12:36:05.582Z",
+            "permalink": "https://www.instagram.com/stories/antariksh3d/4060661281941177551",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:419893637877852",
+          "platform": "facebook",
+          "handle": "Fusion finds",
+          "tries": 1,
+          "at": "2026-12-26T12:35:22.267Z",
+          "permalink": "https://www.facebook.com/reel/1564717718819841/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-26T12:37:07.599Z",
+            "permalink": "https://facebook.com/stories/122236252262543919/UzpfSVNDOjE1NTQ3OTg5MTMxMzM1MTQ=/?view_single=1",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UC9Gs48WJdtLgjPiBANXwpuA",
+          "platform": "youtube",
+          "handle": "antariksh3d",
+          "tries": 1,
+          "at": "2026-12-26T12:36:03.627Z",
+          "permalink": "https://www.youtube.com/shorts/BsM1MBRyo80",
+          "error": null
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:antariksh3d",
+        "facebook:419893637877852",
+        "youtube:UC9Gs48WJdtLgjPiBANXwpuA"
+      ]
     }
   ],
   "runs": [
@@ -169,6 +229,16 @@
       "date": "2026-12-25",
       "slot": "12:30",
       "reelId": "a2-sooraj-football",
+      "ok": true,
+      "error": null
+    },
+    {
+      "at": "2026-12-26T12:37:50.030Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51947953310",
+      "kind": "post",
+      "date": "2026-12-26",
+      "slot": "18:00",
+      "reelId": "a3-sooraj-gayab",
       "ok": true,
       "error": null
     }
@@ -206,5 +276,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-26T12:00:33.826Z"
+  "updatedAt": "2026-12-26T12:37:50.030Z"
 }
