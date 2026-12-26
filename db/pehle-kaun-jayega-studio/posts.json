@@ -37,6 +37,16 @@
       "reelId": "r1-teen-gaadi",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-26T07:06:40.057Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51912537444",
+      "kind": "post",
+      "date": "2026-12-26",
+      "slot": "12:30",
+      "ok": false,
+      "empty": true,
+      "error": "No reel was ready to post at 12:30."
     }
   ],
   "timing": {
@@ -69,5 +79,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-26T06:46:09.928Z"
+  "updatedAt": "2026-12-26T07:06:40.057Z"
 }
