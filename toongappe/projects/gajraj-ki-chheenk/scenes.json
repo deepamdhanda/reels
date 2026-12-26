@@ -1,0 +1,344 @@
+{
+  "music": "playful",
+  "keywords": [
+    "Chheenk",
+    "ghar",
+    "Gajraj",
+    "aakchhee!",
+    "Golu",
+    "aamon",
+    "Follow"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "Gajraj the elephant leaping with his trunk up.",
+      "title": "GHAR udd gaya?!",
+      "highlight": "GHAR",
+      "titleWord": 0,
+      "sticker": {
+        "text": "🐘💨🏠",
+        "word": 0,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 0,
+          "volume": 0.4
+        },
+        {
+          "name": "whoosh",
+          "word": 3,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        3
+      ],
+      "reuse": "sonu-sher-day3/gajraj-stone"
+    },
+    {
+      "name": "phool",
+      "fromWord": 5,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj",
+        "maa-sherni",
+        "cub"
+      ],
+      "image": "Gajraj sniffing near flowers with a puff of dust, friends around.",
+      "title": "Soond mein PHOOL!",
+      "highlight": "PHOOL!",
+      "titleWord": 11,
+      "sticker": {
+        "text": "🌸 👃",
+        "word": 11,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 11
+        },
+        {
+          "name": "riser",
+          "word": 12,
+          "volume": 0.4
+        },
+        {
+          "name": "boom",
+          "word": 14,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        14
+      ],
+      "reuse": "sonu-sher-day10/sniff"
+    },
+    {
+      "name": "udaa",
+      "fromWord": 15,
+      "motion": "pan-left",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "A huge puff of air bursting from the elephant's trunk.",
+      "title": "Golu ka ghar UDAA!",
+      "highlight": "UDAA!",
+      "titleWord": 23,
+      "sticker": {
+        "text": "🍃🏠🍃",
+        "word": 20,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 15
+        },
+        {
+          "name": "boing",
+          "word": 23
+        }
+      ],
+      "hits": [
+        23
+      ],
+      "reuse": "sonu-sher-day5/soond"
+    },
+    {
+      "name": "roya",
+      "fromWord": 25,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "monkeys"
+      ],
+      "image": "Upset monkeys jumping around a startled boy.",
+      "title": "Mera GHAR!",
+      "highlight": "GHAR!",
+      "titleWord": 27,
+      "sticker": {
+        "text": "🐒 😢",
+        "word": 26,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 27,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day14/abc"
+    },
+    {
+      "name": "maafi",
+      "fromWord": 29,
+      "motion": "zoom-out",
+      "cast": [
+        "gajraj",
+        "sonu",
+        "cub"
+      ],
+      "image": "Gajraj lying down low and gentle, saying sorry.",
+      "title": "MAAF karna!",
+      "highlight": "MAAF",
+      "titleWord": 31,
+      "sticker": {
+        "text": "🐘 🙏",
+        "word": 31,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 31,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day4/end"
+    },
+    {
+      "name": "jode",
+      "fromWord": 36,
+      "motion": "pan-up",
+      "cast": [
+        "gajraj",
+        "sonu",
+        "cub",
+        "monkeys"
+      ],
+      "image": "All the jungle friends together with Gajraj.",
+      "title": "Ghar TAIYAAR!",
+      "highlight": "TAIYAAR!",
+      "titleWord": 42,
+      "sticker": {
+        "text": "🍃 🔨 🏠",
+        "word": 38,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 38
+        },
+        {
+          "name": "sparkle",
+          "word": 42
+        }
+      ],
+      "reuse": "sonu-sher-day2/rakshak"
+    },
+    {
+      "name": "gudgudi",
+      "fromWord": 43,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj",
+        "cub"
+      ],
+      "image": "Gajraj standing in water, his trunk spraying.",
+      "title": "Phir GUDGUDI!",
+      "highlight": "GUDGUDI!",
+      "titleWord": 47,
+      "sticker": {
+        "text": "😳 👃",
+        "word": 47,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 43,
+          "volume": 0.4
+        }
+      ],
+      "reuse": "sonu-sher-day7/paani"
+    },
+    {
+      "name": "upar",
+      "fromWord": 49,
+      "motion": "pan-up",
+      "cast": [
+        "gajraj",
+        "sonu",
+        "cub"
+      ],
+      "image": "Gajraj raising his trunk high while friends cheer.",
+      "title": "Soond UPAR!",
+      "highlight": "UPAR!",
+      "titleWord": 54,
+      "sticker": {
+        "text": "⬆️ 💨",
+        "word": 54,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 53,
+          "volume": 0.35
+        },
+        {
+          "name": "boom",
+          "word": 56,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        56
+      ],
+      "reuse": "sonu-sher-day11/nikaali"
+    },
+    {
+      "name": "aam",
+      "fromWord": 57,
+      "motion": "zoom-out",
+      "cast": [
+        "monkeys"
+      ],
+      "image": "A golden burst with happy little animals.",
+      "title": "AAMON ki baarish!",
+      "highlight": "AAMON",
+      "titleWord": 59,
+      "sticker": {
+        "text": "🥭🥭🥭🥭🥭",
+        "word": 59,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "word": 59
+        },
+        {
+          "name": "dhol",
+          "word": 61,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        61
+      ],
+      "reuse": "sonu-sher-day9/chatak"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 62,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "monkeys"
+      ],
+      "image": "A boy thinking with a finger on his lips.",
+      "title": "MAAF karte?",
+      "highlight": "MAAF",
+      "titleWord": 66,
+      "sticker": {
+        "text": "🤔 💭",
+        "word": 66,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 66
+        }
+      ],
+      "reuse": "sonu-sher-day1/whistle"
+    },
+    {
+      "name": "end",
+      "fromWord": 68,
+      "motion": "zoom-in",
+      "cast": [
+        "cub"
+      ],
+      "image": "The tiny lion cub trapped and floating in a bubble.",
+      "end": {
+        "keyword": "FOLLOW",
+        "lead": "Kal ki kahani:",
+        "sub": "Chuhiya ne bachaya sher ka bachcha"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 73
+        },
+        {
+          "name": "ding",
+          "word": 79
+        }
+      ],
+      "reuse": "sonu-sher-day4/float"
+    }
+  ]
+}

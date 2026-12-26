@@ -41,3 +41,4 @@ One row per reel. The newest row with an empty "Answered in" is the open questio
 | Made | Reel | Topic promised for the next reel |
 |---|---|---|
 | 2026-12-25 | golu-jaadui-aam | Gajraj ki chheenk se udd gaya ghar |
+| 2026-12-26 | gajraj-ki-chheenk | Chuhiya ne bachaya sher ka bachcha |
