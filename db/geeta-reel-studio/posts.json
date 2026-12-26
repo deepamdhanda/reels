@@ -1403,6 +1403,66 @@
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
         "facebook:169279089593392"
       ]
+    },
+    {
+      "id": "q24-swarg-ka-saathi",
+      "title": "swarg ka saathi",
+      "caption": "Woh kutta asal mein kaun tha? A) Dharmdev B) Vayudev C) Agnidev. Comment mein ek akshar likho 👇 Jawab kal!\n\nPaanchon Pandav, Draupadi aur ek kutta pahaad ki yatra par nikle. Raaste mein Draupadi aur chaar bhai ek-ek karke gir gaye, par kutta Yudhishthir ke saath chalta raha. Indra rath lekar aaye, tab bhi Yudhishthir ne use nahi chhoda. (Mahabharata, Mahaprasthanika Parva)\n\nYeh reel us dost ko bhejo jo kabhi saath nahi chhodta.\n\n#mahabharata #yudhishthir #pandav #gitaquiz #mahabharat #VasudevKiGita",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/geeta-reel-studio--q24-swarg-ka-saathi.mp4",
+      "asset": "geeta-reel-studio--q24-swarg-ka-saathi.mp4",
+      "madeAt": "2026-12-24T19:43:46.311Z",
+      "date": "2026-12-26",
+      "slot": "21:00",
+      "onTime": true,
+      "postedAt": "2026-12-26T15:30:26.062Z",
+      "results": [
+        {
+          "account": "instagram:vasudevkigita",
+          "platform": "instagram",
+          "handle": "vasudevkigita",
+          "tries": 1,
+          "at": "2026-12-26T15:30:26.531Z",
+          "permalink": "https://www.instagram.com/reel/DharbrMRow-/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-26T15:31:54.198Z",
+            "permalink": "https://www.instagram.com/stories/vasudevkigita/4060749764089056701",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+          "platform": "youtube",
+          "handle": "vasudekigita",
+          "tries": 1,
+          "at": "2026-12-26T15:31:27.858Z",
+          "permalink": "https://www.youtube.com/shorts/p0QLpdTUHVI",
+          "error": null
+        },
+        {
+          "account": "facebook:169279089593392",
+          "platform": "facebook",
+          "handle": "Vasudev Ki Geeta",
+          "tries": 1,
+          "at": "2026-12-26T15:31:30.107Z",
+          "permalink": "https://www.facebook.com/reel/2413588769451947/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-26T15:32:56.178Z",
+            "permalink": "https://facebook.com/stories/122095681784097352/UzpfSVNDOjE0ODUzNzczMDY0ODM1NDM=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:vasudevkigita",
+        "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+        "facebook:169279089593392"
+      ]
     }
   ],
   "runs": [
@@ -1655,6 +1715,16 @@
       "reelId": "q23-bheem-ki-thali",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-26T15:33:20.702Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51968434467",
+      "kind": "post",
+      "date": "2026-12-26",
+      "slot": "21:00",
+      "reelId": "q24-swarg-ka-saathi",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1728,5 +1798,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-26T15:00:24.395Z"
+  "updatedAt": "2026-12-26T15:33:20.702Z"
 }

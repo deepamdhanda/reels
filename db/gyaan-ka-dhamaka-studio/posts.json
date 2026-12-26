@@ -958,6 +958,66 @@
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
         "facebook:111970723791879"
       ]
+    },
+    {
+      "id": "c37-ghoomta-sikka",
+      "title": "5-Second Challenge #37",
+      "caption": "1 se 100 tak likho, to 9 kitni baar likhoge? Bina likhe apna number comment karo 👇\n\nAaj ka sawaal: ek sikka apne jitne doosre sikke ke chaaron taraf ludhke, to kitni baar ghoomega? 1 nahi, 2! 🪙\nKyunki uska beech apne ghere se dugna raasta chalta hai (bina phisle).\n\nPichhla jawab: 3 moze 🧦\n\nGhar pe do sikke leke try karo, phir us dost ko bhejo jo \"1 baar\" pe ada rahega 😄\nFollow @gyaankadhamaka\n\n#gyaankadhamaka #5secondchallenge #brainteaser #paheli #mathpuzzle #coinparadox",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--c37-ghoomta-sikka.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--c37-ghoomta-sikka.mp4",
+      "madeAt": "2026-12-23T10:37:00.058Z",
+      "date": "2026-12-26",
+      "slot": "21:00",
+      "onTime": true,
+      "postedAt": "2026-12-26T15:33:20.705Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-26T15:33:21.024Z",
+          "permalink": "https://www.instagram.com/reel/Dharw_hRHim/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-26T15:35:05.126Z",
+            "permalink": "https://www.instagram.com/stories/gyaankadhamaka/4060751368745883845",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-26T15:34:23.365Z",
+          "permalink": "https://www.youtube.com/shorts/uGS7lvgofHg",
+          "error": null
+        },
+        {
+          "account": "facebook:111970723791879",
+          "platform": "facebook",
+          "handle": "MercedoMart",
+          "tries": 1,
+          "at": "2026-12-26T15:34:25.567Z",
+          "permalink": "https://www.facebook.com/reel/1176259218321961/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-26T15:36:06.463Z",
+            "permalink": "https://facebook.com/stories/110626741075175/UzpfSVNDOjMwODQ2ODkwMTQ4MjM0MTc4/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:gyaankadhamaka",
+        "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+        "facebook:111970723791879"
+      ]
     }
   ],
   "runs": [
@@ -1120,6 +1180,16 @@
       "reelId": "c36-teen-cut-cake",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-26T15:36:45.697Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51968434467",
+      "kind": "post",
+      "date": "2026-12-26",
+      "slot": "21:00",
+      "reelId": "c37-ghoomta-sikka",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1186,5 +1256,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-26T15:00:24.396Z"
+  "updatedAt": "2026-12-26T15:36:45.697Z"
 }
