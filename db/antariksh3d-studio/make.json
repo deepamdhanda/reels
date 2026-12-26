@@ -330,8 +330,47 @@
         "costUsd": 0.8658955
       },
       "error": null
+    },
+    {
+      "at": "2026-12-26T19:37:46.843Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51997323634",
+      "kind": "make",
+      "ok": true,
+      "reelId": "a9-chaand-door",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798314000,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.16,
+              "resetsAt": 1798314000,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.15,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-26T19:35:13.582Z",
+        "minutes": 4.2,
+        "turns": 49,
+        "tokens": 1820223,
+        "outputTokens": 21552,
+        "costUsd": 0.7746762999999999
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-25T19:39:49.909Z"
+  "updatedAt": "2026-12-26T19:37:46.843Z"
 }

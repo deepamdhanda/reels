@@ -1,0 +1,362 @@
+[
+ {
+  "word": "Chaand",
+  "start": 0,
+  "end": 0.36
+ },
+ {
+  "word": "har",
+  "start": 0.36,
+  "end": 0.62
+ },
+ {
+  "word": "saal",
+  "start": 0.62,
+  "end": 0.98
+ },
+ {
+  "word": "humse",
+  "start": 0.98,
+  "end": 1.32
+ },
+ {
+  "word": "door",
+  "start": 1.32,
+  "end": 1.66
+ },
+ {
+  "word": "ja",
+  "start": 1.66,
+  "end": 1.788
+ },
+ {
+  "word": "raha",
+  "start": 1.788,
+  "end": 1.98
+ },
+ {
+  "word": "hai.",
+  "start": 1.98,
+  "end": 2.16
+ },
+ {
+  "word": "Kitna?",
+  "start": 2.9,
+  "end": 3.24
+ },
+ {
+  "word": "Lagbhag",
+  "start": 3.9,
+  "end": 4.3
+ },
+ {
+  "word": "teen",
+  "start": 4.3,
+  "end": 4.72
+ },
+ {
+  "word": "dashamlav",
+  "start": 4.72,
+  "end": 5.2
+ },
+ {
+  "word": "aath",
+  "start": 5.2,
+  "end": 5.5
+ },
+ {
+  "word": "centimetre.",
+  "start": 5.5,
+  "end": 6.12
+ },
+ {
+  "word": "Yaani",
+  "start": 6.12,
+  "end": 6.76
+ },
+ {
+  "word": "jitne",
+  "start": 6.76,
+  "end": 7.06
+ },
+ {
+  "word": "aapke",
+  "start": 7.06,
+  "end": 7.26
+ },
+ {
+  "word": "naakhoon",
+  "start": 7.26,
+  "end": 7.58
+ },
+ {
+  "word": "badhte",
+  "start": 7.58,
+  "end": 7.88
+ },
+ {
+  "word": "hain.",
+  "start": 7.88,
+  "end": 8
+ },
+ {
+  "word": "Kam",
+  "start": 8.82,
+  "end": 8.98
+ },
+ {
+  "word": "lagta",
+  "start": 8.98,
+  "end": 9.24
+ },
+ {
+  "word": "hai?",
+  "start": 9.24,
+  "end": 9.48
+ },
+ {
+  "word": "Aapki",
+  "start": 9.84,
+  "end": 10.2
+ },
+ {
+  "word": "poori",
+  "start": 10.2,
+  "end": 10.46
+ },
+ {
+  "word": "zindagi",
+  "start": 10.46,
+  "end": 10.8
+ },
+ {
+  "word": "mein",
+  "start": 10.8,
+  "end": 10.98
+ },
+ {
+  "word": "kareeb",
+  "start": 10.98,
+  "end": 11.2
+ },
+ {
+  "word": "teen",
+  "start": 11.2,
+  "end": 11.48
+ },
+ {
+  "word": "metre.",
+  "start": 11.48,
+  "end": 11.82
+ },
+ {
+  "word": "Aur",
+  "start": 11.82,
+  "end": 12.42
+ },
+ {
+  "word": "aaj",
+  "start": 12.42,
+  "end": 12.76
+ },
+ {
+  "word": "ki",
+  "start": 12.76,
+  "end": 12.88
+ },
+ {
+  "word": "raftaar",
+  "start": 12.88,
+  "end": 13.28
+ },
+ {
+  "word": "se,",
+  "start": 13.28,
+  "end": 13.52
+ },
+ {
+  "word": "das",
+  "start": 13.84,
+  "end": 14.02
+ },
+ {
+  "word": "karod",
+  "start": 14.02,
+  "end": 14.3
+ },
+ {
+  "word": "saal",
+  "start": 14.3,
+  "end": 14.58
+ },
+ {
+  "word": "mein",
+  "start": 14.58,
+  "end": 14.8
+ },
+ {
+  "word": "hazaaron",
+  "start": 14.8,
+  "end": 15.18
+ },
+ {
+  "word": "kilometre.",
+  "start": 15.18,
+  "end": 15.64
+ },
+ {
+  "word": "Kabhi",
+  "start": 16.24,
+  "end": 16.82
+ },
+ {
+  "word": "Chaand",
+  "start": 16.82,
+  "end": 17.1
+ },
+ {
+  "word": "bahut",
+  "start": 17.1,
+  "end": 17.54
+ },
+ {
+  "word": "paas",
+  "start": 17.54,
+  "end": 17.8
+ },
+ {
+  "word": "tha,",
+  "start": 17.8,
+  "end": 17.98
+ },
+ {
+  "word": "aur",
+  "start": 17.98,
+  "end": 18.56
+ },
+ {
+  "word": "aasmaan",
+  "start": 18.56,
+  "end": 18.96
+ },
+ {
+  "word": "mein",
+  "start": 18.96,
+  "end": 19.12
+ },
+ {
+  "word": "kahin",
+  "start": 19.12,
+  "end": 19.24
+ },
+ {
+  "word": "bada",
+  "start": 19.24,
+  "end": 19.54
+ },
+ {
+  "word": "dikhta",
+  "start": 19.54,
+  "end": 19.72
+ },
+ {
+  "word": "tha.",
+  "start": 19.72,
+  "end": 19.9
+ },
+ {
+  "word": "Aapko",
+  "start": 20.6,
+  "end": 21.18
+ },
+ {
+  "word": "paas",
+  "start": 21.18,
+  "end": 21.5
+ },
+ {
+  "word": "wala",
+  "start": 21.5,
+  "end": 21.72
+ },
+ {
+  "word": "Chaand",
+  "start": 21.72,
+  "end": 22
+ },
+ {
+  "word": "chahiye",
+  "start": 22,
+  "end": 22.3
+ },
+ {
+  "word": "ya",
+  "start": 22.44,
+  "end": 22.52
+ },
+ {
+  "word": "door",
+  "start": 22.52,
+  "end": 22.64
+ },
+ {
+  "word": "wala?",
+  "start": 22.64,
+  "end": 22.98
+ },
+ {
+  "word": "Roz",
+  "start": 22.98,
+  "end": 23.64
+ },
+ {
+  "word": "ek",
+  "start": 23.64,
+  "end": 23.76
+ },
+ {
+  "word": "antariksh",
+  "start": 23.76,
+  "end": 24.12
+ },
+ {
+  "word": "sawaal.",
+  "start": 24.12,
+  "end": 24.46
+ },
+ {
+  "word": "Kal:",
+  "start": 24.46,
+  "end": 25.24
+ },
+ {
+  "word": "Voyager,",
+  "start": 25.8,
+  "end": 26.24
+ },
+ {
+  "word": "ek",
+  "start": 26.72,
+  "end": 26.8
+ },
+ {
+  "word": "din",
+  "start": 26.8,
+  "end": 26.98
+ },
+ {
+  "word": "door.",
+  "start": 26.98,
+  "end": 27.24
+ },
+ {
+  "word": "Follow",
+  "start": 27.72,
+  "end": 27.92
+ },
+ {
+  "word": "karo.",
+  "start": 27.92,
+  "end": 28.1
+ }
+]

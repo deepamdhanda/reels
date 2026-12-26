@@ -10,3 +10,4 @@ One line per reel: id, topic, date. Never repeat a topic.
 - a6-venus-ulta-din: on Venus one spin is longer than one year, and it spins backwards, 2026-12-24
 - a7-jupiter-wazan: how heavy would 50 kg feel on Jupiter and the Moon, and how high would you jump, 2026-12-24
 - a8-shani-tairega: would Saturn float on water (average density below water), 2026-12-25
+- a9-chaand-door: the Moon moves about 3.8 cm farther from Earth every year, 2026-12-26
