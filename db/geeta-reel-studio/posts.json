@@ -1252,20 +1252,20 @@
       "date": "2026-12-26",
       "slot": "08:00",
       "onTime": true,
-      "postedAt": "2026-12-26T02:30:24.756Z",
+      "postedAt": "2026-12-26T02:37:59.214Z",
       "results": [
         {
           "account": "instagram:vasudevkigita",
           "platform": "instagram",
           "handle": "vasudevkigita",
           "tries": 1,
-          "at": "2026-12-26T02:30:25.376Z",
-          "permalink": "https://www.instagram.com/reel/DhZSKxYytDI/",
+          "at": "2026-12-26T02:37:59.716Z",
+          "permalink": "https://www.instagram.com/reel/DhZTCLjOpnn/",
           "error": null,
           "story": {
             "tries": 1,
-            "at": "2026-12-26T02:32:47.804Z",
-            "permalink": "https://www.instagram.com/stories/vasudevkigita/4060357641972201272",
+            "at": "2026-12-26T02:39:45.202Z",
+            "permalink": "https://www.instagram.com/stories/vasudevkigita/4060361136955364140",
             "error": null
           }
         },
@@ -1274,7 +1274,7 @@
           "platform": "youtube",
           "handle": "vasudekigita",
           "tries": 1,
-          "at": "2026-12-26T02:32:03.970Z",
+          "at": "2026-12-26T02:39:03.898Z",
           "permalink": "https://www.youtube.com/shorts/Mxp-2lbVu7o",
           "error": null
         },
@@ -1283,13 +1283,13 @@
           "platform": "facebook",
           "handle": "Vasudev Ki Geeta",
           "tries": 1,
-          "at": "2026-12-26T02:32:06.011Z",
-          "permalink": "https://www.facebook.com/reel/29320008434294969/",
+          "at": "2026-12-26T02:39:04.421Z",
+          "permalink": "https://www.facebook.com/reel/1826039408689835/",
           "error": null,
           "story": {
             "tries": 1,
-            "at": "2026-12-26T02:33:50.714Z",
-            "permalink": "https://facebook.com/stories/122095681784097352/UzpfSVNDOjExMzIxNDA4MTk4NTYyNzM=/?view_single=1",
+            "at": "2026-12-26T02:40:49.503Z",
+            "permalink": "https://facebook.com/stories/122095681784097352/UzpfSVNDOjE4NDEyNjczODY5NjMzNDI=/?view_single=1",
             "error": null
           }
         }
@@ -1535,8 +1535,8 @@
       "error": null
     },
     {
-      "at": "2026-12-26T02:34:32.631Z",
-      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51884221443",
+      "at": "2026-12-26T02:41:30.192Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51884293477",
       "kind": "post",
       "date": "2026-12-26",
       "slot": "08:00",
@@ -1616,5 +1616,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-26T02:34:32.631Z"
+  "updatedAt": "2026-12-26T02:41:30.192Z"
 }
