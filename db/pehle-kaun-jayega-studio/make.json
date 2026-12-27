@@ -38,8 +38,47 @@
         "costUsd": 0.8168043999999998
       },
       "error": null
+    },
+    {
+      "at": "2026-12-27T10:59:46.280Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52096345154",
+      "kind": "make",
+      "ok": true,
+      "reelId": "r2-ulta-trikon",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798386000,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.11,
+              "resetsAt": 1798386000,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.18,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-27T10:50:48.507Z",
+        "minutes": 9,
+        "turns": 53,
+        "tokens": 1703053,
+        "outputTokens": 26247,
+        "costUsd": 0.8486530000000001
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-25T15:04:56.415Z"
+  "updatedAt": "2026-12-27T10:59:46.281Z"
 }

@@ -5,6 +5,7 @@ import type { Word } from "../timing";
 import { PRESETS } from "../presets";
 import * as preview from "./preview/Reel";
 import * as r_r1_teen_gaadi from "./r1-teen-gaadi/Reel";
+import * as r_r2_ulta_trikon from "./r2-ulta-trikon/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -18,6 +19,7 @@ export type ReelEntry = {
 export const REELS: ReelEntry[] = [
   { id: "Preview", Component: preview.Reel, durationInFrames: preview.durationInFrames, variants: [{ suffix: "Day", props: { brand: PRESETS.dhamakaDay } }] },
   { id: "r1-teen-gaadi", Component: r_r1_teen_gaadi.Reel, durationInFrames: r_r1_teen_gaadi.durationInFrames },
+  { id: "r2-ulta-trikon", Component: r_r2_ulta_trikon.Reel, durationInFrames: r_r2_ulta_trikon.durationInFrames },
   // <new-reel-entries>
 ];
 
