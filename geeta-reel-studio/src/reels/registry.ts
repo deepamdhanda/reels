@@ -63,6 +63,7 @@ import * as r_q23_bheem_ki_thali from "./q23-bheem-ki-thali/Reel";
 import * as r_q24_swarg_ka_saathi from "./q24-swarg-ka-saathi/Reel";
 import * as r_q25_pehla_mauka from "./q25-pehla-mauka/Reel";
 import * as r_q26_kavach_kyun_utaara from "./q26-kavach-kyun-utaara/Reel";
+import * as r_q27_bhishma_ka_raaz from "./q27-bhishma-ka-raaz/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -142,6 +143,7 @@ export const REELS: ReelEntry[] = [
   { id: "q24-swarg-ka-saathi", Component: r_q24_swarg_ka_saathi.Reel, durationInFrames: r_q24_swarg_ka_saathi.durationInFrames },
   { id: "q25-pehla-mauka", Component: r_q25_pehla_mauka.Reel, durationInFrames: r_q25_pehla_mauka.durationInFrames },
   { id: "q26-kavach-kyun-utaara", Component: r_q26_kavach_kyun_utaara.Reel, durationInFrames: r_q26_kavach_kyun_utaara.durationInFrames },
+  { id: "q27-bhishma-ka-raaz", Component: r_q27_bhishma_ka_raaz.Reel, durationInFrames: r_q27_bhishma_ka_raaz.durationInFrames },
   // <new-reel-entries>
 ];
 
