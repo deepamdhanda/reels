@@ -50,6 +50,7 @@ import * as r_c40_everest_se_ooncha from "./c40-everest-se-ooncha/Reel";
 import * as r_c41_barf_glass from "./c41-barf-glass/Reel";
 import * as r_c42_patri_patthar from "./c42-patri-patthar/Reel";
 import * as r_c43_khidki_gol from "./c43-khidki-gol/Reel";
+import * as r_c44_khidki_chhed from "./c44-khidki-chhed/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -108,6 +109,7 @@ export const REELS: ReelEntry[] = [
   { id: "c41-barf-glass", Component: r_c41_barf_glass.Reel, durationInFrames: r_c41_barf_glass.durationInFrames },
   { id: "c42-patri-patthar", Component: r_c42_patri_patthar.Reel, durationInFrames: r_c42_patri_patthar.durationInFrames },
   { id: "c43-khidki-gol", Component: r_c43_khidki_gol.Reel, durationInFrames: r_c43_khidki_gol.durationInFrames },
+  { id: "c44-khidki-chhed", Component: r_c44_khidki_chhed.Reel, durationInFrames: r_c44_khidki_chhed.durationInFrames },
   // <new-reel-entries>
 ];
 
