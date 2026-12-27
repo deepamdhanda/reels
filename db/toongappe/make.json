@@ -776,8 +776,47 @@
         "costUsd": 0.8394919000000002
       },
       "error": null
+    },
+    {
+      "at": "2026-12-27T10:48:04.633Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52096220544",
+      "kind": "make",
+      "ok": true,
+      "reelId": "chuhiya-sher-ka-bachcha",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798386000,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.09,
+              "resetsAt": 1798386000,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.18,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-27T10:46:42.896Z",
+        "minutes": 5.9,
+        "turns": 55,
+        "tokens": 3055853,
+        "outputTokens": 23613,
+        "costUsd": 0.9993147000000001
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-26T19:38:04.619Z"
+  "updatedAt": "2026-12-27T10:48:04.633Z"
 }

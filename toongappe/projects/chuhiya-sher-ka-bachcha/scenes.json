@@ -1,0 +1,288 @@
+{
+  "music": "playful",
+  "keywords": [
+    "jaal",
+    "Gajraj",
+    "chuhiya.",
+    "Kutar...",
+    "aazaad!",
+    "Chhote",
+    "Follow"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "cub",
+        "maa-sherni"
+      ],
+      "image": "A lion caught in a rope net, a tiny cub crying below.",
+      "title": "SHER jaal mein?!",
+      "highlight": "SHER",
+      "titleWord": 0,
+      "sticker": {
+        "text": "🦁 🕸️",
+        "word": 0,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "roar",
+          "word": 0,
+          "volume": 0.35
+        },
+        {
+          "name": "boom",
+          "word": 3,
+          "volume": 0.5
+        }
+      ],
+      "hits": [
+        3
+      ],
+      "reuse": "sonu-sher-day1/net"
+    },
+    {
+      "name": "gajraj",
+      "fromWord": 7,
+      "motion": "pan-up",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "Gajraj rearing and pulling hard with his trunk.",
+      "title": "Jaal NAHI toota!",
+      "highlight": "NAHI",
+      "titleWord": 12,
+      "sticker": {
+        "text": "🐘 💪",
+        "word": 9,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 7,
+          "volume": 0.35
+        },
+        {
+          "name": "clang",
+          "word": 15,
+          "volume": 0.5
+        }
+      ],
+      "hits": [
+        15
+      ],
+      "reuse": "sonu-sher-day3/gajraj-stone"
+    },
+    {
+      "name": "chuhiya",
+      "fromWord": 16,
+      "motion": "pan-down",
+      "cast": [
+        "cub",
+        "maa-sherni"
+      ],
+      "image": "The net and the worried cub, waiting for help.",
+      "title": "Nanhi CHUHIYA!",
+      "highlight": "CHUHIYA!",
+      "titleWord": 20,
+      "sticker": {
+        "text": "🐭",
+        "word": 20,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 20
+        },
+        {
+          "name": "sparkle",
+          "word": 20,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day1/net"
+    },
+    {
+      "name": "hansa",
+      "fromWord": 21,
+      "motion": "zoom-in",
+      "cast": [
+        "maa-sherni",
+        "cub",
+        "gajraj"
+      ],
+      "image": "The lion cub grinning and looking down at the ground.",
+      "title": "Itni CHHOTI?",
+      "highlight": "CHHOTI?",
+      "titleWord": 26,
+      "sticker": {
+        "text": "😂 🐭",
+        "word": 24,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 25,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day10/sniff"
+    },
+    {
+      "name": "kutar",
+      "fromWord": 28,
+      "motion": "zoom-in",
+      "cast": [
+        "cub",
+        "maa-sherni"
+      ],
+      "image": "Close on the ropes of the net being gnawed.",
+      "title": "KUTAR KUTAR!",
+      "highlight": "KUTAR!",
+      "titleWord": 32,
+      "sticker": {
+        "text": "🐭 ✂️",
+        "word": 32,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 32
+        },
+        {
+          "name": "tick",
+          "word": 33
+        },
+        {
+          "name": "tick",
+          "word": 34
+        }
+      ],
+      "hits": [
+        32,
+        33,
+        34
+      ],
+      "reuse": "sonu-sher-day1/net"
+    },
+    {
+      "name": "aazaad",
+      "fromWord": 35,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "maa-sherni",
+        "cub"
+      ],
+      "image": "The cut rope on the ground, the cub and lioness free.",
+      "title": "Bachcha AAZAAD!",
+      "highlight": "AAZAAD!",
+      "titleWord": 40,
+      "sticker": {
+        "text": "🎉 🐭",
+        "word": 40,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 35,
+          "volume": 0.6
+        },
+        {
+          "name": "dhol",
+          "word": 40,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        40
+      ],
+      "reuse": "sonu-sher-day1/free"
+    },
+    {
+      "name": "dost",
+      "fromWord": 41,
+      "motion": "pan-left",
+      "cast": [
+        "sonu",
+        "gajraj",
+        "cub"
+      ],
+      "image": "All the friends happy together.",
+      "title": "Bada KAAM!",
+      "highlight": "KAAM!",
+      "titleWord": 45,
+      "sticker": {
+        "text": "🐭 ❤️ 🦁",
+        "word": 44,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 45,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day2/rakshak"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 48,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "A boy thinking with a finger on his lips.",
+      "title": "Tum HANSTE?",
+      "highlight": "HANSTE?",
+      "titleWord": 54,
+      "sticker": {
+        "text": "🤔 💭",
+        "word": 52,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 54
+        }
+      ],
+      "reuse": "sonu-sher-day1/whistle"
+    },
+    {
+      "name": "end",
+      "fromWord": 55,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "A boy hugging the little lion cub at sunset.",
+      "end": {
+        "keyword": "FOLLOW",
+        "lead": "Kal ki kahani:",
+        "sub": "Kachhua ulta gir gaya, kaun seedha karega"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 60
+        },
+        {
+          "name": "ding",
+          "word": 67
+        }
+      ],
+      "reuse": "sonu-sher-day1/end"
+    }
+  ]
+}
