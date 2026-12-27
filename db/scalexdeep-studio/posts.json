@@ -489,6 +489,56 @@
         "instagram:scalexdeep",
         "facebook:101579575385620"
       ]
+    },
+    {
+      "id": "d11-rto-missing",
+      "title": "rto missing",
+      "caption": "RTO parcel wapas aaya hi nahi? 1,000 COD order wale Shopify brands, ye check karo 👇\n\nExample: 300 RTO, 12 parcel godown nahi pahunche × ₹400 product cost = ₹4,800 / mahina.\nFix: har Monday courier ki \"RTO delivered\" list ko godown ke inward scan se AWB-wise match karo.\nScan nahi? Usi din claim daalo. Har courier ki claim window alag hoti hai, apni check karo.\n\nTumhara RTO kitna hai: 15%, 25% ya 35%+? Neeche likho 👇\nFollow @scalexdeep for Day 12\n\n#d2cindia #shopifyindia #codorders #rto #ecommerceindia",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/scalexdeep-studio--d11-rto-missing.mp4",
+      "asset": "scalexdeep-studio--d11-rto-missing.mp4",
+      "madeAt": "2026-12-25T02:16:54.904Z",
+      "date": "2026-12-27",
+      "slot": "18:30",
+      "onTime": true,
+      "postedAt": "2026-12-27T13:00:29.781Z",
+      "results": [
+        {
+          "account": "instagram:scalexdeep",
+          "platform": "instagram",
+          "handle": "scalexdeep",
+          "tries": 1,
+          "at": "2026-12-27T13:00:30.259Z",
+          "permalink": "https://www.instagram.com/reel/Dhc_EXjOkjc/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-27T13:02:10.705Z",
+            "permalink": "https://www.instagram.com/stories/scalexdeep/4061399182218972001",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:101579575385620",
+          "platform": "facebook",
+          "handle": "Deepam Dhanda",
+          "tries": 1,
+          "at": "2026-12-27T13:01:33.370Z",
+          "permalink": "https://www.facebook.com/reel/1903334341092792/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-27T13:03:12.306Z",
+            "permalink": "https://facebook.com/stories/101056865621911/UzpfSVNDOjIzNzE2NTk2NjY5NjU3OTU=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:scalexdeep",
+        "facebook:101579575385620"
+      ]
     }
   ],
   "runs": [
@@ -601,6 +651,16 @@
       "reelId": "d10-address-line",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-27T13:03:54.175Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52112242871",
+      "kind": "post",
+      "date": "2026-12-27",
+      "slot": "18:30",
+      "reelId": "d11-rto-missing",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -656,5 +716,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-27T12:46:15.004Z"
+  "updatedAt": "2026-12-27T13:03:54.175Z"
 }
