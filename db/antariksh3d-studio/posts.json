@@ -230,6 +230,66 @@
         "facebook:419893637877852",
         "youtube:UC9Gs48WJdtLgjPiBANXwpuA"
       ]
+    },
+    {
+      "id": "a4-sooraj-mein-prithvi",
+      "title": "Sooraj ke andar kitni Prithvi?",
+      "caption": "Sooraj ke andar kitni Prithvi aa sakti hain? 🌞\nVolume se lagbhag 13 lakh (gol Prithvi jodoge to beech mein gap bachenge, isliye ye volume ka hisaab hai). Bharne wali picture sirf kalpana hai, andar dikhaye gole ginti ke nahin hain.\nAapka guess kitna tha?\n\n#sun #earth #space #hindifacts #antariksh3d",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/antariksh3d-studio--a4-sooraj-mein-prithvi.mp4",
+      "asset": "antariksh3d-studio--a4-sooraj-mein-prithvi.mp4",
+      "madeAt": "2026-12-24T00:22:57.763Z",
+      "date": "2026-12-27",
+      "slot": "21:00",
+      "onTime": true,
+      "postedAt": "2026-12-27T15:30:25.176Z",
+      "results": [
+        {
+          "account": "instagram:antariksh3d",
+          "platform": "instagram",
+          "handle": "antariksh3d",
+          "tries": 1,
+          "at": "2026-12-27T15:30:25.626Z",
+          "permalink": "https://www.instagram.com/reel/DhdQOeSRv9x/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-27T15:32:07.014Z",
+            "permalink": "https://www.instagram.com/stories/antariksh3d/4061474647831854144",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:419893637877852",
+          "platform": "facebook",
+          "handle": "Fusion finds",
+          "tries": 1,
+          "at": "2026-12-27T15:31:25.370Z",
+          "permalink": "https://www.facebook.com/reel/1521315513280277/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-27T15:33:05.969Z",
+            "permalink": "https://facebook.com/stories/122236252262543919/UzpfSVNDOjE4MTkyMDM3MjU4NDkxMTM=/?view_single=1",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UC9Gs48WJdtLgjPiBANXwpuA",
+          "platform": "youtube",
+          "handle": "antariksh3d",
+          "tries": 1,
+          "at": "2026-12-27T15:32:05.075Z",
+          "permalink": "https://www.youtube.com/shorts/0SFbTqEyIyk",
+          "error": null
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:antariksh3d",
+        "facebook:419893637877852",
+        "youtube:UC9Gs48WJdtLgjPiBANXwpuA"
+      ]
     }
   ],
   "runs": [
@@ -260,6 +320,16 @@
       "date": "2026-12-26",
       "slot": "18:00",
       "reelId": "a3-sooraj-gayab",
+      "ok": true,
+      "error": null
+    },
+    {
+      "at": "2026-12-27T15:33:45.355Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52130464522",
+      "kind": "post",
+      "date": "2026-12-27",
+      "slot": "21:00",
+      "reelId": "a4-sooraj-mein-prithvi",
       "ok": true,
       "error": null
     }
@@ -300,5 +370,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-27T15:00:23.850Z"
+  "updatedAt": "2026-12-27T15:33:45.355Z"
 }
