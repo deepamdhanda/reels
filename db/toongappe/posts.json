@@ -1107,6 +1107,66 @@
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
         "facebook:109646645373508"
       ]
+    },
+    {
+      "id": "gajraj-ki-chheenk",
+      "title": "gajraj ki chheenk",
+      "caption": "Gajraj ki ek chheenk se ghar udd gaya?! 🐘💨\n\nSoond mein ghusa ek phool... aur Golu ka patton wala ghar hawa mein! 🏠🍃\nRoz ek nayi kahani. Kal: Chuhiya ne bachaya sher ka bachcha. Follow karo @toongappe ❤️\n\n#toongappe #hindikahaniya #kidsstories #bacchonkikahani #junglestory #animatedstories #kahani",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/toongappe--gajraj-ki-chheenk.mp4",
+      "asset": "toongappe--gajraj-ki-chheenk.mp4",
+      "madeAt": "2026-12-26T19:38:04.551Z",
+      "date": "2026-12-27",
+      "slot": "12:30",
+      "onTime": true,
+      "postedAt": "2026-12-27T07:06:59.652Z",
+      "results": [
+        {
+          "account": "instagram:toongappe",
+          "platform": "instagram",
+          "handle": "toongappe",
+          "tries": 1,
+          "at": "2026-12-27T07:07:00.260Z",
+          "permalink": "https://www.instagram.com/reel/DhcWnbVz2rK/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-27T07:08:55.773Z",
+            "permalink": "https://www.instagram.com/stories/toongappe/4061221405521271633",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
+          "platform": "youtube",
+          "handle": "toon_gappe",
+          "tries": 1,
+          "at": "2026-12-27T07:08:10.867Z",
+          "permalink": "https://www.youtube.com/shorts/PyxclzCxdcQ",
+          "error": null
+        },
+        {
+          "account": "facebook:109646645373508",
+          "platform": "facebook",
+          "handle": "DRD Dogs",
+          "tries": 1,
+          "at": "2026-12-27T07:08:13.653Z",
+          "permalink": "https://www.facebook.com/reel/29541662355460793/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-27T07:09:58.151Z",
+            "permalink": "https://facebook.com/stories/318023794534862/UzpfSVNDOjE2MzAwMTc3OTIyMjg2Njg=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:toongappe",
+        "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
+        "facebook:109646645373508"
+      ]
     }
   ],
   "runs": [
@@ -1309,6 +1369,16 @@
       "reelId": "golu-jaadui-aam",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-27T07:10:37.458Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52072149876",
+      "kind": "post",
+      "date": "2026-12-27",
+      "slot": "12:30",
+      "reelId": "gajraj-ki-chheenk",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1379,5 +1449,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-27T06:46:06.808Z"
+  "updatedAt": "2026-12-27T07:10:37.458Z"
 }

@@ -1039,6 +1039,66 @@
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
         "facebook:111970723791879"
       ]
+    },
+    {
+      "id": "c38-shatranj-square",
+      "title": "5-Second Challenge #38",
+      "caption": "4 by 4 board mein kitne square hain? Apna number comment karo 👇\n\nAaj ka sawaal: shatranj ke board par kitne square? 64 nahi, 204! ♟️\nChhote 64, phir 2 by 2 wale 49, 3 by 3 wale 36... 64+49+36+25+16+9+4+1 = 204.\n\nPichhla jawab: 1 se 100 tak likho to 9 aata hai 20 baar.\n\nUs dost ko bhejo jo pakka \"64\" bolega 😄\nFollow @gyaankadhamaka\n\n#gyaankadhamaka #5secondchallenge #chess #paheli #mathpuzzle #brainteaser",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--c38-shatranj-square.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--c38-shatranj-square.mp4",
+      "madeAt": "2026-12-23T10:52:33.301Z",
+      "date": "2026-12-27",
+      "slot": "12:30",
+      "onTime": true,
+      "postedAt": "2026-12-27T07:03:46.582Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-27T07:03:49.151Z",
+          "permalink": "https://www.instagram.com/reel/DhcWP8gzANg/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-27T07:05:12.323Z",
+            "permalink": "https://www.instagram.com/stories/gyaankadhamaka/4061219510593298621",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-27T07:04:46.050Z",
+          "permalink": "https://www.youtube.com/shorts/djKAf4iCvYU",
+          "error": null
+        },
+        {
+          "account": "facebook:111970723791879",
+          "platform": "facebook",
+          "handle": "MercedoMart",
+          "tries": 1,
+          "at": "2026-12-27T07:04:48.468Z",
+          "permalink": "https://www.facebook.com/reel/1762514332246501/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-27T07:06:17.893Z",
+            "permalink": "https://facebook.com/stories/110626741075175/UzpfSVNDOjI5MTYwOTI1OTU0MjQxNTE=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:gyaankadhamaka",
+        "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+        "facebook:111970723791879"
+      ]
     }
   ],
   "runs": [
@@ -1211,6 +1271,16 @@
       "reelId": "c37-ghoomta-sikka",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-27T07:06:59.648Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52072149876",
+      "kind": "post",
+      "date": "2026-12-27",
+      "slot": "12:30",
+      "reelId": "c38-shatranj-square",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1281,5 +1351,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-27T06:45:55.846Z"
+  "updatedAt": "2026-12-27T07:06:59.649Z"
 }
