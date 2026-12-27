@@ -1,0 +1,9 @@
+{
+  "id": "d16-rto-cod-fee",
+  "title": "rto cod fee",
+  "caption": "RTO order pe bhi COD charge kata? (COD brands, passbook check karo)\n\nExample: 200 RTO × ₹40 = ₹8,000 COD charge. Reversal sirf ₹5,000 ka, ₹3,000 gayab.\nFix: har RTO AWB ka reversal match karo. Nahi mila toh AWB list ke saath ticket daalo.\nPolicy aur rate har partner ka alag ho sakta hai, apna rate card check karo.\n\nTumhara RTO kitna hai: 15%, 25% ya 35%+? Neeche likho 👇\nRoz ek D2C leak. Kal: RTO parcel toota hua aaya? Follow @scalexdeep\n\n#d2cindia #rto #shopifyindia #codorders #ecommerceindia",
+  "asset": "scalexdeep-studio--d16-rto-cod-fee.mp4",
+  "url": "https://github.com/deepamdhanda/reels/releases/download/videos/scalexdeep-studio--d16-rto-cod-fee.mp4",
+  "seconds": 21,
+  "madeAt": "2026-12-27T19:34:56.210Z"
+}

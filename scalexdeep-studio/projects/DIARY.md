@@ -16,3 +16,4 @@ Day 12 · 2026-12-25 · d12-pincode-cod · Blocking COD on high-RTO pincodes wit
 Day 13 · 2026-12-25 · d13-duplicate-order · Same customer, two open COD orders (example) · Ek customer, 2 COD order? ₹4,200 gaye
 Day 14 · 2026-12-25 · d14-remittance-gap · Delivered COD orders missing from remittance (example) · Order delivered. Paisa gayab? ₹9,600 (Day 15 promised: returned RTO stock stuck, not back on sale)
 Day 15 · 2026-12-26 · d15-rto-restock · RTO stock received but not restocked (myth vs data) · RTO wapas aaya, website pe Sold out? ₹20,000 (Day 16 promised: COD charge billed on RTO orders)
+Day 16 · 2026-12-27 · d16-rto-cod-fee · COD charge on RTO orders not reversed (proof teardown) · RTO pe bhi COD charge kata? ₹3,000 gayab (Day 17 promised: RTO parcel comes back damaged, claim)

@@ -1,0 +1,1 @@
+COD brand? RTO hua, paisa zero, phir bhi COD charge kata? Example: 3,000 rupaye gayab. 200 RTO pe 8,000 kate, wapas sirf 5,000. Fix: passbook mein har RTO AWB ka reversal milao. Nahi mila? Ticket daalo. Roz ek D2C leak. Kal: RTO parcel toota hua aaya? Follow karo.

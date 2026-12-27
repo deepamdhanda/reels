@@ -1,0 +1,1 @@
+COD brand? RTO हुआ, पैसा ज़ीरो, फिर भी COD charge कटा? Example: तीन हज़ार रुपये गायब। दो सौ RTO पे आठ हज़ार कटे, वापस सिर्फ़ पाँच हज़ार। Fix: passbook में हर RTO AWB का reversal मिलाओ। नहीं मिला? Ticket डालो। रोज़ एक D2C लीक। कल: RTO parcel टूटा हुआ आया? Follow करो।

@@ -1,0 +1,242 @@
+[
+  {
+    "word": "COD",
+    "start": 0,
+    "end": 0.4
+  },
+  {
+    "word": "brand?",
+    "start": 0.4,
+    "end": 0.8
+  },
+  {
+    "word": "RTO",
+    "start": 1.02,
+    "end": 1.36
+  },
+  {
+    "word": "hua,",
+    "start": 1.36,
+    "end": 1.66
+  },
+  {
+    "word": "paisa",
+    "start": 1.66,
+    "end": 2.22
+  },
+  {
+    "word": "zero,",
+    "start": 2.22,
+    "end": 2.54
+  },
+  {
+    "word": "phir",
+    "start": 2.76,
+    "end": 2.92
+  },
+  {
+    "word": "bhi",
+    "start": 2.92,
+    "end": 3.12
+  },
+  {
+    "word": "COD",
+    "start": 3.12,
+    "end": 3.56
+  },
+  {
+    "word": "charge",
+    "start": 3.56,
+    "end": 3.9
+  },
+  {
+    "word": "kata?",
+    "start": 3.9,
+    "end": 4.22
+  },
+  {
+    "word": "Example:",
+    "start": 4.5,
+    "end": 5.06
+  },
+  {
+    "word": "3,000",
+    "start": 5.36,
+    "end": 5.9
+  },
+  {
+    "word": "rupaye",
+    "start": 5.9,
+    "end": 6.32
+  },
+  {
+    "word": "gayab.",
+    "start": 6.32,
+    "end": 6.84
+  },
+  {
+    "word": "200",
+    "start": 7.08,
+    "end": 7.24
+  },
+  {
+    "word": "RTO",
+    "start": 7.24,
+    "end": 7.72
+  },
+  {
+    "word": "pe",
+    "start": 7.72,
+    "end": 7.9
+  },
+  {
+    "word": "8,000",
+    "start": 7.9,
+    "end": 8.36
+  },
+  {
+    "word": "kate,",
+    "start": 8.36,
+    "end": 8.68
+  },
+  {
+    "word": "wapas",
+    "start": 9.04,
+    "end": 9.5
+  },
+  {
+    "word": "sirf",
+    "start": 9.5,
+    "end": 9.9
+  },
+  {
+    "word": "5,000.",
+    "start": 10.09,
+    "end": 10.58
+  },
+  {
+    "word": "Fix:",
+    "start": 10.85,
+    "end": 11.26
+  },
+  {
+    "word": "passbook",
+    "start": 11.51,
+    "end": 11.88
+  },
+  {
+    "word": "mein",
+    "start": 11.88,
+    "end": 12.14
+  },
+  {
+    "word": "har",
+    "start": 12.14,
+    "end": 12.32
+  },
+  {
+    "word": "RTO",
+    "start": 12.32,
+    "end": 12.76
+  },
+  {
+    "word": "AWB",
+    "start": 12.76,
+    "end": 13.5
+  },
+  {
+    "word": "ka",
+    "start": 13.5,
+    "end": 13.66
+  },
+  {
+    "word": "reversal",
+    "start": 13.66,
+    "end": 14.04
+  },
+  {
+    "word": "milao.",
+    "start": 14.04,
+    "end": 14.48
+  },
+  {
+    "word": "Nahi",
+    "start": 14.71,
+    "end": 14.98
+  },
+  {
+    "word": "mila?",
+    "start": 14.98,
+    "end": 15.1
+  },
+  {
+    "word": "Ticket",
+    "start": 15.43,
+    "end": 15.76
+  },
+  {
+    "word": "daalo.",
+    "start": 15.76,
+    "end": 16.06
+  },
+  {
+    "word": "Roz",
+    "start": 16.3,
+    "end": 16.74
+  },
+  {
+    "word": "ek",
+    "start": 16.74,
+    "end": 16.94
+  },
+  {
+    "word": "D2C",
+    "start": 16.94,
+    "end": 17.24
+  },
+  {
+    "word": "leak.",
+    "start": 17.24,
+    "end": 17.58
+  },
+  {
+    "word": "Kal:",
+    "start": 17.58,
+    "end": 18.06
+  },
+  {
+    "word": "RTO",
+    "start": 18.32,
+    "end": 18.76
+  },
+  {
+    "word": "parcel",
+    "start": 18.76,
+    "end": 19.12
+  },
+  {
+    "word": "toota",
+    "start": 19.12,
+    "end": 19.46
+  },
+  {
+    "word": "hua",
+    "start": 19.46,
+    "end": 19.56
+  },
+  {
+    "word": "aaya?",
+    "start": 19.56,
+    "end": 19.9
+  },
+  {
+    "word": "Follow",
+    "start": 20.19,
+    "end": 20.42
+  },
+  {
+    "word": "karo.",
+    "start": 20.42,
+    "end": 20.72
+  }
+]
