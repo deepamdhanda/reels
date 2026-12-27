@@ -1,135 +1,139 @@
 {
- "at": "2026-12-23T22:37:33.157Z",
- "reelsRead": 97,
+ "at": "2026-12-27T04:31:37.507Z",
+ "reelsRead": 126,
  "ideas": [
   {
-   "id": "pehle-kaun-jayega",
-   "name": "Pehle Kaun Jayega?",
-   "topic": "3D road puzzles: who goes first, what a sign means, which driver is wrong",
-   "why": "Your 3D manhole cover reel did far better than the rest of its page. This mixes that 3D look with your quiz style, for drivers and licence learners. That hit is only one reel, so test it.",
+   "id": "naksha-ki-kahani",
+   "name": "Naksha Ki Kahani",
+   "topic": "Why maps look the way they do: borders, rivers, straits and odd places, on 3D maps",
+   "why": "Your Panama Canal and round-lid reels show that a clear 'why' with a 3D visual can work. Maps are easy to draw in code and draw a geography audience. One reel each is a small sample.",
+   "because": [
+    {
+     "folder": "gyaan-ka-dhamaka-studio",
+     "reelId": "3d1-panama"
+    },
+    {
+     "folder": "gyaan-ka-dhamaka-studio",
+     "reelId": "3d2-gol-dhakkan"
+    }
+   ],
+   "demand": "Geo Study, a Hindi map-animation channel, has about 8.65 lakh subscribers and posts map Shorts. Demand is proven, and so is competition.",
+   "source": "https://vidiq.com/youtube-stats/channel/@geostudygs/videos/",
+   "format": "3D globe or raised map, zoom-in hook, moving arrows, Hinglish voice, big labels",
+   "firstReels": [
+    "Ships ko Africa ka poora chakkar kyun lagana padta tha?",
+    "India ki kaunsi nadi ulti disha mein behti hai?",
+    "Ek gaon jo do deshon mein bata hua hai"
+   ],
+   "risk": "Wrong borders can cause serious trouble. Use official India maps and skip disputes and politics.",
+   "confidence": "medium"
+  },
+  {
+   "id": "science-dikhta-hai",
+   "name": "Science Dikhta Hai",
+   "topic": "Class 8 to 10 physics ideas shown as 3D experiments in Hinglish",
+   "why": "Your 3D 'how it works' and space reels did well against your other formats. This page aims at students, who come back chapter after chapter and may save reels before exams.",
+   "because": [
+    {
+     "folder": "gyaan-ka-dhamaka-studio",
+     "reelId": "3d3-train-mod"
+    },
+    {
+     "folder": "antariksh3d-studio",
+     "reelId": "a1-chaand-gap"
+    },
+    {
+     "folder": "gyaan-ka-dhamaka-studio",
+     "reelId": "3d2-gol-dhakkan"
+    }
+   ],
+   "demand": "Visual Learning runs Hinglish 3D science lessons for school classes. It shows the need exists. I could not confirm its size.",
+   "source": "https://www.youtube.com/@VisualLearningbio/videos",
+   "format": "One question, one 3D experiment, slow-motion reveal, one exam line at the end",
+   "firstReels": [
+    "Lift girte waqt aap hawa mein kyun tairoge?",
+    "Paani mein chammach tedha kyun dikhta hai?",
+    "Loha doobta hai, to jahaaz kyun tairta hai?"
+   ],
+   "risk": "It can feel like homework, and it sits near your Gyaan page. Keep every reel tied to the school syllabus.",
+   "confidence": "medium"
+  },
+  {
+   "id": "licence-test-pass",
+   "name": "Licence Test Pass",
+   "topic": "Learner licence questions and road rules as quick 3D road quizzes",
+   "why": "Your quizzes often beat your plain verse and tip reels. This one has a clear use: people preparing for the RTO test. 3D junctions and signs are simple to make in code.",
+   "because": [
+    {
+     "folder": "gyaan-ka-dhamaka-studio",
+     "reelId": "c37-ghoomta-sikka"
+    },
+    {
+     "folder": "gyaan-ka-dhamaka-studio",
+     "reelId": "c34-badi-pizza"
+    },
+    {
+     "folder": "geeta-reel-studio",
+     "reelId": "q16-paanch-gaon"
+    }
+   ],
+   "demand": "Many Hindi learner licence mock-test videos exist on YouTube, including 2026 ones. I found no view data or leading Shorts page.",
+   "source": "https://www.youtube.com/watch?v=N6IplN0b2WA",
+   "format": "3D road scene, 3 options, 5-second timer, answer shown by the car moving",
+   "firstReels": [
+    "Chauraha, 3 gaadi: pehle kaun niklega?",
+    "Yeh sign dekha hai? 90% galat bataate hain",
+    "Peeli light par rukna hai ya nikalna hai?"
+   ],
+   "risk": "People may leave once they pass the test. Every rule must be checked against official sources.",
+   "confidence": "medium"
+  },
+  {
+   "id": "phone-ki-chhupi-setting",
+   "name": "Phone Ki Chhupi Setting",
+   "topic": "One useful phone setting per reel, shown on an animated phone screen",
+   "why": "A new, wide audience that none of your pages serves. Each reel solves one daily problem, so people have a reason to save and share it. It needs only code-made screens.",
+   "because": [
+    {
+     "folder": "gyaan-ka-dhamaka-studio",
+     "reelId": "3d2-gol-dhakkan"
+    }
+   ],
+   "demand": "Hindi Shorts on hidden Android privacy and anti-theft settings are already being posted. Competition looks heavy.",
+   "source": "https://www.youtube.com/shorts/tpKErMV4FHY",
+   "format": "Problem in first line, animated phone, tap-by-tap steps, under 25 seconds",
+   "firstReels": [
+    "Phone chori ho to yeh setting pehle se on rakho",
+    "Kaunsa app chupke se mic use kar raha hai?",
+    "Storage full? Photo delete kiye bina jagah banao"
+   ],
+   "risk": "Crowded niche, and your business tip reels did poorly. Menus differ by phone, so test each step on a real one.",
+   "confidence": "low"
+  },
+  {
+   "id": "jungle-ke-superpower",
+   "name": "Jungle Ke Superpower",
+   "topic": "How animals do amazing things, shown with stylised 3D models",
+   "why": "It uses your 3D 'how does this happen' style on a family audience that your pages don't target. There are endless animals, so daily topics won't run out.",
    "because": [
     {
      "folder": "gyaan-ka-dhamaka-studio",
      "reelId": "3d2-gol-dhakkan"
     },
     {
-     "folder": "geeta-reel-studio",
-     "reelId": "q14-chidiya-ka-nishana"
+     "folder": "antariksh3d-studio",
+     "reelId": "a2-sooraj-football"
     }
    ],
-   "demand": "Licence test guides show road signs and rules are a standard exam topic. I did not find a clear Hindi 3D leader, but my search was short.",
-   "source": "https://www.bankbazaar.com/driving-licence/driving-licence-test-questions.html",
-   "format": "3D junction from above, 5-second timer, then cars move to show the answer",
+   "demand": "Wild Adventures in Hindi has about 26 lakh subscribers and still posts animal Shorts. Interest is real, competition is strong.",
+   "source": "https://vidiq.com/youtube-stats/channel/@wildadventuresinhindi/",
+   "format": "Cute low-poly animal, cutaway view of the trick, size compared with a human",
    "firstReels": [
-    "Char raaste, teen gaadi: pehle kaun niklega?",
-    "Yeh laal trikon wala sign kya kehta hai?",
-    "Gol chakkar mein pehla haq kiska?"
+    "Gecko deewar se girta kyun nahi?",
+    "Ullu gardan itni kaise ghuma leta hai?",
+    "Cheetah itna tez, par jaldi thak kyun jaata hai?"
    ],
-   "risk": "A wrong rule would mislead people. Check every answer against official RTO rules before posting.",
-   "confidence": "medium"
-  },
-  {
-   "id": "case-number-kholo",
-   "name": "Case Number Kholo",
-   "topic": "Short made-up detective cases where the viewer spots the culprit from one clue",
-   "why": "Your quiz and challenge reels do well when people have to guess. A story with a hidden clue gives a reason to watch to the end and comment. It is for mystery fans, not general knowledge fans.",
-   "because": [
-    {
-     "folder": "gyaan-ka-dhamaka-studio",
-     "reelId": "c23-behen-umar"
-    },
-    {
-     "folder": "geeta-reel-studio",
-     "reelId": "q14-chidiya-ka-nishana"
-    }
-   ],
-   "demand": "A stats site shows Detective Mehul, a Hindi detective puzzle channel, has a large following. So people want this, and there is strong competition.",
-   "source": "https://vidiq.com/youtube-stats/channel/UCKFlR3uhYBlRPI7AnZN287w",
-   "format": "3D room scene, AI narrator, three suspects, pause, then the clue lights up",
-   "firstReels": [
-    "Band kamra, geela chhata: jhooth kisne bola?",
-    "Teen naukar, ek gayab haar: chor kaun?",
-    "Train ki seat 42: asli maalik kaun?"
-   ],
-   "risk": "Writing a fresh, fair clue every day is hard. Weak or copied puzzles will lose viewers. Keep cases fictional and not gory.",
-   "confidence": "medium"
-  },
-  {
-   "id": "3d-reasoning-adda",
-   "name": "3D Reasoning Adda",
-   "topic": "Exam reasoning made visible: dice, cube cutting, mirror images, clock angles",
-   "why": "You already make timed puzzles and 3D scenes. Here 3D actually solves the question, so it can be saved for revision. The audience is people preparing for SSC, railway and bank exams.",
-   "because": [
-    {
-     "folder": "gyaan-ka-dhamaka-studio",
-     "reelId": "c28-ghadi-suiyan"
-    },
-    {
-     "folder": "gyaan-ka-dhamaka-studio",
-     "reelId": "c26-baap-bete"
-    }
-   ],
-   "demand": "Big coaching firms publish SSC short-trick material, which points to steady exam demand. It is also a crowded field.",
-   "source": "https://www.pw.live/ssc/exams/ssc-cgl-maths-short-tricks-and-formulas",
-   "format": "Question, 5-second timer, then the 3D cube or dice turns to prove the answer",
-   "firstReels": [
-    "Paasa ghumao: 3 ke peeche kaunsa number?",
-    "Rangeen cube kaata: kitne tukde bina rang ke?",
-    "3:15 par ghadi ki suiyon ka angle?"
-   ],
-   "risk": "Big coaching brands are strong here. It may feel too close to your challenge page unless you stick to exam questions only.",
-   "confidence": "medium"
-  },
-  {
-   "id": "out-ya-not-out",
-   "name": "Out Ya Not Out?",
-   "topic": "Tricky cricket rule situations shown in 3D, and the viewer plays umpire",
-   "why": "It uses your guess-then-reveal quiz style for a new crowd: cricket fans. 3D can show each situation without any match clips, photos or real players.",
-   "because": [
-    {
-     "folder": "geeta-reel-studio",
-     "reelId": "q14-chidiya-ka-nishana"
-    },
-    {
-     "folder": "gyaan-ka-dhamaka-studio",
-     "reelId": "c19-daud-race"
-    }
-   ],
-   "demand": "YouTube India's 2026 trending topics include the IPL and the T20 World Cup. This shows interest in cricket, not in rule quizzes as such.",
-   "source": "https://www.businesstoday.in/technology/news/story/youtube-india-trends-2026-mrbeast-tops-creator-list-as-fifa-tamil-nadu-polls-ipl-and-gta-vi-feature-among-trending-topics-571034-2026-12-03",
-   "format": "3D pitch with plain figures, replay angle, timer, then the umpire's signal",
-   "firstReels": [
-    "Ball helmet se lagkar catch: out ya not out?",
-    "Bail hili par giri nahi: kya faisla?",
-    "Batsman ne ball do baar maari: out?"
-   ],
-   "risk": "Interesting rule cases may start repeating after a few months. No betting or fantasy team content.",
-   "confidence": "low"
-  },
-  {
-   "id": "ek-chaal-mein-maat",
-   "name": "Ek Chaal Mein Maat",
-   "topic": "Daily Hindi chess puzzles and traps on a 3D board",
-   "why": "Your Chakravyuh reel shows a 3D strategy story can hold interest. Chess gives a new puzzle audience, and the board and moves are easy to make fully in code.",
-   "because": [
-    {
-     "folder": "geeta-reel-studio",
-     "reelId": "3d1-chakravyuh"
-    },
-    {
-     "folder": "geeta-reel-studio",
-     "reelId": "q14-chidiya-ka-nishana"
-    }
-   ],
-   "demand": "ChessBase India reports passing 3 million YouTube subscribers, mostly Indian views. Interest is high, and known names already lead.",
-   "source": "https://chessbase.in/news/chessbase-india-hits-3-million-subscribers",
-   "format": "3D board, 'white to play', timer, then the winning move with a Hinglish story",
-   "firstReels": [
-    "Sirf ek chaal: raja ko maat do",
-    "4 chaal wala jaal, isse kaise bachein?",
-    "Rani qurbaan karo aur jeeto: dhoondo kaise"
-   ],
-   "risk": "It is a narrower audience. Puzzles must be checked with a chess engine, because one wrong answer hurts trust.",
+   "risk": "Others show real footage. Code-made animals may look toy-like, and your cartoon page did poorly. Test 10 reels first.",
    "confidence": "low"
   }
  ],
@@ -138,6 +142,11 @@
   "Scam Se Bacho",
   "Antariksh 3D",
   "Roz English Bolo",
-  "Excel Ka Jugaad"
+  "Excel Ka Jugaad",
+  "Pehle Kaun Jayega?",
+  "Case Number Kholo",
+  "3D Reasoning Adda",
+  "Out Ya Not Out?",
+  "Ek Chaal Mein Maat"
  ]
 }
