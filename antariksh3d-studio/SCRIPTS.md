@@ -83,3 +83,13 @@ For each: headline on frame 0, spoken words (Hindi, for `voice.txt`), pictures, 
 **Facts:** Launched 1977; passed one light-day from Earth in November 2026 (check NASA's current distance). Round trip ≈ 2 days.
 **Caption:** Voyager 1: ek light-day se bhi door 📡 Aap kya message bhejoge?
 **Hashtags:** #voyager #space #nasa #hindifacts #antariksh3d
+
+---
+
+## 11. Pluto aur Bharat (promised at the end of a10: make this next)
+**Headline:** PLUTO vs BHARAT
+**Voice:** क्या एक पूरी दुनिया भारत से भी छोटी हो सकती है? नाम है Pluto। भारत ऊपर से नीचे तक लगभग तीन हज़ार दो सौ किलोमीटर है। और Pluto आर-पार सिर्फ़ करीब दो हज़ार चार सौ। यानी Pluto को भारत के ऊपर रखो, तो वो पूरा ढक भी नहीं पाएगा। हमारा चाँद भी उससे बड़ा है। फिर भी Pluto के पास अपने पाँच चाँद हैं! आप Pluto को ग्रह मानते हो?
+**Pictures:** Pluto ball lowered over a simple 3D shape of India; 3,200 km and 2,400 km rulers; Moon beside Pluto; five small moons.
+**Facts:** Pluto diameter ≈ 2,377 km; India ≈ 3,214 km north to south, 2,933 km east to west; Moon ≈ 3,475 km; Pluto has 5 known moons. Check all with NASA and india.gov.in before making. Draw India's outline with care, as shown in official Indian maps, or use only rulers.
+**Caption:** Pluto Bharat ki lambai se bhi chhota 🌍 Aap Pluto ko graha maante ho?
+**Hashtags:** #pluto #space #india #hindifacts #antariksh3d

@@ -11,3 +11,4 @@ One line per reel: id, topic, date. Never repeat a topic.
 - a7-jupiter-wazan: how heavy would 50 kg feel on Jupiter and the Moon, and how high would you jump, 2026-12-24
 - a8-shani-tairega: would Saturn float on water (average density below water), 2026-12-25
 - a9-chaand-door: the Moon moves about 3.8 cm farther from Earth every year, 2026-12-26
+- a10-voyager-ek-din: a message to Voyager 1 takes more than a full day at the speed of light, 2026-12-27
