@@ -815,8 +815,47 @@
         "costUsd": 0.9993147000000001
       },
       "error": null
+    },
+    {
+      "at": "2026-12-27T19:36:14.418Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52160002591",
+      "kind": "make",
+      "ok": true,
+      "reelId": "kachhua-ulta-gir-gaya",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798417800,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.11,
+              "resetsAt": 1798417800,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.21,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-27T19:34:59.637Z",
+        "minutes": 3.6,
+        "turns": 42,
+        "tokens": 1453648,
+        "outputTokens": 16475,
+        "costUsd": 0.6357651
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-27T10:48:04.633Z"
+  "updatedAt": "2026-12-27T19:36:14.418Z"
 }

@@ -41,6 +41,7 @@ import * as r_sonu_sher_day34 from "./sonu-sher-day34/Reel";
 import * as r_golu_jaadui_aam from "./golu-jaadui-aam/Reel";
 import * as r_gajraj_ki_chheenk from "./gajraj-ki-chheenk/Reel";
 import * as r_chuhiya_sher_ka_bachcha from "./chuhiya-sher-ka-bachcha/Reel";
+import * as r_kachhua_ulta_gir_gaya from "./kachhua-ulta-gir-gaya/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -102,6 +103,7 @@ export const REELS: ReelEntry[] = [
   { id: "golu-jaadui-aam", Component: r_golu_jaadui_aam.Reel, durationInFrames: r_golu_jaadui_aam.durationInFrames },
   { id: "gajraj-ki-chheenk", Component: r_gajraj_ki_chheenk.Reel, durationInFrames: r_gajraj_ki_chheenk.durationInFrames },
   { id: "chuhiya-sher-ka-bachcha", Component: r_chuhiya_sher_ka_bachcha.Reel, durationInFrames: r_chuhiya_sher_ka_bachcha.durationInFrames },
+  { id: "kachhua-ulta-gir-gaya", Component: r_kachhua_ulta_gir_gaya.Reel, durationInFrames: r_kachhua_ulta_gir_gaya.durationInFrames },
   // <new-reel-entries>
 ];
 

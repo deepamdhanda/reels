@@ -1,0 +1,317 @@
+{
+  "music": "playful",
+  "keywords": [
+    "ulta",
+    "lattu",
+    "Gajraj",
+    "dimaag",
+    "seedha!",
+    "soch",
+    "Follow"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "monkeys"
+      ],
+      "image": "A shocked Sonu with monkeys all around.",
+      "title": "Kachhua ULTA!",
+      "highlight": "ULTA!",
+      "titleWord": 0,
+      "sticker": {
+        "text": "🐢 🙃",
+        "word": 0,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 0,
+          "volume": 0.45
+        },
+        {
+          "name": "boing",
+          "word": 3,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day14/abc",
+      "hits": [
+        3
+      ]
+    },
+    {
+      "name": "bechara",
+      "fromWord": 4,
+      "motion": "pan-down",
+      "cast": [
+        "maa-sherni",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Friends looking down at the ground.",
+      "title": "Pair HILAYE!",
+      "highlight": "HILAYE!",
+      "titleWord": 6,
+      "sticker": {
+        "text": "🐢 🦵",
+        "word": 6,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 6,
+          "volume": 0.7
+        },
+        {
+          "name": "tick",
+          "word": 8,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day10/sniff"
+    },
+    {
+      "name": "bandar",
+      "fromWord": 9,
+      "motion": "pan-left",
+      "cast": [
+        "monkeys",
+        "gajraj"
+      ],
+      "image": "Monkeys jumping in a swirl.",
+      "title": "LATTU ban gaya!",
+      "highlight": "LATTU",
+      "titleWord": 13,
+      "sticker": {
+        "text": "🐒 🌀",
+        "word": 13,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 9,
+          "volume": 0.6
+        },
+        {
+          "name": "boing",
+          "word": 15,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day18/maa",
+      "hits": [
+        15
+      ]
+    },
+    {
+      "name": "gajraj",
+      "fromWord": 17,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj",
+        "maa-sherni"
+      ],
+      "image": "Gajraj standing close, looking down.",
+      "title": "Andar CHHUP gaya!",
+      "highlight": "CHHUP",
+      "titleWord": 26,
+      "sticker": {
+        "text": "🐢 🙈",
+        "word": 26,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 17,
+          "volume": 0.35
+        },
+        {
+          "name": "pop",
+          "word": 26,
+          "volume": 0.7
+        }
+      ],
+      "reuse": "sonu-sher-day13/chhotu"
+    },
+    {
+      "name": "sonu",
+      "fromWord": 28,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu thinking with a finger on his lips.",
+      "title": "Sonu ki TARKEEB!",
+      "highlight": "TARKEEB!",
+      "titleWord": 31,
+      "sticker": {
+        "text": "💡",
+        "word": 31,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 31,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day1/whistle"
+    },
+    {
+      "name": "mitti",
+      "fromWord": 33,
+      "motion": "pan-down",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu kneeling and digging the ground with a stick.",
+      "title": "MITTI khodi!",
+      "highlight": "MITTI",
+      "titleWord": 36,
+      "sticker": {
+        "text": "⛏️ 🐢",
+        "word": 36,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "steps",
+          "word": 33,
+          "volume": 0.5
+        },
+        {
+          "name": "riser",
+          "word": 39,
+          "volume": 0.4
+        }
+      ],
+      "reuse": "sonu-sher-day11/crack",
+      "hits": [
+        37
+      ]
+    },
+    {
+      "name": "seedha",
+      "fromWord": 42,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj",
+        "monkeys"
+      ],
+      "image": "Everyone cheering happily.",
+      "title": "SEEDHA!",
+      "highlight": "SEEDHA!",
+      "titleWord": 43,
+      "sticker": {
+        "text": "🎉 🐢",
+        "word": 43,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 43,
+          "volume": 0.6
+        },
+        {
+          "name": "sparkle",
+          "word": 43,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day14/mummy",
+      "hits": [
+        43
+      ]
+    },
+    {
+      "name": "soch",
+      "fromWord": 47,
+      "motion": "pan-up",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu smiling, close up.",
+      "title": "SOCH jeeti!",
+      "highlight": "SOCH",
+      "titleWord": 47,
+      "sticker": {
+        "text": "🧠 ⭐",
+        "word": 47,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 47,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day3/mirror"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 51,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "gajraj",
+        "cub"
+      ],
+      "image": "The friends together.",
+      "title": "Tum KYA karte?",
+      "highlight": "KYA",
+      "titleWord": 54,
+      "sticker": {
+        "text": "🤔 💭",
+        "word": 54,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 54,
+          "volume": 0.7
+        }
+      ],
+      "reuse": "sonu-sher-day2/rakshak"
+    },
+    {
+      "name": "end",
+      "fromWord": 60,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "A boy hugging the lion cub at sunset.",
+      "end": {
+        "keyword": "FOLLOW",
+        "lead": "Kal ki kahani:",
+        "sub": "Mendhak bana jungle ka raja"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 61
+        },
+        {
+          "name": "ding",
+          "word": 66
+        }
+      ],
+      "reuse": "sonu-sher-day1/end"
+    }
+  ]
+}
