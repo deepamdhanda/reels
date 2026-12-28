@@ -1,0 +1,292 @@
+[
+  {
+    "word": "COD",
+    "start": 0,
+    "end": 0.42
+  },
+  {
+    "word": "brand?",
+    "start": 0.42,
+    "end": 0.76
+  },
+  {
+    "word": "Customer",
+    "start": 0.84,
+    "end": 1.24
+  },
+  {
+    "word": "ghar",
+    "start": 1.24,
+    "end": 1.42
+  },
+  {
+    "word": "pe",
+    "start": 1.42,
+    "end": 1.58
+  },
+  {
+    "word": "tha,",
+    "start": 1.58,
+    "end": 1.78
+  },
+  {
+    "word": "phir",
+    "start": 1.78,
+    "end": 2.08
+  },
+  {
+    "word": "bhi",
+    "start": 2.08,
+    "end": 2.28
+  },
+  {
+    "word": "parcel",
+    "start": 2.28,
+    "end": 2.72
+  },
+  {
+    "word": "RTO?",
+    "start": 2.72,
+    "end": 3.28
+  },
+  {
+    "word": "Mahine",
+    "start": 3.5,
+    "end": 3.92
+  },
+  {
+    "word": "ke",
+    "start": 3.92,
+    "end": 4.02
+  },
+  {
+    "word": "50",
+    "start": 4.02,
+    "end": 4.44
+  },
+  {
+    "word": "aise",
+    "start": 4.44,
+    "end": 4.82
+  },
+  {
+    "word": "order,",
+    "start": 4.82,
+    "end": 5.12
+  },
+  {
+    "word": "₹7,000",
+    "start": 5.12,
+    "end": 5.835
+  },
+  {
+    "word": "gaye.",
+    "start": 5.835,
+    "end": 6.36
+  },
+  {
+    "word": "Status",
+    "start": 6.54,
+    "end": 6.9
+  },
+  {
+    "word": "bolta",
+    "start": 6.9,
+    "end": 7.2
+  },
+  {
+    "word": "hai,",
+    "start": 7.2,
+    "end": 7.38
+  },
+  {
+    "word": "customer",
+    "start": 7.52,
+    "end": 7.96
+  },
+  {
+    "word": "nahi",
+    "start": 7.96,
+    "end": 8.28
+  },
+  {
+    "word": "mila.",
+    "start": 8.28,
+    "end": 8.4
+  },
+  {
+    "word": "Fix:",
+    "start": 8.58,
+    "end": 9.04
+  },
+  {
+    "word": "usi",
+    "start": 9.16,
+    "end": 9.42
+  },
+  {
+    "word": "din",
+    "start": 9.42,
+    "end": 9.58
+  },
+  {
+    "word": "WhatsApp",
+    "start": 9.58,
+    "end": 10
+  },
+  {
+    "word": "karo,",
+    "start": 10,
+    "end": 10.02
+  },
+  {
+    "word": "kya",
+    "start": 10.02,
+    "end": 10.66
+  },
+  {
+    "word": "aap",
+    "start": 10.66,
+    "end": 10.8
+  },
+  {
+    "word": "ghar",
+    "start": 10.8,
+    "end": 11
+  },
+  {
+    "word": "pe",
+    "start": 11,
+    "end": 11.2
+  },
+  {
+    "word": "the?",
+    "start": 11.2,
+    "end": 11.3
+  },
+  {
+    "word": "Jawab",
+    "start": 11.62,
+    "end": 12.04
+  },
+  {
+    "word": "haan?",
+    "start": 12.04,
+    "end": 12.09
+  },
+  {
+    "word": "Screenshot",
+    "start": 12.47,
+    "end": 13.04
+  },
+  {
+    "word": "ke",
+    "start": 13.04,
+    "end": 13.22
+  },
+  {
+    "word": "saath",
+    "start": 13.22,
+    "end": 13.48
+  },
+  {
+    "word": "re-attempt",
+    "start": 13.48,
+    "end": 14
+  },
+  {
+    "word": "maango,",
+    "start": 14,
+    "end": 14.34
+  },
+  {
+    "word": "aur",
+    "start": 14.58,
+    "end": 14.88
+  },
+  {
+    "word": "fake",
+    "start": 14.88,
+    "end": 15.2
+  },
+  {
+    "word": "attempt",
+    "start": 15.2,
+    "end": 15.52
+  },
+  {
+    "word": "report",
+    "start": 15.52,
+    "end": 15.84
+  },
+  {
+    "word": "karo.",
+    "start": 15.84,
+    "end": 16.1
+  },
+  {
+    "word": "Roz",
+    "start": 16.3,
+    "end": 16.76
+  },
+  {
+    "word": "ek",
+    "start": 16.76,
+    "end": 17.017
+  },
+  {
+    "word": "D2C",
+    "start": 17.017,
+    "end": 17.36
+  },
+  {
+    "word": "leak.",
+    "start": 17.36,
+    "end": 17.7
+  },
+  {
+    "word": "Kal:",
+    "start": 17.78,
+    "end": 17.98
+  },
+  {
+    "word": "mehenge",
+    "start": 18.24,
+    "end": 18.66
+  },
+  {
+    "word": "COD",
+    "start": 18.66,
+    "end": 19.16
+  },
+  {
+    "word": "order",
+    "start": 19.16,
+    "end": 19.48
+  },
+  {
+    "word": "pe",
+    "start": 19.48,
+    "end": 19.62
+  },
+  {
+    "word": "advance",
+    "start": 19.62,
+    "end": 20.04
+  },
+  {
+    "word": "lein?",
+    "start": 20.04,
+    "end": 20.3
+  },
+  {
+    "word": "Follow",
+    "start": 20.45,
+    "end": 20.7
+  },
+  {
+    "word": "karo.",
+    "start": 20.7,
+    "end": 20.98
+  }
+]

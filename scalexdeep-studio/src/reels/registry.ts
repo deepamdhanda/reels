@@ -21,6 +21,7 @@ import * as r_d14_remittance_gap from "./d14-remittance-gap/Reel";
 import * as r_d15_rto_restock from "./d15-rto-restock/Reel";
 import * as r_d16_rto_cod_fee from "./d16-rto-cod-fee/Reel";
 import * as r_d17_rto_damaged from "./d17-rto-damaged/Reel";
+import * as r_d18_fake_attempt from "./d18-fake-attempt/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -50,6 +51,7 @@ export const REELS: ReelEntry[] = [
   { id: "d15-rto-restock", Component: r_d15_rto_restock.Reel, durationInFrames: r_d15_rto_restock.durationInFrames },
   { id: "d16-rto-cod-fee", Component: r_d16_rto_cod_fee.Reel, durationInFrames: r_d16_rto_cod_fee.durationInFrames },
   { id: "d17-rto-damaged", Component: r_d17_rto_damaged.Reel, durationInFrames: r_d17_rto_damaged.durationInFrames },
+  { id: "d18-fake-attempt", Component: r_d18_fake_attempt.Reel, durationInFrames: r_d18_fake_attempt.durationInFrames },
   // <new-reel-entries>
 ];
 
