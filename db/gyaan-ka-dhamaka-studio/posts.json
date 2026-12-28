@@ -1126,6 +1126,66 @@
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
         "facebook:111970723791879"
       ]
+    },
+    {
+      "id": "c39-domino",
+      "title": "5-Second Challenge #39",
+      "caption": "100 rupaye, 50% badhe, phir 50% ghate: ab kitne? Apna number comment karo 👇\n\nAaj ka sawaal: 5 mm ka domino, har agla dedh guna bada. Kaunsa domino Empire State Building ki chhat (381 m) se ooncha hoga? Sirf 29va, lagbhag 426 m! 🁢\nYe physics ka hisaab hai: itni lambi domino chain asal mein banayi nahi gayi hai.\n\nPichhla jawab: 4 by 4 board mein 30 square.\n\nUs dost ko bhejo jo \"100va\" bolega 😄\nFollow @gyaankadhamaka\n\n#gyaankadhamaka #5secondchallenge #domino #physics #paheli #brainteaser",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--c39-domino.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--c39-domino.mp4",
+      "madeAt": "2026-12-23T11:10:42.215Z",
+      "date": "2026-12-28",
+      "slot": "12:30",
+      "onTime": true,
+      "postedAt": "2026-12-28T07:00:31.433Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-28T07:00:31.855Z",
+          "permalink": "https://www.instagram.com/reel/Dhe6q11Powl/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-28T07:02:18.900Z",
+            "permalink": "https://www.instagram.com/stories/gyaankadhamaka/4061942838404196179",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-28T07:01:36.134Z",
+          "permalink": "https://www.youtube.com/shorts/i-MF4uwXhqY",
+          "error": null
+        },
+        {
+          "account": "facebook:111970723791879",
+          "platform": "facebook",
+          "handle": "MercedoMart",
+          "tries": 1,
+          "at": "2026-12-28T07:01:38.533Z",
+          "permalink": "https://www.facebook.com/reel/2209548446301623/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-28T07:03:20.545Z",
+            "permalink": "https://facebook.com/stories/110626741075175/UzpfSVNDOjE1MjcxNzUwMTYyMTUwNDI=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:gyaankadhamaka",
+        "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+        "facebook:111970723791879"
+      ]
     }
   ],
   "runs": [
@@ -1308,6 +1368,16 @@
       "reelId": "c38-shatranj-square",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-28T07:04:00.223Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52244075784",
+      "kind": "post",
+      "date": "2026-12-28",
+      "slot": "12:30",
+      "reelId": "c39-domino",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1379,5 +1449,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-28T06:45:54.027Z"
+  "updatedAt": "2026-12-28T07:04:00.223Z"
 }
