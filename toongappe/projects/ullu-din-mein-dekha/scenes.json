@@ -1,0 +1,280 @@
+{
+  "music": "playful",
+  "keywords": [
+    "Ullu",
+    "din",
+    "raat",
+    "Maa!",
+    "dhoondh",
+    "pehra!",
+    "Follow"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "The little owl in a starry night cloak, wide awake in bright daylight.",
+      "title": "Ullu DIN mein?!",
+      "highlight": "DIN",
+      "titleWord": 0,
+      "sticker": {
+        "text": "🦉 ☀️",
+        "word": 1,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 0,
+          "volume": 0.45
+        },
+        {
+          "name": "boing",
+          "word": 3,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        3
+      ],
+      "reuse": "sonu-sher-day12/jawab"
+    },
+    {
+      "name": "rang",
+      "fromWord": 4,
+      "motion": "pan-down",
+      "cast": [],
+      "image": "A bright rainbow waterfall in daylight.",
+      "title": "Itne RANG!",
+      "highlight": "RANG!",
+      "titleWord": 7,
+      "sticker": {
+        "text": "🌈 👀",
+        "word": 7,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "word": 4,
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "name": "khel",
+      "fromWord": 10,
+      "motion": "pan-left",
+      "cast": [],
+      "image": "A sunny jungle party with friends and parrots.",
+      "title": "Din bhar MASTI",
+      "highlight": "MASTI",
+      "titleWord": 17,
+      "sticker": {
+        "text": "🦉 💃",
+        "word": 19,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 17,
+          "volume": 0.45
+        },
+        {
+          "name": "boing",
+          "word": 20,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "name": "sone",
+      "fromWord": 21,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "Night: the little owl in its cloak, asleep.",
+      "title": "So GAYA!",
+      "highlight": "GAYA!",
+      "titleWord": 24,
+      "sticker": {
+        "text": "💤 🦉",
+        "word": 24,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 22,
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "name": "kho",
+      "fromWord": 26,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "Sonu worried on a dark jungle path at night.",
+      "title": "Bachcha KHO gaya!",
+      "highlight": "KHO",
+      "titleWord": 35,
+      "sticker": {
+        "text": "MAA! 🦁",
+        "word": 31,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 26,
+          "volume": 0.45
+        },
+        {
+          "name": "roar",
+          "word": 31,
+          "volume": 0.2
+        },
+        {
+          "name": "boom",
+          "word": 35,
+          "volume": 0.4
+        }
+      ],
+      "hits": [
+        31
+      ],
+      "reuse": "sonu-sher-day5/kal-sawaal"
+    },
+    {
+      "name": "aankhen",
+      "fromWord": 38,
+      "motion": "zoom-in",
+      "cast": [],
+      "image": "Close-up of big eyes opening in the dark.",
+      "title": "Badi AANKHEN!",
+      "highlight": "AANKHEN!",
+      "titleWord": 41,
+      "sticker": {
+        "text": "👀",
+        "word": 41,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 41,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        41
+      ]
+    },
+    {
+      "name": "mila",
+      "fromWord": 43,
+      "motion": "zoom-out",
+      "cast": [],
+      "image": "Sonu hugging the found lion cub at night.",
+      "title": "Mil GAYA!",
+      "highlight": "GAYA!",
+      "titleWord": 48,
+      "sticker": {
+        "text": "🦉 🔍",
+        "word": 48,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 44,
+          "volume": 0.6
+        },
+        {
+          "name": "sparkle",
+          "word": 48,
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "name": "pehra",
+      "fromWord": 50,
+      "motion": "pan-up",
+      "cast": [],
+      "image": "Friends on an elephant under a big night moon.",
+      "title": "Raat ka PEHRA",
+      "highlight": "PEHRA",
+      "titleWord": 55,
+      "sticker": {
+        "text": "🌙 🦉",
+        "word": 55,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 57,
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 58,
+      "motion": "zoom-out",
+      "cast": [],
+      "image": "The little owl in its cloak looking at the viewer.",
+      "title": "Tum KYA karte?",
+      "highlight": "KYA",
+      "titleWord": 62,
+      "sticker": {
+        "text": "🤔 🦉",
+        "word": 62,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 62,
+          "volume": 0.7
+        }
+      ],
+      "reuse": "sonu-sher-day12/jawab"
+    },
+    {
+      "name": "end",
+      "fromWord": 64,
+      "motion": "zoom-in",
+      "cast": [
+        "monkeys",
+        "shikari"
+      ],
+      "image": "Monkeys pile on the hunter and grab the hat.",
+      "end": {
+        "keyword": "FOLLOW",
+        "lead": "Kal ki kahani:",
+        "sub": "Bandar le bhaage shikari ki topi"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 64
+        },
+        {
+          "name": "boing",
+          "word": 69,
+          "volume": 0.5
+        },
+        {
+          "name": "ding",
+          "word": 75
+        }
+      ],
+      "reuse": "sonu-sher-day1/monkeys"
+    }
+  ]
+}

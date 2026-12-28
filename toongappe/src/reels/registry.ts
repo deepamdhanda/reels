@@ -43,6 +43,7 @@ import * as r_gajraj_ki_chheenk from "./gajraj-ki-chheenk/Reel";
 import * as r_chuhiya_sher_ka_bachcha from "./chuhiya-sher-ka-bachcha/Reel";
 import * as r_kachhua_ulta_gir_gaya from "./kachhua-ulta-gir-gaya/Reel";
 import * as r_mendhak_bana_raja from "./mendhak-bana-raja/Reel";
+import * as r_ullu_din_mein_dekha from "./ullu-din-mein-dekha/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -106,6 +107,7 @@ export const REELS: ReelEntry[] = [
   { id: "chuhiya-sher-ka-bachcha", Component: r_chuhiya_sher_ka_bachcha.Reel, durationInFrames: r_chuhiya_sher_ka_bachcha.durationInFrames },
   { id: "kachhua-ulta-gir-gaya", Component: r_kachhua_ulta_gir_gaya.Reel, durationInFrames: r_kachhua_ulta_gir_gaya.durationInFrames },
   { id: "mendhak-bana-raja", Component: r_mendhak_bana_raja.Reel, durationInFrames: r_mendhak_bana_raja.durationInFrames },
+  { id: "ullu-din-mein-dekha", Component: r_ullu_din_mein_dekha.Reel, durationInFrames: r_ullu_din_mein_dekha.durationInFrames },
   // <new-reel-entries>
 ];
 

@@ -893,8 +893,47 @@
         "costUsd": 0.8852558
       },
       "error": null
+    },
+    {
+      "at": "2026-12-28T19:37:46.968Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52369096252",
+      "kind": "make",
+      "ok": true,
+      "reelId": "ullu-din-mein-dekha",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798486800,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.41,
+              "resetsAt": 1798486800,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.31,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-28T19:36:06.386Z",
+        "minutes": 4.3,
+        "turns": 34,
+        "tokens": 1542949,
+        "outputTokens": 20962,
+        "costUsd": 0.7183099000000001
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-28T10:41:54.663Z"
+  "updatedAt": "2026-12-28T19:37:46.968Z"
 }
