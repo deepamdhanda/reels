@@ -1,0 +1,337 @@
+[
+  {
+    "word": "Mendhak",
+    "start": 0.0,
+    "end": 0.5
+  },
+  {
+    "word": "ban",
+    "start": 0.5,
+    "end": 0.7
+  },
+  {
+    "word": "gaya",
+    "start": 0.7,
+    "end": 0.88
+  },
+  {
+    "word": "raja?!",
+    "start": 0.88,
+    "end": 1.2
+  },
+  {
+    "word": "Bola,",
+    "start": 1.66,
+    "end": 2.06
+  },
+  {
+    "word": "sab",
+    "start": 2.66,
+    "end": 2.82
+  },
+  {
+    "word": "mujhe",
+    "start": 2.82,
+    "end": 3.18
+  },
+  {
+    "word": "salaam",
+    "start": 3.18,
+    "end": 3.56
+  },
+  {
+    "word": "karo!",
+    "start": 3.56,
+    "end": 3.86
+  },
+  {
+    "word": "Saare",
+    "start": 5.14,
+    "end": 5.82
+  },
+  {
+    "word": "dost",
+    "start": 5.82,
+    "end": 6.04
+  },
+  {
+    "word": "hans",
+    "start": 6.04,
+    "end": 6.32
+  },
+  {
+    "word": "pade.",
+    "start": 6.32,
+    "end": 6.5
+  },
+  {
+    "word": "Gajraj",
+    "start": 7.04,
+    "end": 7.46
+  },
+  {
+    "word": "bole,",
+    "start": 7.46,
+    "end": 7.82
+  },
+  {
+    "word": "raja",
+    "start": 8.4,
+    "end": 8.72
+  },
+  {
+    "word": "to",
+    "start": 8.72,
+    "end": 8.9
+  },
+  {
+    "word": "sabko",
+    "start": 8.9,
+    "end": 9.34
+  },
+  {
+    "word": "bachata",
+    "start": 9.34,
+    "end": 9.7
+  },
+  {
+    "word": "hai.",
+    "start": 9.7,
+    "end": 9.98
+  },
+  {
+    "word": "Tabhi",
+    "start": 10.48,
+    "end": 10.74
+  },
+  {
+    "word": "aasman",
+    "start": 10.74,
+    "end": 11.24
+  },
+  {
+    "word": "se",
+    "start": 11.24,
+    "end": 11.48
+  },
+  {
+    "word": "jhapti",
+    "start": 11.48,
+    "end": 11.98
+  },
+  {
+    "word": "ek",
+    "start": 11.98,
+    "end": 12.12
+  },
+  {
+    "word": "cheel!",
+    "start": 12.12,
+    "end": 12.56
+  },
+  {
+    "word": "Raja",
+    "start": 13.1,
+    "end": 13.44
+  },
+  {
+    "word": "ji",
+    "start": 13.44,
+    "end": 13.62
+  },
+  {
+    "word": "kaanpe,",
+    "start": 13.62,
+    "end": 13.98
+  },
+  {
+    "word": "bachao!",
+    "start": 14.42,
+    "end": 14.94
+  },
+  {
+    "word": "Sonu",
+    "start": 15.84,
+    "end": 16.28
+  },
+  {
+    "word": "dauda,",
+    "start": 16.28,
+    "end": 16.56
+  },
+  {
+    "word": "thaila",
+    "start": 16.88,
+    "end": 17.16
+  },
+  {
+    "word": "ghumaya...",
+    "start": 17.16,
+    "end": 18.12
+  },
+  {
+    "word": "aur",
+    "start": 18.12,
+    "end": 18.26
+  },
+  {
+    "word": "cheel",
+    "start": 18.26,
+    "end": 18.6
+  },
+  {
+    "word": "bhaag",
+    "start": 18.6,
+    "end": 19.08
+  },
+  {
+    "word": "gayi!",
+    "start": 19.08,
+    "end": 19.38
+  },
+  {
+    "word": "Mendhak",
+    "start": 19.78,
+    "end": 20.18
+  },
+  {
+    "word": "bola,",
+    "start": 20.18,
+    "end": 20.42
+  },
+  {
+    "word": "maaf",
+    "start": 21.2,
+    "end": 21.5
+  },
+  {
+    "word": "karna.",
+    "start": 21.5,
+    "end": 21.88
+  },
+  {
+    "word": "Aaj",
+    "start": 22.46,
+    "end": 22.7
+  },
+  {
+    "word": "se",
+    "start": 22.7,
+    "end": 22.86
+  },
+  {
+    "word": "hukum",
+    "start": 22.86,
+    "end": 23.26
+  },
+  {
+    "word": "nahi,",
+    "start": 23.26,
+    "end": 23.58
+  },
+  {
+    "word": "madad",
+    "start": 24.12,
+    "end": 24.42
+  },
+  {
+    "word": "karunga.",
+    "start": 24.42,
+    "end": 24.84
+  },
+  {
+    "word": "Tum",
+    "start": 25.28,
+    "end": 25.5
+  },
+  {
+    "word": "raja",
+    "start": 25.5,
+    "end": 25.88
+  },
+  {
+    "word": "hote",
+    "start": 25.88,
+    "end": 26.2
+  },
+  {
+    "word": "to",
+    "start": 26.2,
+    "end": 26.4
+  },
+  {
+    "word": "kya",
+    "start": 26.4,
+    "end": 26.58
+  },
+  {
+    "word": "karte?",
+    "start": 26.58,
+    "end": 26.88
+  },
+  {
+    "word": "Roz",
+    "start": 27.44,
+    "end": 27.78
+  },
+  {
+    "word": "ek",
+    "start": 27.78,
+    "end": 28.12
+  },
+  {
+    "word": "nayi",
+    "start": 28.12,
+    "end": 28.46
+  },
+  {
+    "word": "kahani.",
+    "start": 28.46,
+    "end": 28.84
+  },
+  {
+    "word": "Kal:",
+    "start": 29.34,
+    "end": 29.58
+  },
+  {
+    "word": "ullu",
+    "start": 29.58,
+    "end": 30.5
+  },
+  {
+    "word": "ko",
+    "start": 30.5,
+    "end": 30.74
+  },
+  {
+    "word": "din",
+    "start": 30.74,
+    "end": 30.98
+  },
+  {
+    "word": "mein",
+    "start": 30.98,
+    "end": 31.18
+  },
+  {
+    "word": "dikhne",
+    "start": 31.18,
+    "end": 31.44
+  },
+  {
+    "word": "laga.",
+    "start": 31.44,
+    "end": 31.72
+  },
+  {
+    "word": "Follow",
+    "start": 31.72,
+    "end": 32.48
+  },
+  {
+    "word": "karo!",
+    "start": 32.48,
+    "end": 32.7
+  }
+]

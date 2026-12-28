@@ -854,8 +854,47 @@
         "costUsd": 0.6357651
       },
       "error": null
+    },
+    {
+      "at": "2026-12-28T10:41:54.663Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52276660183",
+      "kind": "make",
+      "ok": true,
+      "reelId": "mendhak-bana-raja",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798464600,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.13,
+              "resetsAt": 1798464600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.25,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-28T10:40:27.371Z",
+        "minutes": 6.1,
+        "turns": 50,
+        "tokens": 2643805,
+        "outputTokens": 22583,
+        "costUsd": 0.8852558
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-27T19:36:14.418Z"
+  "updatedAt": "2026-12-28T10:41:54.663Z"
 }

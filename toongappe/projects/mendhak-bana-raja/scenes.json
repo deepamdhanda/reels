@@ -1,0 +1,347 @@
+{
+  "music": "playful",
+  "keywords": [
+    "raja",
+    "salaam",
+    "cheel",
+    "bachao",
+    "madad",
+    "Follow"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "jaadugar-frog"
+      ],
+      "image": "A proud frog puffing up on a lily pad.",
+      "title": "Mendhak RAJA?!",
+      "highlight": "RAJA?!",
+      "titleWord": 0,
+      "sticker": {
+        "text": "👑",
+        "word": 0,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 0,
+          "volume": 0.45
+        },
+        {
+          "name": "boing",
+          "word": 3,
+          "volume": 0.5
+        }
+      ],
+      "hits": [
+        3
+      ],
+      "reuse": "sonu-sher-day12/tarr"
+    },
+    {
+      "name": "salaam",
+      "fromWord": 4,
+      "motion": "pan-up",
+      "cast": [
+        "jaadugar-frog",
+        "sonu",
+        "cub"
+      ],
+      "image": "The frog leaps high in front of Sonu and the cub.",
+      "title": "SALAAM karo!",
+      "highlight": "SALAAM",
+      "titleWord": 7,
+      "sticker": {
+        "text": "🐸 👑",
+        "word": 7,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 4,
+          "volume": 0.45
+        },
+        {
+          "name": "boing",
+          "word": 8,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day12/kooda"
+    },
+    {
+      "name": "dost",
+      "fromWord": 9,
+      "motion": "pan-down",
+      "cast": [
+        "jaadugar-frog",
+        "sonu",
+        "cub",
+        "maa-sherni",
+        "gajraj",
+        "naagraj"
+      ],
+      "image": "All friends laughing around the frog.",
+      "title": "Sab HANSE!",
+      "highlight": "HANSE!",
+      "titleWord": 11,
+      "sticker": {
+        "text": "😂",
+        "word": 11,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 11,
+          "volume": 0.7
+        }
+      ],
+      "reuse": "sonu-sher-day12/bulbula"
+    },
+    {
+      "name": "gajraj",
+      "fromWord": 13,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj",
+        "maa-sherni"
+      ],
+      "image": "Gajraj standing close, looking down.",
+      "title": "Raja BACHATA hai",
+      "highlight": "BACHATA",
+      "titleWord": 18,
+      "sticker": {
+        "text": "🐘 🛡️",
+        "word": 18,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 13,
+          "volume": 0.35
+        },
+        {
+          "name": "tick",
+          "word": 18,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day13/chhotu"
+    },
+    {
+      "name": "cheel",
+      "fromWord": 20,
+      "motion": "zoom-in",
+      "cast": [
+        "cheel"
+      ],
+      "image": "A big kite dives from the sky.",
+      "title": "Aayi CHEEL!",
+      "highlight": "CHEEL!",
+      "titleWord": 25,
+      "sticker": {
+        "text": "🦅 ⚠️",
+        "word": 25,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 20,
+          "volume": 0.45
+        },
+        {
+          "name": "whoosh",
+          "word": 23,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        25
+      ],
+      "reuse": "sonu-sher-day12/cheel"
+    },
+    {
+      "name": "bachao",
+      "fromWord": 26,
+      "motion": "pan-down",
+      "cast": [
+        "cheel",
+        "jaadugar-frog"
+      ],
+      "image": "The kite swoops over the scared frog.",
+      "title": "BACHAO!",
+      "highlight": "BACHAO!",
+      "titleWord": 29,
+      "sticker": {
+        "text": "😱",
+        "word": 29,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 28,
+          "volume": 0.6
+        },
+        {
+          "name": "boom",
+          "word": 29,
+          "volume": 0.45
+        }
+      ],
+      "hits": [
+        29
+      ],
+      "reuse": "sonu-sher-day12/pakadna"
+    },
+    {
+      "name": "thaila",
+      "fromWord": 30,
+      "motion": "pan-left",
+      "cast": [
+        "sonu",
+        "cheel",
+        "jaadugar-frog"
+      ],
+      "image": "Sonu swings his bag and the kite flies off.",
+      "title": "Cheel BHAAGI!",
+      "highlight": "BHAAGI!",
+      "titleWord": 36,
+      "sticker": {
+        "text": "💨",
+        "word": 36,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 32,
+          "volume": 0.7
+        },
+        {
+          "name": "dhol",
+          "word": 37,
+          "volume": 0.5
+        }
+      ],
+      "hits": [
+        33
+      ],
+      "reuse": "sonu-sher-day12/thaila"
+    },
+    {
+      "name": "sorry",
+      "fromWord": 38,
+      "motion": "zoom-in",
+      "cast": [
+        "jaadugar-frog",
+        "sonu"
+      ],
+      "image": "The frog sits in Sonu's palm with tears.",
+      "title": "SORRY doston!",
+      "highlight": "SORRY",
+      "titleWord": 40,
+      "sticker": {
+        "text": "🥺 🐸",
+        "word": 40,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 40,
+          "volume": 0.7
+        }
+      ],
+      "reuse": "sonu-sher-day12/sorry"
+    },
+    {
+      "name": "madad",
+      "fromWord": 42,
+      "motion": "zoom-in",
+      "cast": [
+        "jaadugar-frog",
+        "sonu",
+        "cub"
+      ],
+      "image": "The frog helps Sonu and the cub.",
+      "title": "Ab MADAD!",
+      "highlight": "MADAD!",
+      "titleWord": 46,
+      "sticker": {
+        "text": "🤝",
+        "word": 46,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "word": 46,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day12/kya-diya"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 48,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "gajraj",
+        "cub"
+      ],
+      "image": "The friends together.",
+      "title": "Tum KYA karte?",
+      "highlight": "KYA",
+      "titleWord": 52,
+      "sticker": {
+        "text": "🤔 👑",
+        "word": 52,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 52,
+          "volume": 0.7
+        }
+      ],
+      "reuse": "sonu-sher-day2/rakshak"
+    },
+    {
+      "name": "end",
+      "fromWord": 54,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "A boy hugging the lion cub at sunset.",
+      "end": {
+        "keyword": "FOLLOW",
+        "lead": "Kal ki kahani:",
+        "sub": "Ullu ko din mein dikhne laga"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 54
+        },
+        {
+          "name": "ding",
+          "word": 59
+        }
+      ],
+      "reuse": "sonu-sher-day1/end"
+    }
+  ]
+}
