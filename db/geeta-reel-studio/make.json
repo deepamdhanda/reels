@@ -946,8 +946,47 @@
         "costUsd": 0.9738741
       },
       "error": null
+    },
+    {
+      "at": "2026-12-28T19:47:03.931Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52369096252",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q30-karna-ke-aansu",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798486800,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.44,
+              "resetsAt": 1798486800,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.31,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-28T19:39:11.168Z",
+        "minutes": 7.7,
+        "turns": 56,
+        "tokens": 3068629,
+        "outputTokens": 34726,
+        "costUsd": 1.1614902999999999
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-28T10:48:26.889Z",
+  "updatedAt": "2026-12-28T19:47:03.932Z",
   "auto": null
 }
