@@ -907,8 +907,47 @@
         "costUsd": 1.3583635
       },
       "error": null
+    },
+    {
+      "at": "2026-12-28T10:48:26.889Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52276628746",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q29-zameen-mein-teer",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798464600,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.14,
+              "resetsAt": 1798464600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.25,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-28T10:41:13.282Z",
+        "minutes": 7.6,
+        "turns": 39,
+        "tokens": 2158324,
+        "outputTokens": 27451,
+        "costUsd": 0.9738741
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-27T19:47:40.864Z",
+  "updatedAt": "2026-12-28T10:48:26.889Z",
   "auto": null
 }

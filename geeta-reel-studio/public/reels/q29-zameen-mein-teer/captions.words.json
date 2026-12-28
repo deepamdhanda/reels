@@ -1,0 +1,407 @@
+[
+ {
+  "word": "Paani",
+  "start": 0,
+  "end": 0.38
+ },
+ {
+  "word": "saamne",
+  "start": 0.38,
+  "end": 0.84
+ },
+ {
+  "word": "tha,",
+  "start": 0.84,
+  "end": 1.02
+ },
+ {
+  "word": "to",
+  "start": 1.02,
+  "end": 1.3
+ },
+ {
+  "word": "Arjun",
+  "start": 1.3,
+  "end": 1.58
+ },
+ {
+  "word": "ne",
+  "start": 1.58,
+  "end": 1.8
+ },
+ {
+  "word": "zameen",
+  "start": 1.8,
+  "end": 2.08
+ },
+ {
+  "word": "mein",
+  "start": 2.08,
+  "end": 2.2
+ },
+ {
+  "word": "teer",
+  "start": 2.2,
+  "end": 2.44
+ },
+ {
+  "word": "kyun",
+  "start": 2.44,
+  "end": 2.64
+ },
+ {
+  "word": "maara?",
+  "start": 2.64,
+  "end": 2.9
+ },
+ {
+  "word": "Bhishma",
+  "start": 3.14,
+  "end": 3.54
+ },
+ {
+  "word": "ka",
+  "start": 3.54,
+  "end": 3.68
+ },
+ {
+  "word": "gala",
+  "start": 3.68,
+  "end": 3.92
+ },
+ {
+  "word": "sookh",
+  "start": 3.92,
+  "end": 4.34
+ },
+ {
+  "word": "raha",
+  "start": 4.34,
+  "end": 4.56
+ },
+ {
+  "word": "tha.",
+  "start": 4.56,
+  "end": 4.72
+ },
+ {
+  "word": "Raja",
+  "start": 4.72,
+  "end": 5.22
+ },
+ {
+  "word": "ghade",
+  "start": 5.22,
+  "end": 5.46
+ },
+ {
+  "word": "laaye.",
+  "start": 5.46,
+  "end": 5.68
+ },
+ {
+  "word": "Bhishma",
+  "start": 5.68,
+  "end": 6.32
+ },
+ {
+  "word": "ne",
+  "start": 6.32,
+  "end": 6.44
+ },
+ {
+  "word": "mana",
+  "start": 6.44,
+  "end": 6.66
+ },
+ {
+  "word": "kar",
+  "start": 6.66,
+  "end": 6.84
+ },
+ {
+  "word": "diya!",
+  "start": 6.84,
+  "end": 7.12
+ },
+ {
+  "word": "Socho",
+  "start": 7.12,
+  "end": 7.62
+ },
+ {
+  "word": "kyun?",
+  "start": 7.62,
+  "end": 8.3
+ },
+ {
+  "word": "Bole:",
+  "start": 10.8,
+  "end": 11.12
+ },
+ {
+  "word": "ab",
+  "start": 11.12,
+  "end": 11.58
+ },
+ {
+  "word": "main",
+  "start": 11.58,
+  "end": 12.26
+ },
+ {
+  "word": "insaani",
+  "start": 12.26,
+  "end": 12.98
+ },
+ {
+  "word": "bhog",
+  "start": 12.98,
+  "end": 13.26
+ },
+ {
+  "word": "nahi",
+  "start": 13.26,
+  "end": 13.56
+ },
+ {
+  "word": "le",
+  "start": 13.56,
+  "end": 13.7
+ },
+ {
+  "word": "sakta.",
+  "start": 13.7,
+  "end": 14.08
+ },
+ {
+  "word": "Arjun,",
+  "start": 14.08,
+  "end": 14.66
+ },
+ {
+  "word": "tum",
+  "start": 14.84,
+  "end": 14.98
+ },
+ {
+  "word": "paani",
+  "start": 14.98,
+  "end": 15.3
+ },
+ {
+  "word": "do.",
+  "start": 15.3,
+  "end": 15.46
+ },
+ {
+  "word": "Arjun",
+  "start": 15.46,
+  "end": 15.96
+ },
+ {
+  "word": "ne",
+  "start": 15.96,
+  "end": 16.12
+ },
+ {
+  "word": "Parjanya",
+  "start": 16.12,
+  "end": 16.62
+ },
+ {
+  "word": "astra",
+  "start": 16.62,
+  "end": 16.94
+ },
+ {
+  "word": "se,",
+  "start": 16.94,
+  "end": 17.38
+ },
+ {
+  "word": "Bhishma",
+  "start": 17.38,
+  "end": 18.02
+ },
+ {
+  "word": "ke",
+  "start": 18.02,
+  "end": 18.16
+ },
+ {
+  "word": "dakshin",
+  "start": 18.16,
+  "end": 18.36
+ },
+ {
+  "word": "mein",
+  "start": 18.36,
+  "end": 18.46
+ },
+ {
+  "word": "teer",
+  "start": 18.46,
+  "end": 18.92
+ },
+ {
+  "word": "maara.",
+  "start": 18.92,
+  "end": 19.22
+ },
+ {
+  "word": "Dharti",
+  "start": 19.22,
+  "end": 19.9
+ },
+ {
+  "word": "se",
+  "start": 19.9,
+  "end": 20.06
+ },
+ {
+  "word": "thandi",
+  "start": 20.06,
+  "end": 20.39
+ },
+ {
+  "word": "dhara",
+  "start": 20.39,
+  "end": 20.72
+ },
+ {
+  "word": "phooti!",
+  "start": 20.72,
+  "end": 21.21
+ },
+ {
+  "word": "Bhishma",
+  "start": 21.32,
+  "end": 21.9
+ },
+ {
+  "word": "ki",
+  "start": 21.9,
+  "end": 22.06
+ },
+ {
+  "word": "pyaas",
+  "start": 22.06,
+  "end": 22.46
+ },
+ {
+  "word": "bujhi.",
+  "start": 22.46,
+  "end": 22.92
+ },
+ {
+  "word": "Ye",
+  "start": 22.92,
+  "end": 23.5
+ },
+ {
+  "word": "Arjun",
+  "start": 23.5,
+  "end": 23.92
+ },
+ {
+  "word": "ka",
+  "start": 23.92,
+  "end": 24.08
+ },
+ {
+  "word": "hunar",
+  "start": 24.08,
+  "end": 24.38
+ },
+ {
+  "word": "tha,",
+  "start": 24.38,
+  "end": 24.72
+ },
+ {
+  "word": "ya",
+  "start": 24.72,
+  "end": 25.04
+ },
+ {
+  "word": "Bhishma",
+  "start": 25.04,
+  "end": 25.5
+ },
+ {
+  "word": "ka",
+  "start": 25.5,
+  "end": 25.66
+ },
+ {
+  "word": "bharosa?",
+  "start": 25.66,
+  "end": 26.18
+ },
+ {
+  "word": "Roz",
+  "start": 26.18,
+  "end": 26.9
+ },
+ {
+  "word": "ek",
+  "start": 26.9,
+  "end": 27.34
+ },
+ {
+  "word": "Mahabharat",
+  "start": 27.34,
+  "end": 28.28
+ },
+ {
+  "word": "rahasya.",
+  "start": 28.28,
+  "end": 28.92
+ },
+ {
+  "word": "Kal:",
+  "start": 29.08,
+  "end": 29.38
+ },
+ {
+  "word": "Karna",
+  "start": 29.38,
+  "end": 29.84
+ },
+ {
+  "word": "Bhishma",
+  "start": 29.84,
+  "end": 30.26
+ },
+ {
+  "word": "ke",
+  "start": 30.26,
+  "end": 30.38
+ },
+ {
+  "word": "paas",
+  "start": 30.38,
+  "end": 30.64
+ },
+ {
+  "word": "kyun",
+  "start": 30.64,
+  "end": 30.94
+ },
+ {
+  "word": "aaya?",
+  "start": 30.94,
+  "end": 31.32
+ },
+ {
+  "word": "Follow",
+  "start": 31.44,
+  "end": 31.74
+ },
+ {
+  "word": "karo.",
+  "start": 31.74,
+  "end": 31.98
+ }
+]
