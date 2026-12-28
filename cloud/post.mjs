@@ -157,7 +157,10 @@ for (const folder of Object.keys(config.pages)) {
     else {
       for (const s of due.slice(0, -1)) console.log(`${folder}: skipped ${s} (missed).`);
       const next = queueOf(folder)[0];
-      if (!next) {
+      if (next && !pageAccounts(folder).length) {
+        // No account connected: keep the reel in the queue, or it would count as posted without going anywhere.
+        console.log(`::warning::${folder}: no account is connected, so ${next.id} stays in the queue.`);
+      } else if (!next) {
         if (!db.runs.some((r) => r.kind === "post" && r.date === date && r.slot === slot && r.empty)) { addRun(db, { kind: "post", date, slot, ok: false, empty: true, error: `No reel was ready to post at ${slot}.` }); touched.push(null); }
         console.log(`::warning::${folder}: nothing in the queue to post at ${slot}.`);
       } else {

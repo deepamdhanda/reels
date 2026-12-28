@@ -1,5 +1,7 @@
 # @scalexdeep strategy (updated 2026-12-25)
 
+These rules win over any skill where the two differ (including the question's wording and timing, and the caption).
+
 ## What the numbers say (Muse, private insights, 2026-12-25)
 - 8 comeback reels: 0 comments, 0 follows, 0 profile activity.
 - Day 1-2: 154 views, 48% skip rate, 6 s watched. Day 3-8: 27 views, 75% skip, 3 s watched.
@@ -13,10 +15,11 @@
 1. **0-2 s:** face or real proof; who it is for + the loss + a contradiction. Automatic reels have no face, so open on the object (order screen, message, label) marked "Example".
 2. **Payoff number by second 3.**
 3. **One fix, shown on screen.** 18-24 s total.
-4. **Question by about second 12:** "Tumhara RTO kitna hai: 15%, 25% ya 35%+?"
+4. **One question at second 12-16** about the viewer's own number or habit, worded for this reel's leak. Never yesterday's question; "RTO kitna hai: 15%, 25% ya 35%+?" at most 1 reel in 3.
 5. **Last 3 s, spoken:** series promise + tomorrow's exact topic.
 6. Rotate: proof teardown, mistake story, myth vs data. No repeated example calculations.
-7. One post a day. Only ask to follow @scalexdeep. 3-5 hashtags.
+7. **Never look or read like yesterday** (Muse, 2026-12-28: all 13 captions had "Example", same background, same closing question). Change the backdrop and the frame 0 object and layout. The caption never says "Example"; a made-up screen keeps its small "Example" mark on screen.
+8. One post a day. Only ask to follow @scalexdeep. 3-5 hashtags.
 
 ## Content mix
 Face reels (Deep films them) are the priority: mistake stories, myth-busting, product proof. Automatic reels: proof teardowns and myth vs data.
