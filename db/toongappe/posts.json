@@ -1200,6 +1200,66 @@
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
         "facebook:109646645373508"
       ]
+    },
+    {
+      "id": "chuhiya-sher-ka-bachcha",
+      "title": "chuhiya sher ka bachcha",
+      "caption": "Sher ka bachcha jaal mein... bachane aayi ek nanhi chuhiya! 🦁🐭\n\nGajraj ki soond se jaal nahi toota, par chhoti dost ne kar dikhaya. 🕸️✂️\nRoz ek nayi kahani. Kal: Kachhua ulta gir gaya, kaun seedha karega. Follow karo @toongappe ❤️\n\n#toongappe #hindikahaniya #kidsstories #bacchonkikahani #junglestory #animatedstories #kahani",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/toongappe--chuhiya-sher-ka-bachcha.mp4",
+      "asset": "toongappe--chuhiya-sher-ka-bachcha.mp4",
+      "madeAt": "2026-12-27T10:48:04.591Z",
+      "date": "2026-12-28",
+      "slot": "21:00",
+      "onTime": true,
+      "postedAt": "2026-12-28T15:30:27.830Z",
+      "results": [
+        {
+          "account": "instagram:toongappe",
+          "platform": "instagram",
+          "handle": "toongappe",
+          "tries": 1,
+          "at": "2026-12-28T15:30:28.951Z",
+          "permalink": "https://www.instagram.com/reel/Dhf1B0-BEc-/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-28T15:32:33.143Z",
+            "permalink": "https://www.instagram.com/stories/toongappe/4062199653434803806",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
+          "platform": "youtube",
+          "handle": "toon_gappe",
+          "tries": 1,
+          "at": "2026-12-28T15:31:32.325Z",
+          "permalink": "https://www.youtube.com/shorts/z5UU-WhGDs8",
+          "error": null
+        },
+        {
+          "account": "facebook:109646645373508",
+          "platform": "facebook",
+          "handle": "DRD Dogs",
+          "tries": 1,
+          "at": "2026-12-28T15:31:35.598Z",
+          "permalink": "https://www.facebook.com/reel/1176245705271442/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-28T15:33:34.061Z",
+            "permalink": "https://facebook.com/stories/318023794534862/UzpfSVNDOjEyMjk2NTA1ODMzMzg4NTk=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:toongappe",
+        "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
+        "facebook:109646645373508"
+      ]
     }
   ],
   "runs": [
@@ -1412,6 +1472,16 @@
       "reelId": "gajraj-ki-chheenk",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-28T15:34:14.131Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52326449612",
+      "kind": "post",
+      "date": "2026-12-28",
+      "slot": "21:00",
+      "reelId": "chuhiya-sher-ka-bachcha",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1483,5 +1553,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-28T15:00:23.633Z"
+  "updatedAt": "2026-12-28T15:34:14.132Z"
 }
