@@ -79,8 +79,8 @@
       "error": null
     },
     {
-      "at": "2026-12-28T11:01:20.852Z",
-      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52276642638",
+      "at": "2026-12-28T11:22:38.302Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52276649891",
       "kind": "make",
       "ok": true,
       "reelId": "r3-gol-chakkar",
@@ -94,7 +94,7 @@
           "isUsingOverage": false,
           "unifiedWindows": {
             "five_hour": {
-              "utilization": 0.17,
+              "utilization": 0.2,
               "resetsAt": 1798464600,
               "status": "allowed"
             },
@@ -108,16 +108,16 @@
             "others": {}
           }
         },
-        "at": "2026-12-28T10:51:20.592Z",
-        "minutes": 10.7,
-        "turns": 50,
-        "tokens": 1936589,
-        "outputTokens": 34928,
-        "costUsd": 0.9380091
+        "at": "2026-12-28T11:11:47.908Z",
+        "minutes": 9.4,
+        "turns": 70,
+        "tokens": 2147783,
+        "outputTokens": 30290,
+        "costUsd": 0.9250710000000001
       },
       "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-28T11:01:20.852Z"
+  "updatedAt": "2026-12-28T11:22:38.302Z"
 }
