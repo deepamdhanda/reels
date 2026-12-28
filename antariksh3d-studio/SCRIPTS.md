@@ -93,3 +93,13 @@ For each: headline on frame 0, spoken words (Hindi, for `voice.txt`), pictures, 
 **Facts:** Pluto diameter ≈ 2,377 km; India ≈ 3,214 km north to south, 2,933 km east to west; Moon ≈ 3,475 km; Pluto has 5 known moons. Check all with NASA and india.gov.in before making. Draw India's outline with care, as shown in official Indian maps, or use only rulers.
 **Caption:** Pluto Bharat ki lambai se bhi chhota 🌍 Aap Pluto ko graha maante ho?
 **Hashtags:** #pluto #space #india #hindifacts #antariksh3d
+
+---
+
+## 12. Neutron tara (promised at the end of a11: make this next)
+**Headline:** 1 CUBE = PAHAAD
+**Voice:** क्या चीनी के एक cube जितनी चीज़ पहाड़ जितनी भारी हो सकती है? Neutron तारे में हाँ। ये एक बहुत बड़े तारे का बचा हुआ core है। सूरज से भी ज़्यादा वज़न, पर चौड़ाई सिर्फ़ करीब बीस किलोमीटर, एक शहर जितनी। इतना दबा हुआ कि चीनी के cube जितना टुकड़ा लगभग एक अरब टन का होगा। आप उस cube को कहाँ रखोगे?
+**Pictures:** A tiny glowing cube tips a giant balance against a mountain; a big star collapses; the small star beside a city; back to the cube.
+**Facts:** NASA Imagine the Universe (imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html): about 20 km across; a sugar cube of it ≈ 1 trillion kg (about 1 billion tonnes), like a mountain; mass above the Sun's. It could not stay like that if taken out: label as imagination. Check again before making.
+**Caption:** Chini ke cube jitna tukda, wazan pahaad jitna ⭐ Asli mein bahar nikaala nahi ja sakta: sirf kalpana. Aap use kahan rakhte?
+**Hashtags:** #neutronstar #space #science #hindifacts #antariksh3d
