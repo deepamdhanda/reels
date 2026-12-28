@@ -77,8 +77,47 @@
         "costUsd": 0.8486530000000001
       },
       "error": null
+    },
+    {
+      "at": "2026-12-28T11:01:20.852Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52276642638",
+      "kind": "make",
+      "ok": true,
+      "reelId": "r3-gol-chakkar",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798464600,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.17,
+              "resetsAt": 1798464600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.25,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-28T10:51:20.592Z",
+        "minutes": 10.7,
+        "turns": 50,
+        "tokens": 1936589,
+        "outputTokens": 34928,
+        "costUsd": 0.9380091
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-27T10:59:46.281Z"
+  "updatedAt": "2026-12-28T11:01:20.852Z"
 }
