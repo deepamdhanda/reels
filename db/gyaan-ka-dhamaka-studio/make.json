@@ -742,8 +742,47 @@
         "costUsd": 0.7540712999999999
       },
       "error": null
+    },
+    {
+      "at": "2026-12-28T19:46:42.866Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52369096252",
+      "kind": "make",
+      "ok": true,
+      "reelId": "c45-pen-dhakkan",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798504800,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0,
+              "resetsAt": 1798504800,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.31,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-28T19:41:29.516Z",
+        "minutes": 9.8,
+        "turns": 64,
+        "tokens": 2719238,
+        "outputTokens": 34745,
+        "costUsd": 1.1057343
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-27T19:40:32.165Z",
+  "updatedAt": "2026-12-28T19:46:42.867Z",
   "auto": null
 }
