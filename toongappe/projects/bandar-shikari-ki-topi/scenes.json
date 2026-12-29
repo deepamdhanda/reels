@@ -1,0 +1,291 @@
+{
+  "music": "playful",
+  "keywords": [
+    "Topi",
+    "topi",
+    "Bandar",
+    "Sonu",
+    "jaal",
+    "bach",
+    "Follow"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "shikari",
+        "monkeys"
+      ],
+      "image": "The hunter runs, hat flying off, a monkey on his head.",
+      "title": "Topi KAUN le gaya?",
+      "highlight": "KAUN",
+      "titleWord": 0,
+      "sticker": {
+        "text": "🎩 🐒",
+        "word": 2,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 0,
+          "volume": 0.45
+        },
+        {
+          "name": "boing",
+          "word": 3,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        3
+      ],
+      "reuse": "sonu-sher-day1/run"
+    },
+    {
+      "name": "plan",
+      "fromWord": 4,
+      "motion": "pan-left",
+      "cast": [
+        "shikari",
+        "cub"
+      ],
+      "image": "The hunter crouches near the tiny lion cub.",
+      "title": "SHIKARI aaya!",
+      "highlight": "SHIKARI",
+      "titleWord": 4,
+      "sticker": {
+        "text": "🦁 😨",
+        "word": 9,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "steps",
+          "word": 4,
+          "volume": 0.5
+        },
+        {
+          "name": "riser",
+          "word": 9,
+          "volume": 0.4
+        }
+      ],
+      "reuse": "sonu-sher-day1/hook"
+    },
+    {
+      "name": "phurr",
+      "fromWord": 13,
+      "motion": "zoom-out",
+      "cast": [
+        "monkeys",
+        "shikari"
+      ],
+      "image": "Monkeys pile on the hunter and pull his hat.",
+      "title": "PHURR! Topi gayab",
+      "highlight": "PHURR!",
+      "titleWord": 14,
+      "sticker": {
+        "text": "🐒 🎩",
+        "word": 17,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 14,
+          "volume": 0.7
+        },
+        {
+          "name": "pop",
+          "word": 17,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        14
+      ],
+      "reuse": "sonu-sher-day1/monkeys"
+    },
+    {
+      "name": "khee",
+      "fromWord": 20,
+      "motion": "pan-right",
+      "cast": [
+        "shikari",
+        "monkeys"
+      ],
+      "image": "The hunter runs after his flying hat, a monkey laughing on his head.",
+      "title": "MERI TOPI!",
+      "highlight": "TOPI!",
+      "titleWord": 22,
+      "sticker": {
+        "text": "KHEE KHEE 🐒",
+        "word": 28,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 23,
+          "volume": 0.6
+        },
+        {
+          "name": "boing",
+          "word": 28,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        22
+      ],
+      "reuse": "sonu-sher-day1/run"
+    },
+    {
+      "name": "shart",
+      "fromWord": 30,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu smiles with a clever idea.",
+      "title": "Sonu ki SHART",
+      "highlight": "SHART",
+      "titleWord": 32,
+      "sticker": {
+        "text": "💡",
+        "word": 32,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 32,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day1/whistle"
+    },
+    {
+      "name": "jaal",
+      "fromWord": 38,
+      "motion": "pan-up",
+      "cast": [
+        "sonu",
+        "cub",
+        "maa-sherni"
+      ],
+      "image": "The net lies on the ground; the cub is free and safe.",
+      "title": "Bachcha BACH gaya!",
+      "highlight": "BACH",
+      "titleWord": 43,
+      "sticker": {
+        "text": "🎉 🦁",
+        "word": 46,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 41,
+          "volume": 0.5
+        },
+        {
+          "name": "sparkle",
+          "word": 46,
+          "volume": 0.7
+        }
+      ],
+      "reuse": "sonu-sher-day1/free"
+    },
+    {
+      "name": "wapas",
+      "fromWord": 48,
+      "motion": "zoom-in",
+      "cast": [
+        "shikari"
+      ],
+      "image": "The hunter laughs happily with his hat back on.",
+      "title": "Ab shikar BAND!",
+      "highlight": "BAND!",
+      "titleWord": 54,
+      "sticker": {
+        "text": "🎩 😄",
+        "word": 49,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 49,
+          "volume": 0.6
+        },
+        {
+          "name": "dhol",
+          "word": 56,
+          "volume": 0.45
+        }
+      ],
+      "reuse": "sonu-sher-day1/laugh"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 57,
+      "motion": "zoom-out",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu hugs the lion cub.",
+      "title": "Tum KYA karte?",
+      "highlight": "KYA",
+      "titleWord": 61,
+      "sticker": {
+        "text": "🤔",
+        "word": 61,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 61,
+          "volume": 0.7
+        }
+      ],
+      "reuse": "sonu-sher-day1/end"
+    },
+    {
+      "name": "end",
+      "fromWord": 67,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj",
+        "monkeys"
+      ],
+      "image": "Gajraj raises his trunk with the monkeys around him.",
+      "end": {
+        "keyword": "FOLLOW",
+        "lead": "Kal ki kahani:",
+        "sub": "Gajraj ko lagi hichki"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 67
+        },
+        {
+          "name": "trumpet",
+          "word": 68,
+          "volume": 0.4
+        },
+        {
+          "name": "ding",
+          "word": 72
+        }
+      ],
+      "reuse": "sonu-sher-day14/mummy"
+    }
+  ]
+}

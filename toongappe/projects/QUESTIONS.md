@@ -46,3 +46,4 @@ One row per reel. The newest row with an empty "Answered in" is the open questio
 | 2026-12-27 | kachhua-ulta-gir-gaya | Mendhak bana jungle ka raja |
 | 2026-12-28 | mendhak-bana-raja | Ullu ko din mein dikhne laga |
 | 2026-12-28 | ullu-din-mein-dekha | Bandar le bhaage shikari ki topi |
+| 2026-12-29 | bandar-shikari-ki-topi | Gajraj ko lagi hichki |

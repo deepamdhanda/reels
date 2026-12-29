@@ -932,8 +932,47 @@
         "costUsd": 0.7183099000000001
       },
       "error": null
+    },
+    {
+      "at": "2026-12-29T19:37:09.282Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52596967198",
+      "kind": "make",
+      "ok": true,
+      "reelId": "bandar-shikari-ki-topi",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798590600,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.1,
+              "resetsAt": 1798590600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.39,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-29T19:35:46.358Z",
+        "minutes": 4.1,
+        "turns": 33,
+        "tokens": 1566580,
+        "outputTokens": 17861,
+        "costUsd": 0.6518931999999998
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-28T19:37:46.968Z"
+  "updatedAt": "2026-12-29T19:37:09.282Z"
 }
