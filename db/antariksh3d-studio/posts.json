@@ -392,6 +392,66 @@
         "facebook:419893637877852",
         "youtube:UC9Gs48WJdtLgjPiBANXwpuA"
       ]
+    },
+    {
+      "id": "a6-venus-ulta-din",
+      "title": "1 chakkar, 1 saal se lamba",
+      "caption": "Kis graha ka ek chakkar uske saal se bhi lamba hai? 🔄\nVenus (Shukra): apni dhuri par 1 chakkar ≈ 243 din, Sooraj ka chakkar ≈ 225 din, aur ghoomta bhi ulta hai. (Sooraj ugne se agli baar ugne tak ≈ 117 din.) Picture scale par nahi hai, aur ghane baadalon ki wajah se wahan Sooraj saaf dikhta bhi nahi.\nVenus par rahoge: haan ya na?\n\n#venus #space #planets #solarsystem #hindifacts #antariksh3d",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/antariksh3d-studio--a6-venus-ulta-din.mp4",
+      "asset": "antariksh3d-studio--a6-venus-ulta-din.mp4",
+      "madeAt": "2026-12-24T00:44:50.964Z",
+      "date": "2026-12-29",
+      "slot": "12:30",
+      "onTime": true,
+      "postedAt": "2026-12-29T07:03:58.645Z",
+      "results": [
+        {
+          "account": "instagram:antariksh3d",
+          "platform": "instagram",
+          "handle": "antariksh3d",
+          "tries": 1,
+          "at": "2026-12-29T07:03:59.186Z",
+          "permalink": "https://www.instagram.com/reel/Dhhf29wBarJ/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-29T07:05:43.518Z",
+            "permalink": "https://www.instagram.com/stories/antariksh3d/4062669328452414570",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:419893637877852",
+          "platform": "facebook",
+          "handle": "Fusion finds",
+          "tries": 1,
+          "at": "2026-12-29T07:05:00.624Z",
+          "permalink": "https://www.facebook.com/reel/1507219131554823/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-29T07:06:45.887Z",
+            "permalink": "https://facebook.com/stories/122236252262543919/UzpfSVNDOjEyMTM5MDEzNjQzMTkzNDM=/?view_single=1",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UC9Gs48WJdtLgjPiBANXwpuA",
+          "platform": "youtube",
+          "handle": "antariksh3d",
+          "tries": 1,
+          "at": "2026-12-29T07:05:41.238Z",
+          "permalink": "https://www.youtube.com/shorts/yQOx-afenCc",
+          "error": null
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:antariksh3d",
+        "facebook:419893637877852",
+        "youtube:UC9Gs48WJdtLgjPiBANXwpuA"
+      ]
     }
   ],
   "runs": [
@@ -444,6 +504,16 @@
       "reelId": "a5-car-se-chaand",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-29T07:07:11.753Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52468981708",
+      "kind": "post",
+      "date": "2026-12-29",
+      "slot": "12:30",
+      "reelId": "a6-venus-ulta-din",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -488,5 +558,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-29T06:46:03.111Z"
+  "updatedAt": "2026-12-29T07:07:11.753Z"
 }
