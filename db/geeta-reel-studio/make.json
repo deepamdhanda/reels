@@ -1024,8 +1024,47 @@
         "costUsd": 1.2842370000000003
       },
       "error": null
+    },
+    {
+      "at": "2026-12-29T19:48:31.362Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52596967198",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q32-zinda-pakadna",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798590600,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.13,
+              "resetsAt": 1798590600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.4,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-29T19:39:55.840Z",
+        "minutes": 8.1,
+        "turns": 67,
+        "tokens": 1901227,
+        "outputTokens": 29275,
+        "costUsd": 0.9108155000000001
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-29T13:45:46.961Z",
+  "updatedAt": "2026-12-29T19:48:31.362Z",
   "auto": null
 }
