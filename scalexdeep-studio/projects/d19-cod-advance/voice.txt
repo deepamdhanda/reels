@@ -1,0 +1,1 @@
+COD brand? Advance सिर्फ़ महंगे order पे? Data देखो। पाँच सौ से हज़ार वाले order में RTO अट्ठाईस परसेंट, उससे ऊपर चौबीस। Fix: COD orders को तीन price band में बाँटो। हर band का RTO निकालो। Advance वहाँ लगाओ, जहाँ RTO सबसे ज़्यादा। रोज़ एक D2C लीक। कल: order cancel, फिर भी ship? Follow करो।

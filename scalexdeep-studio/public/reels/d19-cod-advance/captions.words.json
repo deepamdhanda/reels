@@ -1,0 +1,267 @@
+[
+  {
+    "word": "COD",
+    "start": 0,
+    "end": 0.42
+  },
+  {
+    "word": "brand?",
+    "start": 0.42,
+    "end": 0.64
+  },
+  {
+    "word": "Advance",
+    "start": 1.04,
+    "end": 1.3
+  },
+  {
+    "word": "sirf",
+    "start": 1.3,
+    "end": 1.74
+  },
+  {
+    "word": "mehenge",
+    "start": 1.74,
+    "end": 2.12
+  },
+  {
+    "word": "order",
+    "start": 2.12,
+    "end": 2.32
+  },
+  {
+    "word": "pe?",
+    "start": 2.32,
+    "end": 2.5
+  },
+  {
+    "word": "Data",
+    "start": 2.82,
+    "end": 3.06
+  },
+  {
+    "word": "dekho.",
+    "start": 3.06,
+    "end": 3.44
+  },
+  {
+    "word": "500",
+    "start": 3.74,
+    "end": 3.98
+  },
+  {
+    "word": "se",
+    "start": 3.98,
+    "end": 4.26
+  },
+  {
+    "word": "1,000",
+    "start": 4.26,
+    "end": 4.5
+  },
+  {
+    "word": "wale",
+    "start": 4.5,
+    "end": 4.74
+  },
+  {
+    "word": "order",
+    "start": 4.74,
+    "end": 4.96
+  },
+  {
+    "word": "mein",
+    "start": 4.96,
+    "end": 5.18
+  },
+  {
+    "word": "RTO",
+    "start": 5.18,
+    "end": 5.7
+  },
+  {
+    "word": "28%,",
+    "start": 5.7,
+    "end": 6.02
+  },
+  {
+    "word": "usse",
+    "start": 6.02,
+    "end": 7.12
+  },
+  {
+    "word": "upar",
+    "start": 7.12,
+    "end": 7.46
+  },
+  {
+    "word": "24%.",
+    "start": 7.46,
+    "end": 8
+  },
+  {
+    "word": "Fix:",
+    "start": 8.05,
+    "end": 8.24
+  },
+  {
+    "word": "COD",
+    "start": 8.7,
+    "end": 9.06
+  },
+  {
+    "word": "orders",
+    "start": 9.06,
+    "end": 9.38
+  },
+  {
+    "word": "ko",
+    "start": 9.38,
+    "end": 9.58
+  },
+  {
+    "word": "teen",
+    "start": 9.58,
+    "end": 9.9
+  },
+  {
+    "word": "price",
+    "start": 9.9,
+    "end": 10.12
+  },
+  {
+    "word": "band",
+    "start": 10.12,
+    "end": 10.44
+  },
+  {
+    "word": "mein",
+    "start": 10.44,
+    "end": 10.58
+  },
+  {
+    "word": "baanto.",
+    "start": 10.58,
+    "end": 10.88
+  },
+  {
+    "word": "Har",
+    "start": 11.2,
+    "end": 11.36
+  },
+  {
+    "word": "band",
+    "start": 11.36,
+    "end": 11.62
+  },
+  {
+    "word": "ka",
+    "start": 11.62,
+    "end": 11.78
+  },
+  {
+    "word": "RTO",
+    "start": 11.78,
+    "end": 12.3
+  },
+  {
+    "word": "nikalo.",
+    "start": 12.3,
+    "end": 12.62
+  },
+  {
+    "word": "Advance",
+    "start": 12.97,
+    "end": 13.34
+  },
+  {
+    "word": "wahan",
+    "start": 13.34,
+    "end": 13.6
+  },
+  {
+    "word": "lagao,",
+    "start": 13.6,
+    "end": 13.98
+  },
+  {
+    "word": "jahan",
+    "start": 14.34,
+    "end": 14.62
+  },
+  {
+    "word": "RTO",
+    "start": 14.62,
+    "end": 15.16
+  },
+  {
+    "word": "sabse",
+    "start": 15.16,
+    "end": 15.48
+  },
+  {
+    "word": "zyada.",
+    "start": 15.48,
+    "end": 15.72
+  },
+  {
+    "word": "Roz",
+    "start": 16.06,
+    "end": 16.28
+  },
+  {
+    "word": "ek",
+    "start": 16.28,
+    "end": 16.48
+  },
+  {
+    "word": "D2C",
+    "start": 16.48,
+    "end": 16.94
+  },
+  {
+    "word": "leak.",
+    "start": 16.94,
+    "end": 17.14
+  },
+  {
+    "word": "Kal:",
+    "start": 17.46,
+    "end": 17.64
+  },
+  {
+    "word": "order",
+    "start": 18,
+    "end": 18.24
+  },
+  {
+    "word": "cancel,",
+    "start": 18.24,
+    "end": 18.62
+  },
+  {
+    "word": "phir",
+    "start": 18.88,
+    "end": 19
+  },
+  {
+    "word": "bhi",
+    "start": 19,
+    "end": 19.2
+  },
+  {
+    "word": "ship?",
+    "start": 19.2,
+    "end": 19.54
+  },
+  {
+    "word": "Follow",
+    "start": 19.81,
+    "end": 20
+  },
+  {
+    "word": "karo.",
+    "start": 20,
+    "end": 20.34
+  }
+]

@@ -1,0 +1,1 @@
+COD brand? Advance sirf mehenge order pe? Data dekho. 500 se 1,000 wale order mein RTO 28%, usse upar 24%. Fix: COD orders ko teen price band mein baanto. Har band ka RTO nikalo. Advance wahan lagao, jahan RTO sabse zyada. Roz ek D2C leak. Kal: order cancel, phir bhi ship? Follow karo.
