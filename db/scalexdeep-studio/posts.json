@@ -810,6 +810,56 @@
         "instagram:scalexdeep",
         "facebook:101579575385620"
       ]
+    },
+    {
+      "id": "d16-rto-cod-fee",
+      "title": "rto cod fee",
+      "caption": "RTO order pe bhi COD charge kata? (COD brands, passbook check karo)\n\nExample: 200 RTO × ₹40 = ₹8,000 COD charge. Reversal sirf ₹5,000 ka, ₹3,000 gayab.\nFix: har RTO AWB ka reversal match karo. Nahi mila toh AWB list ke saath ticket daalo.\nPolicy aur rate har partner ka alag ho sakta hai, apna rate card check karo.\n\nTumhara RTO kitna hai: 15%, 25% ya 35%+? Neeche likho 👇\nRoz ek D2C leak. Kal: RTO parcel toota hua aaya? Follow @scalexdeep\n\n#d2cindia #rto #shopifyindia #codorders #ecommerceindia",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/scalexdeep-studio--d16-rto-cod-fee.mp4",
+      "asset": "scalexdeep-studio--d16-rto-cod-fee.mp4",
+      "madeAt": "2026-12-27T19:34:56.210Z",
+      "date": "2026-12-29",
+      "slot": "19:30",
+      "onTime": true,
+      "postedAt": "2026-12-29T14:00:35.528Z",
+      "results": [
+        {
+          "account": "instagram:scalexdeep",
+          "platform": "instagram",
+          "handle": "scalexdeep",
+          "tries": 1,
+          "at": "2026-12-29T14:00:35.972Z",
+          "permalink": "https://www.instagram.com/reel/DhiPiUtBQam/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-29T14:02:20.673Z",
+            "permalink": "https://www.instagram.com/stories/scalexdeep/4062879021258965133",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:101579575385620",
+          "platform": "facebook",
+          "handle": "Deepam Dhanda",
+          "tries": 1,
+          "at": "2026-12-29T14:01:40.785Z",
+          "permalink": "https://www.facebook.com/reel/1059446106428283/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-29T14:03:22.968Z",
+            "permalink": "https://facebook.com/stories/101056865621911/UzpfSVNDOjMwMjY3MDczNTc2ODk2MTc=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:scalexdeep",
+        "facebook:101579575385620"
+      ]
     }
   ],
   "runs": [
@@ -972,6 +1022,16 @@
       "reelId": "d15-rto-restock",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-29T14:03:49.493Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52536324271",
+      "kind": "post",
+      "date": "2026-12-29",
+      "slot": "19:30",
+      "reelId": "d16-rto-cod-fee",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1035,5 +1095,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-29T13:30:32.201Z"
+  "updatedAt": "2026-12-29T14:03:49.493Z"
 }
