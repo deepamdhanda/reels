@@ -781,8 +781,47 @@
         "costUsd": 1.1057343
       },
       "error": null
+    },
+    {
+      "at": "2026-12-29T19:49:12.855Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52596967198",
+      "kind": "make",
+      "ok": true,
+      "reelId": "c46-golf-gaddhe",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798590600,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.14,
+              "resetsAt": 1798590600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.4,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-29T19:43:20.822Z",
+        "minutes": 11.8,
+        "turns": 81,
+        "tokens": 2574689,
+        "outputTokens": 34128,
+        "costUsd": 1.1000355999999998
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-28T19:46:42.867Z",
+  "updatedAt": "2026-12-29T19:49:12.855Z",
   "auto": null
 }

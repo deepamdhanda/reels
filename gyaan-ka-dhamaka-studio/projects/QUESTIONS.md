@@ -47,3 +47,4 @@ One row per reel. The newest row with an empty "Answered in" is the open questio
 | 2026-12-26 | c43-khidki-gol | Plane ki khidki mein chhota sa chhed kyun? |
 | 2026-12-27 | c44-khidki-chhed | Pen ke dhakkan mein chhed kyun? |
 | 2026-12-28 | c45-pen-dhakkan | Golf ball par gaddhe kyun? |
+| 2026-12-29 | c46-golf-gaddhe | Gaadi ke tyre kaale kyun? |
