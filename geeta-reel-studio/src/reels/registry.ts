@@ -67,6 +67,7 @@ import * as r_q27_bhishma_ka_raaz from "./q27-bhishma-ka-raaz/Reel";
 import * as r_q28_teeron_ka_takiya from "./q28-teeron-ka-takiya/Reel";
 import * as r_q29_zameen_mein_teer from "./q29-zameen-mein-teer/Reel";
 import * as r_q30_karna_ke_aansu from "./q30-karna-ke-aansu/Reel";
+import * as r_q31_drona_ko_kyun_chuna from "./q31-drona-ko-kyun-chuna/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -150,6 +151,7 @@ export const REELS: ReelEntry[] = [
   { id: "q28-teeron-ka-takiya", Component: r_q28_teeron_ka_takiya.Reel, durationInFrames: r_q28_teeron_ka_takiya.durationInFrames },
   { id: "q29-zameen-mein-teer", Component: r_q29_zameen_mein_teer.Reel, durationInFrames: r_q29_zameen_mein_teer.durationInFrames },
   { id: "q30-karna-ke-aansu", Component: r_q30_karna_ke_aansu.Reel, durationInFrames: r_q30_karna_ke_aansu.durationInFrames },
+  { id: "q31-drona-ko-kyun-chuna", Component: r_q31_drona_ko_kyun_chuna.Reel, durationInFrames: r_q31_drona_ko_kyun_chuna.durationInFrames },
   // <new-reel-entries>
 ];
 

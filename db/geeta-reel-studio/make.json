@@ -985,8 +985,47 @@
         "costUsd": 1.1614902999999999
       },
       "error": null
+    },
+    {
+      "at": "2026-12-29T13:45:46.961Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52530815048",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q31-drona-ko-kyun-chuna",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798564800,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.22,
+              "resetsAt": 1798564800,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.38,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-29T13:38:08.433Z",
+        "minutes": 8.2,
+        "turns": 71,
+        "tokens": 3441955,
+        "outputTokens": 35011,
+        "costUsd": 1.2842370000000003
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-28T19:47:03.932Z",
+  "updatedAt": "2026-12-29T13:45:46.961Z",
   "auto": null
 }
