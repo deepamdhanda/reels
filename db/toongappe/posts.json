@@ -1281,6 +1281,66 @@
         "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
         "facebook:109646645373508"
       ]
+    },
+    {
+      "id": "kachhua-ulta-gir-gaya",
+      "title": "kachhua ulta gir gaya",
+      "caption": "Kachhua ulta gir gaya... ab kaun seedha karega? 🐢🙃\n\nBandaron ne ghumaya, Gajraj aaye, par Sonu ki tarkeeb kaam aayi! 💡\nRoz ek nayi kahani. Kal: Mendhak bana jungle ka raja. Follow karo @toongappe ❤️\n\n#toongappe #hindikahaniya #kidsstories #bacchonkikahani #junglestory #animatedstories #kahani",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/toongappe--kachhua-ulta-gir-gaya.mp4",
+      "asset": "toongappe--kachhua-ulta-gir-gaya.mp4",
+      "madeAt": "2026-12-27T19:36:14.375Z",
+      "date": "2026-12-29",
+      "slot": "21:00",
+      "onTime": true,
+      "postedAt": "2026-12-29T15:30:20.268Z",
+      "results": [
+        {
+          "account": "instagram:toongappe",
+          "platform": "instagram",
+          "handle": "toongappe",
+          "tries": 1,
+          "at": "2026-12-29T15:30:20.872Z",
+          "permalink": "https://www.instagram.com/reel/DhiZzzqPW-W/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-29T15:32:08.430Z",
+            "permalink": "https://www.instagram.com/stories/toongappe/4062924231020476496",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
+          "platform": "youtube",
+          "handle": "toon_gappe",
+          "tries": 1,
+          "at": "2026-12-29T15:31:23.848Z",
+          "permalink": "https://www.youtube.com/shorts/iN1dPJux8CI",
+          "error": null
+        },
+        {
+          "account": "facebook:109646645373508",
+          "platform": "facebook",
+          "handle": "DRD Dogs",
+          "tries": 1,
+          "at": "2026-12-29T15:31:26.288Z",
+          "permalink": "https://www.facebook.com/reel/1924847782032684/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-29T15:33:12.027Z",
+            "permalink": "https://facebook.com/stories/318023794534862/UzpfSVNDOjIzNzk0MTk0NjYxODAyMTA=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:toongappe",
+        "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
+        "facebook:109646645373508"
+      ]
     }
   ],
   "runs": [
@@ -1503,6 +1563,16 @@
       "reelId": "chuhiya-sher-ka-bachcha",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-29T15:33:53.255Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52552903378",
+      "kind": "post",
+      "date": "2026-12-29",
+      "slot": "21:00",
+      "reelId": "kachhua-ulta-gir-gaya",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1577,5 +1647,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-29T15:00:20.462Z"
+  "updatedAt": "2026-12-29T15:33:53.255Z"
 }
