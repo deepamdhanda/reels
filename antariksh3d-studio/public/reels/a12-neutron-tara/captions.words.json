@@ -1,0 +1,417 @@
+[
+ {
+  "word": "Kya",
+  "start": 0,
+  "end": 0.264
+ },
+ {
+  "word": "cheeni",
+  "start": 0.264,
+  "end": 0.566
+ },
+ {
+  "word": "ke",
+  "start": 0.566,
+  "end": 0.698
+ },
+ {
+  "word": "ek",
+  "start": 0.698,
+  "end": 0.83
+ },
+ {
+  "word": "cube",
+  "start": 0.83,
+  "end": 1.189
+ },
+ {
+  "word": "jitna",
+  "start": 1.189,
+  "end": 1.943
+ },
+ {
+  "word": "tukda",
+  "start": 1.943,
+  "end": 2.34
+ },
+ {
+  "word": "saare",
+  "start": 2.34,
+  "end": 2.792
+ },
+ {
+  "word": "insaanon",
+  "start": 2.792,
+  "end": 3.226
+ },
+ {
+  "word": "se",
+  "start": 3.226,
+  "end": 3.358
+ },
+ {
+  "word": "bhi",
+  "start": 3.358,
+  "end": 3.472
+ },
+ {
+  "word": "bhaari",
+  "start": 3.472,
+  "end": 3.717
+ },
+ {
+  "word": "ho",
+  "start": 3.717,
+  "end": 3.811
+ },
+ {
+  "word": "sakta",
+  "start": 3.811,
+  "end": 4.057
+ },
+ {
+  "word": "hai?",
+  "start": 4.057,
+  "end": 4.316
+ },
+ {
+  "word": "Neutron",
+  "start": 4.316,
+  "end": 4.819
+ },
+ {
+  "word": "taare",
+  "start": 4.819,
+  "end": 5.064
+ },
+ {
+  "word": "mein",
+  "start": 5.064,
+  "end": 5.178
+ },
+ {
+  "word": "haan.",
+  "start": 5.272,
+  "end": 5.48
+ },
+ {
+  "word": "Ye",
+  "start": 5.76,
+  "end": 5.968
+ },
+ {
+  "word": "ek",
+  "start": 5.968,
+  "end": 6.1
+ },
+ {
+  "word": "bahut",
+  "start": 6.1,
+  "end": 6.534
+ },
+ {
+  "word": "bade",
+  "start": 6.534,
+  "end": 6.855
+ },
+ {
+  "word": "taare",
+  "start": 6.855,
+  "end": 7.081
+ },
+ {
+  "word": "ka",
+  "start": 7.081,
+  "end": 7.194
+ },
+ {
+  "word": "bacha",
+  "start": 7.194,
+  "end": 7.383
+ },
+ {
+  "word": "hua",
+  "start": 7.383,
+  "end": 7.571
+ },
+ {
+  "word": "core",
+  "start": 7.571,
+  "end": 7.836
+ },
+ {
+  "word": "hai.",
+  "start": 7.836,
+  "end": 8.28
+ },
+ {
+  "word": "Wazan",
+  "start": 8.28,
+  "end": 8.582
+ },
+ {
+  "word": "Sooraj",
+  "start": 8.582,
+  "end": 8.903
+ },
+ {
+  "word": "se",
+  "start": 8.903,
+  "end": 9.054
+ },
+ {
+  "word": "bhi",
+  "start": 9.054,
+  "end": 9.129
+ },
+ {
+  "word": "zyada,",
+  "start": 9.129,
+  "end": 9.45
+ },
+ {
+  "word": "par",
+  "start": 9.884,
+  "end": 9.997
+ },
+ {
+  "word": "chaudai",
+  "start": 9.997,
+  "end": 10.431
+ },
+ {
+  "word": "sirf",
+  "start": 10.431,
+  "end": 10.695
+ },
+ {
+  "word": "kareeb",
+  "start": 10.695,
+  "end": 10.922
+ },
+ {
+  "word": "bees",
+  "start": 10.922,
+  "end": 11.299
+ },
+ {
+  "word": "kilometre,",
+  "start": 11.299,
+  "end": 11.865
+ },
+ {
+  "word": "ek",
+  "start": 11.865,
+  "end": 12.224
+ },
+ {
+  "word": "shehar",
+  "start": 12.224,
+  "end": 12.62
+ },
+ {
+  "word": "jitni.",
+  "start": 12.62,
+  "end": 13.282
+ },
+ {
+  "word": "Itna",
+  "start": 13.282,
+  "end": 13.621
+ },
+ {
+  "word": "daba",
+  "start": 13.621,
+  "end": 13.848
+ },
+ {
+  "word": "hua",
+  "start": 13.848,
+  "end": 14.074
+ },
+ {
+  "word": "ki",
+  "start": 14.415,
+  "end": 14.566
+ },
+ {
+  "word": "cube",
+  "start": 14.566,
+  "end": 15
+ },
+ {
+  "word": "jitna",
+  "start": 15,
+  "end": 15.339
+ },
+ {
+  "word": "tukda",
+  "start": 15.339,
+  "end": 15.698
+ },
+ {
+  "word": "lagbhag",
+  "start": 15.698,
+  "end": 16.358
+ },
+ {
+  "word": "ek",
+  "start": 16.358,
+  "end": 16.773
+ },
+ {
+  "word": "arab",
+  "start": 16.773,
+  "end": 17.136
+ },
+ {
+  "word": "ton",
+  "start": 17.136,
+  "end": 17.377
+ },
+ {
+  "word": "ka",
+  "start": 17.377,
+  "end": 17.458
+ },
+ {
+  "word": "hoga.",
+  "start": 17.458,
+  "end": 17.66
+ },
+ {
+  "word": "Yaani",
+  "start": 17.953,
+  "end": 18.293
+ },
+ {
+  "word": "dharti",
+  "start": 18.293,
+  "end": 18.689
+ },
+ {
+  "word": "ke",
+  "start": 18.689,
+  "end": 18.84
+ },
+ {
+  "word": "saare",
+  "start": 18.84,
+  "end": 19.142
+ },
+ {
+  "word": "insaanon",
+  "start": 19.142,
+  "end": 19.595
+ },
+ {
+  "word": "ke",
+  "start": 19.595,
+  "end": 19.746
+ },
+ {
+  "word": "kul",
+  "start": 19.746,
+  "end": 20.01
+ },
+ {
+  "word": "wazan",
+  "start": 20.01,
+  "end": 20.286
+ },
+ {
+  "word": "se",
+  "start": 20.286,
+  "end": 20.425
+ },
+ {
+  "word": "bhi",
+  "start": 20.425,
+  "end": 20.538
+ },
+ {
+  "word": "zyada!",
+  "start": 20.538,
+  "end": 21.092
+ },
+ {
+  "word": "Aap",
+  "start": 21.131,
+  "end": 21.471
+ },
+ {
+  "word": "us",
+  "start": 21.471,
+  "end": 21.621
+ },
+ {
+  "word": "cube",
+  "start": 21.621,
+  "end": 21.905
+ },
+ {
+  "word": "ko",
+  "start": 21.905,
+  "end": 22.037
+ },
+ {
+  "word": "kahan",
+  "start": 22.037,
+  "end": 22.282
+ },
+ {
+  "word": "rakhoge?",
+  "start": 22.282,
+  "end": 22.716
+ },
+ {
+  "word": "Roz",
+  "start": 23.054,
+  "end": 23.45
+ },
+ {
+  "word": "ek",
+  "start": 23.45,
+  "end": 23.601
+ },
+ {
+  "word": "antariksh",
+  "start": 23.601,
+  "end": 24.054
+ },
+ {
+  "word": "sawaal.",
+  "start": 24.054,
+  "end": 24.432
+ },
+ {
+  "word": "Kal:",
+  "start": 24.741,
+  "end": 25.081
+ },
+ {
+  "word": "Mangal",
+  "start": 25.081,
+  "end": 25.921
+ },
+ {
+  "word": "ka",
+  "start": 25.921,
+  "end": 26.167
+ },
+ {
+  "word": "pahaad.",
+  "start": 26.167,
+  "end": 26.695
+ },
+ {
+  "word": "Follow",
+  "start": 27.048,
+  "end": 27.388
+ },
+ {
+  "word": "karo.",
+  "start": 27.388,
+  "end": 27.539
+ }
+]

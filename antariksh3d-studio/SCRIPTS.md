@@ -103,3 +103,13 @@ For each: headline on frame 0, spoken words (Hindi, for `voice.txt`), pictures, 
 **Facts:** NASA Imagine the Universe (imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html): about 20 km across; a sugar cube of it ≈ 1 trillion kg (about 1 billion tonnes), like a mountain; mass above the Sun's. It could not stay like that if taken out: label as imagination. Check again before making.
 **Caption:** Chini ke cube jitna tukda, wazan pahaad jitna ⭐ Asli mein bahar nikaala nahi ja sakta: sirf kalpana. Aap use kahan rakhte?
 **Hashtags:** #neutronstar #space #science #hindifacts #antariksh3d
+
+---
+
+## 13. Mangal ka pahaad (promised at the end of a12: make this next)
+**Headline:** 2.5 EVEREST
+**Voice:** क्या कोई पहाड़ Everest से ढाई गुना ऊँचा हो सकता है? मंगल पर है। नाम है Olympus Mons, क़रीब बाईस किलोमीटर ऊँचा। (finish at make time)
+**Pictures:** Everest beside Olympus Mons to one height scale; Olympus's base over a large region; thin air and low gravity; back to the pair.
+**Facts:** Height ≈ 22 km above the Mars reference level (MOLA), ≈ 2.5 x Everest's 8.8 km above sea level (https://en.wikipedia.org/wiki/Olympus_Mons). NASA pages quote larger base-to-summit figures (26 km, 40 km): the baselines differ, so say which. NASA: the base is as large as Arizona (https://science.nasa.gov/mars/facts/). Check again before making.
+**Caption:** Mars ka Olympus Mons: Everest se ≈ 2.5 guna ooncha 🏔️ Aap chadhna chahoge?
+**Hashtags:** #mars #space #olympusmons #hindifacts #antariksh3d
