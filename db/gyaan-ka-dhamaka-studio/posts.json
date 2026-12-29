@@ -1201,6 +1201,66 @@
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
         "facebook:111970723791879"
       ]
+    },
+    {
+      "id": "c40-everest-se-ooncha",
+      "title": "5-Second Challenge #40",
+      "caption": "Dharti ke center se sabse door choti: A) Everest ya B) Chimborazo? Bas A ya B likho 👇\n\nAaj ka sawaal: Everest se bhi ooncha pahaad kaun sa? Hawaii ka Mauna Kea! Samandar ke tal se choti tak 10,210 m se zyaada, jismein se sirf 4,207 m paani ke upar hai. Samandar ki satah se oonchai mein Everest (8,849 m) ab bhi number 1 hai. 🏔️\nSource: NOAA Ocean Service, USGS\n\nPichhla jawab: 100 rupaye 50% badhe, phir 50% ghate = 75.\n\nUs dost ko bhejo jo kehta hai \"Everest hi sabse ooncha\" 😄\nFollow @gyaankadhamaka\n\n#gyaankadhamaka #5secondchallenge #maunakea #everest #geography #paheli",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--c40-everest-se-ooncha.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--c40-everest-se-ooncha.mp4",
+      "madeAt": "2026-12-23T19:44:01.089Z",
+      "date": "2026-12-29",
+      "slot": "08:00",
+      "onTime": true,
+      "postedAt": "2026-12-29T02:30:19.459Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-29T02:30:20.141Z",
+          "permalink": "https://www.instagram.com/reel/DhhAisaOnil/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-29T02:32:36.008Z",
+            "permalink": "https://www.instagram.com/stories/gyaankadhamaka/4062531854802746718",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-29T02:31:55.685Z",
+          "permalink": "https://www.youtube.com/shorts/wnyhb_xozV8",
+          "error": null
+        },
+        {
+          "account": "facebook:111970723791879",
+          "platform": "facebook",
+          "handle": "MercedoMart",
+          "tries": 1,
+          "at": "2026-12-29T02:31:57.934Z",
+          "permalink": "https://www.facebook.com/reel/1142520848798438/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-29T02:33:41.277Z",
+            "permalink": "https://facebook.com/stories/110626741075175/UzpfSVNDOjE1MzQ3NzE3MTUxODQxMTY=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:gyaankadhamaka",
+        "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+        "facebook:111970723791879"
+      ]
     }
   ],
   "runs": [
@@ -1393,6 +1453,16 @@
       "reelId": "c39-domino",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-29T02:34:21.635Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52433526922",
+      "kind": "post",
+      "date": "2026-12-29",
+      "slot": "08:00",
+      "reelId": "c40-everest-se-ooncha",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1467,5 +1537,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-29T02:00:15.016Z"
+  "updatedAt": "2026-12-29T02:34:21.636Z"
 }
