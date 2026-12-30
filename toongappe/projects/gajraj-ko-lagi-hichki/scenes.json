@@ -1,0 +1,325 @@
+{
+  "music": "playful",
+  "keywords": [
+    "Hichki",
+    "hichki...",
+    "hik!",
+    "Gajraj",
+    "miaaun!",
+    "gayab!",
+    "Follow"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "Gajraj jumps with a giant hiccup.",
+      "title": "Jungle HILA?!",
+      "highlight": "HILA?!",
+      "titleWord": 0,
+      "sticker": {
+        "text": "🐘💥",
+        "word": 0,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 0,
+          "volume": 0.45
+        },
+        {
+          "name": "boing",
+          "word": 3,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        3
+      ],
+      "reuse": "sonu-sher-day3/gajraj-stone"
+    },
+    {
+      "name": "lagi",
+      "fromWord": 4,
+      "motion": "pan-up",
+      "cast": [
+        "gajraj",
+        "monkeys"
+      ],
+      "image": "Gajraj lifts his trunk, monkeys below.",
+      "title": "HICHKI lagi!",
+      "highlight": "HICHKI",
+      "titleWord": 7,
+      "sticker": {
+        "text": "HIK! 😲",
+        "word": 8,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 8,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        8
+      ],
+      "reuse": "sonu-sher-day14/golu"
+    },
+    {
+      "name": "tapak",
+      "fromWord": 9,
+      "motion": "zoom-out",
+      "cast": [
+        "monkeys",
+        "sonu"
+      ],
+      "image": "Monkeys tumble through the air.",
+      "title": "Bandar TAPAK!",
+      "highlight": "TAPAK!",
+      "titleWord": 12,
+      "sticker": {
+        "text": "🐒⬇️",
+        "word": 12,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 12,
+          "volume": 0.6
+        },
+        {
+          "name": "pop",
+          "word": 13,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        12
+      ],
+      "reuse": "sonu-sher-day14/abc"
+    },
+    {
+      "name": "paani",
+      "fromWord": 14,
+      "motion": "pan-right",
+      "cast": [
+        "gajraj",
+        "naagraj"
+      ],
+      "image": "Gajraj in the river with water splashing.",
+      "title": "Phir bhi HIK!",
+      "highlight": "HIK!",
+      "titleWord": 19,
+      "sticker": {
+        "text": "💦 🐘",
+        "word": 17,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 17,
+          "volume": 0.5
+        },
+        {
+          "name": "boing",
+          "word": 21,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        21
+      ],
+      "reuse": "sonu-sher-day7/paani"
+    },
+    {
+      "name": "sher",
+      "fromWord": 22,
+      "motion": "zoom-in",
+      "cast": [
+        "cub",
+        "sonu",
+        "maa-sherni"
+      ],
+      "image": "The tiny cub stands up bravely.",
+      "title": "Main DARAUNGA!",
+      "highlight": "DARAUNGA!",
+      "titleWord": 25,
+      "sticker": {
+        "text": "🦁 💪",
+        "word": 23,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 25,
+          "volume": 0.4
+        }
+      ],
+      "reuse": "sonu-sher-day1/free"
+    },
+    {
+      "name": "miaaun",
+      "fromWord": 27,
+      "motion": "zoom-in",
+      "cast": [
+        "cub",
+        "gajraj",
+        "maa-sherni"
+      ],
+      "image": "The tiny cub opens its mouth in front of Gajraj.",
+      "title": "Dahaad... MIAAUN!",
+      "highlight": "MIAAUN!",
+      "titleWord": 30,
+      "sticker": {
+        "text": "🐱 ?!",
+        "word": 30,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 28,
+          "volume": 0.3
+        },
+        {
+          "name": "boing",
+          "word": 30,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        30
+      ],
+      "reuse": "sonu-sher-day10/sniff"
+    },
+    {
+      "name": "hansi",
+      "fromWord": 31,
+      "motion": "zoom-out",
+      "cast": [
+        "gajraj",
+        "sonu",
+        "cub",
+        "monkeys"
+      ],
+      "image": "Everyone cheers with Gajraj.",
+      "title": "Hichki GAYAB!",
+      "highlight": "GAYAB!",
+      "titleWord": 36,
+      "sticker": {
+        "text": "😂🎉",
+        "word": 33,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "dhol",
+          "word": 33,
+          "volume": 0.45
+        },
+        {
+          "name": "sparkle",
+          "word": 36,
+          "volume": 0.7
+        }
+      ],
+      "reuse": "sonu-sher-day14/mummy"
+    },
+    {
+      "name": "chhota",
+      "fromWord": 37,
+      "motion": "zoom-in",
+      "cast": [
+        "cub"
+      ],
+      "image": "The surprised cub bounces up in a bubble.",
+      "title": "Ab sher ko HIK!",
+      "highlight": "HIK!",
+      "titleWord": 44,
+      "sticker": {
+        "text": "🦁 😳",
+        "word": 39,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 44,
+          "volume": 0.8
+        },
+        {
+          "name": "boing",
+          "word": 44,
+          "volume": 0.6
+        }
+      ],
+      "hits": [
+        44
+      ],
+      "reuse": "sonu-sher-day4/float"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 45,
+      "motion": "pan-up",
+      "cast": [
+        "sonu",
+        "monkeys"
+      ],
+      "image": "Sonu thinks with fingers on his lips.",
+      "title": "Tum KYA karte?",
+      "highlight": "KYA",
+      "titleWord": 48,
+      "sticker": {
+        "text": "🤔",
+        "word": 49,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 48,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day1/whistle"
+    },
+    {
+      "name": "end",
+      "fromWord": 50,
+      "motion": "zoom-in",
+      "cast": [
+        "cheel"
+      ],
+      "image": "A big kite bird swoops down over a waterfall.",
+      "end": {
+        "keyword": "FOLLOW",
+        "lead": "Kal ki kahani:",
+        "sub": "Cheel le udi Sonu ka jhola"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 55,
+          "volume": 0.6
+        },
+        {
+          "name": "ding",
+          "word": 61,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day12/cheel"
+    }
+  ]
+}

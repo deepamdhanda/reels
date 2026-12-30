@@ -971,8 +971,47 @@
         "costUsd": 0.6518931999999998
       },
       "error": null
+    },
+    {
+      "at": "2026-12-30T19:38:11.144Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52823876317",
+      "kind": "make",
+      "ok": true,
+      "reelId": "gajraj-ko-lagi-hichki",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798659600,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.16,
+              "resetsAt": 1798659600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.43,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-30T19:36:02.604Z",
+        "minutes": 4.5,
+        "turns": 62,
+        "tokens": 2763669,
+        "outputTokens": 21903,
+        "costUsd": 0.9403504000000004
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-29T19:37:09.282Z"
+  "updatedAt": "2026-12-30T19:38:11.144Z"
 }
