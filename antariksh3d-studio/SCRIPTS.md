@@ -113,3 +113,13 @@ For each: headline on frame 0, spoken words (Hindi, for `voice.txt`), pictures, 
 **Facts:** Height ≈ 22 km above the Mars reference level (MOLA), ≈ 2.5 x Everest's 8.8 km above sea level (https://en.wikipedia.org/wiki/Olympus_Mons). NASA pages quote larger base-to-summit figures (26 km, 40 km): the baselines differ, so say which. NASA: the base is as large as Arizona (https://science.nasa.gov/mars/facts/). Check again before making.
 **Caption:** Mars ka Olympus Mons: Everest se ≈ 2.5 guna ooncha 🏔️ Aap chadhna chahoge?
 **Hashtags:** #mars #space #olympusmons #hindifacts #antariksh3d
+
+---
+
+## 14. Europa ka samundar (promised at the end of a13: make this next)
+**Headline:** DHARTI SE 2x PAANI?
+**Voice:** क्या चाँद से भी छोटी दुनिया में धरती से ज़्यादा पानी हो सकता है? (finish at make time)
+**Pictures:** Europa beside our Moon; cut-away showing ice shell and ocean; two water balls, Earth's and Europa's, side by side.
+**Facts:** NASA (https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/): about 90% the size of our Moon; the ocean may contain twice as much water as Earth's global ocean; ice shell about 15-25 km. Say "ho sakta hai": it is an estimate. Check again before making.
+**Caption:** Europa: Chaand se chhota, paani shayad Dharti se 2x 🌊 Wahan jeevan hoga?
+**Hashtags:** #europa #jupiter #space #hindifacts #antariksh3d

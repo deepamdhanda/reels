@@ -14,3 +14,4 @@ One line per reel: id, topic, date. Never repeat a topic.
 - a10-voyager-ek-din: a message to Voyager 1 takes more than a full day at the speed of light, 2026-12-27
 - a11-pluto-vs-bharat: Pluto is narrower than India is long (and our Moon is bigger than Pluto), 2026-12-28
 - a12-neutron-tara: a sugar-cube piece of a neutron star outweighs all people, 2026-12-29
+- a13-mangal-pahaad: Olympus Mons on Mars is about 2.5 times as high as Everest, 2026-12-30

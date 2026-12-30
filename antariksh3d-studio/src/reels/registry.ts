@@ -15,6 +15,7 @@ import * as r_a9_chaand_door from "./a9-chaand-door/Reel";
 import * as r_a10_voyager_ek_din from "./a10-voyager-ek-din/Reel";
 import * as r_a11_pluto_vs_bharat from "./a11-pluto-vs-bharat/Reel";
 import * as r_a12_neutron_tara from "./a12-neutron-tara/Reel";
+import * as r_a13_mangal_pahaad from "./a13-mangal-pahaad/Reel";
 // <new-reel-imports>
 
 type Entry = { id: string; Component: React.FC<ReelProps>; durationInFrames: number; variants?: { suffix: string; props: ReelProps }[] };
@@ -32,6 +33,7 @@ export const REELS: Entry[] = [
   { id: "a10-voyager-ek-din", Component: r_a10_voyager_ek_din.Reel, durationInFrames: r_a10_voyager_ek_din.durationInFrames },
   { id: "a11-pluto-vs-bharat", Component: r_a11_pluto_vs_bharat.Reel, durationInFrames: r_a11_pluto_vs_bharat.durationInFrames },
   { id: "a12-neutron-tara", Component: r_a12_neutron_tara.Reel, durationInFrames: r_a12_neutron_tara.durationInFrames },
+  { id: "a13-mangal-pahaad", Component: r_a13_mangal_pahaad.Reel, durationInFrames: r_a13_mangal_pahaad.durationInFrames },
   // <new-reel-entries>
 ];
 
