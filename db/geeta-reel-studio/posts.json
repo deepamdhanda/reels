@@ -1820,6 +1820,66 @@
         "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
         "facebook:169279089593392"
       ]
+    },
+    {
+      "id": "q29-zameen-mein-teer",
+      "title": "zameen mein teer",
+      "caption": "Paani saamne tha, to Arjun ne zameen mein teer kyun maara?\n\nRaja thande paani ke ghade laaye, par Bhishma ne kaha ki ab insaani bhog nahi le sakte, aur Arjun se paani maanga. Arjun ne Parjanya astra se dharti mein teer maara, aur thandi dhara phoot padi. (Mahabharata, Bhishma Parva)\n\nYe Arjun ka hunar tha, ya Bhishma ka bharosa?\n\nRoz ek Mahabharat rahasya. Kal: Karna Bhishma ke paas kyun aaya? Follow karo.\n\n#mahabharat #bhishma #arjun #mahabharata #VasudevKiGita",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/geeta-reel-studio--q29-zameen-mein-teer.mp4",
+      "asset": "geeta-reel-studio--q29-zameen-mein-teer.mp4",
+      "madeAt": "2026-12-28T10:48:26.836Z",
+      "date": "2026-12-30",
+      "slot": "12:30",
+      "onTime": true,
+      "postedAt": "2026-12-30T07:00:28.189Z",
+      "results": [
+        {
+          "account": "instagram:vasudevkigita",
+          "platform": "instagram",
+          "handle": "vasudevkigita",
+          "tries": 1,
+          "at": "2026-12-30T07:00:28.679Z",
+          "permalink": "https://www.instagram.com/reel/DhkEQi0CQv5/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-30T07:02:26.306Z",
+            "permalink": "https://www.instagram.com/stories/vasudevkigita/4063392474113564461",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+          "platform": "youtube",
+          "handle": "vasudekigita",
+          "tries": 1,
+          "at": "2026-12-30T07:01:39.219Z",
+          "permalink": "https://www.youtube.com/shorts/6VtLkvsXi1g",
+          "error": null
+        },
+        {
+          "account": "facebook:169279089593392",
+          "platform": "facebook",
+          "handle": "Vasudev Ki Geeta",
+          "tries": 1,
+          "at": "2026-12-30T07:01:41.755Z",
+          "permalink": "https://www.facebook.com/reel/1830895057962813/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-30T07:03:33.296Z",
+            "permalink": "https://facebook.com/stories/122095681784097352/UzpfSVNDOjExNzA4NjA0OTkxNTYyMjQ=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:vasudevkigita",
+        "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
+        "facebook:169279089593392"
+      ]
     }
   ],
   "runs": [
@@ -2122,6 +2182,16 @@
       "reelId": "q28-teeron-ka-takiya",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-30T07:04:19.477Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52699210084",
+      "kind": "post",
+      "date": "2026-12-30",
+      "slot": "12:30",
+      "reelId": "q29-zameen-mein-teer",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -2205,5 +2275,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-30T06:45:34.632Z"
+  "updatedAt": "2026-12-30T07:04:19.478Z"
 }
