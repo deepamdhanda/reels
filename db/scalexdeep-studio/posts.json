@@ -875,6 +875,56 @@
         "instagram:scalexdeep",
         "facebook:101579575385620"
       ]
+    },
+    {
+      "id": "d17-rto-damaged",
+      "title": "rto damaged",
+      "caption": "RTO parcel toota hua aaya? Side mein mat rakho (COD brands)\n\nExample: 10 damaged RTO parcel × ₹450 cost = ₹4,500 ka maal.\nFix: kholne se pehle video ON. Label, box aur product ek hi take mein, usi din dispute ticket.\nRefund guarantee nahi hai, aur time window har partner ka alag ho sakta hai. Apna check karo.\n\nTumhara RTO kitna hai: 15%, 25% ya 35%+? Neeche likho 👇\nRoz ek D2C leak. Kal: customer ghar pe tha, phir bhi RTO? Follow @scalexdeep\n\n#d2cindia #rto #shopifyindia #codorders #ecommerceindia",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/scalexdeep-studio--d17-rto-damaged.mp4",
+      "asset": "scalexdeep-studio--d17-rto-damaged.mp4",
+      "madeAt": "2026-12-28T10:39:14.270Z",
+      "date": "2026-12-30",
+      "slot": "09:00",
+      "onTime": true,
+      "postedAt": "2026-12-30T03:30:26.475Z",
+      "results": [
+        {
+          "account": "instagram:scalexdeep",
+          "platform": "instagram",
+          "handle": "scalexdeep",
+          "tries": 1,
+          "at": "2026-12-30T03:30:27.106Z",
+          "permalink": "https://www.instagram.com/reel/DhjsOEVTSOG/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-30T03:32:00.637Z",
+            "permalink": "https://www.instagram.com/stories/scalexdeep/4063286534588695604",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:101579575385620",
+          "platform": "facebook",
+          "handle": "Deepam Dhanda",
+          "tries": 1,
+          "at": "2026-12-30T03:31:34.853Z",
+          "permalink": "https://www.facebook.com/reel/29645805245080257/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-30T03:33:01.678Z",
+            "permalink": "https://facebook.com/stories/101056865621911/UzpfSVNDOjEwMzQzNDcxNzk3MzgxMDc=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:scalexdeep",
+        "facebook:101579575385620"
+      ]
     }
   ],
   "runs": [
@@ -1047,6 +1097,16 @@
       "reelId": "d16-rto-cod-fee",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-30T03:33:45.169Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52671425220",
+      "kind": "post",
+      "date": "2026-12-30",
+      "slot": "09:00",
+      "reelId": "d17-rto-damaged",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1114,5 +1174,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-30T03:00:20.851Z"
+  "updatedAt": "2026-12-30T03:33:45.170Z"
 }
