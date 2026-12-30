@@ -940,6 +940,56 @@
         "instagram:scalexdeep",
         "facebook:101579575385620"
       ]
+    },
+    {
+      "id": "d18-fake-attempt",
+      "title": "fake attempt",
+      "caption": "Customer ghar pe tha, phir bhi parcel RTO? (COD brands)\n\nStatus \"Customer unavailable\" dikhe toh usi din WhatsApp karo: \"Kya aap ghar pe the?\"\nJawab haan ho toh screenshot ke saath re-attempt maango aur fake attempt report karo.\nProcess har courier partner ka alag ho sakta hai, apna check karo.\n\nDelivery miss pe customer se poochte ho: har baar, kabhi kabhi, ya kabhi nahi? Neeche likho 👇\nRoz ek D2C leak. Kal: mehenge COD order pe advance lein? Follow @scalexdeep\n\n#d2cindia #rto #shopifyindia #codorders #ecommerceindia",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/scalexdeep-studio--d18-fake-attempt.mp4",
+      "asset": "scalexdeep-studio--d18-fake-attempt.mp4",
+      "madeAt": "2026-12-28T19:37:16.201Z",
+      "date": "2026-12-30",
+      "slot": "19:30",
+      "onTime": true,
+      "postedAt": "2026-12-30T14:00:27.297Z",
+      "results": [
+        {
+          "account": "instagram:scalexdeep",
+          "platform": "instagram",
+          "handle": "scalexdeep",
+          "tries": 1,
+          "at": "2026-12-30T14:00:27.784Z",
+          "permalink": "https://www.instagram.com/reel/Dhk0UQesEdA/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-30T14:02:08.041Z",
+            "permalink": "https://www.instagram.com/stories/scalexdeep/4063603693771066279",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:101579575385620",
+          "platform": "facebook",
+          "handle": "Deepam Dhanda",
+          "tries": 1,
+          "at": "2026-12-30T14:01:28.760Z",
+          "permalink": "https://www.facebook.com/reel/1988902032078251/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-30T14:03:09.478Z",
+            "permalink": "https://facebook.com/stories/101056865621911/UzpfSVNDOjEwMjA1ODYyMzczNzUxODY=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:scalexdeep",
+        "facebook:101579575385620"
+      ]
     }
   ],
   "runs": [
@@ -1122,6 +1172,16 @@
       "reelId": "d17-rto-damaged",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-30T14:03:53.317Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52765160169",
+      "kind": "post",
+      "date": "2026-12-30",
+      "slot": "19:30",
+      "reelId": "d18-fake-attempt",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1189,5 +1249,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-30T13:30:28.723Z"
+  "updatedAt": "2026-12-30T14:03:53.318Z"
 }
