@@ -473,6 +473,66 @@
         "facebook:419893637877852",
         "youtube:UC9Gs48WJdtLgjPiBANXwpuA"
       ]
+    },
+    {
+      "id": "a7-jupiter-wazan",
+      "title": "Jupiter par 50 kg ka wazan",
+      "caption": "Jupiter par aapka wazan kitna lagega? ⚖️\n50 kg wala insaan ≈ 125 kg jaisa (khinchaav lagbhag 2.5 guna, jagah ke hisaab se thoda kam-zyada). Chaand par sirf ≈ 8 kg jaisa. Mass wahi rehta hai. Jupiter gas giant hai, wahan zameen nahi: sirf kalpana. Planet ke size aur doori scale par nahi hain.\nAap kahan koodna chahoge?\n\n#jupiter #gravity #space #moon #hindifacts #antariksh3d",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/antariksh3d-studio--a7-jupiter-wazan.mp4",
+      "asset": "antariksh3d-studio--a7-jupiter-wazan.mp4",
+      "madeAt": "2026-12-24T19:42:35.459Z",
+      "date": "2026-12-30",
+      "slot": "18:00",
+      "onTime": true,
+      "postedAt": "2026-12-30T12:30:18.912Z",
+      "results": [
+        {
+          "account": "instagram:antariksh3d",
+          "platform": "instagram",
+          "handle": "antariksh3d",
+          "tries": 1,
+          "at": "2026-12-30T12:30:19.225Z",
+          "permalink": "https://www.instagram.com/reel/Dhkp_7WBep1/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-30T12:32:02.620Z",
+            "permalink": "https://www.instagram.com/stories/antariksh3d/4063558340784204622",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:419893637877852",
+          "platform": "facebook",
+          "handle": "Fusion finds",
+          "tries": 1,
+          "at": "2026-12-30T12:31:20.854Z",
+          "permalink": "https://www.facebook.com/reel/1169034222199179/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-30T12:33:34.260Z",
+            "permalink": "https://facebook.com/stories/122236252262543919/UzpfSVNDOjExODc1ODYxNTAyOTkxMzI=/?view_single=1",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UC9Gs48WJdtLgjPiBANXwpuA",
+          "platform": "youtube",
+          "handle": "antariksh3d",
+          "tries": 1,
+          "at": "2026-12-30T12:32:00.294Z",
+          "permalink": "https://www.youtube.com/shorts/UA6dOuuZTxY",
+          "error": null
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:antariksh3d",
+        "facebook:419893637877852",
+        "youtube:UC9Gs48WJdtLgjPiBANXwpuA"
+      ]
     }
   ],
   "runs": [
@@ -535,6 +595,16 @@
       "reelId": "a6-venus-ulta-din",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-30T12:34:14.516Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52750249304",
+      "kind": "post",
+      "date": "2026-12-30",
+      "slot": "18:00",
+      "reelId": "a7-jupiter-wazan",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -582,5 +652,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2026-12-30T12:00:34.469Z"
+  "updatedAt": "2026-12-30T12:34:14.516Z"
 }
