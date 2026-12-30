@@ -800,8 +800,47 @@
         "costUsd": 0.481292
       },
       "error": null
+    },
+    {
+      "at": "2026-12-30T19:36:26.488Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52823876317",
+      "kind": "make",
+      "ok": true,
+      "reelId": "d20-cancel-shipped",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798659600,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.15,
+              "resetsAt": 1798659600,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.43,
+              "resetsAt": 1798722000,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-30T19:35:18.294Z",
+        "minutes": 3.6,
+        "turns": 31,
+        "tokens": 1088326,
+        "outputTokens": 15875,
+        "costUsd": 0.5093904
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-29T19:36:08.252Z"
+  "updatedAt": "2026-12-30T19:36:26.489Z"
 }

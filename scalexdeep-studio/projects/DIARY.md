@@ -20,3 +20,4 @@ Day 16 · 2026-12-27 · d16-rto-cod-fee · COD charge on RTO orders not reversed
 Day 17 · 2026-12-28 · d17-rto-damaged · RTO parcel comes back damaged, no dispute raised (myth vs data) · RTO parcel toota aaya? ₹4,500 ka maal gaya (Day 18 promised: customer was home, still RTO / fake delivery attempt)
 Day 18 · 2026-12-28 · d18-fake-attempt · "Customer unavailable" RTO when the customer was home (proof teardown) · Ghar pe tha, phir bhi RTO? ₹7,000 gaye (Day 19 promised: advance on high-value COD orders)
 Day 19 · 2026-12-29 · d19-cod-advance · COD advance only on high-value orders, without checking RTO by price band (myth vs data) · COD advance sirf mehenge order pe? 28% vs 24% (Day 20 promised: order cancelled but still shipped)
+Day 20 · 2026-12-30 · d20-cancel-shipped · Cancelled COD order still shipped at pickup (proof teardown) · Order cancel, phir bhi ship? ₹3,750 gaye (Day 21 promised: wrong size sent, shipping paid twice)

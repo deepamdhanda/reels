@@ -1,0 +1,1 @@
+COD brand? Order cancel, फिर भी ship! तीन हज़ार सात सौ पचास रुपये गए। Label सुबह बना, cancel दोपहर में आया, parcel निकल गया। Fix: pickup से पहले Shopify में cancelled orders देखो, वो parcel अलग करो, courier shipment भी cancel करो। रोज़ एक D2C लीक। कल: ग़लत size, दो बार shipping? Follow करो।
