@@ -1931,8 +1931,8 @@
           "account": "youtube:UC95U_mv1DdhhzgBW4JN5k2Q",
           "platform": "youtube",
           "handle": "vasudekigita",
-          "tries": 1,
-          "at": "2026-12-31T07:01:36.957Z",
+          "tries": 2,
+          "at": "2026-12-31T07:30:18.393Z",
           "error": "Google said: Token has been expired or revoked."
         },
         {
@@ -2280,6 +2280,16 @@
       "reelId": "q30-karna-ke-aansu",
       "ok": false,
       "error": "vasudekigita: Google said: Token has been expired or revoked."
+    },
+    {
+      "at": "2026-12-31T07:30:18.613Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52923839382",
+      "kind": "post",
+      "date": "2026-12-31",
+      "slot": "12:30",
+      "reelId": "q30-karna-ke-aansu",
+      "ok": false,
+      "error": "vasudekigita: Google said: Token has been expired or revoked."
     }
   ],
   "timing": {
@@ -2366,5 +2376,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-31T07:04:12.889Z"
+  "updatedAt": "2026-12-31T07:30:18.613Z"
 }
