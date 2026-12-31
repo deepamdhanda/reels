@@ -1070,6 +1070,56 @@
         "instagram:scalexdeep",
         "facebook:101579575385620"
       ]
+    },
+    {
+      "id": "d20-cancel-shipped",
+      "title": "cancel shipped",
+      "caption": "Order cancel, phir bhi ship? COD parcel ka double kharcha.\n\nLabel subah ban gaya, cancel baad mein aaya, parcel phir bhi nikal gaya.\nPickup se pehle Shopify mein cancelled orders dekho aur packed labels se order number match karo.\nWo parcel alag rakho, aur courier panel mein shipment bhi cancel karo.\n\nCancel request zyada kahan se aati hai: WhatsApp, call, ya website? Neeche likho 👇\nRoz ek D2C leak. Kal: galat size, do baar shipping? Follow @scalexdeep\n\n#d2cindia #rto #codorders #shopifyindia #ecommerceindia",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/scalexdeep-studio--d20-cancel-shipped.mp4",
+      "asset": "scalexdeep-studio--d20-cancel-shipped.mp4",
+      "madeAt": "2026-12-30T19:36:26.438Z",
+      "date": "2026-12-31",
+      "slot": "19:30",
+      "onTime": true,
+      "postedAt": "2026-12-31T14:00:32.024Z",
+      "results": [
+        {
+          "account": "instagram:scalexdeep",
+          "platform": "instagram",
+          "handle": "scalexdeep",
+          "tries": 1,
+          "at": "2026-12-31T14:00:32.415Z",
+          "permalink": "https://www.instagram.com/reel/DhnZHxxqklQ/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-31T14:02:49.706Z",
+            "permalink": "https://www.instagram.com/stories/scalexdeep/4064328813543787747",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:101579575385620",
+          "platform": "facebook",
+          "handle": "Deepam Dhanda",
+          "tries": 1,
+          "at": "2026-12-31T14:02:10.102Z",
+          "permalink": "https://www.facebook.com/reel/1113190621427192/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-31T14:03:53.333Z",
+            "permalink": "https://facebook.com/stories/101056865621911/UzpfSVNDOjEwNDY3NzYzOTc4NTE1NDY=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:scalexdeep",
+        "facebook:101579575385620"
+      ]
     }
   ],
   "runs": [
@@ -1272,6 +1322,16 @@
       "reelId": "d19-cod-advance",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-31T14:04:36.967Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52977666936",
+      "kind": "post",
+      "date": "2026-12-31",
+      "slot": "19:30",
+      "reelId": "d20-cancel-shipped",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1343,5 +1403,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-31T13:30:28.457Z"
+  "updatedAt": "2026-12-31T14:04:36.967Z"
 }
