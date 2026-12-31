@@ -1367,6 +1367,65 @@
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
         "facebook:111970723791879"
       ]
+    },
+    {
+      "id": "c42-patri-patthar",
+      "title": "Roz ka Kyun?",
+      "caption": "Train ki patri ke neeche patthar kyun? Bas jagah bharne ke liye? 🚆\n\nYe patthar (ballast) train ka wazan zameen par chaudi jagah mein phailate hain, nukeele kinaron se aapas mein phans kar patri ko tika kar rakhte hain, aur baarish ka paani nikalne dete hain.\n\nSource: Wikipedia, \"Track ballast\"\n\nPichhle sawaal ka jawab: B) paani neeche jaata hai.\n\nRoz ka Kyun. Kal: hawaijahaz ki khidki gol kyun? Follow karo.\n\n#gyaankadhamaka #rozkakyun #indianrailways #science",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--c42-patri-patthar.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--c42-patri-patthar.mp4",
+      "madeAt": "2026-12-25T19:50:41.368Z",
+      "date": "2026-12-31",
+      "slot": "21:00",
+      "onTime": true,
+      "postedAt": "2026-12-31T15:30:23.872Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2026-12-31T15:30:24.272Z",
+          "permalink": "https://www.instagram.com/reel/DhnjZ40Am0s/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-31T15:31:51.165Z",
+            "permalink": "https://www.instagram.com/stories/gyaankadhamaka/4064373616391758011",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2026-12-31T15:31:28.303Z",
+          "error": "Google said: Token has been expired or revoked."
+        },
+        {
+          "account": "facebook:111970723791879",
+          "platform": "facebook",
+          "handle": "MercedoMart",
+          "tries": 1,
+          "at": "2026-12-31T15:31:28.399Z",
+          "permalink": "https://www.facebook.com/reel/2347365325821631/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-31T15:33:21.535Z",
+            "permalink": "https://facebook.com/stories/110626741075175/UzpfSVNDOjEwMzEwMjA3NTI5MjgwMzA=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:gyaankadhamaka",
+        "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+        "facebook:111970723791879"
+      ]
     }
   ],
   "runs": [
@@ -1579,6 +1638,16 @@
       "reelId": "c41-barf-glass",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-31T15:34:00.389Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52990953362",
+      "kind": "post",
+      "date": "2026-12-31",
+      "slot": "21:00",
+      "reelId": "c42-patri-patthar",
+      "ok": false,
+      "error": "gyaanka.dhamaka: Google said: Token has been expired or revoked."
     }
   ],
   "timing": {
@@ -1659,5 +1728,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-31T15:00:22.063Z"
+  "updatedAt": "2026-12-31T15:34:00.390Z"
 }
