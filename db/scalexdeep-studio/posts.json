@@ -1005,6 +1005,56 @@
         "instagram:scalexdeep",
         "facebook:101579575385620"
       ]
+    },
+    {
+      "id": "d19-cod-advance",
+      "title": "cod advance",
+      "caption": "COD advance sirf mehenge order pe? Pehle price band ka RTO dekho.\n\nEk Shipway analysis mein ₹500-1,000 ke COD orders ka RTO 28% tha, ₹1,000 se upar 24%.\nApne orders teen band mein baanto: ₹500 se kam, ₹500-1,000, ₹1,000 se upar.\nJis band ka RTO sabse zyada, advance wahan test karo. Aapka data alag ho sakta hai.\n\nCOD advance lete ho: har order pe, sirf mehenge pe, ya kabhi nahi? Neeche likho 👇\nRoz ek D2C leak. Kal: order cancel, phir bhi ship? Follow @scalexdeep\n\n#d2cindia #rto #codorders #shopifyindia #ecommerceindia",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/scalexdeep-studio--d19-cod-advance.mp4",
+      "asset": "scalexdeep-studio--d19-cod-advance.mp4",
+      "madeAt": "2026-12-29T19:36:08.198Z",
+      "date": "2026-12-31",
+      "slot": "09:00",
+      "onTime": true,
+      "postedAt": "2026-12-31T03:30:30.682Z",
+      "results": [
+        {
+          "account": "instagram:scalexdeep",
+          "platform": "instagram",
+          "handle": "scalexdeep",
+          "tries": 1,
+          "at": "2026-12-31T03:30:31.304Z",
+          "permalink": "https://www.instagram.com/reel/DhmRBTnybnf/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-31T03:32:01.490Z",
+            "permalink": "https://www.instagram.com/stories/scalexdeep/4064011321107599491",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:101579575385620",
+          "platform": "facebook",
+          "handle": "Deepam Dhanda",
+          "tries": 1,
+          "at": "2026-12-31T03:31:34.342Z",
+          "permalink": "https://www.facebook.com/reel/1692982438898769/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2026-12-31T03:33:03.903Z",
+            "permalink": "https://facebook.com/stories/101056865621911/UzpfSVNDOjE5NDg5Mzk4MTI3NjM2NTQ=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:scalexdeep",
+        "facebook:101579575385620"
+      ]
     }
   ],
   "runs": [
@@ -1197,6 +1247,16 @@
       "reelId": "d18-fake-attempt",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2026-12-31T03:33:31.927Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52894294841",
+      "kind": "post",
+      "date": "2026-12-31",
+      "slot": "09:00",
+      "reelId": "d19-cod-advance",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1268,5 +1328,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-31T03:00:28.042Z"
+  "updatedAt": "2026-12-31T03:33:31.927Z"
 }
