@@ -70,6 +70,7 @@ import * as r_q30_karna_ke_aansu from "./q30-karna-ke-aansu/Reel";
 import * as r_q31_drona_ko_kyun_chuna from "./q31-drona-ko-kyun-chuna/Reel";
 import * as r_q32_zinda_pakadna from "./q32-zinda-pakadna/Reel";
 import * as r_q33_trigart_ki_kasam from "./q33-trigart-ki-kasam/Reel";
+import * as r_q34_hazaaron_roop from "./q34-hazaaron-roop/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -156,6 +157,7 @@ export const REELS: ReelEntry[] = [
   { id: "q31-drona-ko-kyun-chuna", Component: r_q31_drona_ko_kyun_chuna.Reel, durationInFrames: r_q31_drona_ko_kyun_chuna.durationInFrames },
   { id: "q32-zinda-pakadna", Component: r_q32_zinda_pakadna.Reel, durationInFrames: r_q32_zinda_pakadna.durationInFrames },
   { id: "q33-trigart-ki-kasam", Component: r_q33_trigart_ki_kasam.Reel, durationInFrames: r_q33_trigart_ki_kasam.durationInFrames },
+  { id: "q34-hazaaron-roop", Component: r_q34_hazaaron_roop.Reel, durationInFrames: r_q34_hazaaron_roop.durationInFrames },
   // <new-reel-entries>
 ];
 

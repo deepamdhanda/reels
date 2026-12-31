@@ -1102,8 +1102,47 @@
         "costUsd": 0.9873566
       },
       "error": null
+    },
+    {
+      "at": "2026-12-31T19:46:55.996Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53025672805",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q34-hazaaron-roop",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798746000,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.19,
+              "resetsAt": 1798746000,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.02,
+              "resetsAt": 1799326800,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-31T19:39:26.035Z",
+        "minutes": 8.1,
+        "turns": 65,
+        "tokens": 2302241,
+        "outputTokens": 27668,
+        "costUsd": 0.9841951999999999
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-30T19:45:27.756Z",
+  "updatedAt": "2026-12-31T19:46:55.996Z",
   "auto": null
 }
