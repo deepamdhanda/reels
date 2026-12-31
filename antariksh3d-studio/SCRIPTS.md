@@ -123,3 +123,13 @@ For each: headline on frame 0, spoken words (Hindi, for `voice.txt`), pictures, 
 **Facts:** NASA (https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/): about 90% the size of our Moon; the ocean may contain twice as much water as Earth's global ocean; ice shell about 15-25 km. Say "ho sakta hai": it is an estimate. Check again before making.
 **Caption:** Europa: Chaand se chhota, paani shayad Dharti se 2x 🌊 Wahan jeevan hoga?
 **Hashtags:** #europa #jupiter #space #hindifacts #antariksh3d
+
+---
+
+## 15. Sabse paas ka taara (promised at the end of a14: make this next)
+**Headline:** 75,000 SAAL
+**Voice:** सूरज के बाद सबसे पास वाले तारे तक पहुँचने में कितना समय लगेगा? (finish at make time)
+**Pictures:** Voyager leaving the Sun; a year counter; Proxima Centauri still far; light covering the same gap in about 4 years.
+**Facts:** Proxima Centauri ≈ 4.24 light-years. Voyager 1 ≈ 17 km/s, so about 75,000 years (4.0 x 10^13 km / 17 km/s). Voyager is not heading towards it: say it is only a comparison. Check with NASA before making.
+**Caption:** Sabse paas ka taara bhi itna door ⭐ Voyager ki speed se ≈ 75,000 saal. Aap jaana chahoge?
+**Hashtags:** #proxima #space #stars #hindifacts #antariksh3d
