@@ -1474,8 +1474,8 @@
           "account": "youtube:UC_dY0BvSmt7chk1UNJbIpBQ",
           "platform": "youtube",
           "handle": "toon_gappe",
-          "tries": 2,
-          "at": "2026-12-31T16:00:31.819Z",
+          "tries": 3,
+          "at": "2026-12-31T16:30:29.056Z",
           "error": "Google said: Token has been expired or revoked."
         },
         {
@@ -1773,6 +1773,16 @@
       "reelId": "ullu-din-mein-dekha",
       "ok": false,
       "error": "toon_gappe: Google said: Token has been expired or revoked."
+    },
+    {
+      "at": "2026-12-31T16:30:29.171Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/52999926826",
+      "kind": "post",
+      "date": "2026-12-31",
+      "slot": "21:00",
+      "reelId": "ullu-din-mein-dekha",
+      "ok": false,
+      "error": "toon_gappe: Google said: Token has been expired or revoked."
     }
   ],
   "timing": {
@@ -1853,5 +1863,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2026-12-31T16:00:31.976Z"
+  "updatedAt": "2026-12-31T16:30:29.171Z"
 }
