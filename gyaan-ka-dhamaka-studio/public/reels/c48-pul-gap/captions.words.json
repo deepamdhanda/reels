@@ -1,0 +1,392 @@
+[
+ {
+  "word": "Pul",
+  "start": 0,
+  "end": 0.236
+ },
+ {
+  "word": "ki",
+  "start": 0.236,
+  "end": 0.4
+ },
+ {
+  "word": "sadak",
+  "start": 0.4,
+  "end": 0.6
+ },
+ {
+  "word": "mein",
+  "start": 0.6,
+  "end": 0.745
+ },
+ {
+  "word": "gap",
+  "start": 0.745,
+  "end": 0.982
+ },
+ {
+  "word": "kyun?",
+  "start": 0.982,
+  "end": 1.745
+ },
+ {
+  "word": "Kya",
+  "start": 1.891,
+  "end": 2
+ },
+ {
+  "word": "pul",
+  "start": 2,
+  "end": 2.164
+ },
+ {
+  "word": "toot",
+  "start": 2.164,
+  "end": 2.273
+ },
+ {
+  "word": "raha",
+  "start": 2.273,
+  "end": 2.509
+ },
+ {
+  "word": "hai?",
+  "start": 2.509,
+  "end": 2.6
+ },
+ {
+  "word": "Nahi!",
+  "start": 3.8,
+  "end": 4.527
+ },
+ {
+  "word": "Ye",
+  "start": 5.191,
+  "end": 5.382
+ },
+ {
+  "word": "gap",
+  "start": 5.382,
+  "end": 5.727
+ },
+ {
+  "word": "jaan-boojhkar",
+  "start": 6.145,
+  "end": 6.636
+ },
+ {
+  "word": "chhoda",
+  "start": 6.636,
+  "end": 6.964
+ },
+ {
+  "word": "jaata",
+  "start": 6.964,
+  "end": 7.236
+ },
+ {
+  "word": "hai.",
+  "start": 7.236,
+  "end": 7.345
+ },
+ {
+  "word": "Garmi",
+  "start": 8,
+  "end": 8.255
+ },
+ {
+  "word": "mein",
+  "start": 8.255,
+  "end": 8.4
+ },
+ {
+  "word": "pul",
+  "start": 8.4,
+  "end": 8.6
+ },
+ {
+  "word": "lamba",
+  "start": 8.6,
+  "end": 8.927
+ },
+ {
+  "word": "hota",
+  "start": 8.927,
+  "end": 9.182
+ },
+ {
+  "word": "hai,",
+  "start": 9.182,
+  "end": 9.327
+ },
+ {
+  "word": "sardi",
+  "start": 9.709,
+  "end": 9.982
+ },
+ {
+  "word": "mein",
+  "start": 9.982,
+  "end": 10.145
+ },
+ {
+  "word": "sikudta",
+  "start": 10.145,
+  "end": 10.618
+ },
+ {
+  "word": "hai.",
+  "start": 10.618,
+  "end": 10.782
+ },
+ {
+  "word": "Sau",
+  "start": 11.345,
+  "end": 11.564
+ },
+ {
+  "word": "meter",
+  "start": 11.564,
+  "end": 11.891
+ },
+ {
+  "word": "ka",
+  "start": 11.891,
+  "end": 12.036
+ },
+ {
+  "word": "steel",
+  "start": 12.036,
+  "end": 12.364
+ },
+ {
+  "word": "pul",
+  "start": 12.364,
+  "end": 12.727
+ },
+ {
+  "word": "chaalis",
+  "start": 12.727,
+  "end": 13.127
+ },
+ {
+  "word": "degree",
+  "start": 13.127,
+  "end": 13.418
+ },
+ {
+  "word": "garam",
+  "start": 13.418,
+  "end": 13.691
+ },
+ {
+  "word": "ho,",
+  "start": 13.691,
+  "end": 13.855
+ },
+ {
+  "word": "to",
+  "start": 14.182,
+  "end": 14.273
+ },
+ {
+  "word": "kareeb",
+  "start": 14.273,
+  "end": 14.491
+ },
+ {
+  "word": "paanch",
+  "start": 14.491,
+  "end": 14.818
+ },
+ {
+  "word": "centimeter",
+  "start": 14.818,
+  "end": 15.291
+ },
+ {
+  "word": "badhta",
+  "start": 15.291,
+  "end": 15.545
+ },
+ {
+  "word": "hai.",
+  "start": 15.545,
+  "end": 15.655
+ },
+ {
+  "word": "Jagah",
+  "start": 16.173,
+  "end": 16.473
+ },
+ {
+  "word": "na",
+  "start": 16.473,
+  "end": 16.582
+ },
+ {
+  "word": "mile,",
+  "start": 16.582,
+  "end": 16.782
+ },
+ {
+  "word": "to",
+  "start": 16.927,
+  "end": 17.127
+ },
+ {
+  "word": "zor",
+  "start": 17.127,
+  "end": 17.364
+ },
+ {
+  "word": "padega",
+  "start": 17.364,
+  "end": 17.673
+ },
+ {
+  "word": "aur",
+  "start": 17.673,
+  "end": 17.8
+ },
+ {
+  "word": "daraarein",
+  "start": 17.8,
+  "end": 18.127
+ },
+ {
+  "word": "aa",
+  "start": 18.127,
+  "end": 18.182
+ },
+ {
+  "word": "sakti",
+  "start": 18.182,
+  "end": 18.891
+ },
+ {
+  "word": "hain.",
+  "start": 18.891,
+  "end": 19.036
+ },
+ {
+  "word": "Daanton",
+  "start": 19.036,
+  "end": 19.455
+ },
+ {
+  "word": "wala",
+  "start": 19.455,
+  "end": 19.636
+ },
+ {
+  "word": "ye",
+  "start": 19.636,
+  "end": 19.764
+ },
+ {
+  "word": "jod",
+  "start": 19.764,
+  "end": 20
+ },
+ {
+  "word": "wahi",
+  "start": 20,
+  "end": 20.236
+ },
+ {
+  "word": "jagah",
+  "start": 20.236,
+  "end": 20.473
+ },
+ {
+  "word": "deta",
+  "start": 20.473,
+  "end": 20.727
+ },
+ {
+  "word": "hai.",
+  "start": 20.727,
+  "end": 21.109
+ },
+ {
+  "word": "Tumne",
+  "start": 22.2,
+  "end": 22.418
+ },
+ {
+  "word": "kya",
+  "start": 22.418,
+  "end": 22.509
+ },
+ {
+  "word": "socha",
+  "start": 22.509,
+  "end": 22.709
+ },
+ {
+  "word": "tha?",
+  "start": 22.709,
+  "end": 22.836
+ },
+ {
+  "word": "Roz",
+  "start": 23.391,
+  "end": 23.709
+ },
+ {
+  "word": "ka",
+  "start": 23.709,
+  "end": 23.836
+ },
+ {
+  "word": "Kyun.",
+  "start": 23.836,
+  "end": 24.491
+ },
+ {
+  "word": "Kal:",
+  "start": 25.364,
+  "end": 25.545
+ },
+ {
+  "word": "chips",
+  "start": 26.336,
+  "end": 26.545
+ },
+ {
+  "word": "ke",
+  "start": 26.545,
+  "end": 26.673
+ },
+ {
+  "word": "packet",
+  "start": 26.673,
+  "end": 26.945
+ },
+ {
+  "word": "mein",
+  "start": 26.945,
+  "end": 27.073
+ },
+ {
+  "word": "hawa",
+  "start": 27.073,
+  "end": 27.345
+ },
+ {
+  "word": "kyun?",
+  "start": 27.345,
+  "end": 27.727
+ },
+ {
+  "word": "Follow",
+  "start": 27.918,
+  "end": 28.145
+ },
+ {
+  "word": "karo.",
+  "start": 28.145,
+  "end": 28.309
+ }
+]

@@ -859,8 +859,47 @@
         "costUsd": 1.0152702000000002
       },
       "error": null
+    },
+    {
+      "at": "2026-12-31T19:47:20.091Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53025672805",
+      "kind": "make",
+      "ok": true,
+      "reelId": "c48-pul-gap",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798746000,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.18,
+              "resetsAt": 1798746000,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.02,
+              "resetsAt": 1799326800,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2026-12-31T19:39:20.382Z",
+        "minutes": 7.9,
+        "turns": 56,
+        "tokens": 2238110,
+        "outputTokens": 27963,
+        "costUsd": 0.9705691
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-30T19:46:14.225Z",
+  "updatedAt": "2026-12-31T19:47:20.092Z",
   "auto": null
 }

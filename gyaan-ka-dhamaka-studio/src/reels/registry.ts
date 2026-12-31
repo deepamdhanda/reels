@@ -54,6 +54,7 @@ import * as r_c44_khidki_chhed from "./c44-khidki-chhed/Reel";
 import * as r_c45_pen_dhakkan from "./c45-pen-dhakkan/Reel";
 import * as r_c46_golf_gaddhe from "./c46-golf-gaddhe/Reel";
 import * as r_c47_tyre_kaale from "./c47-tyre-kaale/Reel";
+import * as r_c48_pul_gap from "./c48-pul-gap/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -116,6 +117,7 @@ export const REELS: ReelEntry[] = [
   { id: "c45-pen-dhakkan", Component: r_c45_pen_dhakkan.Reel, durationInFrames: r_c45_pen_dhakkan.durationInFrames },
   { id: "c46-golf-gaddhe", Component: r_c46_golf_gaddhe.Reel, durationInFrames: r_c46_golf_gaddhe.durationInFrames },
   { id: "c47-tyre-kaale", Component: r_c47_tyre_kaale.Reel, durationInFrames: r_c47_tyre_kaale.durationInFrames },
+  { id: "c48-pul-gap", Component: r_c48_pul_gap.Reel, durationInFrames: r_c48_pul_gap.durationInFrames },
   // <new-reel-entries>
 ];
 
