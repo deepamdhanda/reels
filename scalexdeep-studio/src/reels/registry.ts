@@ -24,6 +24,7 @@ import * as r_d17_rto_damaged from "./d17-rto-damaged/Reel";
 import * as r_d18_fake_attempt from "./d18-fake-attempt/Reel";
 import * as r_d19_cod_advance from "./d19-cod-advance/Reel";
 import * as r_d20_cancel_shipped from "./d20-cancel-shipped/Reel";
+import * as r_d21_wrong_size from "./d21-wrong-size/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -56,6 +57,7 @@ export const REELS: ReelEntry[] = [
   { id: "d18-fake-attempt", Component: r_d18_fake_attempt.Reel, durationInFrames: r_d18_fake_attempt.durationInFrames },
   { id: "d19-cod-advance", Component: r_d19_cod_advance.Reel, durationInFrames: r_d19_cod_advance.durationInFrames },
   { id: "d20-cancel-shipped", Component: r_d20_cancel_shipped.Reel, durationInFrames: r_d20_cancel_shipped.durationInFrames },
+  { id: "d21-wrong-size", Component: r_d21_wrong_size.Reel, durationInFrames: r_d21_wrong_size.durationInFrames },
   // <new-reel-entries>
 ];
 
