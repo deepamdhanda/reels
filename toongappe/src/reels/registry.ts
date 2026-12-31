@@ -46,6 +46,7 @@ import * as r_mendhak_bana_raja from "./mendhak-bana-raja/Reel";
 import * as r_ullu_din_mein_dekha from "./ullu-din-mein-dekha/Reel";
 import * as r_bandar_shikari_ki_topi from "./bandar-shikari-ki-topi/Reel";
 import * as r_gajraj_ko_lagi_hichki from "./gajraj-ko-lagi-hichki/Reel";
+import * as r_cheel_le_udi_jhola from "./cheel-le-udi-jhola/Reel";
 // <new-reel-imports>
 
 export type ReelEntry = {
@@ -112,6 +113,7 @@ export const REELS: ReelEntry[] = [
   { id: "ullu-din-mein-dekha", Component: r_ullu_din_mein_dekha.Reel, durationInFrames: r_ullu_din_mein_dekha.durationInFrames },
   { id: "bandar-shikari-ki-topi", Component: r_bandar_shikari_ki_topi.Reel, durationInFrames: r_bandar_shikari_ki_topi.durationInFrames },
   { id: "gajraj-ko-lagi-hichki", Component: r_gajraj_ko_lagi_hichki.Reel, durationInFrames: r_gajraj_ko_lagi_hichki.durationInFrames },
+  { id: "cheel-le-udi-jhola", Component: r_cheel_le_udi_jhola.Reel, durationInFrames: r_cheel_le_udi_jhola.durationInFrames },
   // <new-reel-entries>
 ];
 

@@ -1,0 +1,315 @@
+{
+  "music": "playful",
+  "keywords": [
+    "Jhola",
+    "jhola",
+    "Cheel",
+    "cheel!",
+    "sheesha!",
+    "jhapatt!",
+    "Follow"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cheel"
+      ],
+      "image": "Sonu swings his bag, the kite above.",
+      "title": "Jhola UDD gaya?!",
+      "highlight": "UDD",
+      "titleWord": 0,
+      "sticker": {
+        "text": "👜😱",
+        "word": 1,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 0,
+          "volume": 0.45
+        },
+        {
+          "name": "whoosh",
+          "word": 2,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day12/thaila",
+      "hits": [
+        2
+      ]
+    },
+    {
+      "name": "jharna",
+      "fromWord": 4,
+      "motion": "pan-up",
+      "cast": [
+        "sonu",
+        "cheel"
+      ],
+      "image": "Sonu by the waterfall, a kite shadow above.",
+      "title": "Sonu JHARNE par",
+      "highlight": "JHARNE",
+      "titleWord": 5,
+      "sticker": {
+        "text": "💦",
+        "word": 5,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 7,
+          "volume": 0.4
+        }
+      ],
+      "reuse": "sonu-sher-day12/hook"
+    },
+    {
+      "name": "jhapatt",
+      "fromWord": 9,
+      "motion": "zoom-in",
+      "cast": [
+        "cheel"
+      ],
+      "image": "A big kite dives from the sky.",
+      "title": "JHAPATT!",
+      "highlight": "JHAPATT!",
+      "titleWord": 10,
+      "sticker": {
+        "text": "🦅 👜",
+        "word": 12,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 10,
+          "volume": 0.7
+        },
+        {
+          "name": "pop",
+          "word": 14,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day12/cheel",
+      "hits": [
+        10
+      ]
+    },
+    {
+      "name": "wapas",
+      "fromWord": 15,
+      "motion": "pan-right",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu leaps after the thief.",
+      "title": "WAPAS do!",
+      "highlight": "WAPAS",
+      "titleWord": 17,
+      "sticker": {
+        "text": "🏃💨",
+        "word": 16,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "steps",
+          "word": 15,
+          "volume": 0.5
+        },
+        {
+          "name": "boing",
+          "word": 17,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day1/sonu",
+      "hits": [
+        17
+      ]
+    },
+    {
+      "name": "khaana",
+      "fromWord": 19,
+      "motion": "zoom-in",
+      "cast": [
+        "cheel"
+      ],
+      "image": "Close view of the cheeky kite.",
+      "title": "KHAANA hoga!",
+      "highlight": "KHAANA",
+      "titleWord": 22,
+      "sticker": {
+        "text": "😋🍪",
+        "word": 22,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "word": 22,
+          "volume": 0.55
+        }
+      ],
+      "reuse": "sonu-sher-day12/pakadna"
+    },
+    {
+      "name": "sheesha",
+      "fromWord": 24,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu"
+      ],
+      "image": "A small shining mirror from the bag.",
+      "title": "Sirf SHEESHA!",
+      "highlight": "SHEESHA!",
+      "titleWord": 30,
+      "sticker": {
+        "text": "🪞✨",
+        "word": 30,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 25,
+          "volume": 0.6
+        },
+        {
+          "name": "sparkle",
+          "word": 30,
+          "volume": 0.7
+        }
+      ],
+      "reuse": "sonu-sher-day3/mirror"
+    },
+    {
+      "name": "aurcheel",
+      "fromWord": 31,
+      "motion": "zoom-out",
+      "cast": [
+        "cheel"
+      ],
+      "image": "The kite sees a second kite.",
+      "title": "Ek aur CHEEL?!",
+      "highlight": "CHEEL?!",
+      "titleWord": 36,
+      "sticker": {
+        "text": "😱",
+        "word": 38,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "word": 33,
+          "volume": 0.5
+        },
+        {
+          "name": "boom",
+          "word": 37,
+          "volume": 0.5
+        }
+      ],
+      "reuse": "sonu-sher-day12/cheel",
+      "hits": [
+        37,
+        38
+      ]
+    },
+    {
+      "name": "wapasmila",
+      "fromWord": 40,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub"
+      ],
+      "image": "Sonu is happy with his bag again, hugging the cub.",
+      "title": "Jhola WAPAS!",
+      "highlight": "WAPAS!",
+      "titleWord": 44,
+      "sticker": {
+        "text": "👜🎉",
+        "word": 45,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 42,
+          "volume": 0.6
+        },
+        {
+          "name": "dhol",
+          "word": 46,
+          "volume": 0.45
+        }
+      ],
+      "reuse": "sonu-sher-day1/end"
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 50,
+      "motion": "pan-left",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu thinking.",
+      "title": "Tum KYA karte?",
+      "highlight": "KYA",
+      "titleWord": 53,
+      "sticker": {
+        "text": "🤔",
+        "word": 53,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 53,
+          "volume": 0.7
+        }
+      ],
+      "reuse": "sonu-sher-day1/whistle"
+    },
+    {
+      "name": "end",
+      "fromWord": 56,
+      "motion": "zoom-in",
+      "cast": [
+        "monkeys"
+      ],
+      "image": "Monkeys leaping under a big moon.",
+      "end": {
+        "keyword": "FOLLOW",
+        "lead": "Kal ki kahani:",
+        "sub": "Golu chala chaand pakadne"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 56
+        },
+        {
+          "name": "sparkle",
+          "word": 61,
+          "volume": 0.5
+        },
+        {
+          "name": "ding",
+          "word": 65
+        }
+      ],
+      "reuse": "sonu-sher-day14/abc"
+    }
+  ]
+}

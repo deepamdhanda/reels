@@ -1,0 +1,337 @@
+[
+ {
+  "word": "Arre!",
+  "start": 0,
+  "end": 0.34
+ },
+ {
+  "word": "Jhola",
+  "start": 0.56,
+  "end": 0.86
+ },
+ {
+  "word": "udd",
+  "start": 0.86,
+  "end": 1.04
+ },
+ {
+  "word": "gaya?!",
+  "start": 1.04,
+  "end": 1.42
+ },
+ {
+  "word": "Sonu",
+  "start": 1.9,
+  "end": 2.32
+ },
+ {
+  "word": "jharne",
+  "start": 2.32,
+  "end": 2.66
+ },
+ {
+  "word": "par",
+  "start": 2.66,
+  "end": 2.82
+ },
+ {
+  "word": "khada",
+  "start": 2.82,
+  "end": 3.04
+ },
+ {
+  "word": "tha.",
+  "start": 3.04,
+  "end": 3.3
+ },
+ {
+  "word": "Tabhi...",
+  "start": 3.84,
+  "end": 4.54
+ },
+ {
+  "word": "jhapatt!",
+  "start": 4.54,
+  "end": 4.94
+ },
+ {
+  "word": "Cheel",
+  "start": 5.42,
+  "end": 5.74
+ },
+ {
+  "word": "jhola",
+  "start": 5.74,
+  "end": 6.08
+ },
+ {
+  "word": "le",
+  "start": 6.08,
+  "end": 6.4
+ },
+ {
+  "word": "udi!",
+  "start": 6.4,
+  "end": 6.62
+ },
+ {
+  "word": "Sonu",
+  "start": 7.2,
+  "end": 7.66
+ },
+ {
+  "word": "chillaya,",
+  "start": 7.66,
+  "end": 8.02
+ },
+ {
+  "word": "wapas",
+  "start": 8.68,
+  "end": 9.08
+ },
+ {
+  "word": "do!",
+  "start": 9.08,
+  "end": 9.28
+ },
+ {
+  "word": "Cheel",
+  "start": 9.74,
+  "end": 10.2
+ },
+ {
+  "word": "boli,",
+  "start": 10.2,
+  "end": 10.52
+ },
+ {
+  "word": "ismein",
+  "start": 11.08,
+  "end": 11.34
+ },
+ {
+  "word": "khaana",
+  "start": 11.34,
+  "end": 11.72
+ },
+ {
+  "word": "hoga!",
+  "start": 11.72,
+  "end": 12.02
+ },
+ {
+  "word": "Par",
+  "start": 12.64,
+  "end": 12.76
+ },
+ {
+  "word": "jhole",
+  "start": 12.76,
+  "end": 13.16
+ },
+ {
+  "word": "mein",
+  "start": 13.16,
+  "end": 13.34
+ },
+ {
+  "word": "tha...",
+  "start": 13.34,
+  "end": 14.26
+ },
+ {
+  "word": "sirf",
+  "start": 14.26,
+  "end": 14.52
+ },
+ {
+  "word": "ek",
+  "start": 14.52,
+  "end": 14.68
+ },
+ {
+  "word": "sheesha!",
+  "start": 14.68,
+  "end": 15.42
+ },
+ {
+  "word": "Cheel",
+  "start": 15.82,
+  "end": 16.22
+ },
+ {
+  "word": "ne",
+  "start": 16.22,
+  "end": 16.34
+ },
+ {
+  "word": "jhaanka...",
+  "start": 16.34,
+  "end": 17.34
+ },
+ {
+  "word": "andar",
+  "start": 17.34,
+  "end": 17.62
+ },
+ {
+  "word": "ek",
+  "start": 17.62,
+  "end": 18
+ },
+ {
+  "word": "aur",
+  "start": 18,
+  "end": 18.22
+ },
+ {
+  "word": "cheel!",
+  "start": 18.22,
+  "end": 18.58
+ },
+ {
+  "word": "Baap",
+  "start": 19.1,
+  "end": 19.52
+ },
+ {
+  "word": "re!",
+  "start": 19.52,
+  "end": 19.68
+ },
+ {
+  "word": "Darr",
+  "start": 20.36,
+  "end": 20.48
+ },
+ {
+  "word": "ke",
+  "start": 20.48,
+  "end": 20.68
+ },
+ {
+  "word": "jhola",
+  "start": 20.68,
+  "end": 21.02
+ },
+ {
+  "word": "chhod",
+  "start": 21.02,
+  "end": 21.36
+ },
+ {
+  "word": "diya...",
+  "start": 21.36,
+  "end": 22
+ },
+ {
+  "word": "seedha",
+  "start": 22,
+  "end": 22.4
+ },
+ {
+  "word": "Sonu",
+  "start": 22.4,
+  "end": 22.8
+ },
+ {
+  "word": "ke",
+  "start": 22.8,
+  "end": 22.92
+ },
+ {
+  "word": "haath",
+  "start": 22.92,
+  "end": 23.14
+ },
+ {
+  "word": "mein!",
+  "start": 23.14,
+  "end": 23.28
+ },
+ {
+  "word": "Tum",
+  "start": 23.76,
+  "end": 23.94
+ },
+ {
+  "word": "cheel",
+  "start": 23.94,
+  "end": 24.26
+ },
+ {
+  "word": "hote",
+  "start": 24.26,
+  "end": 24.54
+ },
+ {
+  "word": "to",
+  "start": 24.54,
+  "end": 24.76
+ },
+ {
+  "word": "kya",
+  "start": 24.76,
+  "end": 25.02
+ },
+ {
+  "word": "karte?",
+  "start": 25.02,
+  "end": 25.3
+ },
+ {
+  "word": "Roz",
+  "start": 25.8,
+  "end": 26.12
+ },
+ {
+  "word": "ek",
+  "start": 26.12,
+  "end": 26.5
+ },
+ {
+  "word": "nayi",
+  "start": 26.5,
+  "end": 26.98
+ },
+ {
+  "word": "kahani.",
+  "start": 26.98,
+  "end": 27.26
+ },
+ {
+  "word": "Kal:",
+  "start": 27.76,
+  "end": 27.94
+ },
+ {
+  "word": "Golu",
+  "start": 28.62,
+  "end": 29.02
+ },
+ {
+  "word": "chala",
+  "start": 29.02,
+  "end": 29.34
+ },
+ {
+  "word": "chaand",
+  "start": 29.34,
+  "end": 29.7
+ },
+ {
+  "word": "pakadne.",
+  "start": 29.7,
+  "end": 30.41
+ },
+ {
+  "word": "Follow",
+  "start": 30.87,
+  "end": 31.12
+ },
+ {
+  "word": "karo!",
+  "start": 31.12,
+  "end": 31.4
+ }
+]
