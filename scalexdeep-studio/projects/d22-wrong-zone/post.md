@@ -1,10 +1,14 @@
+# d22-wrong-zone: post
+
 ## Caption
-Courier bill mein wrong zone? Parcel paas ka, bill door ka.
-Har bill line ka pickup aur delivery pincode dekho.
-Apne courier ke zone list aur rate card se zone milao.
-Farak mile to dispute window ke andar courier panel mein dispute uthao.
-Courier bill kab check karte ho: har hafte, har mahine, ya kabhi nahi? Neeche likho 👇
-Roz ek D2C leak. Kal: prepaid refund pe gateway fee. Follow @scalexdeep
+Same state parcel, bill Rest of India ka? Courier bill ka zone check karo.
+
+Freight zone se lagta hai, aur zone pickup aur delivery pincode se banta hai.
+Bill ki har line ka zone apne rate card se milao.
+Mismatch ho to AWB numbers ke saath dispute dalo.
+
+Courier bill ka zone aakhri baar kab check kiya? Neeche likho 👇
+Roz ek D2C leak. Kal: early COD ki asli fee. Follow @scalexdeep
 
 ## Hashtags
-#d2cindia #shopifyindia #courierbilling #ecommerceindia #codorders
+#d2cindia #shopifyindia #codorders #courier #ecommerceindia

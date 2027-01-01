@@ -1,7 +1,1 @@
-D2C brand? पार्सल पास का, बिल दूर का। चार हज़ार चार सौ रुपये गए।
-Zone B का पार्सल, Zone D में बिल।
-बाईस रुपये extra, दो सौ पार्सल।
-Fix: pickup और delivery pincode से zone मिलाओ, अपने rate card पर।
-फ़र्क मिले तो courier panel में dispute उठाओ।
-Courier bill कब check करते हो?
-रोज़ एक D2C leak। कल: prepaid refund की fee। Follow करो।
+Shopify brand? Parcel अपने state में गया, bill लगा पूरे India का! तीन हज़ार छह सौ रुपये ज़्यादा। Fix: courier bill खोलो, pincode से सही zone मिलाओ। ग़लत हो, तो AWB के साथ dispute डालो। रोज़ एक D2C लीक, कल: early COD की fee, follow करो।

@@ -22,4 +22,4 @@ Day 18 · 2026-12-28 · d18-fake-attempt · "Customer unavailable" RTO when the 
 Day 19 · 2026-12-29 · d19-cod-advance · COD advance only on high-value orders, without checking RTO by price band (myth vs data) · COD advance sirf mehenge order pe? 28% vs 24% (Day 20 promised: order cancelled but still shipped)
 Day 20 · 2026-12-30 · d20-cancel-shipped · Cancelled COD order still shipped at pickup (proof teardown) · Order cancel, phir bhi ship? ₹3,750 gaye (Day 21 promised: wrong size sent, shipping paid twice)
 Day 21 · 2026-12-31 · d21-wrong-size · Wrong size packed, shipping paid twice (myth vs data) · Galat size = shipping do baar, ₹2,500 gaye (Day 22 promised: wrong zone on the courier bill)
-Day 22 · 2027-01-01 · d22-wrong-zone · Courier bills a farther zone than the pincodes give (proof teardown) · Parcel paas ka, bill door ka, ₹4,400 gaye (Day 23 promised: gateway fee on a refunded prepaid order)
+Day 22 · 2027-01-01 · d22-wrong-zone · Courier bills the wrong zone (proof teardown) · Same state, bill poore India ka? ₹3,600 zyada (Day 23 promised: real fee of early COD remittance)
