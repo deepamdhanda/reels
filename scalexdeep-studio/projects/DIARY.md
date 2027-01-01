@@ -23,3 +23,4 @@ Day 19 · 2026-12-29 · d19-cod-advance · COD advance only on high-value orders
 Day 20 · 2026-12-30 · d20-cancel-shipped · Cancelled COD order still shipped at pickup (proof teardown) · Order cancel, phir bhi ship? ₹3,750 gaye (Day 21 promised: wrong size sent, shipping paid twice)
 Day 21 · 2026-12-31 · d21-wrong-size · Wrong size packed, shipping paid twice (myth vs data) · Galat size = shipping do baar, ₹2,500 gaye (Day 22 promised: wrong zone on the courier bill)
 Day 22 · 2027-01-01 · d22-wrong-zone · Courier bills the wrong zone (proof teardown) · Same state, bill poore India ka? ₹3,600 zyada (Day 23 promised: real fee of early COD remittance)
+Day 23 · 2027-01-01 · d23-early-cod-fee · Early COD remittance fee, fastest plan taken by habit (myth vs data) · 0.99% fee chhoti? Saal ke ₹59,400 (Day 24 promised: gateway fee on refunded prepaid orders)
