@@ -17,6 +17,7 @@ import * as r_a11_pluto_vs_bharat from "./a11-pluto-vs-bharat/Reel";
 import * as r_a12_neutron_tara from "./a12-neutron-tara/Reel";
 import * as r_a13_mangal_pahaad from "./a13-mangal-pahaad/Reel";
 import * as r_a14_europa_samundar from "./a14-europa-samundar/Reel";
+import * as r_a15_sabse_paas_taara from "./a15-sabse-paas-taara/Reel";
 // <new-reel-imports>
 
 type Entry = { id: string; Component: React.FC<ReelProps>; durationInFrames: number; variants?: { suffix: string; props: ReelProps }[] };
@@ -36,6 +37,7 @@ export const REELS: Entry[] = [
   { id: "a12-neutron-tara", Component: r_a12_neutron_tara.Reel, durationInFrames: r_a12_neutron_tara.durationInFrames },
   { id: "a13-mangal-pahaad", Component: r_a13_mangal_pahaad.Reel, durationInFrames: r_a13_mangal_pahaad.durationInFrames },
   { id: "a14-europa-samundar", Component: r_a14_europa_samundar.Reel, durationInFrames: r_a14_europa_samundar.durationInFrames },
+  { id: "a15-sabse-paas-taara", Component: r_a15_sabse_paas_taara.Reel, durationInFrames: r_a15_sabse_paas_taara.durationInFrames },
   // <new-reel-entries>
 ];
 

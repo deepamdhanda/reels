@@ -564,8 +564,47 @@
         "costUsd": 1.0814757
       },
       "error": null
+    },
+    {
+      "at": "2027-01-01T19:39:39.516Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53188136356",
+      "kind": "make",
+      "ok": true,
+      "reelId": "a15-sabse-paas-taara",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798832400,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.17,
+              "resetsAt": 1798832400,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.06,
+              "resetsAt": 1799326800,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2027-01-01T19:37:00.872Z",
+        "minutes": 5.5,
+        "turns": 39,
+        "tokens": 1570607,
+        "outputTokens": 25130,
+        "costUsd": 0.8599945000000001
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-31T19:41:59.320Z"
+  "updatedAt": "2027-01-01T19:39:39.516Z"
 }

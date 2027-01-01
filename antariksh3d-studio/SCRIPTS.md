@@ -133,3 +133,13 @@ For each: headline on frame 0, spoken words (Hindi, for `voice.txt`), pictures, 
 **Facts:** Proxima Centauri ≈ 4.24 light-years. Voyager 1 ≈ 17 km/s, so about 75,000 years (4.0 x 10^13 km / 17 km/s). Voyager is not heading towards it: say it is only a comparison. Check with NASA before making.
 **Caption:** Sabse paas ka taara bhi itna door ⭐ Voyager ki speed se ≈ 75,000 saal. Aap jaana chahoge?
 **Hashtags:** #proxima #space #stars #hindifacts #antariksh3d
+
+---
+
+## 16. Sooraj ki jagah Betelgeuse (promised at the end of a15: make this next)
+**Headline:** SOORAJ KI JAGAH?
+**Voice:** अगर सूरज की जगह बीटलजूस तारा रख दें, तो Prithvi का क्या होगा? (finish at make time)
+**Pictures:** Small Sun with the inner orbits; Betelgeuse swells in its place and covers Mercury, Venus, Earth and Mars; Jupiter's orbit for scale.
+**Facts:** NASA (https://www.nasa.gov/blogs/watch-the-skies/2024/09/06/betelgeuse-betelgeuse-betelgeuse-stargazers-wont-see-ghosts-but-supergiant-star-for-spooky-season): radius about 724 times the Sun's; at the centre of our solar system it would engulf the orbits from Mercury to Mars. Estimates of its size vary. Label as imagination. Check again before making.
+**Caption:** Sooraj ki jagah Betelgeuse: Dharti uske andar 🔴 Sirf kalpana. Aapko pata tha?
+**Hashtags:** #betelgeuse #space #stars #hindifacts #antariksh3d

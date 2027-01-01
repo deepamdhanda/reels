@@ -16,3 +16,4 @@ One line per reel: id, topic, date. Never repeat a topic.
 - a12-neutron-tara: a sugar-cube piece of a neutron star outweighs all people, 2026-12-29
 - a13-mangal-pahaad: Olympus Mons on Mars is about 2.5 times as high as Everest, 2026-12-30
 - a14-europa-samundar: Europa, smaller than our Moon, may hold twice the water of Earth's ocean, 2026-12-31
+- a15-sabse-paas-taara: how long to reach the nearest star after the Sun (Proxima) at Voyager's speed, 2027-01-01
