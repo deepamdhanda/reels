@@ -49,3 +49,4 @@ One row per reel. The newest row with an empty "Answered in" is the open questio
 | 2026-12-29 | bandar-shikari-ki-topi | Gajraj ko lagi hichki |
 | 2026-12-30 | gajraj-ko-lagi-hichki | Cheel le udi Sonu ka jhola |
 | 2026-12-31 | cheel-le-udi-jhola | Golu chala chaand pakadne |
+| 2027-01-01 | golu-chala-chaand-pakadne | Gajraj bana jungle ka jhoola |

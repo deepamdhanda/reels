@@ -1,0 +1,283 @@
+{
+  "music": "playful",
+  "keywords": [
+    "Golu",
+    "chaand",
+    "Chaand",
+    "dhadaam!",
+    "chhapaak!",
+    "parchhai",
+    "Follow"
+  ],
+  "scenes": [
+    {
+      "name": "hook",
+      "fromWord": 0,
+      "motion": "zoom-in",
+      "cast": [
+        "golu",
+        "monkeys"
+      ],
+      "image": "Monkeys leaping up toward a huge full moon.",
+      "title": "Chaand PAKDEGA?!",
+      "highlight": "PAKDEGA?!",
+      "titleWord": 0,
+      "sticker": {
+        "text": "🐒🌕",
+        "word": 1,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "word": 0,
+          "volume": 0.45
+        },
+        {
+          "name": "whoosh",
+          "word": 2,
+          "volume": 0.6
+        }
+      ],
+      "reuse": "sonu-sher-day14/abc",
+      "hits": [
+        2
+      ]
+    },
+    {
+      "name": "kooda",
+      "fromWord": 3,
+      "motion": "pan-up",
+      "cast": [
+        "golu",
+        "monkeys"
+      ],
+      "image": "Close view of monkeys jumping at the moon.",
+      "title": "DHADAAM!",
+      "highlight": "DHADAAM!",
+      "titleWord": 7,
+      "sticker": {
+        "text": "💫",
+        "word": 7,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 6,
+          "volume": 0.6
+        },
+        {
+          "name": "boing",
+          "word": 7,
+          "volume": 0.7
+        }
+      ],
+      "hits": [
+        7
+      ]
+    },
+    {
+      "name": "gajraj",
+      "fromWord": 8,
+      "motion": "zoom-out",
+      "cast": [
+        "gajraj",
+        "golu",
+        "sonu"
+      ],
+      "image": "A little monkey on Gajraj's back under the moon.",
+      "title": "Chaand ab bhi DOOR!",
+      "highlight": "DOOR!",
+      "titleWord": 14,
+      "sticker": {
+        "text": "🐘⬆️",
+        "word": 11,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "trumpet",
+          "word": 9,
+          "volume": 0.4
+        },
+        {
+          "name": "riser",
+          "word": 14,
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "name": "paani",
+      "fromWord": 18,
+      "motion": "pan-up",
+      "cast": [
+        "gajraj",
+        "sonu"
+      ],
+      "image": "The moon shining over a pond.",
+      "title": "Taalab mein CHAAND!",
+      "highlight": "CHAAND!",
+      "titleWord": 19,
+      "sticker": {
+        "text": "👀",
+        "word": 21,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "sparkle",
+          "word": 22,
+          "volume": 0.7
+        }
+      ],
+      "reuse": "sonu-sher-day15/end"
+    },
+    {
+      "name": "chhapaak",
+      "fromWord": 23,
+      "motion": "zoom-in",
+      "cast": [
+        "gajraj"
+      ],
+      "image": "Rippling pond water at night.",
+      "title": "CHHAPAAK!",
+      "highlight": "CHHAPAAK!",
+      "titleWord": 25,
+      "sticker": {
+        "text": "💦💦",
+        "word": 25,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "word": 24,
+          "volume": 0.6
+        },
+        {
+          "name": "boom",
+          "word": 25,
+          "volume": 0.55
+        }
+      ],
+      "hits": [
+        25,
+        27
+      ]
+    },
+    {
+      "name": "ruko",
+      "fromWord": 29,
+      "motion": "pan-right",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu on Gajraj, calm moonlit night.",
+      "title": "Zara RUKO...",
+      "highlight": "RUKO...",
+      "titleWord": 31,
+      "sticker": {
+        "text": "🤫",
+        "word": 32,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "word": 32,
+          "volume": 0.6
+        },
+        {
+          "name": "sparkle",
+          "word": 36,
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "name": "asli",
+      "fromWord": 38,
+      "motion": "pan-up",
+      "cast": [
+        "sonu"
+      ],
+      "image": "Sonu pointing up at the real moon.",
+      "title": "Asli chaand UPAR!",
+      "highlight": "UPAR!",
+      "titleWord": 43,
+      "sticker": {
+        "text": "☝️🌕",
+        "word": 45,
+        "side": "right"
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "word": 45,
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "name": "sawaal",
+      "fromWord": 47,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Friends resting under a big moon.",
+      "title": "Tum KYA karte?",
+      "highlight": "KYA",
+      "titleWord": 51,
+      "sticker": {
+        "text": "🤔",
+        "word": 51,
+        "side": "left"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 51,
+          "volume": 0.7
+        }
+      ],
+      "reuse": "sonu-sher-day4/end"
+    },
+    {
+      "name": "end",
+      "fromWord": 53,
+      "motion": "zoom-in",
+      "cast": [
+        "sonu",
+        "cub",
+        "gajraj"
+      ],
+      "image": "Gajraj with friends under the moon.",
+      "end": {
+        "keyword": "FOLLOW",
+        "lead": "Kal ki kahani:",
+        "sub": "Gajraj bana jungle ka jhoola"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "word": 53
+        },
+        {
+          "name": "sparkle",
+          "word": 58,
+          "volume": 0.5
+        },
+        {
+          "name": "ding",
+          "word": 63
+        }
+      ],
+      "reuse": "sonu-sher-day5/end"
+    }
+  ]
+}

@@ -1049,8 +1049,47 @@
         "costUsd": 0.7930083000000001
       },
       "error": null
+    },
+    {
+      "at": "2027-01-01T19:37:30.045Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53188136356",
+      "kind": "make",
+      "ok": true,
+      "reelId": "golu-chala-chaand-pakadne",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798832400,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.15,
+              "resetsAt": 1798832400,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.06,
+              "resetsAt": 1799326800,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2027-01-01T19:35:53.771Z",
+        "minutes": 4.3,
+        "turns": 70,
+        "tokens": 2301563,
+        "outputTokens": 23429,
+        "costUsd": 0.8981638000000001
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-31T19:37:31.676Z"
+  "updatedAt": "2027-01-01T19:37:30.046Z"
 }
