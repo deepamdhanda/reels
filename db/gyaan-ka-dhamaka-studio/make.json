@@ -898,8 +898,47 @@
         "costUsd": 0.9705691
       },
       "error": null
+    },
+    {
+      "at": "2027-01-01T19:43:27.355Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53188136356",
+      "kind": "make",
+      "ok": true,
+      "reelId": "c49-chips-hawa",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798832400,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.18,
+              "resetsAt": 1798832400,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.06,
+              "resetsAt": 1799326800,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2027-01-01T19:38:17.068Z",
+        "minutes": 6.1,
+        "turns": 40,
+        "tokens": 1458318,
+        "outputTokens": 22512,
+        "costUsd": 0.7784055000000001
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-31T19:47:20.092Z",
+  "updatedAt": "2027-01-01T19:43:27.355Z",
   "auto": null
 }

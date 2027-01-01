@@ -50,3 +50,4 @@ One row per reel. The newest row with an empty "Answered in" is the open questio
 | 2026-12-29 | c46-golf-gaddhe | Gaadi ke tyre kaale kyun? |
 | 2026-12-30 | c47-tyre-kaale | Pul ki sadak mein gap kyun? |
 | 2026-12-31 | c48-pul-gap | Chips ke packet mein hawa kyun? |
+| 2027-01-01 | c49-chips-hawa | Soda bottle ka pendha aisa kyun? |
