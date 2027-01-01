@@ -878,8 +878,47 @@
         "costUsd": 0.6754381999999999
       },
       "error": null
+    },
+    {
+      "at": "2027-01-01T04:03:27.574Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53085341775",
+      "kind": "make",
+      "ok": true,
+      "reelId": "d22-wrong-zone",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798787400,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0.13,
+              "resetsAt": 1798787400,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.04,
+              "resetsAt": 1799326800,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2027-01-01T04:02:14.137Z",
+        "minutes": 3.1,
+        "turns": 33,
+        "tokens": 912848,
+        "outputTokens": 13806,
+        "costUsd": 0.5092947
+      },
+      "error": null
     }
   ],
   "auto": null,
-  "updatedAt": "2026-12-31T19:38:32.765Z"
+  "updatedAt": "2027-01-01T04:03:27.575Z"
 }

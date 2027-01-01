@@ -1,0 +1,7 @@
+D2C brand? पार्सल पास का, बिल दूर का। चार हज़ार चार सौ रुपये गए।
+Zone B का पार्सल, Zone D में बिल।
+बाईस रुपये extra, दो सौ पार्सल।
+Fix: pickup और delivery pincode से zone मिलाओ, अपने rate card पर।
+फ़र्क मिले तो courier panel में dispute उठाओ।
+Courier bill कब check करते हो?
+रोज़ एक D2C leak। कल: prepaid refund की fee। Follow करो।
