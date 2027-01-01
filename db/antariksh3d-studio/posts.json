@@ -622,6 +622,65 @@
         "facebook:419893637877852",
         "youtube:UC9Gs48WJdtLgjPiBANXwpuA"
       ]
+    },
+    {
+      "id": "a9-chaand-door",
+      "title": "Chaand door ja raha hai",
+      "caption": "Kya Chaand humse door ja raha hai? 🌙\nHaan, ≈ 3.8 cm har saal: 80 saal mein ≈ 3 metre. Aaj ki raftaar se 10 crore saal mein ≈ 3,800 km (purani raftaar alag thi). Doori aur purane Chaand ki tasveer scale par nahi hai.\nAapko paas wala Chaand chahiye ya door wala? Comment mein batao!\n\n#moon #space #earth #science #hindifacts #antariksh3d",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/antariksh3d-studio--a9-chaand-door.mp4",
+      "asset": "antariksh3d-studio--a9-chaand-door.mp4",
+      "madeAt": "2026-12-26T19:37:46.795Z",
+      "date": "2027-01-01",
+      "slot": "08:00",
+      "onTime": true,
+      "postedAt": "2027-01-01T02:35:04.359Z",
+      "results": [
+        {
+          "account": "instagram:antariksh3d",
+          "platform": "instagram",
+          "handle": "antariksh3d",
+          "tries": 1,
+          "at": "2027-01-01T02:35:04.740Z",
+          "permalink": "https://www.instagram.com/reel/DhoveCHBSTp/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2027-01-01T02:37:19.136Z",
+            "permalink": "https://www.instagram.com/stories/antariksh3d/4064708557998722982",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:419893637877852",
+          "platform": "facebook",
+          "handle": "Fusion finds",
+          "tries": 1,
+          "at": "2027-01-01T02:36:39.396Z",
+          "permalink": "https://www.facebook.com/reel/3083212545394009/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2027-01-01T02:38:51.699Z",
+            "permalink": "https://facebook.com/stories/122236252262543919/UzpfSVNDOjQzNTAwMTUxMDUxMzA2NDc=/?view_single=1",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UC9Gs48WJdtLgjPiBANXwpuA",
+          "platform": "youtube",
+          "handle": "antariksh3d",
+          "tries": 1,
+          "at": "2027-01-01T02:37:19.036Z",
+          "error": "Google said: Token has been expired or revoked."
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:antariksh3d",
+        "facebook:419893637877852",
+        "youtube:UC9Gs48WJdtLgjPiBANXwpuA"
+      ]
     }
   ],
   "runs": [
@@ -724,6 +783,16 @@
       "reelId": "a8-shani-tairega",
       "ok": false,
       "error": "antariksh3d: Google said: Token has been expired or revoked."
+    },
+    {
+      "at": "2027-01-01T02:39:32.867Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53076161903",
+      "kind": "post",
+      "date": "2027-01-01",
+      "slot": "08:00",
+      "reelId": "a9-chaand-door",
+      "ok": false,
+      "error": "antariksh3d: Google said: Token has been expired or revoked."
     }
   ],
   "timing": {
@@ -777,5 +846,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2027-01-01T02:00:31.026Z"
+  "updatedAt": "2027-01-01T02:39:32.867Z"
 }
