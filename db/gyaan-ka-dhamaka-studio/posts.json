@@ -1469,8 +1469,8 @@
           "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
           "platform": "youtube",
           "handle": "gyaanka.dhamaka",
-          "tries": 1,
-          "at": "2027-01-01T02:32:13.073Z",
+          "tries": 2,
+          "at": "2027-01-01T03:00:20.169Z",
           "error": "Google said: Token has been expired or revoked."
         },
         {
@@ -1748,6 +1748,16 @@
       "reelId": "c43-khidki-gol",
       "ok": false,
       "error": "gyaanka.dhamaka: Google said: Token has been expired or revoked."
+    },
+    {
+      "at": "2027-01-01T03:00:20.432Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53079278416",
+      "kind": "post",
+      "date": "2027-01-01",
+      "slot": "08:00",
+      "reelId": "c43-khidki-gol",
+      "ok": false,
+      "error": "gyaanka.dhamaka: Google said: Token has been expired or revoked."
     }
   ],
   "timing": {
@@ -1831,5 +1841,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2027-01-01T02:35:04.353Z"
+  "updatedAt": "2027-01-01T03:00:20.432Z"
 }
