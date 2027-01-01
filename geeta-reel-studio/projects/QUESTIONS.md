@@ -52,3 +52,4 @@ One row per reel. The newest row with an empty "Answered in" is the open questio
 | 2026-12-29 | q32-zinda-pakadna | Arjun ko door le jaane ki kasam kisne khaayi? (Drona Parva, Section XVII, Ganguli: Susharman, ruler of the Trigartas, with their brothers and allied warriors, vowed to draw Arjuna away from the field) |
 | 2026-12-30 | q33-trigart-ki-kasam | Arjun ke hazaaron roop kaise ban gaye? (Drona Parva, Section XIX, Ganguli: Arjuna shot the Tvashtra weapon; thousands of separate forms appeared and the confused troops struck each other) |
 | 2026-12-31 | q34-hazaaron-roop | Yudhishthir Drona ke haath se kaise bache? (Drona Parva, Section XXI, Ganguli: after Satyajit fell, Yudhishthira retreated, carried away by fleet horses) |
+| 2027-01-01 | q35-yudhishthir-kaise-bache | Karna ne Duryodhan ko kya chetavni di? (Drona Parva, Section XXII, Ganguli: Duryodhana said the Pandavas would not return to battle; Karna answered that they would not abandon the fight) |

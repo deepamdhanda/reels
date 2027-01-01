@@ -1141,8 +1141,47 @@
         "costUsd": 0.9841951999999999
       },
       "error": null
+    },
+    {
+      "at": "2027-01-01T19:46:41.366Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53188136356",
+      "kind": "make",
+      "ok": true,
+      "reelId": "q35-yudhishthir-kaise-bache",
+      "claude": {
+        "rateLimit": {
+          "status": "allowed",
+          "resetsAt": 1798850400,
+          "rateLimitType": "five_hour",
+          "overageStatus": "rejected",
+          "overageDisabledReason": "org_level_disabled",
+          "isUsingOverage": false,
+          "unifiedWindows": {
+            "five_hour": {
+              "utilization": 0,
+              "resetsAt": 1798850400,
+              "status": "allowed"
+            },
+            "seven_day": {
+              "utilization": 0.06,
+              "resetsAt": 1799326800,
+              "status": "allowed"
+            }
+          },
+          "usageScopes": {
+            "others": {}
+          }
+        },
+        "at": "2027-01-01T19:40:29.768Z",
+        "minutes": 8.7,
+        "turns": 106,
+        "tokens": 3187551,
+        "outputTokens": 41858,
+        "costUsd": 1.2784435000000003
+      },
+      "error": null
     }
   ],
-  "updatedAt": "2026-12-31T19:46:55.996Z",
+  "updatedAt": "2027-01-01T19:46:41.366Z",
   "auto": null
 }
