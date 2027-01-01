@@ -1135,6 +1135,56 @@
         "instagram:scalexdeep",
         "facebook:101579575385620"
       ]
+    },
+    {
+      "id": "d21-wrong-size",
+      "title": "wrong size",
+      "caption": "Galat size bheja? COD clothing brand, shipping do baar lagti hai.\n\nWapsi ka pickup aur dobara dispatch, dono ka paisa tumhara.\nParcel seal karne se pehle slip ka size aur kapde ka tag saath rakho.\nMatch ho, tabhi seal.\n\nGalat size kab pakadte ho: packing pe, ya customer ke message se? Neeche likho 👇\nRoz ek D2C leak. Kal: courier ka galat zone? Follow @scalexdeep\n\n#d2cindia #shopifyindia #codorders #clothingbrand #ecommerceindia",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/scalexdeep-studio--d21-wrong-size.mp4",
+      "asset": "scalexdeep-studio--d21-wrong-size.mp4",
+      "madeAt": "2026-12-31T19:38:32.700Z",
+      "date": "2027-01-01",
+      "slot": "09:00",
+      "onTime": true,
+      "postedAt": "2027-01-01T03:30:20.551Z",
+      "results": [
+        {
+          "account": "instagram:scalexdeep",
+          "platform": "instagram",
+          "handle": "scalexdeep",
+          "tries": 1,
+          "at": "2027-01-01T03:30:21.086Z",
+          "permalink": "https://www.instagram.com/reel/Dho1y2uyUXD/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2027-01-01T03:32:05.024Z",
+            "permalink": "https://www.instagram.com/stories/scalexdeep/4064736126383568937",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:101579575385620",
+          "platform": "facebook",
+          "handle": "Deepam Dhanda",
+          "tries": 1,
+          "at": "2027-01-01T03:31:25.046Z",
+          "permalink": "https://www.facebook.com/reel/41194262860220303/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2027-01-01T03:33:08.027Z",
+            "permalink": "https://facebook.com/stories/101056865621911/UzpfSVNDOjEwMzM4MzgyNzU5NzY5MjQ=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:scalexdeep",
+        "facebook:101579575385620"
+      ]
     }
   ],
   "runs": [
@@ -1347,6 +1397,16 @@
       "reelId": "d20-cancel-shipped",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2027-01-01T03:33:49.973Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53082454059",
+      "kind": "post",
+      "date": "2027-01-01",
+      "slot": "09:00",
+      "reelId": "d21-wrong-size",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1422,5 +1482,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2027-01-01T03:08:13.343Z"
+  "updatedAt": "2027-01-01T03:33:49.973Z"
 }
