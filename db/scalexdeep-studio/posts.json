@@ -1200,6 +1200,56 @@
         "instagram:scalexdeep",
         "facebook:101579575385620"
       ]
+    },
+    {
+      "id": "d22-wrong-zone",
+      "title": "wrong zone",
+      "caption": "Same state parcel, bill Rest of India ka? Courier bill ka zone check karo.\n\nFreight zone se lagta hai, aur zone pickup aur delivery pincode se banta hai.\nBill ki har line ka zone apne rate card se milao.\nMismatch ho to AWB numbers ke saath dispute dalo.\n\nCourier bill ka zone aakhri baar kab check kiya? Neeche likho 👇\nRoz ek D2C leak. Kal: early COD ki asli fee. Follow @scalexdeep\n\n#d2cindia #shopifyindia #codorders #courier #ecommerceindia",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/scalexdeep-studio--d22-wrong-zone.mp4",
+      "asset": "scalexdeep-studio--d22-wrong-zone.mp4",
+      "madeAt": "2027-01-01T04:10:16.457Z",
+      "date": "2027-01-01",
+      "slot": "19:30",
+      "onTime": true,
+      "postedAt": "2027-01-01T14:00:29.802Z",
+      "results": [
+        {
+          "account": "instagram:scalexdeep",
+          "platform": "instagram",
+          "handle": "scalexdeep",
+          "tries": 1,
+          "at": "2027-01-01T14:00:30.105Z",
+          "permalink": "https://www.instagram.com/reel/Dhp96NBPnCq/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2027-01-01T14:01:54.385Z",
+            "permalink": "https://www.instagram.com/stories/scalexdeep/4065053124312554649",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:101579575385620",
+          "platform": "facebook",
+          "handle": "Deepam Dhanda",
+          "tries": 1,
+          "at": "2027-01-01T14:01:31.413Z",
+          "permalink": "https://www.facebook.com/reel/2460523901430320/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2027-01-01T14:03:26.088Z",
+            "permalink": "https://facebook.com/stories/101056865621911/UzpfSVNDOjExODAxODE1NjE2MDA4MDI=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:scalexdeep",
+        "facebook:101579575385620"
+      ]
     }
   ],
   "runs": [
@@ -1422,6 +1472,16 @@
       "reelId": "d21-wrong-size",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2027-01-01T14:04:07.398Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53148597824",
+      "kind": "post",
+      "date": "2027-01-01",
+      "slot": "19:30",
+      "reelId": "d22-wrong-zone",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1497,5 +1557,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2027-01-01T13:30:24.526Z"
+  "updatedAt": "2027-01-01T14:04:07.399Z"
 }
