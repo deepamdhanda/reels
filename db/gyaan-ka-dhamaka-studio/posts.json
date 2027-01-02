@@ -1515,6 +1515,65 @@
         "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
         "facebook:111970723791879"
       ]
+    },
+    {
+      "id": "c44-khidki-chhed",
+      "title": "Roz ka Kyun?",
+      "caption": "Plane ki khidki mein chhota sa chhed kyun? Kya khidki toot gayi hai? ✈️\n\nNahi, ye jaan boojhkar banaya gaya hai. Khidki mein teen parat hoti hain aur chhed beech wali mein. Isse cabin ke dabaav ka zor bahar wali parat jhelti hai, beech wali backup rehti hai, aur dhundh bhi kam jamti hai.\n\nSource: Mental Floss aur ScienceAlert (airplane window bleed hole)\n\nRoz ka Kyun. Kal: pen ke dhakkan mein chhed kyun? Follow karo.\n\n#gyaankadhamaka #rozkakyun #aviation #science",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/gyaan-ka-dhamaka-studio--c44-khidki-chhed.mp4",
+      "asset": "gyaan-ka-dhamaka-studio--c44-khidki-chhed.mp4",
+      "madeAt": "2026-12-27T19:40:32.117Z",
+      "date": "2027-01-02",
+      "slot": "18:00",
+      "onTime": true,
+      "postedAt": "2027-01-02T12:33:45.055Z",
+      "results": [
+        {
+          "account": "instagram:gyaankadhamaka",
+          "platform": "instagram",
+          "handle": "gyaankadhamaka",
+          "tries": 1,
+          "at": "2027-01-02T12:33:45.454Z",
+          "permalink": "https://www.instagram.com/reel/DhsYxxbRv7_/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2027-01-02T12:35:57.184Z",
+            "permalink": "https://www.instagram.com/stories/gyaankadhamaka/4065734639154075962",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+          "platform": "youtube",
+          "handle": "gyaanka.dhamaka",
+          "tries": 1,
+          "at": "2027-01-02T12:35:19.940Z",
+          "error": "Google said: Token has been expired or revoked."
+        },
+        {
+          "account": "facebook:111970723791879",
+          "platform": "facebook",
+          "handle": "MercedoMart",
+          "tries": 1,
+          "at": "2027-01-02T12:35:20.085Z",
+          "permalink": "https://www.facebook.com/reel/1216339524415383/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2027-01-02T12:37:28.291Z",
+            "permalink": "https://facebook.com/stories/110626741075175/UzpfSVNDOjIxMzMzNjk1OTA2NTQ2MDc=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:gyaankadhamaka",
+        "youtube:UCJfY7c0BhUgD0_Odjtsu_iw",
+        "facebook:111970723791879"
+      ]
     }
   ],
   "runs": [
@@ -1787,6 +1846,16 @@
       "reelId": "c43-khidki-gol",
       "ok": false,
       "error": "gyaanka.dhamaka: Google said: Token has been expired or revoked."
+    },
+    {
+      "at": "2027-01-02T12:38:07.209Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53297592210",
+      "kind": "post",
+      "date": "2027-01-02",
+      "slot": "18:00",
+      "reelId": "c44-khidki-chhed",
+      "ok": false,
+      "error": "gyaanka.dhamaka: Google said: Token has been expired or revoked."
     }
   ],
   "timing": {
@@ -1873,5 +1942,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2027-01-02T12:00:24.301Z"
+  "updatedAt": "2027-01-02T12:38:07.209Z"
 }
