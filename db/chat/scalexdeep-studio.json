@@ -264,6 +264,60 @@
    },
    "seconds": 58,
    "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/51968437781"
+  },
+  {
+   "id": "film20270102",
+   "user": "Write next week's face-reel shooting scripts now: follow .claude/skills/film-scripts/SKILL.md (3–4 scripts for the Sunday shoot, file names dated tomorrow). Use the latest numbers in STRATEGY.md and avoid topics used in projects/DIARY.md in the last 14 days.",
+   "at": 1798903834453,
+   "text": "Kal (Sunday, 3 Jan) ke shoot ke liye 4 scripts ready hain. Har reel lagbhag 22 sec ki hai.\n\n| # | Reel | Screen par pehla text | End ka sawal |\n|---|---|---|---|\n| 1 | 1 lakh bachane ka pehla badlaav | *47K loss se 1 Lakh+ saving* | Is hafte kya badloge? |\n| 2 | Ad mein kuch, parcel mein kuch | *Courier ki galti? Pehle ad dekho* | Ad asli photo se, ya supplier wali se? |\n| 3 | Delivery wale din ka message | *5 RTO = ₹650. Ek message test karo* | Ye message jaata hai? |\n| 4 | Refund se pehle exchange | *Har return = refund? ₹4,995 bachao* | Return aaye to pehle kya bolte ho? |\n\n**Reel 1 ke liye 3 baatein chahiye** (mujhe bata do, ya shoot par khud bol dena):\n1. Sabse pehle kya badla?\n2. Pehle kaise karte the?\n3. Ab kaise karte ho?\n\nReel 2–4 ke numbers sirf example hain, isliye screen par chhota \"Example\" rakhna. Isi order mein post karna.\n\nPoori lines, shots aur captions `projects/film/2027-01-03-1.md` se `-4.md` mein hain. Pichhle hafte ki scripts bhi list mein neeche rakhi hain.",
+   "steps": [
+    "Used skill film-scripts",
+    "Ran date && TZ=Asia/Kolkata date && cat STRATEGY.md && cat proje",
+    "Ran cd /home/runner/work/reels/reels/scalexdeep-studio/projects ",
+    "Ran cd /home/runner/work/reels/reels/scalexdeep-studio/projects/"
+   ],
+   "changed": [
+    "scalexdeep-studio/projects/film/INDEX.md",
+    "scalexdeep-studio/projects/film/2027-01-03-1.md",
+    "scalexdeep-studio/projects/film/2027-01-03-2.md",
+    "scalexdeep-studio/projects/film/2027-01-03-3.md",
+    "scalexdeep-studio/projects/film/2027-01-03-4.md"
+   ],
+   "done": true,
+   "error": null,
+   "claude": {
+    "rateLimit": {
+     "status": "allowed",
+     "resetsAt": 1798918800,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.04,
+       "resetsAt": 1798918800,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.08,
+       "resetsAt": 1799326800,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    },
+    "at": "2027-01-02T15:31:15.679Z",
+    "minutes": 0.7,
+    "turns": 7,
+    "tokens": 181461,
+    "outputTokens": 6328,
+    "costUsd": 0.19789020000000002
+   },
+   "seconds": 41,
+   "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53317808189"
   }
  ]
 }
