@@ -700,6 +700,65 @@
         "facebook:419893637877852",
         "youtube:UC9Gs48WJdtLgjPiBANXwpuA"
       ]
+    },
+    {
+      "id": "a10-voyager-ek-din",
+      "title": "Voyager 1, ek din door",
+      "caption": "Voyager 1 tak message pahunchne mein kitna time lagta hai? 📡\nEk din se zyada (December 2026), yaani jawab ke saath lagbhag 2 din. Doori aur size scale par nahi. Hello-jawab sirf kalpana hai: aam log use message nahi bhej sakte.\nAap Voyager ko kya message bhejoge? Comment mein likho!\n\n#voyager #space #nasa #science #hindifacts #antariksh3d",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/antariksh3d-studio--a10-voyager-ek-din.mp4",
+      "asset": "antariksh3d-studio--a10-voyager-ek-din.mp4",
+      "madeAt": "2026-12-27T19:40:39.868Z",
+      "date": "2027-01-02",
+      "slot": "12:30",
+      "onTime": true,
+      "postedAt": "2027-01-02T07:00:20.723Z",
+      "results": [
+        {
+          "account": "instagram:antariksh3d",
+          "platform": "instagram",
+          "handle": "antariksh3d",
+          "tries": 1,
+          "at": "2027-01-02T07:00:21.209Z",
+          "permalink": "https://www.instagram.com/reel/Dhryn0evs6d/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2027-01-02T07:01:59.845Z",
+            "permalink": "https://www.instagram.com/stories/antariksh3d/4065566552529682256",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:419893637877852",
+          "platform": "facebook",
+          "handle": "Fusion finds",
+          "tries": 1,
+          "at": "2027-01-02T07:01:22.406Z",
+          "permalink": "https://www.facebook.com/reel/1039686575881440/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2027-01-02T07:03:00.755Z",
+            "permalink": "https://facebook.com/stories/122236252262543919/UzpfSVNDOjE4MTUxNzczMjYyMDQwNDQ=/?view_single=1",
+            "error": null
+          }
+        },
+        {
+          "account": "youtube:UC9Gs48WJdtLgjPiBANXwpuA",
+          "platform": "youtube",
+          "handle": "antariksh3d",
+          "tries": 1,
+          "at": "2027-01-02T07:01:59.710Z",
+          "error": "Google said: Token has been expired or revoked."
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:antariksh3d",
+        "facebook:419893637877852",
+        "youtube:UC9Gs48WJdtLgjPiBANXwpuA"
+      ]
     }
   ],
   "runs": [
@@ -832,6 +891,16 @@
       "reelId": "a9-chaand-door",
       "ok": false,
       "error": "antariksh3d: Google said: Token has been expired or revoked."
+    },
+    {
+      "at": "2027-01-02T07:03:39.487Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53263375909",
+      "kind": "post",
+      "date": "2027-01-02",
+      "slot": "12:30",
+      "reelId": "a10-voyager-ek-din",
+      "ok": false,
+      "error": "antariksh3d: Google said: Token has been expired or revoked."
     }
   ],
   "timing": {
@@ -888,5 +957,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2027-01-02T06:46:23.640Z"
+  "updatedAt": "2027-01-02T07:03:39.487Z"
 }
