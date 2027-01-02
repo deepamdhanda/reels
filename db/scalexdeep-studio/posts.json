@@ -1265,6 +1265,56 @@
         "instagram:scalexdeep",
         "facebook:101579575385620"
       ]
+    },
+    {
+      "id": "d23-early-cod-fee",
+      "title": "early cod fee",
+      "caption": "Early COD remittance ki 0.99% fee: chhoti lagti hai? 💸\nMahine ke ₹5 lakh COD par 2 din wale plan ki fee saal mein ₹59,400.\n4 din wale (0.49%) par ₹29,400. Farak ₹30,000.\nRates Shiprocket ke Early COD blog se, GST included. Apna current rate card check karo.\nEarly COD lete ho? Kaunsa plan: 2, 3 ya 4 din? Neeche likho 👇\nKal: prepaid refund pe gateway fee ka kya hota hai? Follow @scalexdeep\n\n#d2cindia #codremittance #shopifyindia #codorders",
+      "url": "https://github.com/deepamdhanda/reels/releases/download/videos/scalexdeep-studio--d23-early-cod-fee.mp4",
+      "asset": "scalexdeep-studio--d23-early-cod-fee.mp4",
+      "madeAt": "2027-01-01T19:39:35.974Z",
+      "date": "2027-01-02",
+      "slot": "09:00",
+      "onTime": true,
+      "postedAt": "2027-01-02T03:30:32.909Z",
+      "results": [
+        {
+          "account": "instagram:scalexdeep",
+          "platform": "instagram",
+          "handle": "scalexdeep",
+          "tries": 1,
+          "at": "2027-01-02T03:30:33.293Z",
+          "permalink": "https://www.instagram.com/reel/DhranTdhYjZ/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2027-01-02T03:32:01.930Z",
+            "permalink": "https://www.instagram.com/stories/scalexdeep/4065460877416232365",
+            "error": null
+          }
+        },
+        {
+          "account": "facebook:101579575385620",
+          "platform": "facebook",
+          "handle": "Deepam Dhanda",
+          "tries": 1,
+          "at": "2027-01-02T03:31:37.328Z",
+          "permalink": "https://www.facebook.com/reel/2220057855302824/",
+          "error": null,
+          "story": {
+            "tries": 1,
+            "at": "2027-01-02T03:33:03.402Z",
+            "permalink": "https://facebook.com/stories/101056865621911/UzpfSVNDOjExOTkyNDQwNzI0Njk0MTI=/?view_single=1",
+            "error": null
+          }
+        }
+      ],
+      "views": {},
+      "stories": true,
+      "accounts": [
+        "instagram:scalexdeep",
+        "facebook:101579575385620"
+      ]
     }
   ],
   "runs": [
@@ -1497,6 +1547,16 @@
       "reelId": "d22-wrong-zone",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2027-01-02T03:33:30.165Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53242308433",
+      "kind": "post",
+      "date": "2027-01-02",
+      "slot": "09:00",
+      "reelId": "d23-early-cod-fee",
+      "ok": true,
+      "error": null
     }
   ],
   "timing": {
@@ -1576,5 +1636,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2027-01-02T03:00:32.177Z"
+  "updatedAt": "2027-01-02T03:33:30.165Z"
 }
