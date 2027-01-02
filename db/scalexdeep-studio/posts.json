@@ -1572,6 +1572,16 @@
       "reelId": "d23-early-cod-fee",
       "ok": true,
       "error": null
+    },
+    {
+      "at": "2027-01-02T13:00:31.598Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53300794960",
+      "kind": "post",
+      "date": "2027-01-02",
+      "slot": "18:30",
+      "ok": false,
+      "empty": true,
+      "error": "No reel was ready to post at 18:30."
     }
   ],
   "timing": {
@@ -1651,5 +1661,5 @@
     ],
     "mode": "best"
   },
-  "updatedAt": "2027-01-02T12:46:03.492Z"
+  "updatedAt": "2027-01-02T13:00:31.598Z"
 }
