@@ -747,8 +747,8 @@
           "account": "youtube:UC9Gs48WJdtLgjPiBANXwpuA",
           "platform": "youtube",
           "handle": "antariksh3d",
-          "tries": 2,
-          "at": "2027-01-02T07:30:20.086Z",
+          "tries": 3,
+          "at": "2027-01-02T08:00:24.221Z",
           "error": "Google said: Token has been expired or revoked."
         }
       ],
@@ -911,6 +911,16 @@
       "reelId": "a10-voyager-ek-din",
       "ok": false,
       "error": "antariksh3d: Google said: Token has been expired or revoked."
+    },
+    {
+      "at": "2027-01-02T08:00:24.395Z",
+      "runUrl": "https://github.com/deepamdhanda/reels/actions/runs/53269377508",
+      "kind": "post",
+      "date": "2027-01-02",
+      "slot": "12:30",
+      "reelId": "a10-voyager-ek-din",
+      "ok": false,
+      "error": "antariksh3d: Google said: Token has been expired or revoked."
     }
   ],
   "timing": {
@@ -967,5 +977,5 @@
     "best": null,
     "mode": "testing"
   },
-  "updatedAt": "2027-01-02T07:30:20.271Z"
+  "updatedAt": "2027-01-02T08:00:24.395Z"
 }
